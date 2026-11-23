@@ -20,3 +20,13 @@ Aktuelles Inventar: `evidence/export-inventory-3.225.json`. Ältere Snapshots bl
 ## Weiterarbeit
 
 Speicherbereitschaft und Bedeutung der frühen Registerunterschiede belegen. Ein Byte-Lesewechsel allein liefert im getesteten eigenen Kontext noch kein Ergebnis. Danach minimale belegte Speicherinitialisierung, passive RF-Steuerung, Empfangs-DMA und echte Samples entwickeln. 5,9 GHz / 10 MHz und physischer Sampletakt bleiben unbewiesen.
+
+## Dokumentationssprache
+
+Die aktuelle Projektdokumentation und neue Commit-Nachrichten werden auf Deutsch geführt. Technische Bezeichner, Dateinamen, Schnittstellen und maschinenlesbare Belege behalten ihre bestehende Form. Historische Protokolle, Messwerte und Archivstände werden nicht rückwirkend übersetzt oder verändert. Die Regeln für weitere Arbeiten stehen in [AGENTS.md](AGENTS.md).
+
+## English summary
+
+**Cisco2702-Notfunk** is a private experimental project investigating custom, receive-only emergency-radio firmware for the Cisco AIR-CAP2702I-E-K9. At milestone **3.225**, the native low-SRAM byte control passed, while a high-address byte probe timed out. The later probes and completion cookie were not confirmed. The original firmware and normal operation were restored and verified after testing.
+
+**This is not a working radio receiver.** RF initialization, real receive samples, 5.9 GHz operation, 10 MHz channel bandwidth, and the physical sampling clock remain unproven. The primary documentation is in German; source identifiers and historical evidence are preserved.
