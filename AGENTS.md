@@ -25,12 +25,12 @@ Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-
 - Nach Hardwaretests Original-BOOT und Original-IOS wiederherstellen und beide ursprünglichen Funkinterfaces, User EXEC sowie den geschlossenen seriellen Port kontrollieren.
 - Delegierte Codeprüfungen ausschliesslich lesend durchführen; keine Hardware und keine privaten Zugriffsmittel verwenden. Eine Prüfung ohne Befund beweist keine RF-Funktionalität.
 
-## Technischer Bezugspunkt: Stand 3.245
+## Technischer Bezugspunkt: Stand 3.255
 
-- `docs/RESET-CORRECTION.md` sowie die Belege 3.167/3.172 korrigieren die historische Behauptung eines direkten Resets. Eingefrorene Originaldateien unverändert lassen. Das vollständige Inventar `evidence/export-inventory-3.245.json` und das frühere erhaltene Inventar prüfen.
+- `docs/RESET-CORRECTION.md` sowie die Belege 3.167/3.172 korrigieren die historische Behauptung eines direkten Resets. Eingefrorene Originaldateien unverändert lassen. Das vollständige Inventar `evidence/export-inventory-3.255.json` und das frühere erhaltene Inventar prüfen.
 - Der eigene A5-SRAM-Dienst liest ausschliesslich einen verlinkten synthetischen Puffer. Das Original-IOS verwendet bei `local` den ursprünglichen Firmware-Befehl 5; `memory` greift über eine andere PPC-Apertur zu. Synthetische Wörter nicht als RF-Samples beschreiben.
 - Feste Registervergleiche und hypothetische Bitrechnung beweisen keine Registerfunktionen und rechtfertigen keine unbekannten Schreibzugriffe. Die Interpretation ursprünglicher Tabellen bleibt bedingt; die Grenze zwischen virtuellem und physischem Lesen und die belegte späte Reihenfolge der MMU-Aktivierung erhalten.
-- Der ursprüngliche Bit-7-Store bei `1d990` wird statisch über einen späteren Startup-Aufruf erreicht, nach der hohen Nullfüllung. Er liefert nur einen hypothetischen Rechenoperanden und beweist weder eine frühe High-Memory-Voraussetzung noch eine Registerfunktion. Stand 3.204 ergänzte ausschliesslich Offline-Belege; die neueste native Messung stammt aus 3.245.
+- Der ursprüngliche Bit-7-Store bei `1d990` wird statisch über einen späteren Startup-Aufruf erreicht, nach der hohen Nullfüllung. Er liefert nur einen hypothetischen Rechenoperanden und beweist weder eine frühe High-Memory-Voraussetzung noch eine Registerfunktion. Stand 3.204 ergänzte ausschliesslich Offline-Belege; die neueste native Messung stammt aus 3.255.
 - Der begrenzte Prefill-Trace 3.205 deckt `cd0..dc8` ab. Er zeigt eine ursprüngliche STRB-Nullfüllung und 96 unbedingte MMIO-Stores einschliesslich zweier analysierter Unterfunktionen; keiner dieser Stores wurde nachgespielt.
 - Eigene Registerwerte aus 3.214 belegen noch keine Semantik. Hohe Records werden vom eigenen Initial-Lader übersprungen. Ihr einfaches Anhängen darf nicht als unterstützte Bankinitialisierung ausgelegt werden.
 
@@ -41,3 +41,5 @@ Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-
 - Stand 3.235 ergänzt acht feste CPU-Stores ausschließlich im eigenen niedrigen Puffer `[610,630)`, mit invertierten Startdaten und DSB vor READY. Der A5-Dienst bietet weiterhin keine beliebigen Schreibzugriffe. Native Rückgabewerte sind synthetisch; keine physische Store-/PC-Spur und kein RX-DMA-Ring. Hoher Speicherzugriff und frühe Registersemantik bleiben offen.
 
 - Stand3.245 verwendet zwei feste Generationen in `[648,668)`,Sequenz0..7,Cookies61/74. Gen1-Stores erst nach ARM-konsumierter ACK61;Host wartetREADY4. 16 Musterwörter/75ACKs nativ. Endstage75 beweist allein keine Konsumierung vonACK74. Kein unbegrenzter Stream oder echterRX;die bisherige Register-/High-Speichergrenze bleibt erhalten.
+
+- Stand 3.255: statisch belegtes normales 8006-RX-Transportlayout, zwei 256-LE32-Zeigerringe. Eigener Snapshotparser ausschließlich für exklusive unveränderliche Kopien; kein ABA-Schutz, Live-DMA, Slotclear oder Framegültigkeitsbeweis. Native PPC-C-Prüfung mit 14.132 CHECKs, Image 3.248, 4864 Byte. Automatik252 meldete trotz vorhandenem Frame einen LF/CR-Regexfehler; Audit254 korrigiert die Auswertung, Originalbeleg bleibt. Vollständiger frischer Readback256 bestätigt Originalbetrieb. Eigener Test ohne PCI-/ARM-/DMA-/RF-Start.

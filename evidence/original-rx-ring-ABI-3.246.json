@@ -1,0 +1,188 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T21:42:43.815792+00:00",
+  "hardware_access": false,
+  "original_PPC_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "evidence_kind": "Statische Analyse des hashgebundenen Original-PPC-Codes",
+  "completion_consumer_FILE": "0x929bcc",
+  "callback_VA": "0x0192cbcc",
+  "anchors": [
+    {
+      "FILE": "0x91ecf0",
+      "VA": "0x1921cf0",
+      "word": "396bcbcc"
+    },
+    {
+      "FILE": "0x91ecf8",
+      "VA": "0x1921cf8",
+      "word": "917f07a8"
+    },
+    {
+      "FILE": "0x91d660",
+      "VA": "0x1920660",
+      "word": "3809397c"
+    },
+    {
+      "FILE": "0x91d664",
+      "VA": "0x1920664",
+      "word": "3929357c"
+    },
+    {
+      "FILE": "0x91d668",
+      "VA": "0x1920668",
+      "word": "91264be8"
+    },
+    {
+      "FILE": "0x91d670",
+      "VA": "0x1920670",
+      "word": "90064bf4"
+    },
+    {
+      "FILE": "0x92c884",
+      "VA": "0x192f884",
+      "word": "3929317c"
+    },
+    {
+      "FILE": "0x92c88c",
+      "VA": "0x192f88c",
+      "word": "91364be4"
+    },
+    {
+      "FILE": "0x92c8c0",
+      "VA": "0x192f8c0",
+      "word": "3929357c"
+    },
+    {
+      "FILE": "0x92c8c8",
+      "VA": "0x192f8c8",
+      "word": "91364bf0"
+    },
+    {
+      "FILE": "0x929c10",
+      "VA": "0x192cc10",
+      "word": "8383001c"
+    },
+    {
+      "FILE": "0x929c18",
+      "VA": "0x192cc18",
+      "word": "80dc4bf0"
+    },
+    {
+      "FILE": "0x929c1c",
+      "VA": "0x192cc1c",
+      "word": "80060000"
+    },
+    {
+      "FILE": "0x929c58",
+      "VA": "0x192cc58",
+      "word": "3fcbe000"
+    },
+    {
+      "FILE": "0x929c7c",
+      "VA": "0x192cc7c",
+      "word": "91660000"
+    },
+    {
+      "FILE": "0x929c80",
+      "VA": "0x192cc80",
+      "word": "801c4bf4"
+    },
+    {
+      "FILE": "0x929c90",
+      "VA": "0x192cc90",
+      "word": "38a9357c"
+    },
+    {
+      "FILE": "0x929c94",
+      "VA": "0x192cc94",
+      "word": "90bc4bf0"
+    },
+    {
+      "FILE": "0x929cfc",
+      "VA": "0x192ccfc",
+      "word": "397e0080"
+    },
+    {
+      "FILE": "0x929d08",
+      "VA": "0x192cd08",
+      "word": "801e0040"
+    },
+    {
+      "FILE": "0x929db0",
+      "VA": "0x192cdb0",
+      "word": "a09e0060"
+    },
+    {
+      "FILE": "0x929dd8",
+      "VA": "0x192cdd8",
+      "word": "917f0024"
+    },
+    {
+      "FILE": "0x929dcc",
+      "VA": "0x192cdcc",
+      "word": "61298006"
+    },
+    {
+      "FILE": "0x929e00",
+      "VA": "0x192ce00",
+      "word": "7c070050"
+    },
+    {
+      "FILE": "0x929e04",
+      "VA": "0x192ce04",
+      "word": "b01f0048"
+    },
+    {
+      "FILE": "0x92a658",
+      "VA": "0x192d658",
+      "word": "3c00ecec"
+    },
+    {
+      "FILE": "0x92a660",
+      "VA": "0x192d660",
+      "word": "6000ecec"
+    }
+  ],
+  "symbols": {
+    "H": "[argument+0x1c]",
+    "B": "[H+0x1054]",
+    "D": "LE32(Ringslot)-0x20000000"
+  },
+  "rings": {
+    "free_begin": "B+0x317c",
+    "free_end_exclusive": "B+0x357c",
+    "done_begin": "B+0x357c",
+    "done_end_exclusive": "B+0x397c",
+    "each_bytes": 1024,
+    "each_slots": 256,
+    "slot_bytes": 4,
+    "slot_order": "LE32",
+    "empty": 0,
+    "done_cursor": "[H+0x4bf0]",
+    "done_end": "[H+0x4bf4]"
+  },
+  "normal_image8006": {
+    "marker_BE32_offset": 64,
+    "wire_length_LE16_offset": 96,
+    "payload_offset": 128,
+    "payload_length": "wire_length-0x80; eigener Adapter weist Unterlauf ab"
+  },
+  "unsupported_markers_BE32": [
+    "0xecececec",
+    "0x0000ecec"
+  ],
+  "special_original_image8006_length_rules": {
+    "0xecececec": "wire_length-8",
+    "0x0000ecec": "wire_length"
+  },
+  "original_releases_slot_and_refills": true,
+  "own_adapter_releases_slot_or_refills": false,
+  "limits": [
+    "Kein Nachweis eines gueltigen 802.11-Frames oder eines RF-Pakets allein durch diesen Transportpfad.",
+    "Ringbesitz, Publikationsreihenfolge und Cache-/DMA-Synchronisation sind fuer einen eigenen Live-Treiber weiter offen.",
+    "Zwei gleiche Slotwerte schliessen ABA/Wiederverwendung nicht aus;der Adapter verlangt exklusive unveraenderliche Kopien.",
+    "Die zwei IOS-Paketverweise bei D-0x24/D-0x20 werden durch den eigenen Snapshotadapter nicht auf gueltiges IOS-Eigentum geprueft.",
+    "Andere v7-Deskriptorlayouts werden nicht als Cisco-ABI uebernommen.",
+    "Keine Originalfunktion wird aufgerufen;keine Originalbinaerdatei wird exportiert."
+  ]
+}

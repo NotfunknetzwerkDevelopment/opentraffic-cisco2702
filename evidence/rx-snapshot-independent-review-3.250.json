@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T21:47:37.140680+00:00",
+  "reviewer": "notfunk_pruefer",
+  "review_mode": "Unabhaengige lesende Agentenpruefung;keine Builds/Tests erneut ausgefuehrt,keine Hardware/privaten Zugriffsmittel",
+  "hardware_access": false,
+  "new_substantiated_program_defects": [],
+  "reviewed_sha256": {
+    "firmware-draft-3.247/notfunk_rx_snapshot.c": "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+    "firmware-draft-3.247/test_rx_snapshot.c": "8086592933ab3829675c1fa31fd2632c7b0ad5d1fae91429bc6a52bcdecc1c85",
+    "firmware-draft-3.248/boot-build-3.248.json": "f0cfeed60082d1319aa51cf8393edc51610f955e1a929890f9001ec51a689cf3",
+    "firmware-draft-3.249/check_rx_snapshot_3_249.mjs": "2e74a0f4d7a87369476c101e2921c34b54d950a3ed8b988eb90d2f07b1f999f7",
+    "firmware-draft-3.249/rx-snapshot-PPC-model-3.249.json": "9597ac15c6d48fc463039a53c34bb5ae73f775dec7a334f0237501d72f39c4a1",
+    "firmware-draft-3.249/rx-snapshot-build-and-native-C-3.249.json": "713c559d655bd6f67c52493f63108facbab25d81593a380b0a3f6647054a6138",
+    "firmware-draft-3.246/original-rx-ring-ABI-3.246.json": "455a9339f933ce095ac1b5b6c0c59a25d3f67bbfc996771e05f374daccd507f7",
+    "firmware-draft-3.247/notfunk_rx_snapshot.h": "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03",
+    "firmware-draft-3.247/native_rx_entry.c": "5fba59d41cda634e1c75295906ed5206eabf8122201404ea92545480fec8849e",
+    "build_rx_snapshot_3_248.py": "63f77dd6eca9c47b9cd6e6ce1388794fd23d5eab15e2848e41ecbacd4b0a6cb1"
+  },
+  "confirmed": [
+    "Bereichs-/Ueberlaufpruefungen vor Header-/Payloadzugriffen,Fehlerausgaben unveraendert,relevante Aliase abgewiesen.",
+    "Bytebreite Parser- und Copy-Zugriffe im korrigierten PPC-Code.",
+    "LE32-Token minus20000000,LE16+60,Payload+80 und BE32-Sondermarker aus27 Originalankern bestaetigt.",
+    "Finale Quellen/Objekte/ELF/Fixture/Image und gespeicherte Windows-/PPC-Ergebnisse gebunden;Windows-PE ohne DLL-Imports.",
+    "14132 CHECKs/2517291 Schritte/0 unaligned im normalen Modellfall;alle5 Modellfaelle stimmen."
+  ],
+  "resolved_measurement_note": {
+    "original_label": "own_stack_bytes",
+    "current_label": "private_SP_low_water_distance_bytes",
+    "reason": "LIS r1 erzeugt Zwischenadresse vor ADDI;Abstand ist kein gemessener tatsaechlicher C-Stackbedarf.",
+    "firmware_change_required": false
+  },
+  "limits": [
+    "Exklusive unveraenderliche Kopien erforderlich;Token-Gleichheit ist kein ABA-Schutz.",
+    "Keine Live-DMA-/Cache-/RF-Semantik und kein Framegueltigkeitsbeweis.",
+    "Review ist statisch und liest gespeicherte Testergebnisse,keine unabhaengige CPU-Emulation."
+  ]
+}

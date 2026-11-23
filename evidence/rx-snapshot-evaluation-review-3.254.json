@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T21:55:33.126723+00:00",
+  "reviewer": "notfunk_pruefer",
+  "hardware_access": false,
+  "private_receipts_or_logs_read_by_reviewer": false,
+  "reviewed_sha256": {
+    "audit_rx_snapshot_native_3_254.py": "7ef9222714fbbb899cf0b8e2488b3282a0ae9147182ae503013750e2378da355",
+    "firmware-draft-3.254/actual-rx-snapshot-3.254.json": "9764e87570e4462b7ceedd8a76f1ba63209811d069c33e56d8d4ce30bc77d9c0"
+  },
+  "new_substantiated_program_defects": [],
+  "resolved_findings": [
+    {
+      "severity": "P2",
+      "issue": "Konsumierende linke Framegrenze konnte zwei direkt benachbarte Frames als einen Treffer zaehlen.",
+      "fix": "Nicht konsumierende Grenze (?:\\A|(?<=[\\r\\n])) und neun Regressionen;beim Altregex liefern zwei Frames weiterhin nur einen Treffer als Negativkontrolle.",
+      "firmware_change": false,
+      "additional_AP_boot": false
+    }
+  ],
+  "independent_in_memory_boundary_regressions_passed": 9,
+  "preserved_automation_receipt_252_ok": false,
+  "preserved_early_readback_253_ok": false,
+  "complete_postboot_readback_version": "3.256",
+  "limits": [
+    "Pruefer las nur oeffentlichen Auditsource und bereinigten Ergebnisbeleg.",
+    "Private Ursprungsdaten nicht unabhaengig vom Agenten gelesen;Hauptaudit verifiziert deren Hashbindung lokal.",
+    "Keine erneuten nativen Builds oder Hardwaretests."
+  ]
+}

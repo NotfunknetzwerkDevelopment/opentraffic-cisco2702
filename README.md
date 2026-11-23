@@ -4,22 +4,22 @@ Eigene experimentelle Notfunk-Firmware für den Cisco AIR-CAP2702I-E-K9.
 Ziel: passiver Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Ein funktionsfähiger Notfunk-Empfänger ist noch nicht vorhanden.**
 
-## Aktueller Stand: 3.245
+## Aktueller Stand: 3.255
 
-- Zwei eigene Datenblöcke nativ übertragen: 16 korrekte Musterwörter und 75 ACK-Readbacks.
-- Zweite Generation erst nach ARM-seitig gelesener Freigabe61; fortlaufende Requestsequenz und neue READY-Prüfung.
-- 1846 ARM- und 169 kompilierte PPC/ARM-Modellfälle bestanden, einschließlich Freigabe-, Stale- und Storefehlern.
-- Original-IOS, BOOT, beide Funkinterfaces, User EXEC und Portschluss vollständig nachgeprüft. Hoher Speicher und echte RF-Daten bleiben offen.
+- Ursprünglichen Cisco-RX-Transportpfad mit zwei 256-Slot-Zeigerringen statisch belegt.
+- Eigenen lesenden C-Adapter für exklusive Bytekopien erstellt; Bereiche, Endianness, Aliase und Sonderformate geprüft.
+- Parsertest mit 14.132 Prüfungen nativ auf dem AP bestanden; Windows-C und fünf PPC-Modellfälle ebenfalls erfolgreich.
+- Originalbetrieb vollständig wiederhergestellt. Fehler in der Automatik-Zeilenauswertung offen dokumentiert und korrigiert.
 
-[Aktueller Stand](docs/STATUS.md) · [Pufferübergabe](docs/BUFFER-HANDOFF.md) · [Lesekanal](docs/OWNED-READER.md) · [Fortschritt](docs/PROGRESS.md) · [Uploadstatus](docs/PUBLICATION.md)
+[Aktueller Stand](docs/STATUS.md) · [RX-Snapshotadapter](docs/RX-SNAPSHOT.md) · [Pufferübergabe](docs/BUFFER-HANDOFF.md) · [Fortschritt](docs/PROGRESS.md) · [Uploadstatus](docs/PUBLICATION.md)
 
-`src/` enthält eigene Programme, `firmware/` Diagnoseimages, `evidence/` numerische Belege und `archive/` kuratierte Entwicklungsstände mit Buildwerkzeugen und Modellabhängigkeiten. Zum Nachbauen das jeweilige Archiv und seine Pfade verwenden; Compiler und Hardwarezugang sind separat erforderlich.
+`src/` enthält eigene Programme, `firmware/` Diagnoseimages, `evidence/` numerische Belege und `archive/` kuratierte Entwicklungsstände mit Buildwerkzeugen und Modellabhängigkeiten. Zum Nachbauen das jeweilige Archiv und seine Pfade verwenden; Compiler und Hardwarezugang sind separat erforderlich. `src/rx/native_rx_entry.c` ist ausschließlich der Windows-Testentry.
 
-Aktuelles Inventar: `evidence/export-inventory-3.245.json`. Ältere Snapshots bleiben unverändert. Private Konsolenprotokolle, Zugangsdaten, Serienwerkzeuge und vollständige originale Cisco-Abbilder sind ausgeschlossen.
+Aktuelles Inventar: `evidence/export-inventory-3.255.json`. Ältere Snapshots bleiben unverändert. Private Konsolenprotokolle, Zugangsdaten, serielle Zugangshelfer und vollständige Original-Cisco-Abbilder sind ausgeschlossen.
 
 ## Weiterarbeit
 
-Eine belegte passive Datenquelle anbinden und für längere Läufe Generationen-/Abbruchregeln weiterentwickeln. Die aktuelle Übergabe umfasst genau zwei synthetische Generationen. Empfangs-DMA, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt bleiben unbewiesen.
+Eine belegte passive Quelle mit begründeter Synchronisation an den Adapter anbinden. Aktuell werden ausschließlich synthetische unveränderliche Snapshots verarbeitet. Empfangs-DMA, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt bleiben unbewiesen.
 
 ## Dokumentationssprache
 
@@ -27,6 +27,6 @@ Die aktuelle Projektdokumentation und neue Commit-Nachrichten werden auf Deutsch
 
 ## English summary
 
-**Cisco2702-Notfunk** is a private experimental receive-only firmware project for the Cisco AIR-CAP2702I-E-K9. At milestone **3.245**, two fixed synthetic buffer generations and 16 words were transferred natively. The producer waits for the first release ACK before overwriting; the consumer waits for the next READY sequence. Stock firmware and normal operation were restored and verified. Consumption of the final ACK74 was not independently demonstrated.
+**Cisco2702-Notfunk** is a private experimental receive-only firmware project for the Cisco AIR-CAP2702I-E-K9. Milestone **3.255** adds a bounds-checked reader for immutable snapshots of a statically identified Cisco RX transport layout. Its synthetic C selftest passed 14,132 checks on the AP; Windows and focused PPC-model checks also passed. Stock operation was restored and verified. A boot-log line-boundary error was corrected transparently while preserving the failed automation receipt.
 
-**This is not a working radio receiver.** The high-memory issue and register semantics remain unresolved. RF initialization, real receive samples, 5.9 GHz / 10 MHz operation and physical sampling remain unproven. The primary documentation is in German; historical evidence is preserved.
+**This is not a working radio receiver.** Live-ring ownership, DMA/cache synchronization, high-memory readiness, RF reception, 5.9 GHz / 10 MHz operation and physical sampling remain unproven. The primary documentation is in German; historical evidence is preserved.

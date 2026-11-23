@@ -1,0 +1,102 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T21:54:16.656550+00:00",
+  "hardware_access": true,
+  "own_PPC_C_parser_executed_natively": true,
+  "native_selftest_fields": [
+    0,
+    14132,
+    32774,
+    0,
+    0
+  ],
+  "selftest_checks_per_run": 14132,
+  "boot_monitor_return_confirmed_from_response": true,
+  "automated_boot_receipt_ok": false,
+  "preserved_automation_error": "ValueError: Unique own parser result frame absent",
+  "evaluation_correction": "LF/CR vor NFRXVIEW1 wird mit nicht konsumierender CR-oder-LF-Zeilengrenze erkannt;Originalbeleg unveraendert.",
+  "frame_boundary_regression": {
+    "cases": 9,
+    "old_consuming_pattern_hits_for_two_frames": 1,
+    "corrected_zero_width_pattern_hits_for_two_frames": 2
+  },
+  "early_postboot_readback_ok": false,
+  "preserved_early_readback_error": "ValueError: Privileged EXEC unavailable",
+  "complete_postboot_readback_version": "3.256",
+  "native_image_boot_attempts": 1,
+  "native_PC_exit_status": 0,
+  "native_PC_negative_exit_control": 17,
+  "PPC_model_cases": 5,
+  "PPC_model_normal_instruction_steps": 2517291,
+  "PPC_model_misaligned_accesses": 0,
+  "image_name": "notfunk-rx-snapshot-3.248.mzip",
+  "image_bytes": 4864,
+  "image_sha256": "27bc6a620662fa5f119e670859a430e37afa9ba6fb1c5c4ed76e3bf0df7036ce",
+  "native_flash_MD5": "eaad5b934119c791e1b1729b8f578999",
+  "XMODEM_blocks_acknowledged": 38,
+  "parser_profile": 32774,
+  "ring_slots_each": 256,
+  "ring_slot_bytes": 4,
+  "parser_payload_offset": 128,
+  "parser_length_LE16_offset": 96,
+  "parser_marker_BE32_offset": 64,
+  "original_PPC_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "synthetic_snapshots_only": true,
+  "unsupported_markers_BE32": [
+    "0xecececec",
+    "0x0000ecec"
+  ],
+  "own_live_DMA_or_ring_driver": false,
+  "own_RX_slot_or_cursor_writes": false,
+  "own_ARM_started": false,
+  "own_DMA_enabled": false,
+  "own_PCI_enumeration_requested": false,
+  "own_radio_BAR_writes": 0,
+  "own_RF_initialization_or_transmit_command_sent": false,
+  "unknown_initialization_writes_replayed": false,
+  "high_memory_access_solved": false,
+  "real_RF_reception_proven": false,
+  "functional_Notfunk_radio_receiver": false,
+  "current_state": {
+    "original_IOS_restored": true,
+    "original_BOOT_unchanged": true,
+    "both_radio_interfaces_up": true,
+    "User_EXEC_restored": true,
+    "COM15_closed": true
+  },
+  "evidence_sha256": {
+    "firmware-draft-3.246/original-rx-ring-ABI-3.246.json": "455a9339f933ce095ac1b5b6c0c59a25d3f67bbfc996771e05f374daccd507f7",
+    "firmware-draft-3.248/boot-build-3.248.json": "f0cfeed60082d1319aa51cf8393edc51610f955e1a929890f9001ec51a689cf3",
+    "firmware-draft-3.249/rx-snapshot-PPC-model-3.249.json": "9597ac15c6d48fc463039a53c34bb5ae73f775dec7a334f0237501d72f39c4a1",
+    "firmware-draft-3.250/rx-snapshot-independent-review-3.250.json": "b147083348b09d2ffb24bf354f114bf167d466415583d0fc85a908cf411b3bc7"
+  },
+  "private_provenance_hashes_only": [
+    {
+      "private_receipt": "ios-own-firmware-readback-3.251.json",
+      "receipt_sha256": "a2845f534fb2e06953cb20a83487e6b8d5a14bc5093e1ee972083b18055fb0f1",
+      "private_transcript_sha256": "98ab197a18fb2d03af3e1639bbb87cdffed602c6e9df58a8dd4d999beb7180f4"
+    },
+    {
+      "private_receipt": "ios-own-boot-test-3.252.json",
+      "receipt_sha256": "76a06ca317b8120d3fe95e7033ddcdd8efba2a583bb82e24bf5293f281c46346",
+      "private_transcript_sha256": "9d77122247e62cb5bb94145e3eee090f482c5dc9cc510d523cb3ab9f81b13bb8"
+    },
+    {
+      "private_receipt": "ios-own-firmware-readback-3.253.json",
+      "receipt_sha256": "e7e37e6ce29164770eeb5dca177531854b05d391840808dd3ceb9b638e746f13",
+      "private_transcript_sha256": "4f9f15bad3b16f62a62d4f90911bf73b3cc9e652c1b4d7ef637bdae2c39c8ed9"
+    },
+    {
+      "private_receipt": "ios-own-firmware-readback-3.256.json",
+      "receipt_sha256": "db1cf0e023b64b76c37b6b5850c6a19c6759a1a1dc447f8784911029c61adc2e",
+      "private_transcript_sha256": "d3d630eab518fdef7092a6cf2dcc02f17358f44c4893534d6c2fec49db7dd4e1"
+    }
+  ],
+  "limits": [
+    "Die statischen Originalanker belegen das normale Transportlayout,nicht die Gueltigkeit eines empfangenen 802.11-Frames.",
+    "Alle drei Ausfuehrungen verwenden synthetische exklusive Snapshots;keine Live-Ringkopie und kein RF-Empfang.",
+    "Vorher-/Nachher-Token allein schliessen ABA nicht aus;DMA-Besitz und Cache-/Publikationsordnung bleiben offen.",
+    "Der eigene Test startet nur PPC-Code im ROM-Monitor;Stock-IOS startet bei Recovery seinen unveraenderten normalen Betrieb.",
+    "Kein Beleg fuer 5,9GHz,10MHz oder physischen Sampletakt;Registersemantik und hoher Speicher weiterhin offen."
+  ]
+}

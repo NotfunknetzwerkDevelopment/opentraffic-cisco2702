@@ -1,6 +1,6 @@
 # Gesicherter Entwicklungsfortschritt
 
-Alle 56 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die früheren Entwicklungsartefakte; `checkpoint-history.json` hält Zeitpunkte und Manifestprüfsummen fest.
+Alle 57 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die früheren Entwicklungsartefakte; `checkpoint-history.json` hält Zeitpunkte und Manifestprüfsummen fest.
 
 | Stand | Gesicherter Meilenstein |
 | --- | --- |
@@ -60,6 +60,7 @@ Alle 56 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die 
 | 3.225 | Niedrige Bytekontrolle nativ korrekt; hohe Byteantwort blieb aus, Status-704; begrenzter Hostabschluss und vollständige Original-Recovery. |
 | 3.235 | Eigener niedriger SRAM-Puffer nativ beschrieben und zurückgelesen; acht Werte von Image-Startdaten verschieden, vollständige Original-Recovery. |
 | 3.245 | Zwei feste Puffer-Generationen nativ,16Wörter/75ACKs;Freigabe61 und READY4 geprüft,Originalbetrieb vollständig restauriert. |
+| 3.255 | Cisco-RX-Transportlayout statisch belegt;eigener Snapshotparser mit14.132C-Prüfungen nativ,Originalbetrieb vollständig nachgeprüft. |
 
 
 ## Fortschritte künftig festhalten

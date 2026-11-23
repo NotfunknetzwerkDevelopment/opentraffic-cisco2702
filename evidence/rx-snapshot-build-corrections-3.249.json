@@ -1,0 +1,13 @@
+{
+  "ok": false,
+  "hardware_access": false,
+  "first_native_CRT_error": "user32 import library Unexpected",
+  "second_native_link_error": "_tls_index undefined; solved by native-only unused symbol anchor",
+  "first_PPC_opcode_gate": "7f401f2c sthbrx in test length writer; replaced with volatile byte writes",
+  "second_PPC_model": {
+    "selftest_result": 0,
+    "misaligned_word_accesses": 7,
+    "old_image_sha256": "980e43dfdbe9332bdd1d69f508b2b5901d6ae3037fdc3cb202a501da19b50b6f"
+  },
+  "resolution": "Preserve explicit byte width in parser LE32/BE32/length reads and test byte writers; rerun both architectures. No opcode whitelist changed."
+}

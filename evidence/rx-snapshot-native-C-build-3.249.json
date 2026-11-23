@@ -1,0 +1,174 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T21:43:35.841779+00:00",
+  "hardware_access": false,
+  "native_windows_C_selftest": {
+    "ok": true,
+    "selftest_exit_status": 0,
+    "negative_exit_control": 17,
+    "failure_line": 0,
+    "checks": "PPC-Modell ermittelt Anzahl gesondert",
+    "freestanding_no_CRT_or_DLL_imports": true
+  },
+  "native_windows_exe_sha256": "36a2b0779a59469c4957c5215a0bb41ea30f6e9055b51a28ea45312318600aa4",
+  "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+  "source_sha256": {
+    "notfunk_rx_snapshot.c": "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+    "test_rx_snapshot.c": "8086592933ab3829675c1fa31fd2632c7b0ad5d1fae91429bc6a52bcdecc1c85",
+    "notfunk_rx_snapshot.h": "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03",
+    "native_rx_entry.c": "5fba59d41cda634e1c75295906ed5206eabf8122201404ea92545480fec8849e"
+  },
+  "PPC_objects": [
+    [
+      "firmware-draft-3.247/notfunk_rx_snapshot.o",
+      "a00ab92cbfcc2dfbcfea0342f7ced57192661bafcc12494f22632b58c552f640"
+    ],
+    [
+      "firmware-draft-3.247/test_rx_snapshot.o",
+      "404d0ef47080e75d325f326ad943fe148df6a18894b2c56141c5cb7e798974f4"
+    ]
+  ],
+  "runs": [
+    {
+      "command": [
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\tools-local-2.24\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-nostdlib",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wl,--entry=nf_native_entry",
+        "-Wl,--subsystem,console",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.247\\notfunk_rx_snapshot.c",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.247\\test_rx_snapshot.c",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.247\\native_rx_entry.c",
+        "-o",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\build-test-3.247\\rx_snapshot_test.exe"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\build-test-3.247\\rx_snapshot_test.exe"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\tools-local-2.24\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-nostdlib",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wl,--entry=nf_native_entry",
+        "-Wl,--subsystem,console",
+        "-DNF_RX_EXIT_CONTROL",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.247\\native_rx_entry.c",
+        "-o",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\build-test-3.247\\exit_control.exe"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\tools-local-2.24\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "powerpc-freestanding-none",
+        "-mcpu=generic-hard_float-fpu-spe-altivec-vsx",
+        "-Xclang",
+        "-msoft-float",
+        "-Xclang",
+        "-mfloat-abi",
+        "-Xclang",
+        "soft",
+        "-mno-red-zone",
+        "-O2",
+        "-g0",
+        "-ffreestanding",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-c",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.247\\notfunk_rx_snapshot.c",
+        "-o",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.247\\notfunk_rx_snapshot.o"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\tools-local-2.24\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "powerpc-freestanding-none",
+        "-mcpu=generic-hard_float-fpu-spe-altivec-vsx",
+        "-Xclang",
+        "-msoft-float",
+        "-Xclang",
+        "-mfloat-abi",
+        "-Xclang",
+        "soft",
+        "-mno-red-zone",
+        "-O2",
+        "-g0",
+        "-ffreestanding",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-c",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.247\\test_rx_snapshot.c",
+        "-o",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.247\\test_rx_snapshot.o"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "image_sha256": "27bc6a620662fa5f119e670859a430e37afa9ba6fb1c5c4ed76e3bf0df7036ce",
+  "limits": [
+    "Der native Lauf fand auf dem Windows-PC statt,nicht auf dem AP.",
+    "PPC-Image gebaut;PPC-Modell- und Hardwareausführung sind gesondert nachzuweisen.",
+    "Alle Daten sind synthetische unveränderliche Momentaufnahmen,keine realen Funkpakete."
+  ]
+}

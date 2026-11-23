@@ -1,0 +1,81 @@
+Gesicherter RX-Snapshotadapter mit statischem ABI und nativem C-Test.
+
+Entwicklungsstand 3.255: Lesender Adapter für Cisco-RX-Momentaufnahmen.
+
+Ein konkreter ursprünglicher RX-Consumer ist hashgebunden bei FILE929BCC
+belegt. Zwei Ringe mit je256 LE32-Zeigern,je1024Byte. H=[arg+1c],
+B=[H+1054];Free-Ring B+317c..357c,Done-Ring B+357c..397c. LeererSlot0,
+Puffer D=LE32(Slot)-20000000. Donecursor H+4bf0,Ende H+4bf4.
+Das Original löscht/verschiebt Slots und füllt freie Puffer nach; unser
+Adapter tut das ausdrücklich nicht. 27 kleine numerische Originalanker,
+keine Originalfunktion und kein vollständiges Cisco-Image im Export.
+
+Für den normalen Image8006-Pfad: BE32-Marker D+40,LE16-Länge D+60,
+Nutzdaten D+80,Länge minus80. Die Originalrechnung verwendet16Bit;
+unser Adapter weist Unterlauf und abgeschnittene Spannen ab. Sondermarker
+ECECECEC/0000ECEC werden bewusst abgewiesen. Andere Marvell-v7-Layouts
+werden nicht als Cisco-ABI übernommen. IOS-Paketzeiger D-24/D-20 sowie
+Frameklasse/Status sind nicht Teil dieses begrenzten Transportadapters.
+
+Eigener C-Code verarbeitet nur exklusive unveränderliche Bytekopien.
+Numerische Bus-/CPU-Adressen werden auf Offsets im übergebenen Snapshot
+abgebildet und nie direkt dereferenziert. Zwei gleiche Slotwerte reichen
+nicht gegen ABA; Eigentum und Lebensdauer muss der Aufrufer sichern.
+Bereichs-/Überlaufprüfungen, Ausgabealias-Abweisung, unveränderte Ausgaben
+bei Fehlern, erneute Viewprüfung vor begrenzter Kopie, reine Ringrechnung
+mit256Slots. Kein Live-DMA,keine Cacheoperation,keine Slotfreigabe.
+
+Windows-C nativ bestanden, absichtliche Exitkontrolle17 bestätigt die
+Rückgabecodeauswertung. Ohne CRT/DLL-Imports. Der erste CRT-Link scheiterte
+an einer user32-Importbibliothek; danach erforderlicher ungenutzter
+_tls_index-Linkanker nur im Windows-Testentry. PPC-Opcodeprüfung wies
+einen durch Testcode erzeugten STHBRX zurück; explizite Bytewrites im
+Test vermeiden ihn. Das PPC-Modell fand anschließend7 ungerade Wort-
+zugriffe durch Compilerzusammenfassung von Bytezugriffen. Korrigiert
+durch volatile Byte-Lesehilfen und Testbyte-Schreiber. Kein ungeeigneter
+Vorläufer wurde auf dem AP ausgeführt; Opcode-Whitelist unverändert.
+
+Final: Windows-C besteht. PPC-Modell5Fälle,14132 CHECKs im Hauptfall,
+2517291PPC-Schritte,0 ungerade Zugriffe. Geprüft: alle Längen0..512,
+Unterlauf/Abschneidung,verfälschte Views,Aliase,Endian-Sondermarker,
+ungerade Bytepositionen und alle256Ringcursor. Startschutz gegen
+MSR-LE/MSR-EE/fremdenPVR;UART-DLAB liefert-388. Eigenes fokussiertes
+Modell,keine unabhängige CPU-/DMA-/Cache-Emulation. SP-Abstand umfasst
+LIS-Zwischenadresse und ist kein gemessener tatsächlicher C-Stackbedarf.
+
+Unabhängige lesende Agentenprüfung ohne offenen Funktionsblocker.
+Der SP-Messhinweis wurde vor Freeze umbenannt und präzisiert; keine
+Firmwareänderung dafür. Quellen/Objekte/ELF/Fixture/Image gebunden.
+
+Eigener PPC-ROM-Parsertest einmalig nativ auf dem AP ausgeführt:
+NFRXVIEW1 liefert [0,14132,8006,0,0],Rückkehr zum Monitor bestätigt.
+Image notfunk-rx-snapshot-3.248.mzip,4864Byte,38 XMODEM-Blöcke,
+native Flash-MD5 eaad5b934119c791e1b1729b8f578999. Eigener Privatspeicher,
+eigener64KiB-Stack und konfigurierte Konsolen-UART. Kein init_pci,
+kein ARM-Start,keine DMA-/Radio-BAR- oder RF-Konfiguration im Test.
+
+Bestätigter vollständiger Monitorreset zum unveränderten Original-IOS.
+Bootauswertung252 meldete fälschlich eine fehlende Ergebniszeile: der
+Monitor verwendet LF/CR vor dem eigenen Frame,der alte ^-Regex erkannte
+das nicht. Der ursprüngliche Fehlerbeleg bleibt unverändert. Audit254
+erkennt die eindeutige vollständige Zeile und Monitorrückkehr anhand
+der tatsächlichen Antwort;kein zweiter nativer Boot wurde nötig.
+Eine zusätzliche lesende Prüfung fand im ersten Korrekturregex eine
+konsumierende linke Grenze: zwei direkt benachbarte Frames konnten als
+einer zählen. Vor Freeze durch eine nicht konsumierende Grenze ersetzt,
+neun Regressionen einschließlich zwei/drei Frames plus Altregex-
+Negativkontrolle bestanden. Kein Firmwarefehler und kein neuer AP-Boot.
+Readback253 direkt nach dem Hochlauf bekam noch keinen privilegierten
+EXEC-Zugang und bleibt als Fehlerbeleg erhalten. Frischer Readback256
+prüft MD5,OriginalBOOT,beideInterfacesup,
+UserEXEC und COM15geschlossen. Kein physischer Powercycle behauptet.
+Private Rohprotokolle und Zugangshelfer bleiben lokal; nur Hashprovenienz
+und bereinigte Zahlen werden exportiert. Alle56älteren Checkpoints
+bleiben unverändert. Lokaler Commit ist ohne Pushbeleg kein Upload.
+
+Dies ist ein Baustein für die spätere passive Datenanbindung,kein fertiger
+RX-Treiber. Die Prüfung verwendet ausschließlich synthetische Snapshots.
+Ringbesitz,Publikationsreihenfolge,Cache-/DMA-Synchronisation und echte
+RF-Daten bleiben offen. Kein Framegültigkeitsbeweis,keine5,9GHz/10MHz-
+oder physische Sampletaktmessung. Hoher Speicher/Registersemantik bleiben
+getrennt ungelöst; kein funktionsfähiger Notfunk-Empfänger vorhanden.

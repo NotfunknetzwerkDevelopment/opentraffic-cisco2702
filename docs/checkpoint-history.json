@@ -391,6 +391,13 @@
       "summary": "Begrenzte Übergabe zweier synthetischer Datenblöcke nativ geprüft;Originalbetrieb vollständig nachgeprüft.",
       "manifest_sha256": "e7d245563d4adbb6123a981c8bf4eafc4e3d48c701341dd6729d17c858b633b0",
       "verified_file_count": 50
+    },
+    {
+      "version": "3.255",
+      "created_utc": "2026-11-23T21:55:39.851054+00:00",
+      "summary": "Eigener lesender RX-Snapshotadapter;14.132C-Prüfungen nativ,Auswertungskorrektur offengelegt,Originalbetrieb vollständig nachgeprüft.",
+      "manifest_sha256": "effbcddb1e3b63c48abffd4ed02c3d6dd72580bd24b4441d472267ade7acf99c",
+      "verified_file_count": 49
     }
   ]
 }
