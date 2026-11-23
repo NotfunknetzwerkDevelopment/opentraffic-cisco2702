@@ -1,4 +1,4 @@
-# Eigener beschreibbarer SRAM-Puffer
+# Eigener beschreibbarer SRAM-Puffer: Stand 3.235
 
 Vor dem ersten READY schreibt ARM acht feste 32-Bit-Wörter in seinen verlinkten Datenpuffer `[0x610,0x630)`. Er liegt hinter dem Instruktionsbereich. Danach folgt DSB SY; erst anschließend veröffentlicht ARM die READY-Daten und Signatur. Der A5-Lesedienst bleibt unverändert und bietet kein allgemeines Schreibkommando.
 
@@ -20,3 +20,5 @@ Vier Requests, acht korrekte Rückgabewörter, zwei erwartete Fehlerantworten un
 1819 ARM- und 138 kompilierte PPC/ARM-Modellfälle bestanden. Alle acht Stores werden einzeln ausgelassen, beschädigt oder angehalten. Datenabweichungen liefern `-696`, Stillstand vor READY `-694`. Veränderliche Modellkopien teilen keine Daten mit dem validierten Input oder anderen Fällen. Die unabhängige Prüfung fand keinen Funktionsblocker.
 
 Die Daten bleiben synthetisch. Dies ist ein fester eigener Pufferbaustein, kein RX-DMA-Ring und keine reale RF-Quelle. Die Registersemantik und der hohe Speicher-Timeout aus 3.225 bleiben getrennt offen. Es wurden keine neuen Peripherie-Schreibziele, hohen Speicherstores, MCRs oder RF-Kommandos ergänzt.
+
+Die anschließende Zwei-Generationen-Übergabe aus Stand3.245 ist [separat dokumentiert](BUFFER-HANDOFF.md). Dieser Text beschreibt den früheren einmaligen Producer.

@@ -1,0 +1,602 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T20:45:29.647022+00:00",
+  "hardware_access": true,
+  "two_synthetic_generations_received": true,
+  "generation1_after_release61_effect_observed": true,
+  "ARM_ACK74_consumption_proven": false,
+  "buffer_range": [
+    1608,
+    1640
+  ],
+  "initial_image_words": [
+    2981735869,
+    4275878552,
+    1985229328,
+    4294967295,
+    0,
+    2147483647,
+    3970458656,
+    3684127519
+  ],
+  "generation_words": [
+    [
+      1313231426,
+      19088743,
+      2309737967,
+      0,
+      4294967295,
+      2147483648,
+      324508639,
+      610839776
+    ],
+    [
+      1330008642,
+      2311527,
+      2292960751,
+      16777216,
+      4278190079,
+      2164260864,
+      307731423,
+      627616992
+    ]
+  ],
+  "received_words": [
+    1313231426,
+    19088743,
+    2309737967,
+    0,
+    4294967295,
+    2147483648,
+    324508639,
+    610839776,
+    1330008642,
+    2311527,
+    2292960751,
+    16777216,
+    4278190079,
+    2164260864,
+    307731423,
+    627616992
+  ],
+  "compiled_producer_store_count": 8,
+  "producer_store_executions_in_successful_model": 16,
+  "producer_DSB_before_each_READY": true,
+  "arbitrary_address_or_write_command": false,
+  "baseline_context_stages": 49,
+  "baseline_rows": [
+    [
+      0,
+      1313233408,
+      1094697104
+    ],
+    [
+      1,
+      1313233409,
+      12918904
+    ],
+    [
+      2,
+      1313233410,
+      1610613203
+    ],
+    [
+      3,
+      1313233411,
+      0
+    ],
+    [
+      4,
+      1313233412,
+      3490725890
+    ],
+    [
+      5,
+      1313233413,
+      2986344458
+    ],
+    [
+      6,
+      1313233414,
+      0
+    ],
+    [
+      7,
+      1313233415,
+      2201190403
+    ],
+    [
+      8,
+      1313233416,
+      0
+    ],
+    [
+      9,
+      1313233417,
+      12910712
+    ],
+    [
+      10,
+      1313233418,
+      0
+    ],
+    [
+      11,
+      1313233419,
+      3925868558
+    ],
+    [
+      12,
+      1313233420,
+      2147483647
+    ],
+    [
+      13,
+      1313233421,
+      67108870
+    ],
+    [
+      14,
+      1313233422,
+      0
+    ],
+    [
+      15,
+      1313233423,
+      59
+    ],
+    [
+      16,
+      1313233424,
+      2000123703
+    ],
+    [
+      17,
+      1313233425,
+      1610613203
+    ],
+    [
+      18,
+      1313233426,
+      1610613211
+    ],
+    [
+      19,
+      1313233427,
+      1610613203
+    ],
+    [
+      20,
+      1313233428,
+      424
+    ],
+    [
+      21,
+      1313233429,
+      1610613203
+    ],
+    [
+      22,
+      1313233430,
+      12910712
+    ],
+    [
+      23,
+      1313233431,
+      0
+    ],
+    [
+      24,
+      1313233432,
+      1430537777
+    ],
+    [
+      25,
+      1313233433,
+      12910712
+    ],
+    [
+      26,
+      1313233434,
+      12910714
+    ],
+    [
+      27,
+      1313233435,
+      1610613203
+    ],
+    [
+      28,
+      1313233436,
+      1
+    ],
+    [
+      29,
+      1313233437,
+      1
+    ],
+    [
+      30,
+      1313233438,
+      1610613207
+    ],
+    [
+      31,
+      1313233439,
+      1610613203
+    ],
+    [
+      32,
+      1313233440,
+      548
+    ],
+    [
+      33,
+      1313233441,
+      1610613203
+    ],
+    [
+      34,
+      1313233442,
+      12910712
+    ],
+    [
+      35,
+      1313233443,
+      3925868558
+    ],
+    [
+      36,
+      1313233444,
+      1145127473
+    ],
+    [
+      37,
+      1313233445,
+      17
+    ],
+    [
+      38,
+      1313233446,
+      0
+    ],
+    [
+      39,
+      1313233447,
+      0
+    ],
+    [
+      40,
+      1313233448,
+      0
+    ],
+    [
+      41,
+      1313233449,
+      571818528
+    ],
+    [
+      42,
+      1313233450,
+      0
+    ],
+    [
+      43,
+      1313233451,
+      49152
+    ],
+    [
+      44,
+      1313233452,
+      1610613203
+    ],
+    [
+      45,
+      1313233453,
+      12910712
+    ],
+    [
+      46,
+      1313233454,
+      0
+    ],
+    [
+      47,
+      1313233455,
+      3925868558
+    ],
+    [
+      48,
+      1313233456,
+      1397048113
+    ]
+  ],
+  "baseline_end": [
+    0,
+    49,
+    49,
+    1313233456,
+    1397048113,
+    2,
+    1056784,
+    0,
+    49,
+    48
+  ],
+  "requests": [
+    [
+      0,
+      2768240644,
+      2768240644
+    ],
+    [
+      1,
+      2768307204,
+      2768307204
+    ],
+    [
+      2,
+      2768373506,
+      2768373506
+    ],
+    [
+      3,
+      2768437248,
+      2768437248
+    ],
+    [
+      4,
+      2768502788,
+      2768502788
+    ],
+    [
+      5,
+      2768569348,
+      2768569348
+    ],
+    [
+      6,
+      2768635650,
+      2768635650
+    ],
+    [
+      7,
+      2768699392,
+      2768699392
+    ]
+  ],
+  "status_rows": [
+    [
+      0,
+      49,
+      0
+    ],
+    [
+      1,
+      54,
+      0
+    ],
+    [
+      2,
+      59,
+      2
+    ],
+    [
+      3,
+      60,
+      1
+    ],
+    [
+      4,
+      62,
+      0
+    ],
+    [
+      5,
+      67,
+      0
+    ],
+    [
+      6,
+      72,
+      2
+    ],
+    [
+      7,
+      73,
+      1
+    ]
+  ],
+  "data_rows": [
+    [
+      0,
+      0,
+      1313231426
+    ],
+    [
+      0,
+      1,
+      19088743
+    ],
+    [
+      0,
+      2,
+      2309737967
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      4294967295
+    ],
+    [
+      1,
+      1,
+      2147483648
+    ],
+    [
+      1,
+      2,
+      324508639
+    ],
+    [
+      1,
+      3,
+      610839776
+    ],
+    [
+      4,
+      0,
+      1330008642
+    ],
+    [
+      4,
+      1,
+      2311527
+    ],
+    [
+      4,
+      2,
+      2292960751
+    ],
+    [
+      4,
+      3,
+      16777216
+    ],
+    [
+      5,
+      0,
+      4278190079
+    ],
+    [
+      5,
+      1,
+      2164260864
+    ],
+    [
+      5,
+      2,
+      307731423
+    ],
+    [
+      5,
+      3,
+      627616992
+    ]
+  ],
+  "generation_cookie_rows": [
+    [
+      0,
+      61,
+      1380209201
+    ],
+    [
+      1,
+      74,
+      1380209200
+    ]
+  ],
+  "reader_end": [
+    0,
+    8,
+    8,
+    16,
+    26,
+    75,
+    1380209200,
+    2,
+    1056784
+  ],
+  "synthetic_words_received": 16,
+  "invalid_requests_rejected": 4,
+  "request_register_readbacks": 8,
+  "all_ACK_readbacks": 75,
+  "own_ARM_bytes": 1640,
+  "own_data_records": 7,
+  "DMA_operations": [
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    132,
+    16
+  ],
+  "DMA_attempts": 15,
+  "DMA_stream_bytes": 1796,
+  "CRC_retries": 0,
+  "image_name": "notfunk-handoff-host-3.238.mzip",
+  "image_bytes": 9728,
+  "image_sha256": "ad23c289244e1076475a113e0e09eb0a138bdc1f5631b893ba8018baa75a8cee",
+  "native_flash_MD5": "385b2c9d2047b95aa0810de44c83177a",
+  "own_ARM_sha256": "5708885096111937791dd6c382dd86bd132fc3a34c3d34ae54f353612ee638d7",
+  "ARM_model_cases": 1846,
+  "compiled_PPC_ARM_model_cases": 169,
+  "model_PPC_steps": 130033915,
+  "PPC_BAR_writes": {
+    "DMA_loader": 45,
+    "baseline_ACK": 49,
+    "SRAM_requests": 8,
+    "SRAM_ACK": 26,
+    "total": 128
+  },
+  "PCI_master_before_return": 2,
+  "Transactions_Pending_before_return": 0,
+  "HID0_and_MAS_restored": true,
+  "TLB_writes": 0,
+  "private_provenance": [
+    {
+      "receipt": "ios-own-firmware-readback-3.241.json",
+      "receipt_sha256": "8063ca77dd86a66b0e629661e3950617a12165bf0fa9101684d73d0983098178",
+      "transcript_sha256": "79efb85097bf5c79ec87b0da9a3ebe43658f3a47471f4888c840443ed7ee5562"
+    },
+    {
+      "receipt": "ios-own-boot-test-3.242.json",
+      "receipt_sha256": "75f6e45ad8762a4379873ab836163fc1a3ed62e1f852005ced49f1fd2cba7cda",
+      "transcript_sha256": "af114fab82dbdb989fcc815db9ec679b631501311b57eaab110c099a11cfbfe1"
+    },
+    {
+      "receipt": "ios-own-firmware-readback-3.243.json",
+      "receipt_sha256": "b3241396ff069b68c8d3d44fddb50bd5d536dbfed7e7bd8b24880c05ebf1085c",
+      "transcript_sha256": "fa9f5e9084cd54b33a7334e06b46aeac1835b8bd8696e9c71fecf1192a230b1c"
+    }
+  ],
+  "private_helpers_sha256_only": {
+    "read_handoff_3_241.py": "93598d0f1fa1f838eed05764b31d7fc81c35ae5161d377e3efe9e7da9970bb38",
+    "install_handoff_3_242.py": "a9dfb00c0398222a5884c6c193fd73104455335a784b037df117c5e076c3c5ac",
+    "read_handoff_3_243.py": "2de57f4b5b8239b05a67f07cc9d21d87b85c70597cbd81ee0c59ab4ff78dd264"
+  },
+  "current_state": {
+    "original_Cisco_IOS_active": true,
+    "original_default_boot_path_unchanged": true,
+    "both_original_radio_interfaces_up": true,
+    "User_EXEC_restored": true,
+    "all_serial_ports_closed": true
+  },
+  "new_peripheral_write_destinations": false,
+  "unknown_initialization_writes_replayed": false,
+  "RF_initialization_or_transmit_command_sent": false,
+  "high_memory_access_solved": false,
+  "real_RF_reception_proven": false,
+  "functional_Notfunk_radio_receiver": false,
+  "limits": [
+    "Zwei feste synthetische Generationen,kein unbegrenzter Stream oder RX-DMA-Ring.",
+    "READY4 vor Request4 und die Gen1-Daten belegen den Fortschritt nach der ersten Freigabe in Verbindung mit dem gebundenen Code;keine PC-/Busspur.",
+    "Host-Endstage75 und Readback74 allein beweisen keine ARM-seitige Konsumierung des letzten ACK74.",
+    "Gen0-Startdaten wurden nicht separat vor den Stores nativ gelesen;die Imagebytes sind gebunden.",
+    "Registersemantik und hoher Speicher bleiben offen. Modelle sind eigene fokussierte Instruktionsmodelle mit synthetischen Fehlern."
+  ]
+}

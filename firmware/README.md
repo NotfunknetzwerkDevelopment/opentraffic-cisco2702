@@ -1,5 +1,5 @@
 # Eigene Diagnoseimages mit nativen Belegen
 
-Aktuell: `notfunk-mutable-buffer-host-3.228.mzip`, 9600 Byte, MD5 `cd983e2d3bc966a0d65f6889ffbbfc25`. Acht eigene Stores in den niedrigen verlinkten Puffer und die anschließenden korrekten Rückgabedaten wurden nativ geprüft. Kontext-/Lesekanal vollständig, 62 ACK-Readbacks. [Beleg](../evidence/native-mutable-buffer-3.234.json).
+Aktuell: `notfunk-handoff-host-3.238.mzip`, 9728 Byte, MD5 `385b2c9d2047b95aa0810de44c83177a`. Zwei feste synthetische Generationen, 16 korrekte Wörter, acht Requests und 75 ACK-Readbacks nativ bestätigt. [Beleg](../evidence/native-handoff-3.244.json). Die letzte ARM-seitige ACK74-Konsumierung ist nicht zusätzlich bewiesen.
 
-Frühere Register- und Breitenprobes bleiben erhalten. Der neue Baustein löst den hohen Timeout nicht. Nach dem Versuch wurde Original-IOS wiederhergestellt und vollständig geprüft. Die Daten sind synthetisch; ein funktionsfähiger Notfunk-Empfänger ist noch nicht vorhanden.
+Frühere Images bleiben erhalten. Hoher Speicher und Registersemantik sind offen. Nach dem Versuch wurde Original-IOS wiederhergestellt und vollständig geprüft. Noch kein funktionsfähiger Notfunk-Empfänger.

@@ -1,0 +1,278 @@
+{
+  "version": "3.245",
+  "included_work_versions": [
+    "3.236",
+    "3.237",
+    "3.238",
+    "3.239",
+    "3.240",
+    "3.244",
+    "3.245"
+  ],
+  "created_utc": "2026-11-23T20:45:57.753284+00:00",
+  "previous_manifest": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\research-3.235-sha256.json",
+  "previous_manifest_sha256": "66116a242d3dd75fb2242a32c83d3479c8584084aa97900293845550e66fae5a",
+  "previous_preservation_report": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\checkpoint-chain-preservation-3.245.json",
+  "mode": "new_artifacts_plus_verified_checkpoint_chain",
+  "files": [
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\audit_handoff_native_3_244.py",
+      "bytes": 10569,
+      "sha256": "f7af4269a7a12ca9865606406d85175b1b362fbd96fae56dd8c281deb204e461"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\build_handoff_3_237.py",
+      "bytes": 16708,
+      "sha256": "57ff60846626364d179ff1cf2b9674fc27e71ef326a99c6bef8bdc9c490cde61"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\checkpoint-3.235-final-verification.json",
+      "bytes": 16215,
+      "sha256": "0b009d3f7fc531eebb8813e7e541f9144eaf4965ef358a7de6f9346a35111e5a"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\checkpoint-chain-preservation-3.245.json",
+      "bytes": 1020677,
+      "sha256": "14d5df32dfb21a1cf6404f74edb3624a8582e0c2e2a2c0a649dbaa27de0f1a74"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\create_handoff_3_236.py",
+      "bytes": 4199,
+      "sha256": "959bdb9a9cea8a7e2c835fc0a3089e392c180eedb8dc124e77909fa0f1423df4"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\create_handoff_audit_3_244.py",
+      "bytes": 9224,
+      "sha256": "b3b814ba1d1ad062765d1c0950771cd84eb65cba1207fb56e70baf6b8e6e488d"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\create_handoff_models_3_239.py",
+      "bytes": 10205,
+      "sha256": "333319f86b86a6c48ac202cc8a55d4feae5a380b81f5fa464f0b0d536e53313c"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\finalize_integration_3_245.py",
+      "bytes": 9080,
+      "sha256": "534499e53523a66d4ae2aa760b71a63f064273169a884977906ea1d30e5bf1fb"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.237\\notfunk_handoff.arm-fixture",
+      "bytes": 1640,
+      "sha256": "5708885096111937791dd6c382dd86bd132fc3a34c3d34ae54f353612ee638d7"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.237\\notfunk_handoff.elf",
+      "bytes": 68572,
+      "sha256": "bead37cc4e25409476ac63acb014b7d861dfc9c116bea935890183fef8cb30e2"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.237\\notfunk_handoff.ld",
+      "bytes": 131,
+      "sha256": "a069afbdb53452ee5d5a896203990e6675e04b362d24d7663e0e2d5a1c65ddde"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.237\\notfunk_handoff.o",
+      "bytes": 3996,
+      "sha256": "83a5d2ae0a8fa4025a90f40d6fb24f4ef52650a3da70bcacbaf289e41dadf1a5"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.237\\notfunk_handoff.radio-records",
+      "bytes": 2052,
+      "sha256": "cddf42dcda9aa34aacd0cd26003d8495d61a9d713041d21c856b42f06c9d2f79"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.237\\notfunk_handoff.S",
+      "bytes": 7551,
+      "sha256": "c40a203efd84c6c4d095ef69231f55654f0c5ed70a171f7070050fb1ab56b866"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.237\\owned-reader-build-3.237.json",
+      "bytes": 14822,
+      "sha256": "2fbacdabc745fcf9ed19f02ed3e22ce5d08e4a1d6fa84ed95839fa60e16c256c"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.238\\boot-build-3.238.json",
+      "bytes": 8589,
+      "sha256": "e957b98f703076ba4ad5a5a41f0ff7a81195ac791605066668a1a445d2629471"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.238\\notfunk-handoff-host-3.238.mzip",
+      "bytes": 9728,
+      "sha256": "ad23c289244e1076475a113e0e09eb0a138bdc1f5631b893ba8018baa75a8cee"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.238\\notfunk_handoff_host.asm.o",
+      "bytes": 2300,
+      "sha256": "3eb862f4f0a34366b00fa7282e0bdf7376fc1ae21b1e84c4bdb8ddc58ff5550d"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.238\\notfunk_handoff_host.c",
+      "bytes": 23531,
+      "sha256": "089b75b51e6e32f4b84fe8824dbb35460c2981ab9c08c20b3c213c40e5a80eeb"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.238\\notfunk_handoff_host.c.o",
+      "bytes": 21256,
+      "sha256": "9c6daf01c7c82ae3320b49e4511de80e6f40b7b0794d0f106de32a5a1356d7b3"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.238\\notfunk_handoff_host.elf",
+      "bytes": 32900,
+      "sha256": "1b6b7ac85dd87460d9dc2c06c1969939950fbe4d4f888b7ccda291370b6bd7d8"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.238\\notfunk_handoff_host.ld",
+      "bytes": 439,
+      "sha256": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.238\\notfunk_handoff_host.ppc-fixture",
+      "bytes": 18888,
+      "sha256": "ae46cfc8ab30e6d49d948a8e3d26393aeceb0bbd4650d84b62871a848ef1b154"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.238\\notfunk_handoff_host.S",
+      "bytes": 3763,
+      "sha256": "114ac6485f77ecc6151f891ff051125419cc77e161713f82034d837272eae960"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.239\\check_owned_reader_arm.mjs",
+      "bytes": 6752,
+      "sha256": "fdbd061244ad0db7380be34a84e9675bcd6852c5cb1b8d54170f4485f5353396"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.239\\check_owned_reader_host.mjs",
+      "bytes": 35037,
+      "sha256": "e2df8f522289190e6dfe4132f2e6abdec624ec08d1f166bee0a1fad0de4f339b"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.239\\handoff-arm-check-3.239.json",
+      "bytes": 196260,
+      "sha256": "dade801a2cd59739f49b76f16436e34ba29a8af612a343c160e7ed2452736699"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.239\\handoff-host-check-3.239.json",
+      "bytes": 1921761,
+      "sha256": "4c3b2851d08cc75f3d681aad8bc0f74e1c26526544bb5f87d04ad0f7b72d488c"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.239\\handoff_arm_model.mjs",
+      "bytes": 2193,
+      "sha256": "fcc7187d987e22abbabb06e9f7d72e92b5a06a8bd6a31d33e1fad0169fd22648"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.240\\handoff-independent-review-3.240.json",
+      "bytes": 2301,
+      "sha256": "0405e8daa36ae8b264d11f371fa55e77eb76df97e2d8518fa882675d69268039"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.244\\actual-handoff-3.244.json",
+      "bytes": 9761,
+      "sha256": "7b47145fe61ee42bec5754cda02d536123ce6a046665a2ea2b54924c8e20bff1"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.245\\Einsatzstatus-3.245.json",
+      "bytes": 2873,
+      "sha256": "fb433366a7ddfa14c6f7768333469f4c13b6f37806a319ec1b02941c438e0566"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.236.txt",
+      "bytes": 71,
+      "sha256": "2f012005b9f82a3915f3a7ea2c553dfa90a48faf693ece851a0268abb01774a1"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.237.txt",
+      "bytes": 71,
+      "sha256": "2f012005b9f82a3915f3a7ea2c553dfa90a48faf693ece851a0268abb01774a1"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.238.txt",
+      "bytes": 71,
+      "sha256": "2f012005b9f82a3915f3a7ea2c553dfa90a48faf693ece851a0268abb01774a1"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.239.txt",
+      "bytes": 71,
+      "sha256": "2f012005b9f82a3915f3a7ea2c553dfa90a48faf693ece851a0268abb01774a1"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.240.txt",
+      "bytes": 71,
+      "sha256": "2f012005b9f82a3915f3a7ea2c553dfa90a48faf693ece851a0268abb01774a1"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.244.txt",
+      "bytes": 71,
+      "sha256": "2f012005b9f82a3915f3a7ea2c553dfa90a48faf693ece851a0268abb01774a1"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.245.txt",
+      "bytes": 1414,
+      "sha256": "7bfaef86e18564f35ed14705f3914937cc6fdc8470bfbb08fd997484ba5c5fd1"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\freeze_hardware_checkpoint_3_47.py",
+      "bytes": 7517,
+      "sha256": "4c58243a64cd864b404a9dd20ce519798598792bad619774262520dbabc24016"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Notfunk-Pufferuebergabe-3.245.zip",
+      "bytes": 9303801,
+      "sha256": "cbcdebf367c58fdb2ce99ba66ed7a2ae08a8fa9c1fc4c40833b9682e5b9819d0"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.236.txt",
+      "bytes": 108,
+      "sha256": "ce281eca36fc62338addd81eb83db0cb26d35e72fe9eb28742be10d1cf7eb3a5"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.237.txt",
+      "bytes": 128,
+      "sha256": "3ba1158210fb19224f4da76a737e0acdcf40f9ccf46333859f429838a4f324e5"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.238.txt",
+      "bytes": 121,
+      "sha256": "5108f559d4eeb59d2942d9d6ad4b2963ef04248dae3755bc6e1a6e7ddf304dee"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.239.txt",
+      "bytes": 128,
+      "sha256": "e7858cd85a3c5102edd79998aa909e548628edfa48f4164299ec29d5fe3e7bd2"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.240.txt",
+      "bytes": 118,
+      "sha256": "adaaf411faae64953cf154cbfc66418b151e0780af5bba96a9f2fe249d46ebbe"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.244.txt",
+      "bytes": 120,
+      "sha256": "9be728d0633ba665174791517e6acdd5efc97b5cffd260cd6d68e973a12be1d3"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.245.txt",
+      "bytes": 3603,
+      "sha256": "07bd85d814d82909168d8ca1b8dce2ed15b4a2d360c2aef3515fb323a0c8274b"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Pufferuebergabe-Paket-3.245.json",
+      "bytes": 397559,
+      "sha256": "9f3692c0d686955a601b959b6843b2129b4029cdc29aef2275410df50113619f"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\research-3.235-sha256.json",
+      "bytes": 13517,
+      "sha256": "66116a242d3dd75fb2242a32c83d3479c8584084aa97900293845550e66fae5a"
+    }
+  ],
+  "hardware_access": true,
+  "PPC_execution": true,
+  "original_firmware_modified": false,
+  "native_worker_installed": false,
+  "binding_enabled": false,
+  "own_diagnostic_files_installed": true,
+  "own_C_decoder_native_tested": false,
+  "functional_Notfunk_radio_receiver": false,
+  "original_default_boot_image_replaced": false
+}

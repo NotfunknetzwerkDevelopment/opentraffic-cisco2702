@@ -1,22 +1,20 @@
 # Eigener begrenzter SRAM-Lesekanal
 
-Der aktuelle Baustein überträgt Daten eines eigenen Acht-Wort-Testpuffers vom Funkprozessor zum Host. Seit 3.235 schreibt ARM die acht Werte vor dem ersten READY in den eigenen Puffer; während der vier Requests bleibt der Inhalt unverändert. Die Wörter sind synthetische Musterdaten. Eine Verbindung zu RF-Samples oder Empfangs-DMA besteht noch nicht.
+Stand 3.245 verwendet einen eigenen Acht-Wort-Puffer mit zwei festen Generationen. ARM schreibt Gen0 vor dem ersten READY und Gen1 erst nach konsumiertem Cookie-ACK61. Während der Requests einer Generation bleibt der Puffer unverändert. [Übergabe im Detail](BUFFER-HANDOFF.md).
 
-Die Diagnose verarbeitet genau vier Anfragen. Ein Request hat das Format `A5:Sequenz:Wortoffset:Wortanzahl`, jeweils ein Byte. ARM prüft zuerst Opcode und aktuelle Sequenz, danach Anzahl `1..4` und `Offset+Anzahl<=8`. Erst nach diesen Grenzen wird der Zeiger auf den eigenen verlinkten Puffer berechnet.
+Ein Request hat weiterhin das Format `A5:Sequenz:Wortoffset:Wortanzahl`, je ein Byte. ARM prüft Opcode und aktuelle globale Sequenz, Anzahl `1..4` und `Offset+Anzahl<=8`, bevor ein Datenzeiger berechnet wird. Die Sequenz läuft in dieser Diagnose `0..7`; lokale Anfrage0..3 gehört zu globaler Sequenz `4*Generation+lokaleAnfrage`.
 
-| Anfrage | Offset | Anzahl | Erwarteter Status |
+| Lokale Anfrage pro Generation | Offset | Anzahl | Erwarteter Status |
 | --- | --- | --- | --- |
 | 0 | 0 | 4 | 0, vier Wörter |
 | 1 | 4 | 4 | 0, vier Wörter |
 | 2 | 7 | 2 | 2, Bereich ungültig |
 | 3 | 0 | 0 | 1, Anzahl ungültig |
 
-Status und Daten erscheinen mit fortlaufenden Signaturen. Der Host bestätigt jede Antwort und liest das ACK-Register zurück. Die vier Request-Schreibwerte werden ebenfalls zurückgelesen. Nach den vier Anfragen folgt das Abschlusscookie `0x52445231`.
+Status und Daten haben global fortlaufende Normalstufen. Nach vier Requests folgt der Generationscookie: `52445231` auf61 beziehungsweise `52445230` auf74. Der Host prüft alle Daten und bestätigt den Cookie; ARM wartet auf den passenden ACK. Danach erwartet der Host READY4, bevor er Request4 sendet. Host-Endstage75 nach Readback74 beweist allein keine ARM-Konsumierung des letzten ACK74.
 
-Falscher Opcode oder falsche Sequenz bewirkt keinen Pufferzugriff. Der Host wartet begrenzt und meldet bei fehlendem Fortschritt einen Fehler. Die ursprüngliche ARM-Schleife bleibt dabei im Wartezustand, bis der vollständige Systemreset nach dem Diagnosetest erfolgt. Das ist keine allgemeine Wiederherstellung von hängenden externen Buszugriffen.
+Falscher Opcode oder veraltete Sequenz im selben Lauf bewirkt keinen Pufferzugriff und keine weitere Producer-Generation. Der Host wartet begrenzt; nach Diagnosetests erfolgt ein vollständiger Systemreset. Kein allgemeines Schreibkommando, kein Sequenzwrap und kein unbegrenzter Stream.
 
-Der native Test bestätigt alle vier Requests, acht Nutzwörter, beide Fehlerantworten, vier Request-Rücklesungen und 13 zusätzliche ACK-Rücklesungen. Die Modelle prüfen weitere Fehlerfälle; diese sind getrennt vom erfolgreichen nativen Test zu bewerten.
+Der native Lauf bestätigt acht Requests, 16 Musterwörter, vier Fehlerantworten, acht Request-Readbacks und 26 Service-ACKs, insgesamt75ACKs einschließlich Kontext. Die Daten bleiben synthetisch. Modelle prüfen zusätzliche Fehlerfälle getrennt vom erfolgreichen nativen Lauf.
 
-Das eigene A5-Format ist unabhängig vom originalen Cisco-Firmwarecommand 5 und vom öffentlichen Marvell-v7-HostCmd-ABI.
-
-Der Übergang von unveränderlichen Startdaten zu eigenen Laufzeit-Stores ist separat [mit Start-/Rückgabewerten dokumentiert](MUTABLE-BUFFER.md). Das Requestformat und seine Grenzen ändern sich nicht. Der [frühere Protokolltext](OWNED-READER-3.225.md) bleibt erhalten.
+Das eigene A5-Format bleibt unabhängig vom originalen Cisco-Firmwarecommand5 und dem öffentlichen Marvell-v7-HostCmd-ABI. [Vorheriger Protokollstand](OWNED-READER-3.235.md).

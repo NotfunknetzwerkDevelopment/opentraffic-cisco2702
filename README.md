@@ -4,22 +4,22 @@ Eigene experimentelle Notfunk-Firmware für den Cisco AIR-CAP2702I-E-K9.
 Ziel: passiver Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Ein funktionsfähiger Notfunk-Empfänger ist noch nicht vorhanden.**
 
-## Aktueller Stand: 3.235
+## Aktueller Stand: 3.245
 
-- Eigener beschreibbarer niedriger SRAM-Puffer nativ geprüft: acht Laufzeit-Stores und acht korrekt zurückgelesene Wörter, alle von den Startbytes des Images verschieden.
-- Begrenzter A5-Lesedienst unverändert: vier Requests, zwei erwartete Fehlerantworten und insgesamt 62 ACK-Readbacks.
-- 1819 ARM- und 138 kompilierte PPC/ARM-Modellfälle bestanden; keine unbekannten Registerwrites hinzugefügt.
-- Original-IOS, BOOT, beide Funkinterfaces, User EXEC und Portschluss vollständig nachgeprüft. Der hohe Speicherzugriff bleibt ungeklärt.
+- Zwei eigene Datenblöcke nativ übertragen: 16 korrekte Musterwörter und 75 ACK-Readbacks.
+- Zweite Generation erst nach ARM-seitig gelesener Freigabe61; fortlaufende Requestsequenz und neue READY-Prüfung.
+- 1846 ARM- und 169 kompilierte PPC/ARM-Modellfälle bestanden, einschließlich Freigabe-, Stale- und Storefehlern.
+- Original-IOS, BOOT, beide Funkinterfaces, User EXEC und Portschluss vollständig nachgeprüft. Hoher Speicher und echte RF-Daten bleiben offen.
 
-[Aktueller Stand](docs/STATUS.md) · [Beschreibbarer Puffer](docs/MUTABLE-BUFFER.md) · [Lesekanal](docs/OWNED-READER.md) · [Fortschritt](docs/PROGRESS.md) · [Uploadstatus](docs/PUBLICATION.md)
+[Aktueller Stand](docs/STATUS.md) · [Pufferübergabe](docs/BUFFER-HANDOFF.md) · [Lesekanal](docs/OWNED-READER.md) · [Fortschritt](docs/PROGRESS.md) · [Uploadstatus](docs/PUBLICATION.md)
 
 `src/` enthält eigene Programme, `firmware/` Diagnoseimages, `evidence/` numerische Belege und `archive/` kuratierte Entwicklungsstände mit Buildwerkzeugen und Modellabhängigkeiten. Zum Nachbauen das jeweilige Archiv und seine Pfade verwenden; Compiler und Hardwarezugang sind separat erforderlich.
 
-Aktuelles Inventar: `evidence/export-inventory-3.235.json`. Ältere Snapshots bleiben unverändert. Private Konsolenprotokolle, Zugangsdaten, Serienwerkzeuge und vollständige originale Cisco-Abbilder sind ausgeschlossen.
+Aktuelles Inventar: `evidence/export-inventory-3.245.json`. Ältere Snapshots bleiben unverändert. Private Konsolenprotokolle, Zugangsdaten, Serienwerkzeuge und vollständige originale Cisco-Abbilder sind ausgeschlossen.
 
 ## Weiterarbeit
 
-Begrenzte laufende Pufferübergabe entwickeln und tatsächliche Speicherbereitschaft sowie Registerfunktionen weiter belegen. Anschließend eine reale passive RF-Datenquelle, Empfangs-DMA und echte Samples anbinden. 5,9 GHz / 10 MHz und physischer Sampletakt bleiben unbewiesen.
+Eine belegte passive Datenquelle anbinden und für längere Läufe Generationen-/Abbruchregeln weiterentwickeln. Die aktuelle Übergabe umfasst genau zwei synthetische Generationen. Empfangs-DMA, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt bleiben unbewiesen.
 
 ## Dokumentationssprache
 
@@ -27,6 +27,6 @@ Die aktuelle Projektdokumentation und neue Commit-Nachrichten werden auf Deutsch
 
 ## English summary
 
-**Cisco2702-Notfunk** is a private experimental project investigating custom, receive-only emergency-radio firmware for the Cisco AIR-CAP2702I-E-K9. At milestone **3.235**, an owned low-SRAM buffer is written at runtime and its eight expected words are returned correctly; every returned word differs from its initial image data. Stock firmware and normal operation were restored and verified. The earlier high-memory timeout remains unresolved.
+**Cisco2702-Notfunk** is a private experimental receive-only firmware project for the Cisco AIR-CAP2702I-E-K9. At milestone **3.245**, two fixed synthetic buffer generations and 16 words were transferred natively. The producer waits for the first release ACK before overwriting; the consumer waits for the next READY sequence. Stock firmware and normal operation were restored and verified. Consumption of the final ACK74 was not independently demonstrated.
 
-**This is not a working radio receiver.** The buffer uses synthetic data. RF initialization, real receive samples, 5.9 GHz operation, 10 MHz channel bandwidth and physical sampling remain unproven. The primary documentation is in German; historical evidence is preserved.
+**This is not a working radio receiver.** The high-memory issue and register semantics remain unresolved. RF initialization, real receive samples, 5.9 GHz / 10 MHz operation and physical sampling remain unproven. The primary documentation is in German; historical evidence is preserved.

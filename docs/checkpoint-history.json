@@ -384,6 +384,13 @@
       "summary": "Eigener beschreibbarer niedriger SRAM-Puffer nativ geprüft; Registersemantik und hoher Speicher bleiben offen.",
       "manifest_sha256": "66116a242d3dd75fb2242a32c83d3479c8584084aa97900293845550e66fae5a",
       "verified_file_count": 52
+    },
+    {
+      "version": "3.245",
+      "created_utc": "2026-11-23T20:45:57.753284+00:00",
+      "summary": "Begrenzte Übergabe zweier synthetischer Datenblöcke nativ geprüft;Originalbetrieb vollständig nachgeprüft.",
+      "manifest_sha256": "e7d245563d4adbb6123a981c8bf4eafc4e3d48c701341dd6729d17c858b633b0",
+      "verified_file_count": 50
     }
   ]
 }

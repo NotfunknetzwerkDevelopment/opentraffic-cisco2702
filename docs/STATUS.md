@@ -1,25 +1,25 @@
-# Entwicklungsstand 3.235
+# Entwicklungsstand 3.245
 
-Der eigene beschreibbare niedrige SRAM-Puffer wurde einmalig auf dem AP geprüft. Die acht nativ zurückgelesenen Wörter entsprechen den eigenen Laufzeit-Stores und unterscheiden sich von allen Startwörtern des geladenen Images. Original-IOS, BOOT, beide Interfaces, User EXEC und Portschluss wurden anschließend vollständig geprüft.
+Zwei eigene Datenblöcke wurden nativ nacheinander übertragen. ARM verwendet denselben niedrigen SRAM-Puffer und überschreibt ihn erst nach konsumierter Freigabe61. Der Host wartet danach auf READY4 und prüft die zweite Generation. Original-IOS, BOOT, beide Interfaces, User EXEC und Portschluss sind anschließend vollständig geprüft.
 
 | Prüfung | Ergebnis |
 | --- | --- |
-| Eigener ARM-Code / eigener Puffer | 1584 Byte / `[610,630)`, 32 Byte |
-| Feste eigene SRAM-Stores / Barriere | 8 / DSB vor READY |
-| DMA-Operationen / Streambytes / CRC-Retries | 15 / 1740 / 0 |
-| Kontextstufen / alle ACK-Readbacks | 49 / 62 |
-| Requests / korrekte Musterdatenwörter / Fehlerantworten | 4 / 8 / 2 |
-| ARM-Modellfälle / kompilierte PPC-ARM-Fälle | 1819 / 138 |
-| Modellierte PPC-Schritte | 95.251.819 |
+| Eigener ARM-Code / Puffer | 1640 Byte / `[648,668)`, 32 Byte |
+| Feste Generationen / korrekte Musterwörter | 2 / 16 |
+| Requests / erwartete Fehlerantworten | 8 / 4 |
+| Kontextstufen / Service-ACKs / alle ACKs | 49 / 26 / 75 |
+| Request-Readbacks / Cookie-Stufen | 8 / 61, 74 |
+| Host-Endstage / letzter ACK-Readback | 75 / 74 |
+| DMA-Operationen / Streambytes / CRC-Retries | 15 / 1796 / 0 |
+| ARM-Modellfälle / kompilierte PPC-ARM-Fälle | 1846 / 169 |
+| Modellierte PPC-Schritte | 130.033.915 |
 
-Image `notfunk-mutable-buffer-host-3.228.mzip`, 9600 Byte; native MD5 `cd983e2d3bc966a0d65f6889ffbbfc25`. [Nativer Beleg](../evidence/native-mutable-buffer-3.234.json), [Pufferdaten und Grenzen](MUTABLE-BUFFER.md).
+Image `notfunk-handoff-host-3.238.mzip`, 9728 Byte; native MD5 `385b2c9d2047b95aa0810de44c83177a`. [Nativer Beleg](../evidence/native-handoff-3.244.json), [Übergabe und Grenzen](BUFFER-HANDOFF.md).
 
-Die neuen CPU-Stores treffen ausschließlich den eigenen niedrigen Puffer hinter dem Code. Kein allgemeines Schreibkommando, keine neuen MMIO-Freigaben, MCRs, High-Zugriffe oder RF-Kommandos. Die acht Werte sind synthetisch; es gibt noch keinen Empfangs-DMA-Ring und keine echte RF-Datenquelle.
+Gen1 unterscheidet jedes Wort durch XOR `01000000`. Die fortlaufende Requestsequenz und das Warten auf ARM-seitig konsumierten Cookie-ACK61 sichern den Übergang. Acht statische Producer-Stores werden pro Generation ausgeführt; DSB liegt vor READY. Der Host prüft den ganzen Block, ARM die Freigabe. Die Konsumierung des letzten ACK74 ist ohne weiteres ARM-Signal ausdrücklich nicht nativ bewiesen.
 
-Die hohe Byteprobe aus 3.225 blieb ohne Antwort. Der neue Puffer behebt oder erklärt diese Blockade nicht. Die begrenzte weitere Originalanalyse fand keine belastbare DDR-/ECC-/Clock-/Power-Bezeichnung der frühen Register. Der Name `dram cached pool` wird erst nach dem hohen Nullfill benutzt und erklärt dessen Freigabe nicht. [Registerkontext](../evidence/register-context-3.226.json).
+Die unabhängige Quellenprüfung fand keinen Funktionsblocker. Zwei Beschreibungen wurden vor dem Einfrieren auf vier Requests pro Generation beziehungsweise acht insgesamt präzisiert. Das ältere Cookie-Feld ist als Generationsbasis markiert, der finale Cookie separat angegeben; keine Firmwareänderung dafür.
 
-Die Modelle prüfen alle acht Stores einzeln auf Auslassen, Beschädigung und Stillstand. Der Host erkennt Datenfehler mit `-696` und fehlendes READY mit `-694`. Die unabhängige statische Prüfung fand keinen Funktionsblocker. Modelle sind eigene fokussierte Instruktionsmodelle mit synthetischen Fehlern, keine unabhängige Hardwareemulation.
+Kein allgemeines Schreibkommando, keine neuen MMIO-Freigaben, MCRs, High-Zugriffe oder RF-Kommandos. Zwei feste synthetische Generationen sind kein unbegrenzter Datenstrom, kein Empfangs-DMA-Ring und keine echte RF-Quelle. Hoher Speicher und Registersemantik bleiben offen.
 
-Offen bleiben begrenzte laufende Pufferübergabe, hohe Speicherbereitschaft, Registersemantik, passive RF-Steuerung, Empfangs-DMA, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt. **Noch kein funktionsfähiger Notfunk-Empfänger.**
-
-Alle 54 vorherigen Checkpoints sind unverändert. [Vorheriger Stand 3.225](STATUS-3.225.md).
+Weiter fehlen belegte passive RF-Datenerfassung, Empfangs-DMA, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt. **Noch kein funktionsfähiger Notfunk-Empfänger.** Alle 55 vorherigen Checkpoints sind unverändert. [Vorheriger Stand](STATUS-3.235.md).

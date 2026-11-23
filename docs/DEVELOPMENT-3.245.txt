@@ -1,0 +1,58 @@
+Gesicherte Übergabe zweier eigener synthetischer Datenblöcke.
+
+Entwicklungsstand 3.245: Begrenzte Übergabe zweier eigener Datenblöcke.
+
+Ein eigener niedriger SRAM-Puffer[648,668),zwei feste Generationen. Gen0
+enthält die acht bisherigen Sollwörter,Gen1 jedes Wort XOR01000000. Acht
+statische STRs werden proGeneration ausgeführt;DSB SY vor jedemREADY.
+Vor Gen1 muss nf_publish(Cookie61) aus der ARM-seitigen ACK-Warteschleife
+zurückkehren. Erst danach erhöht ARM dieGeneration und springt zumProducer.
+Der Rücksprung überspringt die einmaligen Initialisierungen von r11 undr6.
+Requestsequenz0..7 undNormalstufe49..74 bleiben global fortlaufend.
+
+Der Host liest proGeneration mit zwei gültigen4-Wort-Anfragen alleWörter,
+prüft zusätzlich zwei ungültigeRequests und bestätigt dann das Cookie.
+Er wartet danach aufREADY4,bevorRequest4 gesendet wird. AlteAnfragen und
+Freigaben im selben Lauf liefern keine neueGeneration. ARM erzwingt den
+explizitenCookie-ACK;die vollständigeInhaltsprüfung übernimmt unserHost.
+Es gibt keine allgemeineSchreib- oder Freigabeschnittstelle für beliebige
+Adressen,keinenSequenzwrap und keinenunbegrenztenStream.
+
+Native237/238 vollständig:Gen0-Statusstufen49/54/59/60,Cookie61=52445231;
+Gen1-Statusstufen62/67/72/73,Cookie74=52445230. AchtRequests,achtStatuszeilen,
+16korrekteMusterdatenwörter,vierFehlerantworten(Status0/0/2/1jeGen),
+achtRequest-Readbacks,26Service-ACKs plus49Kontext-ACKs=75gesamt.
+Host-Endstage75,letzterACK-Readback74. Die zweiteGeneration undREADY4-
+abhängigeRequestfolge belegen denFortschritt nach der erstenFreigabe in
+Verbindung mit demgebundenenCode. Host-Endstage75 beweist ohne weiteres
+ARM-Signal ausdrücklich nicht dieKonsumierung des letztenACK74.
+
+ARM1640Byte,7Datenrecords,15DMA-Operationen,1796Streambytes,15Versuche,
+nullCRC-Retries. Image notfunk-handoff-host-3.238.mzip,9728Byte,nativeMD5
+385b2c9d2047b95aa0810de44c83177a.128BAR-Writes:45Lader,49KontextACK,
+8Requests,26ServiceACK. PCI-Master2,TransactionsPending0,HID0/MAS restauriert,
+keineTLB-Schreiboperation. Keine neuenMMIO-Freigaben,MCRs,Highzugriffe oder
+RF-Kommandos;CPU-Stores bleiben nur im eigenen niedrigenDatenpuffer.
+
+1846ARM- und169kompiliertePPC/ARM-Modellfälle bestanden,130.033.915PPC-
+Modellschritte. Alle16Producer-Storeausführungen nachGeneration/Index
+einzeln ausgelassen,beschädigt oderangehalten. Zusätzliche Fälle:ACK61
+gehalten/verworfen/falsch zurückgelesen,alteGen0-Anfrage nachÜbergabe,
+ACK61 stattneuemACK64,falschesCookie74 undfalschesREADY4. ARM-Fälle prüfen
+auch wiederholteFreigabe61 und dasIgnorieren alterACKs beiAntwort62.
+Modelle haltenveränderlichePufferkopien getrennt undprotokollieren die
+konsumiertenFreigaben mitgeordnetenGen1-Stores. KeinunabhängigerCPU-Emulator.
+
+UnabhängigerReview240 ohneFunktionsblocker. EinP3-Metadatentext nannte
+noch insgesamtvierRequests;vorFreeze aufvierproGeneration/achtgesamt
+präzisiert. Legacyrequest_completion_cookie alsGenerationsbasis markiert,
+finalesCookie52445230 zusätzlich ausgewiesen. KeineFirmwareänderung dafür.
+
+Nach einmaligemTest voller bestätigterMonitorresetzurOriginalfirmware.
+FrischerReadback243 bestätigtImageMD5,OriginalBOOT,beideInterfacesup,
+UserEXEC undCOM15geschlossen. KeinphysischerPowercycle behauptet.
+Alle55älterenCheckpoints bleiben unverändert. PrivateLogs/Zugangshelfer
+undvolleOriginalimages bleibenprivat. DieDaten sindsynthetisch;keinRF-RX,
+keinEmpfangs-DMA-Ring,keine5.9GHz/10MHz- oderphysischeSampletaktmessung.
+HoherSpeicher undRegisterfunktionen bleibengetrenntoffen. LokaleCommits
+sindohnebestätigtenPushkeinGitHub-Upload.

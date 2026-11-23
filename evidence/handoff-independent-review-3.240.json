@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "reviewer": "Unabhaengiger lesender Pruefer notfunk_pruefer",
+  "hardware_access": false,
+  "new_substantiated_program_defects": [],
+  "reviewed_sha256": {
+    "firmware-draft-3.237/notfunk_handoff.S": "c40a203efd84c6c4d095ef69231f55654f0c5ed70a171f7070050fb1ab56b866",
+    "firmware-draft-3.237/notfunk_handoff.ld": "a069afbdb53452ee5d5a896203990e6675e04b362d24d7663e0e2d5a1c65ddde",
+    "firmware-draft-3.237/notfunk_handoff.arm-fixture": "5708885096111937791dd6c382dd86bd132fc3a34c3d34ae54f353612ee638d7",
+    "firmware-draft-3.237/notfunk_handoff.radio-records": "cddf42dcda9aa34aacd0cd26003d8495d61a9d713041d21c856b42f06c9d2f79",
+    "firmware-draft-3.238/notfunk_handoff_host.S": "114ac6485f77ecc6151f891ff051125419cc77e161713f82034d837272eae960",
+    "firmware-draft-3.238/notfunk_handoff_host.c": "089b75b51e6e32f4b84fe8824dbb35460c2981ab9c08c20b3c213c40e5a80eeb",
+    "firmware-draft-3.238/notfunk_handoff_host.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea",
+    "firmware-draft-3.238/notfunk_handoff_host.ppc-fixture": "ae46cfc8ab30e6d49d948a8e3d26393aeceb0bbd4650d84b62871a848ef1b154",
+    "firmware-draft-3.238/notfunk-handoff-host-3.238.mzip": "ad23c289244e1076475a113e0e09eb0a138bdc1f5631b893ba8018baa75a8cee"
+  },
+  "findings": [
+    "Beide EOR-Generationen und Stores im Puffer648..668 stimmen; DSB vor READY.",
+    "Gen1 erst nach ARM-seitig konsumierter ACK61. Ruecksprung454->2fc ueberspringt Counter-Initialisierung; Sequenz0..7 bleibt fortlaufend.",
+    "Cookie61/74,16Datenwoerter,26Service-ACKs,Host-Endstage75 korrekt. Hashbindungen und Record-CRCs stimmen.",
+    "1846ARM-/169Hostfaelle gebunden;16Drop/Corrupt/Stall-Indizes sowie Freigabe/Stale/Replay/Cookie74/READY4 erkennen passende Fehler; getrennte Modellpuffer."
+  ],
+  "resolved_metadata_findings": [
+    "P3: Requestformat auf vier pro Generation/acht insgesamt korrigiert; Limittext pro Generation praezisiert. Keine Firmwareaenderung.",
+    "Legacy request_completion_cookie bleibt als Generationsbasis explizit markiert; finalesCookie52445230 separat angegeben."
+  ],
+  "limits": [
+    "Host-Endstage75 beweist ohne weiteres ARM-Signal keine Konsumierung von ACK74.",
+    "Synthetische Daten und Modelle sind keine RF-Empfangsdaten."
+  ]
+}

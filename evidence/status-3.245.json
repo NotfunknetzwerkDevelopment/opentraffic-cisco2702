@@ -1,0 +1,133 @@
+{
+  "buffer_range": [
+    1608,
+    1640
+  ],
+  "generation_words": [
+    [
+      1313231426,
+      19088743,
+      2309737967,
+      0,
+      4294967295,
+      2147483648,
+      324508639,
+      610839776
+    ],
+    [
+      1330008642,
+      2311527,
+      2292960751,
+      16777216,
+      4278190079,
+      2164260864,
+      307731423,
+      627616992
+    ]
+  ],
+  "received_words": [
+    1313231426,
+    19088743,
+    2309737967,
+    0,
+    4294967295,
+    2147483648,
+    324508639,
+    610839776,
+    1330008642,
+    2311527,
+    2292960751,
+    16777216,
+    4278190079,
+    2164260864,
+    307731423,
+    627616992
+  ],
+  "generation_cookie_rows": [
+    [
+      0,
+      61,
+      1380209201
+    ],
+    [
+      1,
+      74,
+      1380209200
+    ]
+  ],
+  "reader_end": [
+    0,
+    8,
+    8,
+    16,
+    26,
+    75,
+    1380209200,
+    2,
+    1056784
+  ],
+  "all_ACK_readbacks": 75,
+  "synthetic_words_received": 16,
+  "invalid_requests_rejected": 4,
+  "own_ARM_bytes": 1640,
+  "own_data_records": 7,
+  "DMA_operations": [
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    132,
+    16
+  ],
+  "DMA_attempts": 15,
+  "DMA_stream_bytes": 1796,
+  "CRC_retries": 0,
+  "image_name": "notfunk-handoff-host-3.238.mzip",
+  "image_bytes": 9728,
+  "native_flash_MD5": "385b2c9d2047b95aa0810de44c83177a",
+  "ARM_model_cases": 1846,
+  "compiled_PPC_ARM_model_cases": 169,
+  "model_PPC_steps": 130033915,
+  "ok": true,
+  "milestone": "3.245",
+  "producer_generations": 2,
+  "owned_read_requests": 8,
+  "request_register_readbacks": 8,
+  "producer_static_store_count": 8,
+  "producer_store_executions_in_successful_model": 16,
+  "generation1_requires_consumed_ACK61": true,
+  "producer_DSB_before_each_READY": true,
+  "sequence_range": [
+    0,
+    7
+  ],
+  "sequence_wrap_supported": false,
+  "ARM_ACK74_consumption_proven": false,
+  "baseline_context_stages": 49,
+  "original_Cisco_IOS_active": true,
+  "original_default_boot_path_unchanged": true,
+  "both_original_radio_interfaces_up": true,
+  "User_EXEC_restored": true,
+  "all_serial_ports_closed": true,
+  "arbitrary_address_or_write_command": false,
+  "new_peripheral_write_destinations": false,
+  "unknown_initialization_writes_replayed": false,
+  "high_memory_access_solved": false,
+  "RF_initialization_or_transmit_command_sent": false,
+  "real_RF_reception_proven": false,
+  "functional_Notfunk_radio_receiver": false,
+  "next_work": [
+    "Begrenzte Pufferübergabe um Datenerzeugung aus einer belegten passiven Quelle erweitern; aktuelle Werte bleiben synthetisch.",
+    "Für längere Läufe Generationen-/Sequenzwechsel und Abbruchregeln explizit festlegen; zwei Generationen sind kein unbegrenzter Stream.",
+    "Registersemantik und tatsächliche Speicherbereitschaft weiter getrennt untersuchen; keine unbekannten Freigabewrites übernehmen."
+  ]
+}
