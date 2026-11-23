@@ -1,0 +1,101 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T15:02:26.088941+00:00",
+  "hardware_access": false,
+  "original_radio_container_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "static_startup_call_anchors": [
+    {
+      "from": 824,
+      "via_literal": 904,
+      "to": 1232
+    },
+    {
+      "from": 1316,
+      "function_pointer": 150037,
+      "to_Thumb": 150036
+    },
+    {
+      "from_Thumb": 150068,
+      "halfwords": [
+        63452,
+        59724
+      ],
+      "to_ARM": 3280
+    }
+  ],
+  "calls_before_zero_fill": [
+    {
+      "call_instruction": 3320,
+      "target": 908,
+      "kind": "BLX r3 after exact MOVW/MOVT"
+    },
+    {
+      "call_instruction": 3332,
+      "target": 940,
+      "kind": "BLX r3 after exact MOVW/MOVT"
+    },
+    {
+      "call_instruction": 3344,
+      "target": 1020,
+      "kind": "BLX r3 after exact MOVW/MOVT"
+    },
+    {
+      "call_instruction": 3348,
+      "target": 1328,
+      "kind": "A32 immediate BL"
+    },
+    {
+      "call_instruction": 3448,
+      "target": 4412,
+      "kind": "BLX r3 after exact MOVW/MOVT"
+    }
+  ],
+  "zero_fill": {
+    "start_inclusive": 3506635900,
+    "end_exclusive": 3506673480,
+    "length": 37580,
+    "fill_byte": 0,
+    "argument_setup": [
+      3508,
+      3512,
+      3516
+    ],
+    "call_instruction": 3528,
+    "byte_fill_function": 12460,
+    "byte_store_instruction": 12472,
+    "bounded_function_sha256": "d48c87e6408cd6732899c78a42aa63c4fa240a4d5c9d829c4afac12c247d1386"
+  },
+  "previous_problem_address": {
+    "address": 3506642984,
+    "inside_original_zero_fill_range": true,
+    "offset_from_range_start": 7084,
+    "direct_reset_code_entry": false,
+    "bytes_present_in_record_payload": false
+  },
+  "decoder_checks": {
+    "known_MOV_pairs": 2,
+    "invalid_MOV_pair_rejections": 2,
+    "known_Thumb_BLX_targets": 2,
+    "Thumb_PC_alignment_cases": 2
+  },
+  "abstract_fill_fixture": {
+    "bytes_filled": 37580,
+    "boundary_sentinels_preserved": true,
+    "target_byte_zero": true,
+    "is_native_execution_or_independent_CPU_emulation": false
+  },
+  "independent_review": {
+    "reviewer": "notfunk_pruefer",
+    "mode": "read-only static original startup analysis",
+    "direct_call_search_found_298_or_21360": false,
+    "search_limit": "Aligned A32 B/BL/BLX and Thumb BL/BLX/B.W candidates; does not classify data as code or establish indirect calls."
+  },
+  "unknown_register_writes_replayed": false,
+  "interpretation": "The high address is used within an original startup zero-fill span, not as the corrected direct reset entry. Additional original initialization precedes this span.",
+  "limits": [
+    "Static call links require preceding calls to return; actual execution or completion of the zero-fill on the AP is not established here.",
+    "Original peripheral stores and their functions remain unassigned; none were replayed.",
+    "This is not proof of ROM contents, RAM accessibility in the own diagnostic context, real samples or RF initialization.",
+    "Runtime reachability of the separate high-load routine at 0x298 and table consumer at 0x21360 remains open."
+  ]
+}

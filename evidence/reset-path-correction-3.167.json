@@ -1,0 +1,164 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T14:53:22.714917+00:00",
+  "hardware_access": false,
+  "original_radio_container_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "historical_audit_error": "The earlier audit incorrectly treated literal 0x380 as the target of the A32 PC-relative load at 0x338. A32 PC is instruction_address+8; its actual literal is 0x388.",
+  "correct_reset_after_register_store_target": 1232,
+  "direct_reset_jump_to_D1032028_proven": false,
+  "decoded_literal_sites": [
+    {
+      "name": "reset_vector",
+      "instruction_address": 0,
+      "instruction_word": "e59ff334",
+      "literal_address": 828,
+      "literal_value": 744
+    },
+    {
+      "name": "reset_after_register_store",
+      "instruction_address": 824,
+      "instruction_word": "e59ff048",
+      "literal_address": 904,
+      "literal_value": 1232
+    },
+    {
+      "name": "original_high_pointer_before_register_write",
+      "instruction_address": 696,
+      "instruction_word": "e59f20c0",
+      "literal_address": 896,
+      "literal_value": 3506642984
+    },
+    {
+      "name": "original_high_pointer_before_data_load",
+      "instruction_address": 728,
+      "instruction_word": "e59f20a0",
+      "literal_address": 896,
+      "literal_value": 3506642984
+    },
+    {
+      "name": "reset_register_address",
+      "instruction_address": 812,
+      "instruction_word": "e59f0050",
+      "literal_address": 900,
+      "literal_value": 2147491852
+    }
+  ],
+  "later_startup_call_anchor": {
+    "movw_at": 1308,
+    "movt_at": 1312,
+    "BLX_r3_at": 1316,
+    "function_pointer": 150037,
+    "Thumb_entry_address": 150036,
+    "call_path_from_Thumb_entry_to_high_data_load_established": false
+  },
+  "original_high_load_anchor": {
+    "instruction_address": 732,
+    "instruction_word": "e5920000",
+    "address_from_literal": 3506642984,
+    "routine_entry": 664,
+    "routine_invocation_established": false,
+    "prior_store_address": 2147543084,
+    "prior_store_semantics_established": false
+  },
+  "reset_register_store": {
+    "instruction_address": 820,
+    "address": 2147491852,
+    "value": 4294967295,
+    "semantics_established": false,
+    "write_replayed": false
+  },
+  "SCTLR_mask_comparison": {
+    "observed_initial": 12918904,
+    "original_clear_mask": 14341,
+    "own_clear_mask": 8192,
+    "result_for_both_from_observed_initial": 12910712,
+    "other_original_steps": [
+      "ICIALLU at 0x2ec",
+      "TLBIALL at 0x310",
+      "DSB at 0x314"
+    ]
+  },
+  "decoder_checks": {
+    "positive_and_negative_offset_cases": 5,
+    "nonliteral_rejections": 4
+  },
+  "small_anchor_words": [
+    {
+      "address": 0,
+      "word": "e59ff334"
+    },
+    {
+      "address": 824,
+      "word": "e59ff048"
+    },
+    {
+      "address": 828,
+      "word": "000002e8"
+    },
+    {
+      "address": 896,
+      "word": "d1032028"
+    },
+    {
+      "address": 900,
+      "word": "8000200c"
+    },
+    {
+      "address": 904,
+      "word": "000004d0"
+    },
+    {
+      "address": 812,
+      "word": "e59f0050"
+    },
+    {
+      "address": 816,
+      "word": "e3e01000"
+    },
+    {
+      "address": 820,
+      "word": "e5801000"
+    },
+    {
+      "address": 696,
+      "word": "e59f20c0"
+    },
+    {
+      "address": 700,
+      "word": "e583282c"
+    },
+    {
+      "address": 728,
+      "word": "e59f20a0"
+    },
+    {
+      "address": 732,
+      "word": "e5920000"
+    },
+    {
+      "address": 1308,
+      "word": "e3043a15"
+    },
+    {
+      "address": 1312,
+      "word": "e3403002"
+    },
+    {
+      "address": 1316,
+      "word": "e12fff33"
+    }
+  ],
+  "historical_sources_preserved": {
+    "audit_original_arm_entry_3_112.py": "44eab4c3ecbae4975a945104b4dde2052e71596360f4c4405456166bbc551562",
+    "audit_boot_register_3_126.py": "a2404d072bc119cf60bd0e448163531d5aab568f28e462aa9e1be8d52a1d1b1f",
+    "firmware-draft-3.112/original-arm-entry-3.112.json": "a8799a8db0e93e41717cb65c427e4f28a39a355118f80ddcdf39ac932ee02f60",
+    "firmware-draft-3.126/original-boot-register-evidence-3.126.json": "8732d50c9f5b5793f0a1b7d16ebc4b25f442f39a373c89984169b200bdc920e4"
+  },
+  "new_firmware_build": "3.164 ARM / 3.165 PPC: read-only context, no high external load",
+  "limits": [
+    "The original contains a real data load of the high address, but its runtime reachability and required setup are not established.",
+    "The wrong historical direct-reset interpretation is superseded here; frozen files remain unchanged.",
+    "This correction does not establish a register name, mapping-enable bit, RF initialization or receiver capability."
+  ],
+  "primary_reference": "https://documentation-service.arm.com/static/5f8daeb7f86e16515cdb8c4e"
+}

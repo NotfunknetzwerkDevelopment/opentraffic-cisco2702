@@ -10,3 +10,5 @@ This repository records an experimental,owned Notfunk firmware project for Cisco
 - GitHub publication/documentation work does not require AP access. Do not operate serial ports or run hardware installers for that work.
 - For an explicitly requested hardware task,only one process may own COM15. Existing firmware work is receive-only;do not add unknown peripheral writes or RF transmit commands. Restore original BOOT/IOS and verify both original interfaces,User EXEC and port closure after tests.
 - Any delegated code reviewer must be read-only and must not operate hardware or private access material. A review without findings is not proof of RF functionality.
+
+- Current milestone: **3.173**. Treat `docs/RESET-CORRECTION.md` and evidence 3.167/3.172 as the correction to the historical direct-reset claim. Keep original frozen files unchanged. Verify the full `evidence/export-inventory-3.173.json` as well as the preserved earlier inventory.

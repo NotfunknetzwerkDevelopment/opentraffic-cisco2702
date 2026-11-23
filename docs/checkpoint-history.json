@@ -38,14 +38,14 @@
     {
       "version": "2.33",
       "created_utc": "2026-11-21T14:53:02.950235+00:00",
-      "summary": "2.32 erg\u00e4nzt eine eigene, vor Task-Erzeugung ver\u00f6ffentlichte Startstruktur.",
+      "summary": "2.32 ergänzt eine eigene, vor Task-Erzeugung veröffentlichte Startstruktur.",
       "manifest_sha256": "1f09fe941b816cde09bfdf4c82e40c9be1cd5204749db807ab6576c53e303555",
       "verified_file_count": 49
     },
     {
       "version": "2.35",
       "created_utc": "2026-11-21T15:06:05.700336+00:00",
-      "summary": "Zwei bedingte MAS-Pfade und 14 Bereichs-/Rechtemasken sind lokal gepr\u00fcft.",
+      "summary": "Zwei bedingte MAS-Pfade und 14 Bereichs-/Rechtemasken sind lokal geprüft.",
       "manifest_sha256": "4ee77034d4d10c05b6bb4d0302cb490354a852cc91837305c15bfa19acdbca39",
       "verified_file_count": 16
     },
@@ -66,35 +66,35 @@
     {
       "version": "2.39",
       "created_utc": "2026-11-21T15:27:36.182346+00:00",
-      "summary": "meldet keinen gespeicherten Ausnahme-Datensatz; vollst\u00e4ndiger PVR weiter",
+      "summary": "meldet keinen gespeicherten Ausnahme-Datensatz; vollständiger PVR weiter",
       "manifest_sha256": "994fbd342e6b49debc3920050e029b16939ca44a1f2446928c488f4335fcd2cb",
       "verified_file_count": 17
     },
     {
       "version": "2.41",
       "created_utc": "2026-11-21T15:39:04.321880+00:00",
-      "summary": "924 Relokationen, 242 erfolgreiche Abschnittsvergleiche. Modellbedarf f\u00fcr",
+      "summary": "924 Relokationen, 242 erfolgreiche Abschnittsvergleiche. Modellbedarf für",
       "manifest_sha256": "96b23729764fbdf787c79eb493806f435e7916514ffedb8cee506c7479ddda98",
       "verified_file_count": 41
     },
     {
       "version": "2.42",
       "created_utc": "2026-11-21T15:47:56.724265+00:00",
-      "summary": "32 Instruktionen, 267 Wortmodellf\u00e4lle, sieben Mutationskontrollen und f\u00fcnf",
+      "summary": "32 Instruktionen, 267 Wortmodellfälle, sieben Mutationskontrollen und fünf",
       "manifest_sha256": "04c633e2d47ba829ca6f31827c690ab46eb42de644a964d7b30b106e711c911a",
       "verified_file_count": 17
     },
     {
       "version": "2.43",
       "created_utc": "2026-11-21T15:55:20.409172+00:00",
-      "summary": "14 gemischte Zwischenzust\u00e4nde sind unter dem modellierten Vertrag f\u00fcr",
+      "summary": "14 gemischte Zwischenzustände sind unter dem modellierten Vertrag für",
       "manifest_sha256": "b73a2120c67d718e53b7a42a68332e4e5940a97c63c4bf419f1b6914d51268d2",
       "verified_file_count": 12
     },
     {
       "version": "2.44",
       "created_utc": "2026-11-21T16:04:04.840057+00:00",
-      "summary": "Rumpf und 192 mit dem tats\u00e4chlichen kompletten Worker-Belegungsplan.",
+      "summary": "Rumpf und 192 mit dem tatsächlichen kompletten Worker-Belegungsplan.",
       "manifest_sha256": "ad60825ab8f62d6df49527a319dd97fb908857d9f573e1f06f2a36d45ebff186",
       "verified_file_count": 14
     },
@@ -115,7 +115,7 @@
     {
       "version": "2.50",
       "created_utc": "2026-11-21T16:36:48.246372+00:00",
-      "summary": "4.132 arithmetische F\u00e4lle,15 Folgen und sechs R\u00fcckgabe-/Markerf\u00e4lle im",
+      "summary": "4.132 arithmetische Fälle,15 Folgen und sechs Rückgabe-/Markerfälle im",
       "manifest_sha256": "e79d0a9940f95a34143a946301ffa9a71e1e1347449dcae7f8221634eb3c8674",
       "verified_file_count": 17
     },
@@ -129,14 +129,14 @@
     {
       "version": "2.55",
       "created_utc": "2026-11-21T16:57:56.522594+00:00",
-      "summary": "Acht strukturelle Initialisierungsfehler erhalten den Kontext unver\u00e4ndert.",
+      "summary": "Acht strukturelle Initialisierungsfehler erhalten den Kontext unverändert.",
       "manifest_sha256": "bbc97924c761a7d2f13d3febb2921afd16b8b2791548f7b06e9c2d3b3b67b016",
       "verified_file_count": 27
     },
     {
       "version": "2.61",
       "created_utc": "2026-11-21T17:09:00.083480+00:00",
-      "summary": "Wurzel nf_worker_ios_prepare hat80 eigene Framebytes; gr\u00f6\u00dfte konservative",
+      "summary": "Wurzel nf_worker_ios_prepare hat80 eigene Framebytes; größte konservative",
       "manifest_sha256": "422356440db9db23c0310e2a24d7e6f38237a94c4563dfe646da3ca9de3ca3a6",
       "verified_file_count": 69
     },
@@ -150,63 +150,63 @@
     {
       "version": "2.64",
       "created_utc": "2026-11-21T17:23:17.500111+00:00",
-      "summary": "Benannte native Liste Sched Dead beiVA0567F8EC; urspr\u00fcnglicher Bereinigungs-",
+      "summary": "Benannte native Liste Sched Dead beiVA0567F8EC; ursprünglicher Bereinigungs-",
       "manifest_sha256": "386b674b9350e2faca0fc733bfff18a0c900c8d4d513a676796825770c5eb8ad",
       "verified_file_count": 12
     },
     {
       "version": "2.65",
       "created_utc": "2026-11-21T17:29:01.614719+00:00",
-      "summary": "Vier streng numerisch gefilterte Zeilen aus den fr\u00fcheren unvollst\u00e4ndigen",
+      "summary": "Vier streng numerisch gefilterte Zeilen aus den früheren unvollständigen",
       "manifest_sha256": "62c6ff4e4f8976a0d51f79968c5f90b148ee2d2334fe0476372bf5224852c2fe",
       "verified_file_count": 12
     },
     {
       "version": "2.71",
       "created_utc": "2026-11-21T17:58:29.711895+00:00",
-      "summary": "Neun Besuche: deaktivierte Modellbindung, fremdes Radio, unvollst\u00e4ndiger",
+      "summary": "Neun Besuche: deaktivierte Modellbindung, fremdes Radio, unvollständiger",
       "manifest_sha256": "09712c5a6a94bf763cb302d0fde477e3e26ce488e75f44036e3759f2a5720a0e",
       "verified_file_count": 56
     },
     {
       "version": "2.72",
       "created_utc": "2026-11-21T18:07:10.384735+00:00",
-      "summary": "Das separate ZIP Eigenes-PowerPC-Modell-zum-Nachrechnen-2.72.zip enth\u00e4lt 21",
+      "summary": "Das separate ZIP Eigenes-PowerPC-Modell-zum-Nachrechnen-2.72.zip enthält 21",
       "manifest_sha256": "a9ccbd0e21274c78ea55544a98623ccaf4e1591e140b1441a72bfcfd955be7fc",
       "verified_file_count": 24
     },
     {
       "version": "2.76",
       "created_utc": "2026-11-21T18:19:56.304454+00:00",
-      "summary": "Eigenes-PowerPC-Fehlerfallmodell-2.76.zip enth\u00e4lt20 Eintr\u00e4ge und16 eigene",
+      "summary": "Eigenes-PowerPC-Fehlerfallmodell-2.76.zip enthält20 Einträge und16 eigene",
       "manifest_sha256": "ac42c515888f39a21772108285420d99a17baa0b52d9cb87b906bb391bcc0dd3",
       "verified_file_count": 40
     },
     {
       "version": "2.78",
       "created_utc": "2026-11-21T18:31:39.742500+00:00",
-      "summary": "Der Helfer \u00fcbernimmt eingehendes r3 zun\u00e4chst nach r24, \u00fcbergibt es wieder alsr3",
+      "summary": "Der Helfer übernimmt eingehendes r3 zunächst nach r24, übergibt es wieder alsr3",
       "manifest_sha256": "e5905c5b8f632a753e34e665062fbdd67c74f9abb0e25ae508eb72fc36028ccf",
       "verified_file_count": 19
     },
     {
       "version": "2.88",
       "created_utc": "2026-11-21T19:12:16.870448+00:00",
-      "summary": "Vier bekannte Textw\u00f6rter ab01003000 stimmen exakt mit dem Offline-Original.",
+      "summary": "Vier bekannte Textwörter ab01003000 stimmen exakt mit dem Offline-Original.",
       "manifest_sha256": "cfb8f0643528b8de5af2e896a8d28ac01066b235d0049bdc0849ba7ea7f68da5",
       "verified_file_count": 50
     },
     {
       "version": "2.93",
       "created_utc": "2026-11-21T19:27:09.287866+00:00",
-      "summary": "neuer C-Lader weist zu kleinen dritten Bereich ohne \u00c4nderungen ab; g\u00fcltiger",
+      "summary": "neuer C-Lader weist zu kleinen dritten Bereich ohne Änderungen ab; gültiger",
       "manifest_sha256": "9937c25ee400aa2379335f30a86c5338edb4b74dea9253912c501e8b81941171",
       "verified_file_count": 46
     },
     {
       "version": "2.96",
       "created_utc": "2026-11-21T19:35:02.081895+00:00",
-      "summary": "Modell gepr\u00fcft. Vier gezielte Wege: Aliasablehnung vor Kopie, CRC-Ablehnung",
+      "summary": "Modell geprüft. Vier gezielte Wege: Aliasablehnung vor Kopie, CRC-Ablehnung",
       "manifest_sha256": "fd821bc9ddf9647cee84af0251431644e5d29545cc63fa9076380d0c0fd991b6",
       "verified_file_count": 30
     },
@@ -318,7 +318,7 @@
     {
       "version": "3.136",
       "created_utc": "2026-11-22T19:43:02.075259+00:00",
-      "summary": "Gesicherter Meilenstein:eigener gr\u00f6\u00dferer Code startet,f\u00fcnf Registerreads abgeschlossen.",
+      "summary": "Gesicherter Meilenstein:eigener größerer Code startet,fünf Registerreads abgeschlossen.",
       "manifest_sha256": "de91d990e671a0be082bcaaada3033c641dda3fd84cf2def62faff66b72a4c9f",
       "verified_file_count": 48
     },
@@ -335,6 +335,13 @@
       "summary": "Gesicherter nativer Fehlerbehandlungspfad und wiederhergestellter Originalbetrieb.",
       "manifest_sha256": "3d6edd95a3510f327feebf2654ad46fcc840e94f176335f8859535d22519b363",
       "verified_file_count": 25
+    },
+    {
+      "version": "3.173",
+      "created_utc": "2026-11-23T15:03:56.001817+00:00",
+      "summary": "Native Kontextdiagnose mit 49 Stufen/ACKs und korrigierte originale Reset-/Nullfüllanalyse.",
+      "manifest_sha256": "c1e07e3f5af5346ea718b80fcbda11b722fb05c6ac0ba34ee869994731991f1d",
+      "verified_file_count": 54
     }
   ]
 }

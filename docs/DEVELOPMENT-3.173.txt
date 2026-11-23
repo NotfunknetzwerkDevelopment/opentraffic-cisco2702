@@ -1,0 +1,50 @@
+Notfunk Entwicklungsstand 3.173
+
+Gesicherte native Kontextdiagnose und korrigierte Originalanalyse.
+
+Stand 3.173: Neue eigene Kontextdiagnose auf dem AP erfolgreich.
+
+Eigener ARM-Code 1252 Byte, fünf Records, elf DMA-Operationen, 1368 Streambytes,
+keine CRC-Retries. Alle 49 Messstufen und 49 ACK-Registerreadbacks bestätigt.
+Das neue Image notfunk-radio-context-host-3.165.mzip hat 8064 Byte und die auf
+dem AP zurückgelesene MD5 b2576bb438179ae6e7a724b4a5fa4ef1.
+19 ARM-Modellfälle und 96 Fälle mit dem tatsächlich kompilierten PPC-Lader
+bestanden, insgesamt 58.444.400 modellierte PPC-Schritte. Modelle ersetzen
+keine Hardwaremessungen. Unabhängige statische Prüfung ohne neue Codefehler.
+
+Nativ: ID_PFR1=0x11, SCR=0, MVBAR=0x22154220, NSACR=0xc000. Alle drei
+optionalen MRC-Lesezugriffe gelangen direkt; keine optionale UDF trat auf.
+Die exakt abgefangenen optionalen UDF-Wege sind bisher im Modell geprüft.
+Status und Rohwert bleiben getrennt; ein abgefangener UDF würde keinen
+gemessenen Nullwert vortäuschen. NSACR ist auch Non-secure lesbar.
+SCR.EA war in diesem Lauf null: keine EA-Monitorumleitung in diesem erfassten
+Zustand. Die Ursache früherer hoher Readout-Timeouts bleibt unbewiesen.
+Eigener UDF- und Alignment-DataAbort samt Rückkehr erneut bestätigt;
+SCTLR-Ausrichtungsbit restauriert, eigenes SRAM0 weiterhin 0xea00000e.
+
+Wichtige Korrektur der bisherigen Originalanalyse: 0x338:E59FF048 lädt wegen
+A32-PC=Instruktionsadresse+8 das Literal bei 0x388, Inhalt 0x4d0. Der Reset
+springt daher zunächst nach 0x4d0 und nicht direkt nach 0xd1032028. Die alte
+Aussage in 3.112 ist falsch; alte eingefrorene Dateien bleiben erhalten.
+Neuer bereinigter Beleg: firmware-draft-3.167/reset-path-correction-3.167.json.
+
+Weiter statisch belegt: Startup 0x4d0 -> Thumb0x24a14 -> ARM0xcd0. Dieser
+Pfad füllt nach weiteren Initialisierungsschritten den Bereich
+[0xd103047c,0xd1039748) byteweise mit null. 0xd1032028 liegt darin, Offset
+0x1bac. Das ist ein statischer Nullfüllbereich und kein belegter direkter
+Reset-Codeeinsprung. Laufzeiterreichbarkeit setzt Rückkehr voriger Aufrufe
+voraus. Registersemantik und Erreichbarkeit der separaten Routine0x298 sowie
+des Tabellenverbrauchers0x21360 bleiben offen. Originalwrites wurden nicht
+übernommen; insbesondere wird 0x8000200c nicht blind beschrieben.
+
+Die Original-Firmware wurde per bestätigtem Monitorreset wieder gestartet.
+Die erste Nachprüfung kam während des CAPWAP-Starts: IOS wies enable mit
+ausdrücklichem Wiederholungshinweis ab. Dieser Fehlversuch bleibt erhalten.
+Eine frische spätere Nachprüfung3.170b bestätigte Image-MD5, unveränderten
+Original-BOOT, beide Dot11Radio-Interfaces up, User EXEC und COM15 geschlossen.
+Kein physischer Powercycle wird daraus abgeleitet.
+
+Kein hoher Datenzugriff wurde wiederholt; keine Securityregister oder
+unbekannten Peripherieregister beschrieben. Keine RF-Initialisierung oder
+Sendekommandos. Echter Empfang, echte Samples, 5,9 GHz / 10 MHz und physischer
+Sampletakt bleiben unimplementiert oder unbewiesen.

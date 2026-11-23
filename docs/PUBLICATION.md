@@ -1,11 +1,10 @@
-﻿# GitHub-VerÃ¶ffentlichung
+# GitHub-Veröffentlichung
 
 Repository: https://github.com/NotfunknetzwerkDevelopment/cisco2702-notfunk
-Sichtbarkeit: **privat** (zum Zeitpunkt der ersten VerÃ¶ffentlichung geprÃ¼ft).
-Branch: main.
+Gewünschte Sichtbarkeit: **privat**. Der Benutzer bestätigt den erfolgreichen bisherigen GitHub-Aufbau und Upload. Branch: `main`.
 
-Der vorbereitete Dateischnappschuss wurde am 2026-11-23 15:39:32 +01:00 Ã¼ber den vorhandenen lokalen Git-Stand verÃ¶ffentlicht.
-BestÃ¤tigter Snapshot-Commit: a3062c90e2b28ab8dad7e240a5095e0e48b80a56.
+Der bisherige Snapshot wurde laut lokalem Git-Pushprotokoll unter `a3062c90e2b28ab8dad7e240a5095e0e48b80a56` übertragen; die Veröffentlichungshinweise folgten unter `0228c4d892a281c40bb6b8495d89541c61f89487`.
 
-Der ursprÃ¼ngliche lokale Git-Verlauf wurde fÃ¼r die VerÃ¶ffentlichung beibehalten.
-Historische Sicherungsbelege, PrÃ¼fsummen und das kuratierte Archiv wurden nicht verÃ¤ndert.
+Der neue Meilenstein **3.173** ist lokal vorbereitet. Der lesende Git-Zugriff dieser Sitzung konnte `github.com:443` weiterhin nicht erreichen. Dieser neue Stand ist deshalb noch nicht als remote hochgeladen bestätigt.
+
+Vor dem nächsten Push Sichtbarkeit, Standardbranch und aktuellen Remote-Stand prüfen; vorhandene Änderungen erhalten, kein Force-Push. Alle Snapshot-Prüfsummen aus `evidence/export-inventory-3.173.json` prüfen. Erst einen tatsächlich bestätigten Upload als veröffentlicht eintragen.

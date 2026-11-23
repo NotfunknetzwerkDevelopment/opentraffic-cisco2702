@@ -1,0 +1,264 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T14:48:29.784831+00:00",
+  "runs": [
+    {
+      "command": [
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\tools-local-2.24\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "powerpc-freestanding-none",
+        "-mcpu=generic-hard_float-fpu-spe-altivec-vsx",
+        "-Xclang",
+        "-msoft-float",
+        "-Xclang",
+        "-mfloat-abi",
+        "-Xclang",
+        "soft",
+        "-mno-red-zone",
+        "-O2",
+        "-g0",
+        "-ffreestanding",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.59",
+        "-c",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.165\\notfunk_radio_context_host.S",
+        "-o",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.165\\notfunk_radio_context_host.asm.o"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\tools-local-2.24\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "powerpc-freestanding-none",
+        "-mcpu=generic-hard_float-fpu-spe-altivec-vsx",
+        "-Xclang",
+        "-msoft-float",
+        "-Xclang",
+        "-mfloat-abi",
+        "-Xclang",
+        "soft",
+        "-mno-red-zone",
+        "-O2",
+        "-g0",
+        "-ffreestanding",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.59",
+        "-c",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.165\\notfunk_radio_context_host.c",
+        "-o",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.165\\notfunk_radio_context_host.c.o"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\tools-local-2.24\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "build-exe",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.165\\notfunk_radio_context_host.asm.o",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.165\\notfunk_radio_context_host.c.o",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.59\\notfunk_radio_fwdl.o",
+        "-target",
+        "powerpc-freestanding-none",
+        "-flld",
+        "-fno-compiler-rt",
+        "--gc-sections",
+        "-fentry=nf_notfunk_c_entry",
+        "-T",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.165\\notfunk_radio_context_host.ld",
+        "-femit-bin=C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.165\\notfunk_radio_context_host.elf"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    }
+  ],
+  "entry": 33566720,
+  "symbols": {
+    "nf_boot_saved": 33580928,
+    "nf_dma_report": 33582048,
+    "nf_notfunk_c_entry": 33566720,
+    "nf_bss_start": 33580992,
+    "nf_bss_end": 33582208,
+    "nf_stack_top": 33647744,
+    "nf_notfunk_c_main": 33567356,
+    "nf_boot_uart_putc": 33566860,
+    "nf_pcie_svr": 33566940,
+    "nf_pcie_read_le32": 33566960,
+    "nf_pcie_settle": 33566972,
+    "nf_boot_tlb36_snapshot": 33566988,
+    "nf_dma_clean_line": 33567292,
+    "nf_dma_pause": 33567304,
+    "nf_dma_quiescence_failure": 33567348,
+    "nf_dma_buffer": 33581536,
+    "nf_radio_input": 33579008,
+    "nf_radio_fwdl_init": 33576192,
+    "nf_radio_fwdl_prepare": 33577628,
+    "nf_radio_fwdl_ack": 33577984
+  },
+  "ELF_sha256": "0bfb7097dc4466963f823ab1c8027428fc086b7d254464b89ccde3686aa017b7",
+  "payload_sha256": "9839f3c518d726a11db70d89c3f4e6b4ff2b27da0c1c23f68fef487079f37cb3",
+  "payload_bytes": 14216,
+  "memory_extent": 81920,
+  "image_name": "notfunk-radio-context-host-3.165.mzip",
+  "image_sha256": "aa4a8e92f2f770f53964fd0a409420f5227432ea5a15ec6f22c924d1c1df38da",
+  "image_MD5": "b2576bb438179ae6e7a724b4a5fa4ef1",
+  "image_bytes": 8064,
+  "sources": {
+    "notfunk_radio_context_host.S": "114ac6485f77ecc6151f891ff051125419cc77e161713f82034d837272eae960",
+    "notfunk_radio_context_host.c": "4d91112505edb71fc884997465a67e580ee8ec80db0d194c6ee7f2899985a84d",
+    "notfunk_radio_context_host.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea"
+  },
+  "objects": [
+    {
+      "path": "firmware-draft-3.165/notfunk_radio_context_host.asm.o",
+      "sha256": "3eb862f4f0a34366b00fa7282e0bdf7376fc1ae21b1e84c4bdb8ddc58ff5550d"
+    },
+    {
+      "path": "firmware-draft-3.165/notfunk_radio_context_host.c.o",
+      "sha256": "c8ad4d662de0ef69cb818400beeed8f480dc5de716db75101489cbcb57025dbe"
+    },
+    {
+      "path": "firmware-draft-3.59/notfunk_radio_fwdl.o",
+      "sha256": "b0dcc16da6c09e287a9956cb39df78fe4692068f489312e029b353001c91edb8"
+    }
+  ],
+  "sections": [
+    {
+      "name": ".text",
+      "base": 33566720,
+      "bytes": 11576,
+      "initialized": true
+    },
+    {
+      "name": ".rodata",
+      "base": 33579008,
+      "bytes": 1884,
+      "initialized": true
+    },
+    {
+      "name": ".data",
+      "base": 33580928,
+      "bytes": 8,
+      "initialized": true
+    },
+    {
+      "name": ".bss",
+      "base": 33580992,
+      "bytes": 1216,
+      "initialized": false
+    },
+    {
+      "name": ".stack",
+      "base": 33582208,
+      "bytes": 65536,
+      "initialized": false
+    }
+  ],
+  "container": {
+    "magic": "MZIP",
+    "entry": 33566720,
+    "segment_count": 1,
+    "offset": 112,
+    "load_address": 33566720,
+    "compression_kind": 1,
+    "compressed_bytes": 7952,
+    "output_bytes": 14216,
+    "staging_memory_extent_bytes": 81920,
+    "staging_output_end": 33580936,
+    "staging_zero_end": 33648640,
+    "header_CRC_residue": "0xe2f0",
+    "segment_CRC16": "0x2fd4",
+    "trailing_bytes_outside_segment_CRC": 0
+  },
+  "instructions": 2894,
+  "SPR_write_destinations": [
+    8,
+    9,
+    624,
+    625,
+    626,
+    627,
+    944,
+    1008
+  ],
+  "TLBRE_instruction_count": 1,
+  "hardware_access": false,
+  "native_code_executed_on_AP": false,
+  "functional_Notfunk_radio_receiver": false,
+  "application": {
+    "own_ARM_image_sha256": "aa10f62f151bfd503f1fcaf7334633daeb6ff21ace6994e5ac62360ec9821ed7",
+    "own_record_input_sha256": "be3968503dd67267c9772c200a31aa3cc974c69b3927ae402893e8c1d69b3272",
+    "ARM_bytes": 1252,
+    "own_data_records": 5,
+    "expected_DMA_operations": [
+      16,
+      256,
+      16,
+      256,
+      16,
+      256,
+      16,
+      256,
+      16,
+      248,
+      16
+    ],
+    "mailbox_readout_stages": 49,
+    "ACK_readback_required": true,
+    "own_signature": 1313233152,
+    "preload_signature": 1313234432,
+    "optional_context_reads": [
+      {
+        "name": "SCR",
+        "status_stage": 38,
+        "value_stage": 39,
+        "instruction": 620,
+        "resume": 624
+      },
+      {
+        "name": "MVBAR",
+        "status_stage": 40,
+        "value_stage": 41,
+        "instruction": 652,
+        "resume": 656
+      },
+      {
+        "name": "NSACR",
+        "status_stage": 42,
+        "value_stage": 43,
+        "instruction": 684,
+        "resume": 688
+      }
+    ],
+    "vendor_radio_body_bytes": 0,
+    "RF_setup_or_transmit_code": false,
+    "high_external_data_read_added": false
+  }
+}

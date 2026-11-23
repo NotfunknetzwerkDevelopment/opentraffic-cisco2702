@@ -1,29 +1,30 @@
 # Cisco2702-Notfunk
 
 Eigene experimentelle Notfunk-Firmware für den Cisco AIR-CAP2702I-E-K9.
-Ziel ist passiver Empfang bei 5,9 GHz und 10 MHz Kanalbreite. Diese Fähigkeiten sind noch nicht nachgewiesen.
+Ziel ist passiver Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Es gibt noch keinen funktionsfähigen Notfunk-Empfänger.**
 
-## Aktueller Stand: 3.160
+## Aktueller Stand: 3.173
 
-- Eigener ARM-Code und eigener PowerPC-Lader wurden auf dem AP ausgeführt.
-- Eigene Undefined- und Alignment-DataAbort-Behandlung samt korrekter Rückkehr sind nativ nachgewiesen.
-- Alle 37 Messwerte und ACK-Registerreadbacks stimmen; keine DMA-Übertragungswiederholungen.
-- Die Original-Firmware läuft wieder, ihr Startpfad ist unverändert und beide Funkinterfaces sind up.
-- Keine unbekannten Peripherie-Schreibzugriffe und keine RF-Initialisierung oder Sendekommandos durch die eigene Firmware.
+- Neue eigene Kontextdiagnose auf dem AP ausgeführt: 49 Messstufen und 49 ACK-Rücklesungen, keine CRC-Retries.
+- `ID_PFR1=0x11`, `SCR=0`, `MVBAR=0x22154220`, `NSACR=0xc000` nativ gelesen.
+- Eigene UDF- und Alignment-DataAbort-Behandlung samt Rückkehr erneut bestätigt.
+- Original-IOS, BOOT, beide Funkinterfaces, User EXEC und Portschluss vollständig nachgeprüft.
+- Frühere Reset-Interpretation korrigiert: Die hohe Problemadresse liegt innerhalb einer ursprünglichen Nullfüllspanne.
 
-[Aktueller Stand](docs/STATUS.md) · [Alle gesicherten Meilensteine](docs/PROGRESS.md)
+[Aktueller Stand](docs/STATUS.md) · [Fortschritt](docs/PROGRESS.md) · [Reset-Korrektur](docs/RESET-CORRECTION.md) · [Uploadstatus](docs/PUBLICATION.md)
 
 ## Inhalt
 
-- `src/`: Referenzkopien des zuletzt getesteten eigenen Selbsttests und Laders.
-- `firmware/`: Das getestete eigene Diagnoseimage, keine fertige Empfangsfirmware.
-- `evidence/`: Numerische Hardwarebelege, Prüfbericht, Prüfsummen und Inventar.
-- `archive/`: Kuratierter Sicherungsstand mit früheren eigenen Entwicklungsartefakten und begrenzten Analysebelegen.
+- `src/`: Referenzkopien der eigenen getesteten Diagnosen und Lader.
+- `firmware/`: Eigene Diagnoseimages mit nativen Belegen, keine fertige Empfangsfirmware.
+- `evidence/`: Numerische Messdaten, Modellberichte, Reviews, Prüfsummen und Exportinventare.
+- `archive/`: Unveränderte kuratierte Entwicklungsstände samt eigenen Buildwerkzeugen und Modellabhängigkeiten.
 
-Die Quellcodekopien ersetzen noch kein eigenständiges SDK. Frühere Buildwerkzeuge und Abhängigkeiten sind im Sicherungsarchiv dokumentiert; Compiler und Hardwarezugang sind separat erforderlich.
+Die Quellen ersetzen kein eigenständiges SDK. Zum Nachbauen die konsistenten Pfade und Abhängigkeiten im jeweiligen Archiv verwenden; Compiler und Hardwarezugang sind separat erforderlich. Die vollständigen letzten Snapshot-Prüfsummen stehen in `evidence/export-inventory-3.173.json`; das ältere Inventar bleibt erhalten.
+
 Private Konsolenprotokolle, Zugangsdaten, private Serienwerkzeuge und vollständige originale Cisco-Firmwareimages gehören nicht zum Export.
 
 ## Weiterarbeit
 
-Hohe Speicherabbildung und Registerfunktionen klären, anschließend reine Empfangssteuerung und tatsächliche Sample-Übertragung implementieren. Kontrollierte Alignmentfehler beweisen keine allgemeine Erholung von hängenden externen Buszugriffen.
+Die ursprünglichen Initialisierungsschritte vor der hohen Nullfüllung begrenzt untersuchen und ihre Registerfunktionen belegen. Anschließend passive RF-Steuerung und tatsächliche Sample-Übertragung implementieren. Speicherabbildung, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt sind weiterhin offen.

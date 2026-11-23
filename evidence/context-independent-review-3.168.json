@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "reviewer": "notfunk_pruefer",
+  "review_mode": "independent read-only static review",
+  "new_substantiated_program_defects": [],
+  "hardware_access": false,
+  "reviewer_built_or_ran_tests": false,
+  "reviewed_sha256": {
+    "build_security_context_3_164.py": "ee2fb4bcfe07181878fcb82ab3375be5026550b560a41ac4a91fdaa7b1749826",
+    "firmware-draft-3.164/notfunk_radio_context.S": "28423a886d96b7e5e4149a50c50e912ea8197ee1417e2bdee0d300a126d0f5c2",
+    "firmware-draft-3.164/notfunk_radio_context.arm-fixture": "aa10f62f151bfd503f1fcaf7334633daeb6ff21ace6994e5ac62360ec9821ed7",
+    "firmware-draft-3.165/notfunk_radio_context_host.c": "4d91112505edb71fc884997465a67e580ee8ec80db0d194c6ee7f2899985a84d",
+    "firmware-draft-3.165/notfunk_radio_context_host.ppc-fixture": "9839f3c518d726a11db70d89c3f4e6b4ff2b27da0c1c23f68fef487079f37cb3"
+  },
+  "findings": [
+    "Optional return requires stage 38/40/42, exact matching LR, SPSR 0x600001d3 and entry CPSR 0x600001db.",
+    "r12 survives the publish routine; fallback is separately reported as status 1 and raw value zero.",
+    "PPC host checks all 49 sequential stages and rejects invalid statuses, nonzero UDF fallbacks and wrong final controls.",
+    "11 DMA operations / 1368 stream bytes / maximum 44 attempts match the linked image.",
+    "Three CP15 writes all target SCTLR; no security-register or additional unknown peripheral writes were found."
+  ],
+  "interpretation_limits": [
+    "NSACR is readable in Non-secure state, so it does not establish Secure execution.",
+    "Unavailable SCR/MVBAR reads must be distinguished from raw zero; SCR.EA remains unknown when SCR is unavailable.",
+    "Static review and focused models are not native execution evidence."
+  ],
+  "private_native_helpers_sha256_only": {
+    "read_before_context_3_168.py": "90e20a8986e41fae2fa3664412b4fe5d631050d1652cb93994b1c7e2c4f847fa",
+    "read_context_back_3_170.py": "f0345ed3c5987e40f0d4198fb9435df513cab05195434671a359995caa29308b",
+    "install_context_probe_3_169.py": "9b6ae21bae968d600a78b43be66b888472b3c29335d3babe1b957ca30d5f9bd7"
+  },
+  "primary_reference": "https://documentation-service.arm.com/static/5e8e2ab9fd977155116a7035"
+}
