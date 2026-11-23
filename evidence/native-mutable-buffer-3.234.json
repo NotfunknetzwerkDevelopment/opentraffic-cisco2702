@@ -1,0 +1,488 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T19:35:22.964884+00:00",
+  "hardware_access": true,
+  "owned_mutable_SRAM_producer_native_effect_observed": true,
+  "owned_SRAM_read_service_complete": true,
+  "buffer_range": [
+    1552,
+    1584
+  ],
+  "initial_image_words": [
+    2981735869,
+    4275878552,
+    1985229328,
+    4294967295,
+    0,
+    2147483647,
+    3970458656,
+    3684127519
+  ],
+  "expected_producer_words": [
+    1313231426,
+    19088743,
+    2309737967,
+    0,
+    4294967295,
+    2147483648,
+    324508639,
+    610839776
+  ],
+  "received_words": [
+    1313231426,
+    19088743,
+    2309737967,
+    0,
+    4294967295,
+    2147483648,
+    324508639,
+    610839776
+  ],
+  "compiled_producer_store_count": 8,
+  "producer_DSB_before_READY": true,
+  "arbitrary_address_or_write_command": false,
+  "baseline_context_stages": 49,
+  "baseline_rows": [
+    [
+      0,
+      1313233408,
+      1094697104
+    ],
+    [
+      1,
+      1313233409,
+      12918904
+    ],
+    [
+      2,
+      1313233410,
+      1610613203
+    ],
+    [
+      3,
+      1313233411,
+      0
+    ],
+    [
+      4,
+      1313233412,
+      3490725890
+    ],
+    [
+      5,
+      1313233413,
+      2986344458
+    ],
+    [
+      6,
+      1313233414,
+      0
+    ],
+    [
+      7,
+      1313233415,
+      2201190403
+    ],
+    [
+      8,
+      1313233416,
+      0
+    ],
+    [
+      9,
+      1313233417,
+      12910712
+    ],
+    [
+      10,
+      1313233418,
+      0
+    ],
+    [
+      11,
+      1313233419,
+      3925868558
+    ],
+    [
+      12,
+      1313233420,
+      2147483647
+    ],
+    [
+      13,
+      1313233421,
+      67108870
+    ],
+    [
+      14,
+      1313233422,
+      0
+    ],
+    [
+      15,
+      1313233423,
+      59
+    ],
+    [
+      16,
+      1313233424,
+      2000123703
+    ],
+    [
+      17,
+      1313233425,
+      1610613203
+    ],
+    [
+      18,
+      1313233426,
+      1610613211
+    ],
+    [
+      19,
+      1313233427,
+      1610613203
+    ],
+    [
+      20,
+      1313233428,
+      424
+    ],
+    [
+      21,
+      1313233429,
+      1610613203
+    ],
+    [
+      22,
+      1313233430,
+      12910712
+    ],
+    [
+      23,
+      1313233431,
+      0
+    ],
+    [
+      24,
+      1313233432,
+      1430537777
+    ],
+    [
+      25,
+      1313233433,
+      12910712
+    ],
+    [
+      26,
+      1313233434,
+      12910714
+    ],
+    [
+      27,
+      1313233435,
+      1610613203
+    ],
+    [
+      28,
+      1313233436,
+      1
+    ],
+    [
+      29,
+      1313233437,
+      1
+    ],
+    [
+      30,
+      1313233438,
+      1610613207
+    ],
+    [
+      31,
+      1313233439,
+      1610613203
+    ],
+    [
+      32,
+      1313233440,
+      548
+    ],
+    [
+      33,
+      1313233441,
+      1610613203
+    ],
+    [
+      34,
+      1313233442,
+      12910712
+    ],
+    [
+      35,
+      1313233443,
+      3925868558
+    ],
+    [
+      36,
+      1313233444,
+      1145127473
+    ],
+    [
+      37,
+      1313233445,
+      17
+    ],
+    [
+      38,
+      1313233446,
+      0
+    ],
+    [
+      39,
+      1313233447,
+      0
+    ],
+    [
+      40,
+      1313233448,
+      0
+    ],
+    [
+      41,
+      1313233449,
+      571818528
+    ],
+    [
+      42,
+      1313233450,
+      0
+    ],
+    [
+      43,
+      1313233451,
+      49152
+    ],
+    [
+      44,
+      1313233452,
+      1610613203
+    ],
+    [
+      45,
+      1313233453,
+      12910712
+    ],
+    [
+      46,
+      1313233454,
+      0
+    ],
+    [
+      47,
+      1313233455,
+      3925868558
+    ],
+    [
+      48,
+      1313233456,
+      1397048113
+    ]
+  ],
+  "baseline_end": [
+    0,
+    49,
+    49,
+    1313233456,
+    1397048113,
+    2,
+    1056784,
+    0,
+    49,
+    48
+  ],
+  "requests": [
+    [
+      0,
+      2768240644,
+      2768240644
+    ],
+    [
+      1,
+      2768307204,
+      2768307204
+    ],
+    [
+      2,
+      2768373506,
+      2768373506
+    ],
+    [
+      3,
+      2768437248,
+      2768437248
+    ]
+  ],
+  "status_rows": [
+    [
+      0,
+      49,
+      0
+    ],
+    [
+      1,
+      54,
+      0
+    ],
+    [
+      2,
+      59,
+      2
+    ],
+    [
+      3,
+      60,
+      1
+    ]
+  ],
+  "data_rows": [
+    [
+      0,
+      0,
+      1313231426
+    ],
+    [
+      0,
+      1,
+      19088743
+    ],
+    [
+      0,
+      2,
+      2309737967
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      4294967295
+    ],
+    [
+      1,
+      1,
+      2147483648
+    ],
+    [
+      1,
+      2,
+      324508639
+    ],
+    [
+      1,
+      3,
+      610839776
+    ]
+  ],
+  "reader_end": [
+    0,
+    4,
+    4,
+    8,
+    13,
+    61,
+    1380209201,
+    2,
+    1056784
+  ],
+  "synthetic_words_received": 8,
+  "invalid_requests_rejected": 2,
+  "request_register_readbacks": 4,
+  "all_ACK_readbacks": 62,
+  "own_ARM_bytes": 1584,
+  "own_data_records": 7,
+  "DMA_operations": [
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    76,
+    16
+  ],
+  "DMA_attempts": 15,
+  "DMA_stream_bytes": 1740,
+  "CRC_retries": 0,
+  "image_name": "notfunk-mutable-buffer-host-3.228.mzip",
+  "image_bytes": 9600,
+  "image_sha256": "07bb2455412f1dd777a3dd104b5ba8150f12794ec63e7f1ee34a73a16a0654d5",
+  "native_flash_MD5": "cd983e2d3bc966a0d65f6889ffbbfc25",
+  "own_ARM_sha256": "d13fd3ffad25b3eb79f0afddce13455eb3da343fdd8ba8053873d76a6ae10339",
+  "ARM_model_cases": 1819,
+  "compiled_PPC_ARM_model_cases": 138,
+  "model_PPC_steps": 95251819,
+  "PPC_BAR_writes": {
+    "DMA_loader": 45,
+    "baseline_ACK": 49,
+    "SRAM_requests": 4,
+    "SRAM_ACK": 13,
+    "total": 111
+  },
+  "PCI_master_before_return": 2,
+  "Transactions_Pending_before_return": 0,
+  "HID0_and_MAS_restored": true,
+  "TLB_writes": 0,
+  "private_provenance": [
+    {
+      "receipt": "ios-own-firmware-readback-3.231.json",
+      "receipt_sha256": "2fc4e430a090b870009fbf2b5faa6ca2c3a06a0070d00c708f876b1eed8a029b",
+      "transcript_sha256": "bade43a29097820fc4232d9cf46aba7106b15e9dc134d6d09646797157abd638"
+    },
+    {
+      "receipt": "ios-own-boot-test-3.232.json",
+      "receipt_sha256": "bec2cacdf56a358da5df949f522a27844cd375601c97fe0bd30769b301b13742",
+      "transcript_sha256": "85fe0510026217f423577f1ad5adf865133369b4e8b1df1add9739b890aa8cba"
+    },
+    {
+      "receipt": "ios-own-firmware-readback-3.233.json",
+      "receipt_sha256": "1400ca00159c308cb2057593462c8cb99ba374223531768d578ec1f00393ff21",
+      "transcript_sha256": "79efb85097bf5c79ec87b0da9a3ebe43658f3a47471f4888c840443ed7ee5562"
+    }
+  ],
+  "private_helpers_sha256_only": {
+    "read_mutable_3_231.py": "9e870fa5d5b501644212a601aa3b95b7b7e5a915f0e8b15339a4879bb1bd0c90",
+    "install_mutable_buffer_3_232.py": "792e9792ff898c3ff4fcf60f0837c884202b4f5f6392d9907845fb55b3b25d00",
+    "read_mutable_3_233.py": "10d3b2b8eb93e373c267f4237932035e3c5052806c77a47a43d31d9683bb06a2"
+  },
+  "current_state": {
+    "original_Cisco_IOS_active": true,
+    "original_default_boot_path_unchanged": true,
+    "both_original_radio_interfaces_up": true,
+    "User_EXEC_restored": true,
+    "all_serial_ports_closed": true
+  },
+  "new_peripheral_write_destinations": false,
+  "unknown_initialization_writes_replayed": false,
+  "RF_initialization_or_transmit_command_sent": false,
+  "high_memory_access_solved": false,
+  "real_RF_reception_proven": false,
+  "functional_Notfunk_radio_receiver": false,
+  "limits": [
+    "Native Rückgabewerte unterscheiden sich von allen Startdaten des gebundenen Images. Die acht CPU-Stores und deren genaue Grenzen sind statisch und im Modell geprüft; keine physische Store-/PC-Spur wurde erfasst.",
+    "Die Startdaten wurden im nativen Lauf nicht zusätzlich vor dem Überschreiben separat zum Host übertragen.",
+    "Dies ist ein fester eigener synthetischer Pufferproduzent,kein Empfangs-DMA-Ring und keine echte RF-Datenquelle.",
+    "Hohe Speicherbereitschaft und unbekannte Registersemantik bleiben offen. Der neue niedrige Puffer behebt den alten hohen Timeout nicht.",
+    "Modelle enthalten eigene fokussierte Instruktionsbehandlung und synthetische Fehlerfälle,keine unabhängige Hardwareemulation."
+  ]
+}

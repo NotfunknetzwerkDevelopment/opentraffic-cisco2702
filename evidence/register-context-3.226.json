@@ -1,0 +1,98 @@
+{
+  "ok": true,
+  "hardware_access": false,
+  "original_container_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "sparse_original_anchors": [
+    {
+      "address": 4692,
+      "word": 3821010945
+    },
+    {
+      "address": 4696,
+      "word": 3850568448
+    },
+    {
+      "address": 4984,
+      "word": 3821153023
+    },
+    {
+      "address": 4988,
+      "word": 3816958583
+    },
+    {
+      "address": 4992,
+      "word": 3850576668
+    },
+    {
+      "address": 3864,
+      "word": 3809155084
+    },
+    {
+      "address": 3868,
+      "word": 3812626434
+    },
+    {
+      "address": 3872,
+      "word": 3818922509
+    },
+    {
+      "address": 3876,
+      "word": 3818927617
+    },
+    {
+      "address": 3880,
+      "word": 3778019124
+    }
+  ],
+  "inputs_sha256": {
+    "firmware-draft-3.180/early-init-footprint-3.180.json": "219c824903b6a2c1f8c7ae389202e75b536959287da875233b9bfcad50639c6c",
+    "firmware-draft-3.205/prefill-path-3.205.json": "8017d3e6128682b4d5b6f2f7f48590528c84ccc81afceaf7e9d6353b474accde",
+    "firmware-draft-3.201/compare-bit-algebra-3.201.json": "eb430949336b8bcde5f41564e411d3924e82b37c28cbc95f3b3daa8cb3bbb245",
+    "firmware-draft-3.224/actual-width-probe-3.224.json": "78e23cc1fc63b1e26d4794217d380bc89840d6e47d993219ddd5f9e139528cdd"
+  },
+  "operations": [
+    {
+      "register": 4026532608,
+      "instruction": 4692,
+      "operation": "Bit0 im frischen Read löschen; Store1258."
+    },
+    {
+      "register": 4026532636,
+      "operation": "Mehrfach Bits25/24 setzen und löschen; danach Bits12..19 durch77 ersetzen (1378/137c/1380)."
+    },
+    {
+      "register": 4026532640,
+      "operation": "Bits15/16 setzen,danach Bits14/13 löschen."
+    }
+  ],
+  "path": {
+    "function": 4412,
+    "startup_call": 3448,
+    "later_high_fill_call": 3528,
+    "readiness_poll_established": false
+  },
+  "pool_reference": {
+    "string_address": 178188,
+    "text": "dram cached pool",
+    "materialization": [
+      3864,
+      3868
+    ],
+    "argument_r2": 3489660928,
+    "argument_r3": 1048576,
+    "call": 3880,
+    "position_after_high_zero_fill": true,
+    "names_F000_registers": false,
+    "independently_resolves_callee_in_this_small_audit": false
+  },
+  "reviewer": "Unabhängiger lesender Prüfer notfunk_pruefer; kleine Anker durch Root erneut berechnet.",
+  "register_DDR_ECC_clock_power_function_established": false,
+  "unknown_initialization_writes_replayed": false,
+  "conclusion": "Die Register bleiben funktional ungeklärt. Ein später Poolname und passende Bitrechnung rechtfertigen keine frühe eigene Registerinitialisierung.",
+  "next_owned_component": "Eigenen beschreibbaren niedrigen SRAM-Puffer getrennt prüfen; das behebt oder erklärt den Hochspeicherpfad nicht.",
+  "limits": [
+    "Die betrachteten Adressbildungsmuster und Strings decken indirekte Zeiger,weitere ISA-Pfade und Code-/Datengrenzen nicht vollständig ab.",
+    "Es wurden keine Originalfunktionen oder neuen Hardwarezugriffe ausgeführt. Zahlen und Kontext ersetzen keine belegte Registersemantik.",
+    "Der neue eigene SRAM-Produzent und der alte hohe Byte-Timeout sind unterschiedliche Beobachtungen; kein realer RF-Empfang wird daraus abgeleitet."
+  ]
+}

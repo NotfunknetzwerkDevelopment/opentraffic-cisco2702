@@ -1,6 +1,6 @@
 # Eigener begrenzter SRAM-Lesekanal
 
-Der aktuelle Baustein überträgt Daten eines eigenen, unveränderlichen Acht-Wort-Testpuffers vom Funkprozessor zum Host. Die Wörter sind synthetische Musterdaten. Eine Verbindung zu RF-Samples oder Empfangs-DMA besteht noch nicht.
+Der aktuelle Baustein überträgt Daten eines eigenen Acht-Wort-Testpuffers vom Funkprozessor zum Host. Seit 3.235 schreibt ARM die acht Werte vor dem ersten READY in den eigenen Puffer; während der vier Requests bleibt der Inhalt unverändert. Die Wörter sind synthetische Musterdaten. Eine Verbindung zu RF-Samples oder Empfangs-DMA besteht noch nicht.
 
 Die Diagnose verarbeitet genau vier Anfragen. Ein Request hat das Format `A5:Sequenz:Wortoffset:Wortanzahl`, jeweils ein Byte. ARM prüft zuerst Opcode und aktuelle Sequenz, danach Anzahl `1..4` und `Offset+Anzahl<=8`. Erst nach diesen Grenzen wird der Zeiger auf den eigenen verlinkten Puffer berechnet.
 
@@ -18,3 +18,5 @@ Falscher Opcode oder falsche Sequenz bewirkt keinen Pufferzugriff. Der Host wart
 Der native Test bestätigt alle vier Requests, acht Nutzwörter, beide Fehlerantworten, vier Request-Rücklesungen und 13 zusätzliche ACK-Rücklesungen. Die Modelle prüfen weitere Fehlerfälle; diese sind getrennt vom erfolgreichen nativen Test zu bewerten.
 
 Das eigene A5-Format ist unabhängig vom originalen Cisco-Firmwarecommand 5 und vom öffentlichen Marvell-v7-HostCmd-ABI.
+
+Der Übergang von unveränderlichen Startdaten zu eigenen Laufzeit-Stores ist separat [mit Start-/Rückgabewerten dokumentiert](MUTABLE-BUFFER.md). Das Requestformat und seine Grenzen ändern sich nicht. Der [frühere Protokolltext](OWNED-READER-3.225.md) bleibt erhalten.

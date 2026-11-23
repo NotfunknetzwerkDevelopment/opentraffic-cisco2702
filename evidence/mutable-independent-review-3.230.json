@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "reviewer": "Unabh?ngiger lesender Pr?fer notfunk_pruefer",
+  "hardware_access": false,
+  "new_substantiated_program_defects": [],
+  "reviewed_sha256": {
+    "firmware-draft-3.227/notfunk_mutable_buffer.S": "6589c2acb9f647a7df66bd897cc873c650deb827dd1da072a3b5f94f7d254e35",
+    "firmware-draft-3.227/notfunk_mutable_buffer.ld": "a069afbdb53452ee5d5a896203990e6675e04b362d24d7663e0e2d5a1c65ddde",
+    "firmware-draft-3.227/notfunk_mutable_buffer.arm-fixture": "d13fd3ffad25b3eb79f0afddce13455eb3da343fdd8ba8053873d76a6ae10339",
+    "firmware-draft-3.227/notfunk_mutable_buffer.radio-records": "35bfd09af52a4d3dbd6d227c4ddcc418ec6ef30b174348ace9a782a4b4898eef",
+    "firmware-draft-3.228/notfunk_mutable_buffer_host.S": "114ac6485f77ecc6151f891ff051125419cc77e161713f82034d837272eae960",
+    "firmware-draft-3.228/notfunk_mutable_buffer_host.c": "f8110e1e4f0a616f21a536c0b6fd664bf26cbed55b57505af0772a9cfe3a13a7",
+    "firmware-draft-3.228/notfunk_mutable_buffer_host.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea",
+    "firmware-draft-3.228/notfunk_mutable_buffer_host.ppc-fixture": "f0167bb1eff9fd960fa4b1d3a603480d31146e44d59c7dd8539472bb58dabff0",
+    "firmware-draft-3.228/notfunk-mutable-buffer-host-3.228.mzip": "07bb2455412f1dd777a3dd104b5ba8150f12794ec63e7f1ee34a73a16a0654d5"
+  },
+  "findings": [
+    "Acht STRs bei304..358 treffen ausschlie?lich den eigenen Puffer610..630; alle acht Startwerte sind bitweise invertierte Sollwerte.",
+    "DSB SY bei35c liegt vor READY-Daten368 und READY-Signatur37c. A5-Lesedienst unver?ndert; keine neuen MCR-,MMIO-Freigabe- oder High-Zugriffe.",
+    "Quellen,Objekte,ELF,Fixtures,Container und eingebetteter Input stimmen mit Manifesten. Record-CRCs unabh?ngig im Speicher gepr?ft; Rekonstruktion exakt1584Byte,Terminal1980,Stream1740,15Operationen.",
+    "Modellkonstruktor und vorbereitete Fallklone kopieren ver?nderliche Daten mittelsBuffer.from; keine gemeinsame beschreibbare Codekopie mit validiertemInput.",
+    "1819ARM-/138Hostf?lle sind gebunden. Jeder ausgelassene/besch?digte Store liefert-696; jeder Store-Stillstand liefert-694 vor erstemRequest. Keine Fehlerf?lle gelten als vollst?ndiger Erfolg."
+  ],
+  "limits": [
+    "Statische Pr?fung und synthetische Modelle beweisen keine native Ausf?hrung oder RF-Funktion.",
+    "Der neue Puffer verwendet weiterhin synthetische Daten und ist kein RX-DMA-Ring."
+  ]
+}

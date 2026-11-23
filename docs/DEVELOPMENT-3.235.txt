@@ -1,0 +1,59 @@
+Gesicherter eigener beschreibbarer niedriger SRAM-Baustein.
+
+Entwicklungsstand 3.235: Eigener beschreibbarer niedriger SRAM-Puffer.
+
+Die hohe Speicherbereitschaft bleibt ungeklärt. Der neue eigene Baustein
+schreibt ausschließlich seinen verlinkten niedrigen Datenpuffer[610,630).
+Acht feste 32-Bit-Stores vor ersterREADY,dannDSB SY. Das Image enthält an
+jeder Stelle den bitweise invertierten Sollwert. Der bestehende begrenzte
+A5-Lesedienst liefert anschließend alle acht geschriebenen Sollwörter:
+
+0: Image b1b9adbd -> nativ 4e465242
+1: Image fedcba98 -> nativ 01234567
+2: Image 76543210 -> nativ 89abcdef
+3: Image ffffffff -> nativ 00000000
+4: Image 00000000 -> nativ ffffffff
+5: Image 7fffffff -> nativ 80000000
+6: Image eca86420 -> nativ 13579bdf
+7: Image db97531f -> nativ 2468ace0
+
+Native Werte stimmen vollständig. Codegrenze vor610;keiner der neuenStores
+trifft Instruktionen,Mailboxes,Freigaberegister oder hohen Speicher. Keine
+neuen MCR-/MMIO-Schreibziele,kein allgemeines Schreibkommando. READY-Daten
+und Signatur liegen hinter demDSB. Die Startdaten wurden nativ nicht noch
+einmal separat vor dem Überschreiben übertragen;keine PC-/Store-Busspur.
+Der Beleg bindet die abweichenden Startbytes des Images,die statisch genauen
+Stores und die anschließend nativ erhaltenen Daten an dieselbe Firmware.
+
+ARM227:1584Byte;Host228:notfunk-mutable-buffer-host-3.228.mzip,9600Byte.
+ZurückgeleseneMD5 cd983e2d3bc966a0d65f6889ffbbfc25. SiebenDatenrecords,
+15DMA-Operationen,1740Streambytes,15Versuche,nullCRC-Retries.49Kontextstufen,
+vierA5-Requests,achtMusterdatenwörter,zweiFehlerantworten(Status0/0/2/1),
+vierRequest-Readbacks,62ACK-Readbacks,Finalcookie52445231.111BAR-Writes:
+45Lader,49KontextACK,4Requests,13ServiceACK. NeueCPU-SRAM-Stores sind
+getrennt davon;keine physische Anzahl einzelner Speicherbuszyklen behauptet.
+
+1819ARM- und138kompiliertePPC/ARM-Modellfälle bestanden,95.251.819PPC-
+Modellschritte. Alle acht Producer-Stores werden einzeln ausgelassen,
+beschädigt oder angehalten. Auslassen/Beschädigung erzeugt Datenfehler-696;
+Stillstand führt zu-694 vor dem erstenRequest. Modelle verwenden eigene
+Buffer.from-Kopien;validierterInput und Fälle teilen keine veränderlichen
+Daten. Das neue BerichtsfeldARM_progress_stalled beschreibt den generischen
+Modellstillstand statt einer vermeintlich ausschließlich lesenden Operation.
+Unabhängige statische Prüfung230 fand keinen belastbarenFunktionsfehler.
+
+Registeranalyse226:Bits und numerische Beziehungen bleiben belegt,Funktion
+vonF0000300/31c/320 und80002024/28/2cweiteroffen. DerString"dram cached pool"
+bei2b80c wird erst nach dem hohenNullfill referenziert,mitArgumentenD0000000
+und00100000. Er benennt nicht die frühenRegister. PLL-Assertions sind kein
+verknüpfter Freigabebeweis. Keine unbekannten Originalwrites nachgespielt.
+Der niedrige eigene Puffer behebt oder erklärt den hohen Timeout225 nicht.
+
+Nach dem einmaligen eigenen Test voller bestätigterMonitorreset zur
+Originalfirmware. FrischerReadback233 prüftImageMD5,OriginalBOOT,beide
+Interfacesup,UserEXEC undCOM15geschlossen. PCI-Master2,Pending0,HID0/MAS
+restauriert,keineTLB-Schreiboperation. Kein physischerPowercycle behauptet.
+Alle54älterenCheckpoints unverändert. PrivateZugangshelfer/Rohlogs und
+vollständigeCisco-Abbilder nicht exportieren. NochkeineechteRF-Quelle,
+keinRX-DMA-Ring,keine5.9GHz/10MHz- oderSampletaktmessung. LokaleCommits
+sind ohne bestätigtenPush keinGitHub-Upload.

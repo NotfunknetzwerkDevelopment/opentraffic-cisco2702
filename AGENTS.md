@@ -25,15 +25,17 @@ Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-
 - Nach Hardwaretests Original-BOOT und Original-IOS wiederherstellen und beide ursprünglichen Funkinterfaces, User EXEC sowie den geschlossenen seriellen Port kontrollieren.
 - Delegierte Codeprüfungen ausschliesslich lesend durchführen; keine Hardware und keine privaten Zugriffsmittel verwenden. Eine Prüfung ohne Befund beweist keine RF-Funktionalität.
 
-## Technischer Bezugspunkt: Stand 3.225
+## Technischer Bezugspunkt: Stand 3.235
 
-- `docs/RESET-CORRECTION.md` sowie die Belege 3.167/3.172 korrigieren die historische Behauptung eines direkten Resets. Eingefrorene Originaldateien unverändert lassen. Das vollständige Inventar `evidence/export-inventory-3.225.json` und das frühere erhaltene Inventar prüfen.
+- `docs/RESET-CORRECTION.md` sowie die Belege 3.167/3.172 korrigieren die historische Behauptung eines direkten Resets. Eingefrorene Originaldateien unverändert lassen. Das vollständige Inventar `evidence/export-inventory-3.235.json` und das frühere erhaltene Inventar prüfen.
 - Der eigene A5-SRAM-Dienst liest ausschliesslich einen verlinkten synthetischen Puffer. Das Original-IOS verwendet bei `local` den ursprünglichen Firmware-Befehl 5; `memory` greift über eine andere PPC-Apertur zu. Synthetische Wörter nicht als RF-Samples beschreiben.
 - Feste Registervergleiche und hypothetische Bitrechnung beweisen keine Registerfunktionen und rechtfertigen keine unbekannten Schreibzugriffe. Die Interpretation ursprünglicher Tabellen bleibt bedingt; die Grenze zwischen virtuellem und physischem Lesen und die belegte späte Reihenfolge der MMU-Aktivierung erhalten.
-- Der ursprüngliche Bit-7-Store bei `1d990` wird statisch über einen späteren Startup-Aufruf erreicht, nach der hohen Nullfüllung. Er liefert nur einen hypothetischen Rechenoperanden und beweist weder eine frühe High-Memory-Voraussetzung noch eine Registerfunktion. Stand 3.204 ergänzte ausschliesslich Offline-Belege; die neueste native Messung stammt aus 3.225.
+- Der ursprüngliche Bit-7-Store bei `1d990` wird statisch über einen späteren Startup-Aufruf erreicht, nach der hohen Nullfüllung. Er liefert nur einen hypothetischen Rechenoperanden und beweist weder eine frühe High-Memory-Voraussetzung noch eine Registerfunktion. Stand 3.204 ergänzte ausschliesslich Offline-Belege; die neueste native Messung stammt aus 3.235.
 - Der begrenzte Prefill-Trace 3.205 deckt `cd0..dc8` ab. Er zeigt eine ursprüngliche STRB-Nullfüllung und 96 unbedingte MMIO-Stores einschliesslich zweier analysierter Unterfunktionen; keiner dieser Stores wurde nachgespielt.
 - Eigene Registerwerte aus 3.214 belegen noch keine Semantik. Hohe Records werden vom eigenen Initial-Lader übersprungen. Ihr einfaches Anhängen darf nicht als unterstützte Bankinitialisierung ausgelegt werden.
 
 **Unverändert offen:** Registersemantik, begründete minimale Speicherinitialisierung, passive RF-Steuerung, Empfangs-DMA, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt. Es gibt weiterhin keinen funktionsfähigen Notfunk-Empfänger.
 
 - Der Breitentest 3.225 bleibt unvollständig: niedrige Bytekontrolle `0e` bestätigt, PRE63 für D1032028@8 mit Status -704, insgesamt 63 ACKs. Weder einen erfolgreichen hohen Bytezugriff noch ausgeführte spätere Probes behaupten. `ok` im Beleg bezeichnet geprüfte Messung und Wiederherstellung; ein vollständiger Cookie-Abschluss ist separat ausgewiesen. Keine DFSR-, Bus- oder PC-Ursache wurde gemessen.
+
+- Stand 3.235 ergänzt acht feste CPU-Stores ausschließlich im eigenen niedrigen Puffer `[610,630)`, mit invertierten Startdaten und DSB vor READY. Der A5-Dienst bietet weiterhin keine beliebigen Schreibzugriffe. Native Rückgabewerte sind synthetisch; keine physische Store-/PC-Spur und kein RX-DMA-Ring. Hoher Speicherzugriff und frühe Registersemantik bleiben offen.
