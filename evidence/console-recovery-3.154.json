@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T12:24:47.259629+00:00",
+  "hardware_access": true,
+  "prior_UDF_image_MD5_now_read_back": "a686da9ebd153a0d5f112e419d595365",
+  "image_sha256": "cbcc8d032c28123bdd4f652f21fcff3b0ddcddb13333879fb31ecff30ca0145a",
+  "completed_original_IOS_recovery_readback": true,
+  "original_default_BOOT_path_unchanged": true,
+  "both_original_radio_interfaces_verified_up": true,
+  "User_EXEC_restored": true,
+  "serial_port_closed_after_readback": true,
+  "physical_power_cycle_confirmation_received": false,
+  "preserved_old_readback_failed": true,
+  "failure_reason": "Old end-of-buffer prompt matching rejected a completed show boot response once later background output followed the real prompt.",
+  "fixed_framing_returns_actual_received_prefix": true,
+  "fixed_framing_retains_actual_trailing_wire_bytes": true,
+  "new_private_helper": "radio_serial_session_3_155.py",
+  "new_private_helper_sha256": "fc3b4def9e7d6b095e1417cc60693734962c85e2a957ef7da285cdd19fe87294",
+  "framing_checks": [
+    {
+      "name": "actual completed BOOT response before background DNS",
+      "ok": true
+    },
+    {
+      "name": "command echo rejected",
+      "ok": true
+    },
+    {
+      "name": "inline prompt-like text rejected",
+      "ok": true
+    },
+    {
+      "name": "wrong host rejected",
+      "ok": true
+    },
+    {
+      "name": "auth before background recognized",
+      "ok": true
+    },
+    {
+      "name": "optional IPv4 suffix retained",
+      "ok": true
+    },
+    {
+      "name": "wire bytes not fabricated or lost",
+      "ok": true
+    }
+  ],
+  "private_provenance": [
+    {
+      "receipt_name": "ios-console-probe-3.154.json",
+      "receipt_sha256": "f8f03351b6fc0bd13efb9845eace9c5f4b2507be8bf5559dd13b56e6a4b46b09",
+      "transcript_sha256": "3cc4b6de6ce5ed58b5cd9ce9e5327b036d661da6219f35e6e1a1a6ed650dabde"
+    },
+    {
+      "receipt_name": "ios-own-firmware-readback-3.149.json",
+      "receipt_sha256": "980871e9135e737e239a0098598007f5a71f97cd0261de6d3972078af863f5f3",
+      "transcript_sha256": "3e686d8d860b4931d2ae90d0ba721e83f31a9409143635ba57252d867531a04f"
+    },
+    {
+      "receipt_name": "ios-own-firmware-readback-3.155.json",
+      "receipt_sha256": "612a5968e2ba2bf8bb3a09b9d31daae22be4940c346c23fbd62be2bcb3d84237",
+      "transcript_sha256": "e290cac92c5b2fbc6b60ab77449533c7883032136b1e16359ecedeee9363cecc"
+    }
+  ],
+  "firmware_RF_or_configuration_write_during_recovery": false,
+  "limits": [
+    "Current recovery is proven by a new complete readback;the prior failed receipt has not been edited.",
+    "No physical power cycle is inferred from later successful console access.",
+    "No alignment native result or functional RF reception is implied by this recovery evidence."
+  ]
+}

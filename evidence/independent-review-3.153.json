@@ -1,0 +1,301 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T12:10:53.212608+00:00",
+  "reviewer": "notfunk_pruefer",
+  "session_agent_task": "/root/notfunk_pruefer",
+  "setup_scope": "Integrated subagent in this conversation;no separate agent software installed.",
+  "first_review_completed": true,
+  "findings": [],
+  "conclusion": "No substantiated new program errors found in the reviewed candidate.",
+  "review_scope": [
+    "Exception entry and banked LR/SPSR",
+    "Exact UDF and DataAbort return addresses",
+    "SCTLR.V/A transitions and restoration",
+    "SRAM positive controls",
+    "CRC retries and DMA ownership",
+    "Agreement between the candidate firmware and focused models"
+  ],
+  "reviewed_sources": [
+    {
+      "path": "firmware-draft-3.145/notfunk_radio_alignment.S",
+      "sha256": "fc270e2c9b121e607554cd24d5fcaba146f3d71157d1719fe6748c103b44a7c9"
+    },
+    {
+      "path": "firmware-draft-3.145/radio-alignment-build-3.145.json",
+      "sha256": "5c6e8cece914d73ef86ba364510f35857607951db4e8f36b6662cb341ee557ee"
+    },
+    {
+      "path": "firmware-draft-3.146/notfunk_radio_alignment_host.c",
+      "sha256": "1e1e0860e46dff5a667b4a7d72451896b4c70c63d44a837aaae6faf3c8863beb"
+    },
+    {
+      "path": "firmware-draft-3.147/alignment_arm_model.mjs",
+      "sha256": "367741f00be9efa1beee38f5487177bad4456f7188c315befa3e72ccd958534f"
+    },
+    {
+      "path": "firmware-draft-3.147/check_alignment_arm.mjs",
+      "sha256": "e645bc8d1960343a3c036a6a59f85f4c76db5b68795facaa19fc6aab474e1768"
+    },
+    {
+      "path": "firmware-draft-3.147/check_alignment_host_b.mjs",
+      "sha256": "c110717b7ee5c70b17bdd44abc357d29ae4e43a13b6bb389a41347e255dcdc77"
+    }
+  ],
+  "reviewer_constraints": {
+    "file_changes_permitted": false,
+    "build_or_report_writing_test_runs_permitted": false,
+    "serial_or_AP_access_permitted": false,
+    "private_access_material_in_scope": false
+  },
+  "reviewer_attestation": {
+    "files_written_or_modified": false,
+    "builds_or_report_writing_tests_started": false,
+    "AP_modified": false
+  },
+  "checkpoint_chain_verified_after_review": [
+    {
+      "manifest": "research-3.152-sha256.json",
+      "sha256": "f3fbaca4ede1d389c3a1ad72ffd25d0f7c866bb20ca5ce6e08640e9c80b3b3d8",
+      "unchanged_files": 84
+    },
+    {
+      "manifest": "research-3.136-sha256.json",
+      "sha256": "de91d990e671a0be082bcaaada3033c641dda3fd84cf2def62faff66b72a4c9f",
+      "unchanged_files": 48
+    },
+    {
+      "manifest": "research-3.128-sha256.json",
+      "sha256": "3102769bcb8fe740c18d3eeff90882f9a15a942f42d794445b2eeaf2721af28b",
+      "unchanged_files": 48
+    },
+    {
+      "manifest": "research-3.120-sha256.json",
+      "sha256": "4e88a1f229306279488784ca2d7622ed52b24bb319f7b0026da4a477bd067dae",
+      "unchanged_files": 138
+    },
+    {
+      "manifest": "research-3.99-sha256.json",
+      "sha256": "4ddbcb6da42ca996d786842871fa4925f6827ed1fa51ee56c8fda0466d803020",
+      "unchanged_files": 60
+    },
+    {
+      "manifest": "research-3.89-sha256.json",
+      "sha256": "6a169272e6eec9fb08e0ef9666d7942419b3736a5ccc5fcebdd8e94bb4b766e4",
+      "unchanged_files": 39
+    },
+    {
+      "manifest": "research-3.82-sha256.json",
+      "sha256": "56e8421815a370686bf04327addf0adeffee567b83a43484006a2a33a179d448",
+      "unchanged_files": 79
+    },
+    {
+      "manifest": "research-3.71-sha256.json",
+      "sha256": "a28d7621ad19fdb89f1572c9ec5385992ed10defbce4f06729f4fe57dffd0dde",
+      "unchanged_files": 83
+    },
+    {
+      "manifest": "research-3.57-sha256.json",
+      "sha256": "986040394a06d27a9af92d66d9b36d17963c82cb6ed9284f8e438b9e002bff61",
+      "unchanged_files": 50
+    },
+    {
+      "manifest": "research-3.50-sha256.json",
+      "sha256": "c57e7218af0326f5fd657b2b77349981f291cab7b38f5fea382edbece7a4b232",
+      "unchanged_files": 93
+    },
+    {
+      "manifest": "research-3.30-sha256.json",
+      "sha256": "2653b4a34aaa25eb73748733135b33eff32c1e15ecf26617f4854430dd4bdf05",
+      "unchanged_files": 53
+    },
+    {
+      "manifest": "research-3.27-sha256.json",
+      "sha256": "8e7daaadc9186b2dbe452360bcbfe0e1dca766cec2233b43cbc0b8ad264e0a8a",
+      "unchanged_files": 38
+    },
+    {
+      "manifest": "research-3.24-sha256.json",
+      "sha256": "b00e1fb3fbdfd4ba634bda16119f116338fd2de94b6bb4fa1aa1f5aaf65f7596",
+      "unchanged_files": 38
+    },
+    {
+      "manifest": "research-3.19-sha256.json",
+      "sha256": "adc5389f583c2716dc4a3afb39b95fba0eb64435ac260a143528b49c6283dbe0",
+      "unchanged_files": 32
+    },
+    {
+      "manifest": "research-3.15-sha256.json",
+      "sha256": "7239875e8b5ec5a46ceb773c62ab05acc394912505bbbf0c210dd8b510c8b85c",
+      "unchanged_files": 30
+    },
+    {
+      "manifest": "research-3.11-sha256.json",
+      "sha256": "08503ea2b9b52b91604c333e6256100e40cf5adf712762fb85c656600d420796",
+      "unchanged_files": 67
+    },
+    {
+      "manifest": "research-3.03-sha256.json",
+      "sha256": "26da3c48ac4be1e2cd0f280a1728d01b4e411ffd80043d96dc0653b7514a70b6",
+      "unchanged_files": 56
+    },
+    {
+      "manifest": "research-2.96-sha256.json",
+      "sha256": "fd821bc9ddf9647cee84af0251431644e5d29545cc63fa9076380d0c0fd991b6",
+      "unchanged_files": 30
+    },
+    {
+      "manifest": "research-2.93-sha256.json",
+      "sha256": "9937c25ee400aa2379335f30a86c5338edb4b74dea9253912c501e8b81941171",
+      "unchanged_files": 46
+    },
+    {
+      "manifest": "research-2.88-sha256.json",
+      "sha256": "cfb8f0643528b8de5af2e896a8d28ac01066b235d0049bdc0849ba7ea7f68da5",
+      "unchanged_files": 50
+    },
+    {
+      "manifest": "research-2.78-sha256.json",
+      "sha256": "e5905c5b8f632a753e34e665062fbdd67c74f9abb0e25ae508eb72fc36028ccf",
+      "unchanged_files": 19
+    },
+    {
+      "manifest": "research-2.76-sha256.json",
+      "sha256": "ac42c515888f39a21772108285420d99a17baa0b52d9cb87b906bb391bcc0dd3",
+      "unchanged_files": 40
+    },
+    {
+      "manifest": "research-2.72-sha256.json",
+      "sha256": "a9ccbd0e21274c78ea55544a98623ccaf4e1591e140b1441a72bfcfd955be7fc",
+      "unchanged_files": 24
+    },
+    {
+      "manifest": "research-2.71-sha256.json",
+      "sha256": "09712c5a6a94bf763cb302d0fde477e3e26ce488e75f44036e3759f2a5720a0e",
+      "unchanged_files": 56
+    },
+    {
+      "manifest": "research-2.65-sha256.json",
+      "sha256": "62c6ff4e4f8976a0d51f79968c5f90b148ee2d2334fe0476372bf5224852c2fe",
+      "unchanged_files": 12
+    },
+    {
+      "manifest": "research-2.64-sha256.json",
+      "sha256": "386b674b9350e2faca0fc733bfff18a0c900c8d4d513a676796825770c5eb8ad",
+      "unchanged_files": 12
+    },
+    {
+      "manifest": "research-2.63-sha256.json",
+      "sha256": "e50e7a80253cefd9e2f1930e81842d89e23bf54517c93b251a3d162604055629",
+      "unchanged_files": 17
+    },
+    {
+      "manifest": "research-2.61-sha256.json",
+      "sha256": "422356440db9db23c0310e2a24d7e6f38237a94c4563dfe646da3ca9de3ca3a6",
+      "unchanged_files": 69
+    },
+    {
+      "manifest": "research-2.55-sha256.json",
+      "sha256": "bbc97924c761a7d2f13d3febb2921afd16b8b2791548f7b06e9c2d3b3b67b016",
+      "unchanged_files": 27
+    },
+    {
+      "manifest": "research-2.53-sha256.json",
+      "sha256": "9e8970601c21f7b89d7e544cf150b121f09348e113b57a253644b67232b588ad",
+      "unchanged_files": 40
+    },
+    {
+      "manifest": "research-2.50-sha256.json",
+      "sha256": "e79d0a9940f95a34143a946301ffa9a71e1e1347449dcae7f8221634eb3c8674",
+      "unchanged_files": 17
+    },
+    {
+      "manifest": "research-2.48-sha256.json",
+      "sha256": "bfff5e244c99fe4639330ffe2151b97adbd5130c35892d621aaaae85899b7dd5",
+      "unchanged_files": 17
+    },
+    {
+      "manifest": "research-2.46-sha256.json",
+      "sha256": "d430be0f079a7f1816c62e9d8b03b0eeab139a63bb106ac5f31ce6f0feed185c",
+      "unchanged_files": 30
+    },
+    {
+      "manifest": "research-2.44-sha256.json",
+      "sha256": "ad60825ab8f62d6df49527a319dd97fb908857d9f573e1f06f2a36d45ebff186",
+      "unchanged_files": 14
+    },
+    {
+      "manifest": "research-2.43-sha256.json",
+      "sha256": "b73a2120c67d718e53b7a42a68332e4e5940a97c63c4bf419f1b6914d51268d2",
+      "unchanged_files": 12
+    },
+    {
+      "manifest": "research-2.42-sha256.json",
+      "sha256": "04c633e2d47ba829ca6f31827c690ab46eb42de644a964d7b30b106e711c911a",
+      "unchanged_files": 17
+    },
+    {
+      "manifest": "research-2.41-sha256.json",
+      "sha256": "96b23729764fbdf787c79eb493806f435e7916514ffedb8cee506c7479ddda98",
+      "unchanged_files": 41
+    },
+    {
+      "manifest": "research-2.39-sha256.json",
+      "sha256": "994fbd342e6b49debc3920050e029b16939ca44a1f2446928c488f4335fcd2cb",
+      "unchanged_files": 17
+    },
+    {
+      "manifest": "research-2.38-sha256.json",
+      "sha256": "61e13e172e15403277757a92c1f71f4d34d438db020d69fe6be6cfee5032ae15",
+      "unchanged_files": 15
+    },
+    {
+      "manifest": "research-2.37-sha256.json",
+      "sha256": "ca3bd2d140cdb8c819311e9d5d1fba4aec3ee2fa1ca7121204c52b4e4ef35a94",
+      "unchanged_files": 19
+    },
+    {
+      "manifest": "research-2.35-sha256.json",
+      "sha256": "4ee77034d4d10c05b6bb4d0302cb490354a852cc91837305c15bfa19acdbca39",
+      "unchanged_files": 16
+    },
+    {
+      "manifest": "research-2.33-sha256.json",
+      "sha256": "1f09fe941b816cde09bfdf4c82e40c9be1cd5204749db807ab6576c53e303555",
+      "unchanged_files": 49
+    },
+    {
+      "manifest": "research-2.31-sha256.json",
+      "sha256": "b97152adeb77d735b3391fbedf5acf9659de23d80897f19a1424e249a8a67b87",
+      "unchanged_files": 86
+    },
+    {
+      "manifest": "research-2.28-sha256.json",
+      "sha256": "1bfd6e521b8234c0dc401e98d7fc91ea602e9bd0737e619125bfb50503484270",
+      "unchanged_files": 44
+    },
+    {
+      "manifest": "research-2.27-sha256.json",
+      "sha256": "fb4473858d15c1c3e1395e5feee171a8defab5793840ff93c1cf7860a8f5aac7",
+      "unchanged_files": 186
+    },
+    {
+      "manifest": "research-2.26-sha256.json",
+      "sha256": "ef911b8fba649e55e97b999286c166f9075cc584ef168962cccffd180ea0166c",
+      "unchanged_files": 118
+    },
+    {
+      "manifest": "research-2.25-sha256.json",
+      "sha256": "f09778dd5cd015dc4468a4f3f9fee5181b086cda984e10446395baf8c7939c8d",
+      "unchanged_files": 463
+    }
+  ],
+  "all_protected_artifacts_unchanged": true,
+  "limitations": [
+    "This was an independent static code review,not independent CPU/bus emulation.",
+    "No new model test or AP test was executed during this review.",
+    "The alignment DataAbort/return candidate remains untested on the AP.",
+    "The original IOS console/recovery verification remains pending as recorded in3.152."
+  ],
+  "GitLab_connection_verified": false,
+  "GitLab_installation_catalog_result": "No matching GitLab plugin returned;account connection and project/server URL remain pending."
+}

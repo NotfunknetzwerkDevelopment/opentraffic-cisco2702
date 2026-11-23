@@ -1,0 +1,505 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T12:38:19.732517+00:00",
+  "hardware_access": true,
+  "own_ARM_and_PPC_native_executed": true,
+  "controlled_UDF_entry_and_return_native_proven": true,
+  "controlled_alignment_DataAbort_entry_and_return_native_proven": true,
+  "native_operation_and_original_IOS_recovery_complete": true,
+  "all_37_stages_reported": true,
+  "ACK_readbacks_verified": 37,
+  "own_SRAM_word_before_and_after": 3925868558,
+  "word_matches_loaded_own_image": true,
+  "UDF": {
+    "instruction_address": 420,
+    "return_address": 424,
+    "saved_SPSR": 1610613203,
+    "entry_CPSR": 1610613211,
+    "restored_CPSR": 1610613203,
+    "completion_cookie": 1430537777
+  },
+  "alignment_DataAbort": {
+    "own_load_address": 540,
+    "SRAM_address": 1,
+    "DFSR_raw": 1,
+    "DFAR": 1,
+    "entry_CPSR": 1610613207,
+    "saved_SPSR": 1610613203,
+    "LR_abt": 548,
+    "return_address": 544,
+    "restored_CPSR": 1610613203,
+    "completion_cookie": 1145127473
+  },
+  "SCTLR_before_vector_selection": 12918904,
+  "SCTLR_before_alignment_test": 12910712,
+  "SCTLR_with_A_enabled": 12910714,
+  "SCTLR_after_A_restored": 12910712,
+  "temporary_alignment_bit_restored": true,
+  "VBAR": 0,
+  "TTBR1_observation": {
+    "previous_run_value": 34734152,
+    "actual_value": 2986344458,
+    "differs_from_previous_run": true,
+    "own_TTBR1_write_count": 0,
+    "SCTLR_MMU_enable_bit_before": 0,
+    "SCTLR_MMU_enable_bit_after": 0,
+    "variation_cause_established": false,
+    "not_used_as_a_selftest_success_guard": true
+  },
+  "native_rows": [
+    [
+      0,
+      1313232896,
+      1094697104
+    ],
+    [
+      1,
+      1313232897,
+      12918904
+    ],
+    [
+      2,
+      1313232898,
+      1610613203
+    ],
+    [
+      3,
+      1313232899,
+      0
+    ],
+    [
+      4,
+      1313232900,
+      3490725890
+    ],
+    [
+      5,
+      1313232901,
+      2986344458
+    ],
+    [
+      6,
+      1313232902,
+      0
+    ],
+    [
+      7,
+      1313232903,
+      2201190403
+    ],
+    [
+      8,
+      1313232904,
+      0
+    ],
+    [
+      9,
+      1313232905,
+      12910712
+    ],
+    [
+      10,
+      1313232906,
+      0
+    ],
+    [
+      11,
+      1313232907,
+      3925868558
+    ],
+    [
+      12,
+      1313232908,
+      2147483647
+    ],
+    [
+      13,
+      1313232909,
+      67108870
+    ],
+    [
+      14,
+      1313232910,
+      0
+    ],
+    [
+      15,
+      1313232911,
+      59
+    ],
+    [
+      16,
+      1313232912,
+      2000123703
+    ],
+    [
+      17,
+      1313232913,
+      1610613203
+    ],
+    [
+      18,
+      1313232914,
+      1610613211
+    ],
+    [
+      19,
+      1313232915,
+      1610613203
+    ],
+    [
+      20,
+      1313232916,
+      424
+    ],
+    [
+      21,
+      1313232917,
+      1610613203
+    ],
+    [
+      22,
+      1313232918,
+      12910712
+    ],
+    [
+      23,
+      1313232919,
+      0
+    ],
+    [
+      24,
+      1313232920,
+      1430537777
+    ],
+    [
+      25,
+      1313232921,
+      12910712
+    ],
+    [
+      26,
+      1313232922,
+      12910714
+    ],
+    [
+      27,
+      1313232923,
+      1610613203
+    ],
+    [
+      28,
+      1313232924,
+      1
+    ],
+    [
+      29,
+      1313232925,
+      1
+    ],
+    [
+      30,
+      1313232926,
+      1610613207
+    ],
+    [
+      31,
+      1313232927,
+      1610613203
+    ],
+    [
+      32,
+      1313232928,
+      548
+    ],
+    [
+      33,
+      1313232929,
+      1610613203
+    ],
+    [
+      34,
+      1313232930,
+      12910712
+    ],
+    [
+      35,
+      1313232931,
+      3925868558
+    ],
+    [
+      36,
+      1313232932,
+      1145127473
+    ]
+  ],
+  "ACK_write_and_register_readback_rows": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4
+    ],
+    [
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6
+    ],
+    [
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8
+    ],
+    [
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      10
+    ],
+    [
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12
+    ],
+    [
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      14
+    ],
+    [
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      16
+    ],
+    [
+      17,
+      17,
+      17
+    ],
+    [
+      18,
+      18,
+      18
+    ],
+    [
+      19,
+      19,
+      19
+    ],
+    [
+      20,
+      20,
+      20
+    ],
+    [
+      21,
+      21,
+      21
+    ],
+    [
+      22,
+      22,
+      22
+    ],
+    [
+      23,
+      23,
+      23
+    ],
+    [
+      24,
+      24,
+      24
+    ],
+    [
+      25,
+      25,
+      25
+    ],
+    [
+      26,
+      26,
+      26
+    ],
+    [
+      27,
+      27,
+      27
+    ],
+    [
+      28,
+      28,
+      28
+    ],
+    [
+      29,
+      29,
+      29
+    ],
+    [
+      30,
+      30,
+      30
+    ],
+    [
+      31,
+      31,
+      31
+    ],
+    [
+      32,
+      32,
+      32
+    ],
+    [
+      33,
+      33,
+      33
+    ],
+    [
+      34,
+      34,
+      34
+    ],
+    [
+      35,
+      35,
+      35
+    ],
+    [
+      36,
+      36,
+      36
+    ]
+  ],
+  "readout_end_fields": [
+    0,
+    37,
+    37,
+    1313232932,
+    1145127473,
+    2,
+    1056784,
+    0,
+    37,
+    36
+  ],
+  "preload_markers": [],
+  "DMA_operations": [
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    232,
+    16
+  ],
+  "DMA_stream_bytes": 1080,
+  "DMA_attempts": 9,
+  "CRC_retries": 0,
+  "own_ARM_bytes": 984,
+  "own_data_records": 4,
+  "PCI_master_before_return": 2,
+  "Transactions_Pending_before_return": 0,
+  "HID0_and_temporary_MAS_restored": true,
+  "TLB_writes": 0,
+  "PPC_radio_BAR_loader_writes": 27,
+  "PPC_radio_BAR_ACK_writes": 37,
+  "PPC_radio_BAR_total_writes": 64,
+  "image_name": "notfunk-radio-alignment-host-3.146.mzip",
+  "image_bytes": 7680,
+  "image_sha256": "0509b9e19c3a7e8b42f6ef0ffb7c2e6f9528701aed75a9d419abd2023d401c51",
+  "native_flash_MD5": "4d16532ae4ba4777eae590fe5cd635dc",
+  "own_ARM_sha256": "39a262cf5b79f3efc1edc51aeddcb5ae21dd2e9db389b19126b252710ab293b8",
+  "ARM_model_cases": 20,
+  "compiled_PPC_ARM_model_cases": 62,
+  "model_PPC_steps": 41355008,
+  "private_provenance": [
+    {
+      "receipt_name": "ios-own-firmware-readback-3.155.json",
+      "receipt_sha256": "612a5968e2ba2bf8bb3a09b9d31daae22be4940c346c23fbd62be2bcb3d84237",
+      "transcript_sha256": "e290cac92c5b2fbc6b60ab77449533c7883032136b1e16359ecedeee9363cecc"
+    },
+    {
+      "receipt_name": "ios-own-boot-test-3.156.json",
+      "receipt_sha256": "95b2a25d7e33df862a434a29e1c3f9feabfa1d87f24f3c085f2bd5de570f4eec",
+      "transcript_sha256": "ea4db4f79068896b0b7600e5481d51f2c921145c86934a42884c9139fdf997ba"
+    },
+    {
+      "receipt_name": "ios-own-firmware-readback-3.157.json",
+      "receipt_sha256": "e0d722690289f0ba8899543ad63193afb3d5b73ec5cb0d71580764e9fa61adce",
+      "transcript_sha256": "228e8597de4cdc460059eab653ea673d7baa6a3057862287a85462faf5d9e118"
+    }
+  ],
+  "unknown_peripheral_writes": false,
+  "original_radio_body_bytes": 0,
+  "RF_initialization_or_transmit_command_sent": false,
+  "current_state": {
+    "original_Cisco_IOS_active": true,
+    "original_default_boot_path_unchanged": true,
+    "both_original_radio_interfaces_up": true,
+    "User_EXEC_restored": true,
+    "all_serial_ports_closed": true
+  },
+  "high_D1032028_load_retested": false,
+  "high_address_mapping_problem_resolved": false,
+  "real_RF_reception_proven": false,
+  "physical_sample_clock_measured": false,
+  "functional_Notfunk_radio_receiver": false,
+  "limits": [
+    "This establishes native own alignment-fault delivery and return,not recovery from every possible external or asynchronous abort.",
+    "The earlier high-address read did not report a result;that path was not re-tested here.",
+    "TTBR1 differs from the previous run;it is observed context rather than an assumed constant,and the MMU-enable bit remains clear.",
+    "Register semantics,RF initialization,real receive DMA,5.9GHz/10MHz capability and physical sample timing remain unresolved."
+  ]
+}

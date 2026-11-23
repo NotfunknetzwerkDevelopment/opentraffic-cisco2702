@@ -1,0 +1,13 @@
+.env
+.env.*
+/private/
+/tools/
+__pycache__/
+*.pyc
+ios-*
+*-local.txt
+*.key
+*.pem
+*.img
+*.bin
+*.exe

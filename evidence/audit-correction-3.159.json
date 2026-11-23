@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "hardware_access": false,
+  "first_native_audit_rejected": true,
+  "reason": "The audit assumed the inactive TTBR1 value from an older run would be constant.",
+  "first_audit_source": "audit_alignment_native_first_3_158.py",
+  "first_audit_source_sha256": "7feb438529acdbddcfc30ef7438313b5dc23eacec20a8a458e8899e29f1cc38f",
+  "previous_observed_TTBR1": 34734152,
+  "current_observed_TTBR1": 2986344458,
+  "firmware_binary_changed": false,
+  "corrected_assertion": "Keep exact core/sequence/ACK checks but record TTBR1 as observed context rather than requiring a historical value.",
+  "limits": "The reason for the changed boot context is not established;the own image has no TTBR1 write and leaves the MMU-enable bit clear."
+}

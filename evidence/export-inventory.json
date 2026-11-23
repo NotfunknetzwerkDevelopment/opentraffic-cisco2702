@@ -1,0 +1,116 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T12:44:38.783111+00:00",
+  "files": [
+    {
+      "repository_path": "evidence/independent-review-3.153.json",
+      "source_path_relative_to_development_root": "firmware-draft-3.153/notfunk-pruefer-review-3.153.json",
+      "bytes": 11057,
+      "sha256": "489200700f3c7fca576dca53e23bb249272d8e5620e3726c677766432b4729ca"
+    },
+    {
+      "repository_path": "evidence/console-recovery-3.154.json",
+      "source_path_relative_to_development_root": "firmware-draft-3.154/console-recovery-3.154.json",
+      "bytes": 2833,
+      "sha256": "3731dca1f58ea6554b6100fc116bed1e5d33d72815a038b35a53975b6c443fd5"
+    },
+    {
+      "repository_path": "evidence/native-alignment-3.158.json",
+      "source_path_relative_to_development_root": "firmware-draft-3.158/actual-alignment-native-3.158.json",
+      "bytes": 8587,
+      "sha256": "610b8f5f8795af05b233a3c6f02586c7022c9a1faba30548823d505c07794b81"
+    },
+    {
+      "repository_path": "evidence/audit-correction-3.159.json",
+      "source_path_relative_to_development_root": "firmware-draft-3.159/native-audit-evolution-3.159.json",
+      "bytes": 758,
+      "sha256": "56c7b38d086cf461441e07ba5bdb369aac61e9bffe2c37f50379f50e5cf49566"
+    },
+    {
+      "repository_path": "evidence/status-3.160.json",
+      "source_path_relative_to_development_root": "firmware-draft-3.160/Einsatzstatus-3.160.json",
+      "bytes": 1908,
+      "sha256": "ac125887d13190e1ccd9f650982b29bf93ed1588114d961a59163ba3c8aa7c34"
+    },
+    {
+      "repository_path": "evidence/checkpoint-manifest-3.160.json",
+      "source_path_relative_to_development_root": "research-3.160-sha256.json",
+      "bytes": 6819,
+      "sha256": "3d6edd95a3510f327feebf2654ad46fcc840e94f176335f8859535d22519b363"
+    },
+    {
+      "repository_path": "evidence/checkpoint-verification-3.160.json",
+      "source_path_relative_to_development_root": "checkpoint-3.160-final-verification.json",
+      "bytes": 7865,
+      "sha256": "86f716c0db4ac8c8d13f48a2ee1a918f26bf687ab7425264915594e5cd9caee9"
+    },
+    {
+      "repository_path": "archive/Notfunk-DataAbort-3.160.zip",
+      "source_path_relative_to_development_root": "Notfunk-DataAbort-3.160.zip",
+      "bytes": 7445209,
+      "sha256": "965f87b04be58eceadaac7bd6d728690a9cef62831a6cb71b71080454fe6f4e5"
+    },
+    {
+      "repository_path": "docs/DEVELOPMENT-3.160.txt",
+      "source_path_relative_to_development_root": "Projektstand-3.160.txt",
+      "bytes": 4101,
+      "sha256": "cb053bbdd6e857fc189fbdce98134cf5294aaacc3fab10816b250a4cf5151f72"
+    },
+    {
+      "repository_path": "src/arm/notfunk_radio_alignment.S",
+      "source_path_relative_to_development_root": "firmware-draft-3.145/notfunk_radio_alignment.S",
+      "bytes": 4126,
+      "sha256": "fc270e2c9b121e607554cd24d5fcaba146f3d71157d1719fe6748c103b44a7c9"
+    },
+    {
+      "repository_path": "src/arm/notfunk_radio_alignment.ld",
+      "source_path_relative_to_development_root": "firmware-draft-3.145/notfunk_radio_alignment.ld",
+      "bytes": 131,
+      "sha256": "a069afbdb53452ee5d5a896203990e6675e04b362d24d7663e0e2d5a1c65ddde"
+    },
+    {
+      "repository_path": "src/host/notfunk_radio_alignment_host.c",
+      "source_path_relative_to_development_root": "firmware-draft-3.146/notfunk_radio_alignment_host.c",
+      "bytes": 17880,
+      "sha256": "1e1e0860e46dff5a667b4a7d72451896b4c70c63d44a837aaae6faf3c8863beb"
+    },
+    {
+      "repository_path": "src/host/notfunk_radio_alignment_host.S",
+      "source_path_relative_to_development_root": "firmware-draft-3.146/notfunk_radio_alignment_host.S",
+      "bytes": 3763,
+      "sha256": "114ac6485f77ecc6151f891ff051125419cc77e161713f82034d837272eae960"
+    },
+    {
+      "repository_path": "src/host/notfunk_radio_alignment_host.ld",
+      "source_path_relative_to_development_root": "firmware-draft-3.146/notfunk_radio_alignment_host.ld",
+      "bytes": 439,
+      "sha256": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea"
+    },
+    {
+      "repository_path": "src/host/notfunk_radio_stage_extra.S",
+      "source_path_relative_to_development_root": "firmware-draft-3.84/notfunk_radio_stage_extra.S",
+      "bytes": 2161,
+      "sha256": "439396a2f45a487bc89ebaf6dede8dc7704effcd2cc2f9bcf2cef07fa9021cd7"
+    },
+    {
+      "repository_path": "src/host/notfunk_radio_fwdl.c",
+      "source_path_relative_to_development_root": "firmware-draft-3.59/notfunk_radio_fwdl.c",
+      "bytes": 3894,
+      "sha256": "9a99481e1d4440252cfa744620bbca2a80d6d887f97222d2523f1afa4d22baf2"
+    },
+    {
+      "repository_path": "src/host/notfunk_radio_fwdl.h",
+      "source_path_relative_to_development_root": "firmware-draft-3.59/notfunk_radio_fwdl.h",
+      "bytes": 1161,
+      "sha256": "e8d3611b2d1982a82ece75135b3d314c30255f36f01085923bd5cbd8b1c46ffd"
+    },
+    {
+      "repository_path": "firmware/notfunk-radio-alignment-host-3.146.mzip",
+      "source_path_relative_to_development_root": "firmware-draft-3.146/notfunk-radio-alignment-host-3.146.mzip",
+      "bytes": 7680,
+      "sha256": "0509b9e19c3a7e8b42f6ef0ffb7c2e6f9528701aed75a9d419abd2023d401c51"
+    }
+  ],
+  "private_raw_logs_exported": false,
+  "complete_original_firmware_images_exported": false
+}

@@ -1,0 +1,59 @@
+# Gesicherter Entwicklungsfortschritt
+
+Alle 48 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die früheren Entwicklungsartefakte; `checkpoint-history.json` hält Zeitpunkte und Manifestprüfsummen fest.
+
+| Stand | Gesicherter Meilenstein |
+| --- | --- |
+| 2.25 | Drei Worker-/Dekoderfunktionen in eigene C-Uebersetzungseinheiten verschoben; |
+| 2.26 | Die Nutzer-ZIP ist SHA256-/laengengeprueft und Zig0.13.0 lokal entpackt. |
+| 2.27 | Vollstaendiger C-Empfangspfad inklusive musl-Mathematik und ausgewaehlter |
+| 2.28 | Neu: gepruefte Startupinitialisierung eines caller-owned Speicherblocks. |
+| 2.31 | Neue optionale periodische Worker-Integration: private Sperre und eigene |
+| 2.33 | 2.32 ergänzt eine eigene, vor Task-Erzeugung veröffentlichte Startstruktur. |
+| 2.35 | Zwei bedingte MAS-Pfade und 14 Bereichs-/Rechtemasken sind lokal geprüft. |
+| 2.37 | 35/58 gelistete Originaldateien sind lokal vorhanden und SHA512-gleich; |
+| 2.38 | Der Diagnosepfad mit der Beschriftung pvr zeigt gespeicherte OCM-Daten; |
+| 2.39 | meldet keinen gespeicherten Ausnahme-Datensatz; vollständiger PVR weiter |
+| 2.41 | 924 Relokationen, 242 erfolgreiche Abschnittsvergleiche. Modellbedarf für |
+| 2.42 | 32 Instruktionen, 267 Wortmodellfälle, sieben Mutationskontrollen und fünf |
+| 2.43 | 14 gemischte Zwischenzustände sind unter dem modellierten Vertrag für |
+| 2.44 | Rumpf und 192 mit dem tatsächlichen kompletten Worker-Belegungsplan. |
+| 2.46 | 12.749 Instruktionen, 924 Relokationen, 242 Abschnittsvergleiche und192 |
+| 2.48 | Der gemeinsame Handler421ABC liest das Statuswort VA047420A0. Bei einem |
+| 2.50 | 4.132 arithmetische Fälle,15 Folgen und sechs Rückgabe-/Markerfälle im |
+| 2.53 | Bundle beginnt bei RW+128 hinter68 verwendeten statischen Bytes. RW-Ende |
+| 2.55 | Acht strukturelle Initialisierungsfehler erhalten den Kontext unverändert. |
+| 2.61 | Wurzel nf_worker_ios_prepare hat80 eigene Framebytes; größte konservative |
+| 2.63 | FILE3AF120 schreibt10 anTCB+8C. Danach liest FILE3AF12C erneut den aktuellen |
+| 2.64 | Benannte native Liste Sched Dead beiVA0567F8EC; ursprünglicher Bereinigungs- |
+| 2.65 | Vier streng numerisch gefilterte Zeilen aus den früheren unvollständigen |
+| 2.71 | Neun Besuche: deaktivierte Modellbindung, fremdes Radio, unvollständiger |
+| 2.72 | Das separate ZIP Eigenes-PowerPC-Modell-zum-Nachrechnen-2.72.zip enthält 21 |
+| 2.76 | Eigenes-PowerPC-Fehlerfallmodell-2.76.zip enthält20 Einträge und16 eigene |
+| 2.78 | Der Helfer übernimmt eingehendes r3 zunächst nach r24, übergibt es wieder alsr3 |
+| 2.88 | Vier bekannte Textwörter ab01003000 stimmen exakt mit dem Offline-Original. |
+| 2.93 | neuer C-Lader weist zu kleinen dritten Bereich ohne Änderungen ab; gültiger |
+| 2.96 | Modell geprüft. Vier gezielte Wege: Aliasablehnung vor Kopie, CRC-Ablehnung |
+| 3.03 |  |
+| 3.11 |  |
+| 3.15 |  |
+| 3.19 |  |
+| 3.24 |  |
+| 3.27 | 19 neue fokussierte Modellfaelle bestanden,189967729 modellierte PPC-Schritte. |
+| 3.30 | 14 neue fokussierte Modellfaelle bestanden,89439733 PPC-Modellschritte. |
+| 3.50 | Erster Hardware-Checkpoint mit wirklich ausgefuehrtem eigenem Code und eigenem Standalone-C-Dekoder. Eigenes Image ist bootgetesteter synthetischer Selbsttest,noch keine Funk-Empfangsfirmware. |
+| 3.57 | Hardware-Checkpoint fuer eigenen nativen PCI-Zugriff und neue5GHz-Adressdifferenz;noch kein Funkempfaenger. |
+| 3.71 | Gesicherter Hardwarestand:eigener C-Ladeadapter getestet,erster direkter Radio-Statuszugriff;DMA-Transfer und RX fehlen. |
+| 3.82 | Gesicherter erster echter Firmwareprotokoll-DMA-Test;voller Radio-Bodytransfer und echter RX fehlen. |
+| 3.89 | Gesicherter voller Daten-Staging-Test mit zurueckgehaltenem Endmarker;noch kein gestarteter Notfunk-Empfaenger. |
+| 3.99 | Gesicherter Meilenstein:eigener Code auf beiden Prozessoren,noch kein echter Funkempfang. |
+| 3.120 | Gesicherter Startzustand;Lesepfad noch nicht vollstaendig geklaert,kein Empfaenger. |
+| 3.128 | Gesicherter Meilenstein:fehlenden ACK ausgeschlossen,hoher Datenzugriff eingegrenzt. |
+| 3.136 | Gesicherter Meilenstein:eigener größerer Code startet,fünf Registerreads abgeschlossen. |
+| 3.152 | Gesicherter UDF-Nativbeleg;Alignmenttest vorbereitet,Konsolenwiederherstellung offen. |
+| 3.160 | Gesicherter nativer Fehlerbehandlungspfad und wiederhergestellter Originalbetrieb. |
+
+
+## Fortschritte künftig festhalten
+
+Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

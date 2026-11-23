@@ -1,0 +1,64 @@
+Notfunk Entwicklungsstand 3.160
+
+Gesicherter nativer Fehlerbehandlungspfad und wiederhergestellter Originalbetrieb.
+
+Stand3.160: Eigene Alignment-DataAbort-Behandlung auf dem AP erfolgreich.
+
+Der unabhängige Codeprüfer notfunk_pruefer ist als Unteragent dieses Chats
+eingerichtet und hat den ersten rein statischen Prüfauftrag abgeschlossen.
+Keine belastbaren neuen Fehler gefunden;keine Dateien oder Hardware geändert.
+Die bisherige Checkpointkette wurde lesend geprüft:47Checkpoints,2639Dateien
+unverändert. Kein zusätzlicher nativer Test wurde vom Prüfer ausgeführt.
+
+Die offene IOS-Wiederherstellung aus3.152 ist jetzt abgeschlossen.3.149hat
+bereits die UDF-Image-MD5 bestätigt,scheiterte danach aber an der Konsolen-
+Antworterkennung:showboot und echter Prompt waren vollständig angekommen,
+danach folgten asynchrone CAPWAP/DHCP/DNS-Meldungen. Neuer privater Helfer
+3.155 trennt den tatsächlichen Antwort-Präfix vom nachfolgenden Rohtext und
+behält diese Bytes für die nächste Antwort. Keine Prompts werden erfunden.
+7Framingprüfungen mit gespeichertem Fehlerfall und negativen Echo-/Host-
+Fällen bestanden. Neue vollständige Nachprüfung3.155:UDF-MD5 korrekt,
+OriginalBOOT unverändert,Radio0/1up,UserEXECrestauriert,COM15zu.
+Eine physische Stromunterbrechung wurde nicht bestätigt oder daraus abgeleitet.
+
+Native3.156liefert alle37Werte und ACK-Readbacks0..36. Gleiches bereits
+geprüftes Image3.146,7680B,eigenerARM984B,4Datenrecords,9DMA-Operationen
+16/256/16/256/16/256/16/232/16,1080BStream,9Versuche,0CRC-Retries.
+UDFbei1a4 mit eigener Rückkehr1a8 erneut erfolgreich. Danach wurde nur
+SCTLR.A,Bit1,temporär gesetzt:c50078->c5007a. Word-LDRan eigenemSRAM1
+beiPC21c löste den erwarteten Datenfehler aus:DFSR1,DFAR1,CPSR600001d7,
+SPSR600001d3,LRabt224. Der eigene Handler stellte SCTLR.A zurück und
+kehrte mitSUBSpc,lr,#4 nach220 zurück. Danach CPSR600001d3,SCTLRc50078,
+eigenesSRAM0wiederea00000e und Cookie44414231. Alle erwarteten Werte
+wurden nativ beobachtet;der Stack blieb unbenutzt. Keine RF-Initialisierung.
+
+TTBR1wurde diesmal alsb200000a stattfrüher02120048gelesen. Die eigene
+Firmware schreibt TTBR1nicht,der MMU-Enablebit blieb0. Ursache der Variation
+ist unbekannt. Der erste neue Audit nahm hier noch einen historischen
+Konstantwert an und lehnte deshalb ab;Quelle und Ablehnungsgrund wurden
+erhalten. Der korrigierte Audit hält TTBR1als gemessenen Kontext fest und
+prüft weiter alle exakten Kontrollzustände,Sequenzen und ACKs. Firmware-
+Binaries wurden dafür nicht verändert. Modellfixtures bleiben als solche
+erkennbar;20ARM-/62PPC-ARM-Fälle aus3.147wurden nicht erneut ausgeführt.
+
+Vor Rückkehr:Busmaster2,TransactionsPending0,HID0/MASrestauriert,keinTLBWE.
+Voller bestätigter Monitorreset in die unveränderte Original-Firmware.
+Neue Nachprüfung3.157:MD54d16532ae4ba4777eae590fe5cd635dc stimmt mit dem
+eigenen Image überein,OriginalBOOT unverändert,beide Funkinterfacesup,
+UserEXECrestauriert,COM15geschlossen. Der frühere Konsolenblocker ist damit
+durch neue Messungen geschlossen;alte Fehlerreceipts bleiben unverändert.
+
+Das beweist kontrollierte eigene UDF- und Alignment-DataAbort-Zustellung samt
+Rückkehr. Es beweist nicht,dass jeder externe oder asynchrone Abort ebenfalls
+behandelt wird. D1032028wurde nicht erneut gelesen;Mappingproblem und Funktion
+von8000200cbleibenoffen. Keine unbekannten Registerwrites,keine Vendor-Radio-
+Bodies,keine Sendekommandos. EchterEmpfang,5.9GHz/10MHz,Empfangs-DMA und
+physischerSampletakt bleiben unimplementiert/unbewiesen. Der ältere native
+synthetische C-Decoderbeleg3.50ist erhalten,nicht erneut ausgeführt.
+
+GitHub-Plugin ist laut Konto-Katalog installiert,aktuelle Sitzung stellt aber
+noch keine GitHub-Werkzeuge bereit. Benutzer hat die Erstellung eines privaten
+Repositoriescisco2702-notfunk und das Festhalten der Fortschritte autorisiert.
+Remote-Erstellung/Upload sind noch NICHT bestätigt. Nur kuratierte eigene
+Artefakte,Messdaten und Fortschrittsberichte vorbereiten;private Serienhelfer,
+Rohlogs,Receipts,Zugangsdaten und vollständige Originalfirmware nicht exportieren.
