@@ -1,22 +1,37 @@
-# Project guidance
+# Arbeitsregeln für das Cisco2702-Notfunk-Projekt
 
-This repository records an experimental,owned Notfunk firmware project for Cisco AIR-CAP2702I-E-K9. A functional RF receiver,5.9GHz/10MHz capability and physical sample timing have not yet been demonstrated.
+Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-Firmware für den Cisco AIR-CAP2702I-E-K9. Ein funktionsfähiger RF-Empfänger, die Nutzung von 5,9 GHz bei 10 MHz Kanalbreite und ein physischer Sampletakt sind noch nicht nachgewiesen.
 
-- Read `README.md`, `docs/STATUS.md` and `docs/PROGRESS.md` before changes. For initial GitHub publication,read `docs/PUBLICATION.md`.
-- The user reports that the authorized repository now exists at `https://github.com/NotfunknetzwerkDevelopment/cisco2702-notfunk`. Use that existing target;do not create a duplicate. The requested visibility is **private**. Read its visibility,default branch and current tree before publishing. A configured local remote is not proof of a completed upload. Preserve existing remote changes and never force-push.
-- Record each completed milestone with its evidence and a distinct commit. Distinguish model checks,static reviews,native hardware measurements and unresolved assumptions. Preserve historical failures and frozen archives;add new versions instead of overwriting evidence.
-- Preserve snapshot bytes and hashes. `.gitattributes` disables automatic text conversion deliberately.
-- Do not add private serial-access scripts,raw console transcripts,credentials,tokens,or full original Cisco firmware images. Curated own code,own diagnostic images,numerical evidence and hash provenance are included intentionally.
-- GitHub publication/documentation work does not require AP access. Do not operate serial ports or run hardware installers for that work.
-- For an explicitly requested hardware task,only one process may own COM15. Existing firmware work is receive-only;do not add unknown peripheral writes or RF transmit commands. Restore original BOOT/IOS and verify both original interfaces,User EXEC and port closure after tests.
-- Any delegated code reviewer must be read-only and must not operate hardware or private access material. A review without findings is not proof of RF functionality.
+## Sprache und Dokumentation
 
-- Current milestone: **3.215**. Treat `docs/RESET-CORRECTION.md` and evidence 3.167/3.172 as the correction to the historical direct-reset claim. Keep original frozen files unchanged. Verify the full `evidence/export-inventory-3.215.json` as well as the preserved earlier inventory.
+- **Deutsch ist die Hauptsprache** für README, aktuelle Entwicklungs- und Statusberichte, neue Erläuterungen, Reviews und künftige Commit-Nachrichten.
+- Die README enthält zusätzlich eine kurze englische Projektzusammenfassung. Eine vollständig zweisprachige Dokumentation ist nicht erforderlich.
+- Technische Kennungen, Code-Symbole, Protokollfelder, Schnittstellen, JSON-Schlüssel, Dateinamen und übliche Fachbegriffe dürfen Englisch bleiben; keine funktionslosen Umbenennungen.
+- Historische Checkpoints, eingefrorene Archive, Prüfsummen, Messdaten und unveränderte Originalbelege **nicht rückwirkend übersetzen oder umschreiben**. Neue verständliche Erklärungen separat ergänzen.
+- Vor Änderungen `README.md`, `docs/STATUS.md` und `docs/PROGRESS.md` lesen. Bei Veröffentlichungsarbeiten auch `docs/PUBLICATION.md` beachten.
 
-- The own A5 SRAM service reads a linked synthetic buffer only. Stock IOS `local` uses original firmware command5; `memory` uses a separate PPC aperture. Preserve these distinctions and do not describe the synthetic words as RF samples.
+## GitHub und Nachvollziehbarkeit
 
-- Fixed comparison reads and hypothetical bit algebra do not establish register functions or authorize unknown writes. Stock table interpretation is conditional; preserve the virtual-versus-physical read limitation and the proven late MMU-enable ordering.
+- Das autorisierte Repository existiert unter `https://github.com/NotfunknetzwerkDevelopment/cisco2702-notfunk` und muss **privat** bleiben. Kein Duplikat erstellen.
+- Vor Veröffentlichungen Sichtbarkeit, Standardbranch und aktuellen Remote-Stand prüfen. Ein eingetragener lokaler Remote beweist keinen erfolgreichen Upload. Änderungen anderer erhalten; niemals Force-Push verwenden.
+- Jeden abgeschlossenen Meilenstein mit überprüfbaren Belegen und eigenem Commit dokumentieren. Modellprüfungen, statische Analysen, native Hardwaremessungen und offene Annahmen klar voneinander unterscheiden. Auch historische Fehler und eingefrorene Archive bewahren; neue Versionen hinzufügen, statt Belege zu überschreiben.
+- Snapshot-Bytes und Hashes erhalten. `.gitattributes` deaktiviert die automatische Textkonvertierung bewusst.
+- Keine privaten seriellen Zugriffsskripte, Rohprotokolle der Konsole, Zugangsdaten, Tokens oder vollständigen Original-Cisco-Firmwareimages hochladen. Kuratierter eigener Code, eigene Diagnoseimages, numerische Belege und Hash-Herkunft sind ausdrücklich vorgesehen.
 
-- The original bit7 store1d990 is statically reached by a later startup call after high zero fill. It supplies a hypothetical arithmetic operand, not proof of an early high-memory prerequisite or register function. Historical3.204 added offline evidence only;latest native measurement is3.215.
+## Schutz der Hardware
 
-- Prefill trace205 is bounded tocd0..dc8. It identifies original STRB zero fill and96 unconditional MMIO stores including the two analyzed callees;none were replayed. New own register values in214 do not establish semantics. High records are skipped by the initial own loader;do not treat appending them as supported bank setup.
+- Arbeiten an GitHub und Dokumentation benötigen keinen Zugriff auf den Access Point. Dafür keine seriellen Schnittstellen oder Hardware-Installationsprogramme starten.
+- Nur bei ausdrücklich angeforderten Hardwareaufgaben arbeiten; jeweils nur ein Prozess darf COM15 verwenden. Der bisherige Firmware-Ansatz ist ausschliesslich empfangend: keine unbekannten Peripherie-Schreibzugriffe und keine RF-Sendebefehle hinzufügen.
+- Nach Hardwaretests Original-BOOT und Original-IOS wiederherstellen und beide ursprünglichen Funkinterfaces, User EXEC sowie den geschlossenen seriellen Port kontrollieren.
+- Delegierte Codeprüfungen ausschliesslich lesend durchführen; keine Hardware und keine privaten Zugriffsmittel verwenden. Eine Prüfung ohne Befund beweist keine RF-Funktionalität.
+
+## Technischer Bezugspunkt: Stand 3.215
+
+- `docs/RESET-CORRECTION.md` sowie die Belege 3.167/3.172 korrigieren die historische Behauptung eines direkten Resets. Eingefrorene Originaldateien unverändert lassen. Das vollständige Inventar `evidence/export-inventory-3.215.json` und das frühere erhaltene Inventar prüfen.
+- Der eigene A5-SRAM-Dienst liest ausschliesslich einen verlinkten synthetischen Puffer. Das Original-IOS verwendet bei `local` den ursprünglichen Firmware-Befehl 5; `memory` greift über eine andere PPC-Apertur zu. Synthetische Wörter nicht als RF-Samples beschreiben.
+- Feste Registervergleiche und hypothetische Bitrechnung beweisen keine Registerfunktionen und rechtfertigen keine unbekannten Schreibzugriffe. Die Interpretation ursprünglicher Tabellen bleibt bedingt; die Grenze zwischen virtuellem und physischem Lesen und die belegte späte Reihenfolge der MMU-Aktivierung erhalten.
+- Der ursprüngliche Bit-7-Store bei `1d990` wird statisch über einen späteren Startup-Aufruf erreicht, nach der hohen Nullfüllung. Er liefert nur einen hypothetischen Rechenoperanden und beweist weder eine frühe High-Memory-Voraussetzung noch eine Registerfunktion. Stand 3.204 ergänzte ausschliesslich Offline-Belege; die neueste native Messung stammt aus 3.215.
+- Der begrenzte Prefill-Trace 3.205 deckt `cd0..dc8` ab. Er zeigt eine ursprüngliche STRB-Nullfüllung und 96 unbedingte MMIO-Stores einschliesslich zweier analysierter Unterfunktionen; keiner dieser Stores wurde nachgespielt.
+- Eigene Registerwerte aus 3.214 belegen noch keine Semantik. Hohe Records werden vom eigenen Initial-Lader übersprungen. Ihr einfaches Anhängen darf nicht als unterstützte Bankinitialisierung ausgelegt werden.
+
+**Unverändert offen:** Registersemantik, begründete minimale Speicherinitialisierung, passive RF-Steuerung, Empfangs-DMA, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt. Es gibt weiterhin keinen funktionsfähigen Notfunk-Empfänger.
