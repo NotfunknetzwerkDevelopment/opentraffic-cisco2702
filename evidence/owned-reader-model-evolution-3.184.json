@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "firmware_image_changed_to_fix_models": false,
+  "first_ARM_result_preserved": true,
+  "model_revisions": [
+    "The request-branch extension originally reused CPSR flags for earlier TST instructions whose older focused model updates its separate Z state; branch handling was scoped to the new service.",
+    "A prior checker required the final NZCV flags to equal the earlier context snapshot after new request comparisons. It now checks the exact recorded restoration row plus the current SVC/interrupt-mask bits.",
+    "The READY-data mutation was placed before the inherited instruction dispatch so its negative case is actually exercised."
+  ],
+  "preserved_failed_host_runs": [
+    {
+      "file": "owned-reader-host-failure-1795452830999.json",
+      "sha256": "c5ee1545c44e0eeb40dd75522c474b060be851c41f7e2414f3c722f982bce2a7",
+      "completed_cases": 7,
+      "error": "Error: Unapproved SRAM/register read"
+    },
+    {
+      "file": "owned-reader-host-failure-1795452900054.json",
+      "sha256": "5673b5ba2f6c55c596e231b7a20f8f10d9788766c166044417f29f9344ddb4a5",
+      "completed_cases": 100,
+      "error": "Error: Controlled faults/returns/core restoration/positive control absent"
+    }
+  ],
+  "current_ARM_cases": 1795,
+  "current_compiled_host_cases": 110,
+  "current_model_sha256": "938b05896824dc0f1872cc118340560494a3cdb66603400db52ac6852f91c6be"
+}

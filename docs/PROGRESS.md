@@ -1,6 +1,6 @@
 # Gesicherter Entwicklungsfortschritt
 
-Alle 49 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die früheren Entwicklungsartefakte; `checkpoint-history.json` hält Zeitpunkte und Manifestprüfsummen fest.
+Alle 50 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die früheren Entwicklungsartefakte; `checkpoint-history.json` hält Zeitpunkte und Manifestprüfsummen fest.
 
 | Stand | Gesicherter Meilenstein |
 | --- | --- |
@@ -53,6 +53,7 @@ Alle 49 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die 
 | 3.152 | Gesicherter UDF-Nativbeleg;Alignmenttest vorbereitet,Konsolenwiederherstellung offen. |
 | 3.160 | Gesicherter nativer Fehlerbehandlungspfad und wiederhergestellter Originalbetrieb. |
 | 3.173 | 49 native Kontextstufen/ACKs, Originalbetrieb nachgeprüft; Reset-Auswertung korrigiert und hohe Nullfüllspanne statisch belegt. |
+| 3.190 | Eigener SRAM-Lesekanal nativ: vier Requests, acht Musterdatenwörter, zwei korrekte Fehlerantworten; Original-Lesebackends getrennt belegt. |
 
 
 ## Fortschritte künftig festhalten

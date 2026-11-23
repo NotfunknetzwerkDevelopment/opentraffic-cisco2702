@@ -1,0 +1,570 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T17:02:26.711552+00:00",
+  "hardware_access": true,
+  "own_ARM_and_PPC_native_executed": true,
+  "owned_SRAM_request_response_native_proven": true,
+  "baseline_context_stages": 49,
+  "baseline_ACK_readbacks": 49,
+  "requests": [
+    [
+      0,
+      2768240644,
+      2768240644
+    ],
+    [
+      1,
+      2768307204,
+      2768307204
+    ],
+    [
+      2,
+      2768373506,
+      2768373506
+    ],
+    [
+      3,
+      2768437248,
+      2768437248
+    ]
+  ],
+  "request_register_readbacks": 4,
+  "status_rows": [
+    [
+      0,
+      49,
+      0
+    ],
+    [
+      1,
+      54,
+      0
+    ],
+    [
+      2,
+      59,
+      2
+    ],
+    [
+      3,
+      60,
+      1
+    ]
+  ],
+  "data_rows": [
+    [
+      0,
+      0,
+      1313231426
+    ],
+    [
+      0,
+      1,
+      19088743
+    ],
+    [
+      0,
+      2,
+      2309737967
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      4294967295
+    ],
+    [
+      1,
+      1,
+      2147483648
+    ],
+    [
+      1,
+      2,
+      324508639
+    ],
+    [
+      1,
+      3,
+      610839776
+    ]
+  ],
+  "synthetic_words_received": 8,
+  "invalid_requests_rejected": 2,
+  "owned_buffer_address": 1444,
+  "owned_buffer_bytes": 32,
+  "response_ACK_rows": [
+    [
+      49,
+      49,
+      49
+    ],
+    [
+      50,
+      50,
+      50
+    ],
+    [
+      51,
+      51,
+      51
+    ],
+    [
+      52,
+      52,
+      52
+    ],
+    [
+      53,
+      53,
+      53
+    ],
+    [
+      54,
+      54,
+      54
+    ],
+    [
+      55,
+      55,
+      55
+    ],
+    [
+      56,
+      56,
+      56
+    ],
+    [
+      57,
+      57,
+      57
+    ],
+    [
+      58,
+      58,
+      58
+    ],
+    [
+      59,
+      59,
+      59
+    ],
+    [
+      60,
+      60,
+      60
+    ],
+    [
+      61,
+      61,
+      61
+    ]
+  ],
+  "response_ACK_readbacks": 13,
+  "all_ACK_readbacks": 62,
+  "owned_reader_end": [
+    0,
+    4,
+    4,
+    8,
+    13,
+    61,
+    1380209201,
+    2,
+    1056784
+  ],
+  "native_baseline_rows": [
+    [
+      0,
+      1313233408,
+      1094697104
+    ],
+    [
+      1,
+      1313233409,
+      12918904
+    ],
+    [
+      2,
+      1313233410,
+      1610613203
+    ],
+    [
+      3,
+      1313233411,
+      0
+    ],
+    [
+      4,
+      1313233412,
+      3490725890
+    ],
+    [
+      5,
+      1313233413,
+      2986344458
+    ],
+    [
+      6,
+      1313233414,
+      0
+    ],
+    [
+      7,
+      1313233415,
+      2201190403
+    ],
+    [
+      8,
+      1313233416,
+      0
+    ],
+    [
+      9,
+      1313233417,
+      12910712
+    ],
+    [
+      10,
+      1313233418,
+      0
+    ],
+    [
+      11,
+      1313233419,
+      3925868558
+    ],
+    [
+      12,
+      1313233420,
+      2147483647
+    ],
+    [
+      13,
+      1313233421,
+      67108870
+    ],
+    [
+      14,
+      1313233422,
+      0
+    ],
+    [
+      15,
+      1313233423,
+      59
+    ],
+    [
+      16,
+      1313233424,
+      2000123703
+    ],
+    [
+      17,
+      1313233425,
+      1610613203
+    ],
+    [
+      18,
+      1313233426,
+      1610613211
+    ],
+    [
+      19,
+      1313233427,
+      1610613203
+    ],
+    [
+      20,
+      1313233428,
+      424
+    ],
+    [
+      21,
+      1313233429,
+      1610613203
+    ],
+    [
+      22,
+      1313233430,
+      12910712
+    ],
+    [
+      23,
+      1313233431,
+      0
+    ],
+    [
+      24,
+      1313233432,
+      1430537777
+    ],
+    [
+      25,
+      1313233433,
+      12910712
+    ],
+    [
+      26,
+      1313233434,
+      12910714
+    ],
+    [
+      27,
+      1313233435,
+      1610613203
+    ],
+    [
+      28,
+      1313233436,
+      1
+    ],
+    [
+      29,
+      1313233437,
+      1
+    ],
+    [
+      30,
+      1313233438,
+      1610613207
+    ],
+    [
+      31,
+      1313233439,
+      1610613203
+    ],
+    [
+      32,
+      1313233440,
+      548
+    ],
+    [
+      33,
+      1313233441,
+      1610613203
+    ],
+    [
+      34,
+      1313233442,
+      12910712
+    ],
+    [
+      35,
+      1313233443,
+      3925868558
+    ],
+    [
+      36,
+      1313233444,
+      1145127473
+    ],
+    [
+      37,
+      1313233445,
+      17
+    ],
+    [
+      38,
+      1313233446,
+      0
+    ],
+    [
+      39,
+      1313233447,
+      0
+    ],
+    [
+      40,
+      1313233448,
+      0
+    ],
+    [
+      41,
+      1313233449,
+      571818528
+    ],
+    [
+      42,
+      1313233450,
+      0
+    ],
+    [
+      43,
+      1313233451,
+      49152
+    ],
+    [
+      44,
+      1313233452,
+      1610613203
+    ],
+    [
+      45,
+      1313233453,
+      12910712
+    ],
+    [
+      46,
+      1313233454,
+      0
+    ],
+    [
+      47,
+      1313233455,
+      3925868558
+    ],
+    [
+      48,
+      1313233456,
+      1397048113
+    ]
+  ],
+  "baseline_end": [
+    0,
+    49,
+    49,
+    1313233456,
+    1397048113,
+    2,
+    1056784,
+    0,
+    49,
+    48
+  ],
+  "optional_context_read_observations": [
+    {
+      "name": "SCR",
+      "status": 0,
+      "value": 0,
+      "raw_value_available": true,
+      "own_guarded_UDF_observed": false
+    },
+    {
+      "name": "MVBAR",
+      "status": 0,
+      "value": 571818528,
+      "raw_value_available": true,
+      "own_guarded_UDF_observed": false
+    },
+    {
+      "name": "NSACR",
+      "status": 0,
+      "value": 49152,
+      "raw_value_available": true,
+      "own_guarded_UDF_observed": false
+    }
+  ],
+  "DMA_operations": [
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    220,
+    16
+  ],
+  "DMA_stream_bytes": 1612,
+  "DMA_attempts": 13,
+  "CRC_retries": 0,
+  "own_ARM_bytes": 1476,
+  "own_data_records": 6,
+  "image_name": "notfunk-owned-reader-host-3.183.mzip",
+  "image_bytes": 9472,
+  "image_sha256": "abc07f4a4ccbbc48168b84af1e4d87a2ba08596a23e1d586e6343646f8cf4848",
+  "native_flash_MD5": "a9cd22b6408f327b92f89c0ddee78827",
+  "own_ARM_sha256": "700a4af153a8a191666977cee3439eeee3b93d248b7edaff05f822d5d3ab4754",
+  "ARM_model_cases": 1795,
+  "compiled_PPC_ARM_model_cases": 110,
+  "model_PPC_steps": 68926517,
+  "PPC_radio_BAR_write_counts": {
+    "loader": 39,
+    "baseline_ACK": 49,
+    "service_request": 4,
+    "service_ACK": 13,
+    "total": 105
+  },
+  "PCI_master_before_return": 2,
+  "Transactions_Pending_before_return": 0,
+  "HID0_and_temporary_MAS_restored": true,
+  "TLB_writes": 0,
+  "resident_original_handler_words_after_stock_recovery": [
+    {
+      "address": 6020,
+      "value": 3851431936,
+      "matches_payload": true
+    },
+    {
+      "address": 6024,
+      "value": 3850645520,
+      "matches_payload": true
+    },
+    {
+      "address": 160008,
+      "value": 5624,
+      "matches_payload": true
+    },
+    {
+      "address": 3506642984,
+      "value": 0,
+      "matches_payload": false
+    }
+  ],
+  "post_boot_readback_first_attempt": {
+    "CAPWAP_startup_not_complete": true,
+    "fresh_later_complete_readback_passed": true,
+    "failed_receipt_preserved": true
+  },
+  "private_provenance": [
+    {
+      "receipt_name": "ios-own-firmware-readback-3.186.json",
+      "receipt_sha256": "fa581c51cb855cebbd7f68e8115d489cf22baa64785c43ef89165ca4f986fc6c",
+      "transcript_sha256": "cbcdc0292271c108465f4dcde932c7293c68ab8cfdefd5a3497fba9f75b11375"
+    },
+    {
+      "receipt_name": "ios-own-boot-test-3.187.json",
+      "receipt_sha256": "5d61bfcc7730bfe1bfe703216a064ca36590c948e4fb459fac4cae5b0373fd24",
+      "transcript_sha256": "01db1c32046c0b8e5e67388aa785bcd782d74d68d4ed27f082f46bb83edfe18e"
+    },
+    {
+      "receipt_name": "ios-own-firmware-readback-3.188.json",
+      "receipt_sha256": "576fdb9be3ee3757c0b0a164340ee80d93f3e4892de5c96dbc0c63834fe1239f",
+      "transcript_sha256": "4f9f15bad3b16f62a62d4f90911bf73b3cc9e652c1b4d7ef637bdae2c39c8ed9"
+    },
+    {
+      "receipt_name": "ios-own-firmware-readback-3.188b.json",
+      "receipt_sha256": "f0dae076ff7eb821ed43baae07269f6afe087ecbb4f7402acd9bb9814d91daa0",
+      "transcript_sha256": "ec42a913b298a79fecbc69f60f5909462d3e8c1fce955be695a39b457c93b671"
+    }
+  ],
+  "current_state": {
+    "original_Cisco_IOS_active": true,
+    "original_default_boot_path_unchanged": true,
+    "both_original_radio_interfaces_up": true,
+    "User_EXEC_restored": true,
+    "all_serial_ports_closed": true
+  },
+  "security_register_writes": false,
+  "unknown_peripheral_writes": false,
+  "RF_initialization_or_transmit_command_sent": false,
+  "arbitrary_address_reads_supported_by_own_service": false,
+  "request_payload_is_real_RF_samples": false,
+  "high_address_access_from_own_reset_context_proven": false,
+  "functional_Notfunk_radio_receiver": false,
+  "limits": [
+    "The own service reads only a linked immutable synthetic buffer; it does not expose arbitrary peripheral/high-address access.",
+    "Native GP readbacks prove request/ACK register values; the separate model cases cover dropped, corrupted and unconsumed values.",
+    "The original local read backend and resident ARM handler are a separate reference path, not the own A5 protocol.",
+    "RF initialization, real receive DMA, real samples,5.9GHz/10MHz capability and physical sample timing remain open."
+  ]
+}

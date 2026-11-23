@@ -1,0 +1,220 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T16:59:45.902152+00:00",
+  "hardware_access": false,
+  "original_host_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "original_radio_container_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "independent_reviewer": "notfunk_pruefer",
+  "CLI_local": {
+    "selector": 3,
+    "dump_handler_FILE": 8934988,
+    "selector_field_offset": 2836,
+    "callback_slot_from_interface_state": 985356,
+    "callback_code_VA": 26363548,
+    "callback_FILE": 9574044,
+    "uses_radio_firmware_command_transport": true,
+    "is_direct_PPC_load_only": false
+  },
+  "CLI_memory": {
+    "selector": 1,
+    "branch_FILE": 9574088,
+    "path_FILE": 9574344,
+    "PPC_indexed_load_FILE": 9574368,
+    "maximum_address": 196607,
+    "address_alignment": 4,
+    "base_expression": "B-0x10000",
+    "returned_word_byte_swapped": true
+  },
+  "transport": {
+    "current_numeric_IOS_bus_base_measured": false,
+    "backend_base_expression": "B from interfaceState+0xf0aa4",
+    "backend_fields": {
+      "0x28": "B-0x10000",
+      "0x2c": "B",
+      "0x30": "B+0xc10"
+    },
+    "request_DMA_bytes": 16,
+    "reply_DMA_bytes": 20,
+    "opcode_byte": 5,
+    "action_u32_offset": 4,
+    "action_read_value": 0,
+    "variant_u32_offset": 8,
+    "variant_value": 0,
+    "address_le32_offset": 12,
+    "reply_value_le32_offset": 16,
+    "reply_length_le16_header_offset": 2,
+    "native_command_dispatch_FILE": 9571184
+  },
+  "ARM_handler": {
+    "dispatcher": 10728,
+    "table_base": 159988,
+    "opcode5_slot": 160008,
+    "handler": 5624,
+    "variant0_address_load": 5680,
+    "direct_data_load": 6020,
+    "direct_data_load_word": "e5903000",
+    "reply_store": 6024,
+    "reply_store_word": "e5843010",
+    "reviewed_addresses_take_the_regular_read_path": [
+      0,
+      824,
+      904,
+      3506438144,
+      3506642984
+    ],
+    "runtime_ARM_PC_trace_captured": false
+  },
+  "bounded_request_examples": [
+    {
+      "address": 0,
+      "request_hex": "05001400000000000000000000000000"
+    },
+    {
+      "address": 824,
+      "request_hex": "05001400000000000000000038030000"
+    },
+    {
+      "address": 904,
+      "request_hex": "05001400000000000000000088030000"
+    },
+    {
+      "address": 3506438144,
+      "request_hex": "050014000000000000000000000000d1"
+    },
+    {
+      "address": 3506642984,
+      "request_hex": "050014000000000000000000282003d1"
+    }
+  ],
+  "PPC_small_anchor_words": [
+    {
+      "FILE": 9564208,
+      "word": "3d200192"
+    },
+    {
+      "FILE": 9564216,
+      "word": "3929469c"
+    },
+    {
+      "FILE": 9564224,
+      "word": "913f090c"
+    },
+    {
+      "FILE": 8935272,
+      "word": "8018090c"
+    },
+    {
+      "FILE": 8935292,
+      "word": "4e800421"
+    },
+    {
+      "FILE": 9574088,
+      "word": "419e0100"
+    },
+    {
+      "FILE": 9574100,
+      "word": "38800005"
+    },
+    {
+      "FILE": 9574104,
+      "word": "38a00010"
+    },
+    {
+      "FILE": 9574108,
+      "word": "38c00014"
+    },
+    {
+      "FILE": 9574112,
+      "word": "4bffde8d"
+    },
+    {
+      "FILE": 9574124,
+      "word": "901d0004"
+    },
+    {
+      "FILE": 9574220,
+      "word": "901d0008"
+    },
+    {
+      "FILE": 9574228,
+      "word": "907d000c"
+    },
+    {
+      "FILE": 9574304,
+      "word": "807d0010"
+    },
+    {
+      "FILE": 9574368,
+      "word": "7c69182e"
+    },
+    {
+      "FILE": 9565748,
+      "word": "9b5b0000"
+    },
+    {
+      "FILE": 9565812,
+      "word": "90190030"
+    },
+    {
+      "FILE": 9565816,
+      "word": "b17b0002"
+    }
+  ],
+  "ARM_small_anchor_words": [
+    {
+      "address": 10728,
+      "word": "e30730ec"
+    },
+    {
+      "address": 10732,
+      "word": "e3403002"
+    },
+    {
+      "address": 10736,
+      "word": "e5d52000"
+    },
+    {
+      "address": 10740,
+      "word": "e0833102"
+    },
+    {
+      "address": 10744,
+      "word": "e5933008"
+    },
+    {
+      "address": 10748,
+      "word": "e1a00005"
+    },
+    {
+      "address": 10752,
+      "word": "e12fff33"
+    },
+    {
+      "address": 160008,
+      "word": "000015f8"
+    },
+    {
+      "address": 5680,
+      "word": "e590000c"
+    },
+    {
+      "address": 6020,
+      "word": "e5903000"
+    },
+    {
+      "address": 6024,
+      "word": "e5843010"
+    }
+  ],
+  "public_v7_ABI_is_different": {
+    "MEM_ADDR_ACCESS_opcode": 29,
+    "equal_to_Cisco_byte_opcode5": false
+  },
+  "original_functions_called_or_unknown_MMIO_writes_replayed": false,
+  "limits": [
+    "Static callback and handler anchors bind the tested command to a concrete ARM load path; they do not provide a measured ARM instruction trace.",
+    "Host MMIO is used to transport the firmware command. This differs from the memory selector1 direct PPC aperture load.",
+    "The initial own firmware context can differ from the initialized original runtime; the cause of earlier high-load timeouts is not established.",
+    "The own bounded SRAM service uses its own A5 request format and must not be confused with this original command5 ABI."
+  ]
+}

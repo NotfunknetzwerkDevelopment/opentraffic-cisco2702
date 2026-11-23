@@ -1,0 +1,64 @@
+Notfunk Entwicklungsstand 3.190
+
+Gesicherter eigener SRAM-Datenkanal und Referenz des initialisierten Originals.
+
+Stand 3.190: Eigener begrenzter SRAM-Lesekanal auf beiden Prozessoren nativ bestätigt.
+
+Image notfunk-owned-reader-host-3.183.mzip:9472Byte, zurückgelesene MD5
+a9cd22b6408f327b92f89c0ddee78827. Eigener ARM1476Byte, sechsDatenrecords,
+13DMA-Operationen,1612Streambytes,nullCRC-Retries. Der bewährte Kontextteil
+liefert49Stufen und49ACKs. Danach vier eigene A5-Anfragen: zwei gültige
+Vierwortblöcke und zwei ungültige Anforderungen (Bereich bzw.Anzahl).
+Alle acht eigenen Musterdatenwörter kamen korrekt an, einschließlich0 und
+ffffffff. Statusfolge0/0/2/1, vier Request-Registerreadbacks,13zusätzliche
+ACK-Readbacks, insgesamt62ACKs. Finalcookie52445231. Puffer[5a4,5c4),
+maximalvierWörter proRequest. FalscherOpcode/Sequenz bleibt ohne Bufferload;
+Hostwartezeiten sind begrenzt. Dies ist noch kein Empfänger oder RX-DMA.
+
+1795ARM-Modellfälle und110Fälle mit dem tatsächlich kompilierten PPC-Lader
+bestanden,68.926.517modelliertePPC-Schritte. Neue Servicezweige mussten im
+Modell auf den neuen Bereich begrenzt werden, weil ein älteres TST-Modell
+seinZ-Flag separat führt. Eine alte Checkerannahme zu späteren NZCV-Flags
+wurde ebenfalls korrigiert: der exakte frühere Restaurierungswert bleibt
+geprüft, spätere Requestvergleiche dürfen Flags verändern. Zwei Fehlberichte
+und erste Modellquellen bleiben erhalten. Keine Firmwareänderung für diese
+Modellkorrekturen. Unabhängige statische Prüfung fand keine neuen Codefehler.
+
+Wichtige neue Originalreferenz: IOS bietet zwei unterschiedliche Lesepfade.
+`show interfaces dot11Radio 1 memory ...` nutzt Selektor1 und einen eigenen
+PPC-Aperturload; dort gelesene Nullen sind kein Gegenbeweis zu ARM-Codebytes.
+`... local <Hexadresse> 4` nutzt Selektor3 und Firmwarekommando5,Action0,
+Variant0,Request16/Reply20Byte,AdresseLE32bei+0xc,Ergebnisbei+0x10.
+Der Originaldispatcher führt zum Handler15f8. Für die geprüften Adressen ist
+der reguläre ARM-LDR-Anker1784:E5903000,Reply-Store1788:E5843010 belegt.
+Diese Handlerwörter und Tabellenslot27108=15f8 wurden nach Rückkehr zur
+Originalfirmware zusätzlich resident zurückgelesen; keine ARM-PC-Spur.
+Vier eigene kleine Codekontrollen (0,338,388,d1000000) stimmen mit dem
+Originalabbild überein. Hohe AdresseD1032028 liefert im Originalbetrieb0.
+Sie liegt im bereits belegten ursprünglichen Nullfüllbereich. Das beweist
+noch nicht ihre Zugänglichkeit aus unserem minimalen eigenen Resetkontext.
+
+Die Initialisierung davor ist enger eingegrenzt: Funktion530 führt fünf
+frische geordneteRMWs an80002030/40 mitCountdownhelfer219a4 aus, ohne
+Hardwarebereitschaftsabfrage. Der nachfolgendeBlock113c..1528 hat19Reads,
+81Writes an40Adressen imF0000000-Bereich und14festeCountdowns. Eine eigene
+symbolischeOffline-Prüfung erhält jeden Read als frischen unbekannten Wert;
+keine normalenRW- oder Ready-Semantikannahmen. Keine dieser unbekannten
+Originalinitialisierungswrites wurde übernommen.
+
+Die erste breite CLI-Hilfe führte durch Pager/zusätzlichePrompts zu einer
+fehlgeschlagenen Privilegrücksetzung. Diese ist separat und vollständig
+restauriert. Neuer privaterHelfer175 bindet normale Antworten an das exakte
+Kommandoecho, erhält realeTailbytes und löscht nachInline-Hilfe die unfertige
+Zeile. Acht synthetischeFramingfälle sowie erfolgreiche Livehilfe-/Lesefälle
+sind belegt; alte Fehlerreceipts bleiben erhalten.
+
+Nach dem eigenen Hardwaretest voller bestätigterMonitorreset inOriginalIOS.
+ErsteNachprüfung188 traf erneut auf noch nicht gestartetesCAPWAP und wurde
+mit explizitemWiederholungshinweis abgelehnt. Spätere frische188b bestätigt
+ImageMD5,OriginalBOOT,beideInterfacesup,UserEXEC undCOM15geschlossen.
+Kein physischerPowercycle wird behauptet. SerielleRohlogs/Zugangshelfer privat.
+
+Kein realerFunkempfang,keine echtenSamples,5.9GHz/10MHz oder physischer
+Sampletakt nachgewiesen. EigeneFirmware sendet keineRF-Initialisierung oder
+Sendekommandos und führt keine beliebigen MMIO-/Hochadress-Leseanfragen aus.

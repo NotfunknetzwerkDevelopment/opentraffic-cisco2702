@@ -1,7 +1,5 @@
 # Getestete eigene Diagnoseimages
 
-Aktuell: `notfunk-radio-context-host-3.165.mzip`, 8064 Byte. Es enthält eigenen ARM-Code und den eigenen PPC-Lader. 49 Messstufen und 49 ACK-Rücklesungen wurden auf dem AP bestätigt. [Nativer Beleg](../evidence/native-context-3.171.json).
+Aktuell: `notfunk-owned-reader-host-3.183.mzip`, 9472 Byte. Es enthält den eigenen ARM-SRAM-Lesedienst und den eigenen PPC-Client. Vier Anfragen, acht Musterdatenwörter, zwei erwartete Fehlerantworten und insgesamt 62 ACK-Rücklesungen wurden auf dem AP bestätigt. [Nativer Beleg](../evidence/native-owned-reader-3.189.json).
 
-Das ältere Alignmentimage 3.146 bleibt unverändert. Die Images sind Diagnoseprogramme. Ein funktionsfähiger Notfunk-Empfänger ist noch nicht vorhanden. Nach den Tests wurde die Original-Firmware wiederhergestellt und vollständig nachgeprüft.
-
-19 ARM- und 96 kompilierte PPC/ARM-Modellfälle gehören zum aktuellen Kontextimage. Optionale UDF-Fallbacks für nicht lesbare Kontextregister sind modellgeprüft; die drei Register waren im nativen Lauf direkt lesbar.
+Die früheren Kontext- und Alignmentimages bleiben unverändert. Die Images sind Diagnoseprogramme; ein funktionsfähiger Notfunk-Empfänger ist noch nicht vorhanden. Nach dem Test wurde die Original-Firmware wiederhergestellt und vollständig nachgeprüft.

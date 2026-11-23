@@ -1,0 +1,112 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T16:44:05.456091+00:00",
+  "hardware_access": true,
+  "mode": "Read-only stock IOS local radio-memory commands; no own firmware executed in this probe",
+  "original_radio_container_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "command_family": "show interfaces dot11Radio 1 local <hex-address> 4",
+  "CLI_help_supports_address_and_length": true,
+  "small_requests_only": true,
+  "positive_control_words": [
+    {
+      "address": 0,
+      "value": 3852464948,
+      "matches_original_payload_word": true
+    },
+    {
+      "address": 824,
+      "value": 3852464200,
+      "matches_original_payload_word": true
+    },
+    {
+      "address": 904,
+      "value": 1232,
+      "matches_original_payload_word": true
+    },
+    {
+      "address": 3506438144,
+      "value": 3808443992,
+      "matches_original_payload_word": true
+    }
+  ],
+  "high_zero_range_observation": {
+    "address": 3506642984,
+    "value": 0,
+    "original_static_zero_fill_span": [
+      3506635900,
+      3506673480
+    ],
+    "word_returned_in_running_original_context": true,
+    "is_direct_ARM_LDR_execution_evidence": false
+  },
+  "memory_vs_local_observation": {
+    "memory_0": 0,
+    "memory_338": 0,
+    "local_0": 3852464948,
+    "local_338": 3852464200,
+    "both_backend_address_spaces_assumed_identical": false
+  },
+  "help_session_evolution": {
+    "first_paged_help_attempt_preserved": true,
+    "initial_privilege_cleanup_failed": true,
+    "explicit_later_User_EXEC_recovery_verified": true,
+    "new_command_echo_correlation_cases": 8,
+    "inline_help_cancels_pending_command_without_Enter": true,
+    "successful_narrow_help_and_memory_queries_followed": true
+  },
+  "private_provenance": [
+    {
+      "receipt_name": "ios-radio-memory-help-3.174.json",
+      "receipt_sha256": "b07ff2d93f2d2494b9e9aae8c280f1e8907327c44bbe79c5fd8c835424a4eeaf",
+      "transcript_sha256": "39e8a6f6198ae8d69eb122bc832b518eb594ec339c595d01678f51e0c6982963"
+    },
+    {
+      "receipt_name": "ios-help-recovery-3.174b.json",
+      "receipt_sha256": "2b84a8ee8cfa5fe67d2137febf9edde67c93480d7a66e7e00b52b235bb56465d",
+      "transcript_sha256": "1fb3a02c9e66038400c9661441126fbe704768f2db846d398c3a7e6f04cdfb2a"
+    },
+    {
+      "receipt_name": "ios-radio-memory-help-3.176.json",
+      "receipt_sha256": "80af0ca5e4d3c2cf60498022578011d8d02f1b1cf4862d03a95045e2ee5cd943",
+      "transcript_sha256": "46a29b5a980e779dccbf45f95c30f2c8b465f16f27b934c9d2f90722fcc63cd6"
+    },
+    {
+      "receipt_name": "ios-radio-memory-help-3.176b.json",
+      "receipt_sha256": "0e7f74ea136e3c4ad86357f13ebeaef7b69bfd1d556be81bc3bdba8662591f8b",
+      "transcript_sha256": "a650755ebdb9161b183829cbcb77fa4c27f7b5640c36b2c534508948ef395932"
+    },
+    {
+      "receipt_name": "ios-radio-memory-control-3.177.json",
+      "receipt_sha256": "6edef220145d45eb491070a73467bdb9257abfc9352f1e7ff21dd741a0ef590d",
+      "transcript_sha256": "9787e1d1cae50788e5be5c621eb258e22ba588488817edb26392fb98f3da661b"
+    },
+    {
+      "receipt_name": "ios-radio-memory-control-3.178.json",
+      "receipt_sha256": "3a2082fa391864458f43b4bc067b0e52922ba14249e3ab6182c300e69e97d8d8",
+      "transcript_sha256": "f11e5e3dab36a4009fba532805f18c472b4a84f41e74510ca38b67330ff5f3be"
+    },
+    {
+      "receipt_name": "ios-stock-radio-memory-3.179.json",
+      "receipt_sha256": "49135342ad909fbcc00357294c537f723d91dfae9ce8bd456f61209b792ac8b8",
+      "transcript_sha256": "8d831461d8e049bd69ab7b2e64aa8847a3d5af195e219f12033852d763b55956"
+    }
+  ],
+  "current_state": {
+    "original_Cisco_IOS_active": true,
+    "original_default_boot_path_unchanged": true,
+    "both_original_radio_interfaces_up": true,
+    "User_EXEC_restored": true,
+    "all_serial_ports_closed": true
+  },
+  "RF_or_configuration_command_sent": false,
+  "firmware_reboot_or_new_firmware_installation": false,
+  "high_address_access_from_minimal_own_ARM_context_proven": false,
+  "high_address_mapping_cause_established": false,
+  "real_RF_reception_proven": false,
+  "limits": [
+    "The original IOS local read backend is not yet established as the same bus/access path as an ARM LDR.",
+    "A zero word within the static original zero-fill span is an observation, not proof of which initialization write made that memory accessible.",
+    "Four matching original low/high words establish a useful read reference; the separate memory command returned zeros at the two low controls.",
+    "No unknown original initialization writes were replayed, and no RF receive capability or physical sample clock was demonstrated."
+  ]
+}

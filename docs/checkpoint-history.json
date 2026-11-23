@@ -342,6 +342,13 @@
       "summary": "Native Kontextdiagnose mit 49 Stufen/ACKs und korrigierte originale Reset-/Nullfüllanalyse.",
       "manifest_sha256": "c1e07e3f5af5346ea718b80fcbda11b722fb05c6ac0ba34ee869994731991f1d",
       "verified_file_count": 54
+    },
+    {
+      "version": "3.190",
+      "created_utc": "2026-11-23T17:05:02.774791+00:00",
+      "summary": "Eigener SRAM-Lesekanal nativ geprüft und ursprünglicher hoher Lesepfad geklärt.",
+      "manifest_sha256": "e9f00128386545abe8b2b196b0776bbe1314b4878b033cb1442980972274ad17",
+      "verified_file_count": 64
     }
   ]
 }

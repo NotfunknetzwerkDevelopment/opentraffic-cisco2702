@@ -1,0 +1,352 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T16:42:38.923885+00:00",
+  "hardware_access": false,
+  "original_radio_container_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "early_function": {
+    "entry": 1328,
+    "return": 1452,
+    "ordered_fresh_read_modify_writes": [
+      {
+        "store": 1348,
+        "address": 2147491904,
+        "and_mask": 4294967295,
+        "or_mask": 12288
+      },
+      {
+        "store": 1380,
+        "address": 2147491888,
+        "and_mask": 4294965503,
+        "or_mask": 1536
+      },
+      {
+        "store": 1400,
+        "address": 2147491904,
+        "and_mask": 4294758399,
+        "or_mask": 0
+      },
+      {
+        "store": 1420,
+        "address": 2147491888,
+        "and_mask": 4294967295,
+        "or_mask": 112
+      },
+      {
+        "store": 1440,
+        "address": 2147491888,
+        "and_mask": 4294967295,
+        "or_mask": 4096
+      }
+    ],
+    "delay_call_target": 137636,
+    "delay_call_argument": 1,
+    "delay_calls": [
+      1364,
+      1388,
+      1408,
+      1428,
+      1448
+    ],
+    "delay_helper_RAM_flag": 212628,
+    "delay_loop_iterations_for_argument_one": [
+      2,
+      21
+    ],
+    "MMIO_status_polled": false,
+    "physical_delay_established": false,
+    "register_semantics_established": false
+  },
+  "later_register_block": {
+    "entry": 4412,
+    "return": 5416,
+    "source_window_sha256": "3684d9b626262f097ef77dc1248946a703b11bac09bd07fb69957b717e21932d",
+    "register_base": 4026531840,
+    "read_count": 19,
+    "write_count": 81,
+    "distinct_write_addresses": 40,
+    "fixed_countdown_loops": [
+      {
+        "decrement_instruction": 4844,
+        "iterations": 35001,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 4932,
+        "iterations": 20049,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 4956,
+        "iterations": 20049,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 5020,
+        "iterations": 2049,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 5052,
+        "iterations": 8049,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 5088,
+        "iterations": 804801,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 5124,
+        "iterations": 804801,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 5160,
+        "iterations": 804801,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 5200,
+        "iterations": 8049,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 5240,
+        "iterations": 8049,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 5284,
+        "iterations": 8049,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 5324,
+        "iterations": 2049,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 5364,
+        "iterations": 2049,
+        "status_register_polled": false
+      },
+      {
+        "decrement_instruction": 5396,
+        "iterations": 2049,
+        "status_register_polled": false
+      }
+    ],
+    "modeled_instruction_steps_with_countdown_acceleration": 5060012,
+    "selected_ordered_write_anchors": {
+      "0xf0000300": [
+        {
+          "instruction": 4696,
+          "address": 4026532608,
+          "value_expression": {
+            "fresh_read_index": 2,
+            "read_address": 4026532608,
+            "and_mask": 4294967294,
+            "or_mask": 0
+          }
+        }
+      ],
+      "0xf000031c": [
+        {
+          "instruction": 4708,
+          "address": 4026532636,
+          "value_expression": {
+            "fresh_read_index": 3,
+            "read_address": 4026532636,
+            "and_mask": 4294967295,
+            "or_mask": 33554432
+          }
+        },
+        {
+          "instruction": 4720,
+          "address": 4026532636,
+          "value_expression": {
+            "fresh_read_index": 4,
+            "read_address": 4026532636,
+            "and_mask": 4261412863,
+            "or_mask": 0
+          }
+        },
+        {
+          "instruction": 4732,
+          "address": 4026532636,
+          "value_expression": {
+            "fresh_read_index": 5,
+            "read_address": 4026532636,
+            "and_mask": 4261412863,
+            "or_mask": 0
+          }
+        },
+        {
+          "instruction": 4744,
+          "address": 4026532636,
+          "value_expression": {
+            "fresh_read_index": 6,
+            "read_address": 4026532636,
+            "and_mask": 4294967295,
+            "or_mask": 33554432
+          }
+        },
+        {
+          "instruction": 4756,
+          "address": 4026532636,
+          "value_expression": {
+            "fresh_read_index": 7,
+            "read_address": 4026532636,
+            "and_mask": 4278190079,
+            "or_mask": 0
+          }
+        },
+        {
+          "instruction": 4768,
+          "address": 4026532636,
+          "value_expression": {
+            "fresh_read_index": 8,
+            "read_address": 4026532636,
+            "and_mask": 4294967295,
+            "or_mask": 16777216
+          }
+        },
+        {
+          "instruction": 4780,
+          "address": 4026532636,
+          "value_expression": {
+            "fresh_read_index": 9,
+            "read_address": 4026532636,
+            "and_mask": 4294967295,
+            "or_mask": 16777216
+          }
+        },
+        {
+          "instruction": 4792,
+          "address": 4026532636,
+          "value_expression": {
+            "fresh_read_index": 10,
+            "read_address": 4026532636,
+            "and_mask": 4294967295,
+            "or_mask": 16777216
+          }
+        },
+        {
+          "instruction": 4804,
+          "address": 4026532636,
+          "value_expression": {
+            "fresh_read_index": 11,
+            "read_address": 4026532636,
+            "and_mask": 4294967295,
+            "or_mask": 16777216
+          }
+        },
+        {
+          "instruction": 4816,
+          "address": 4026532636,
+          "value_expression": {
+            "fresh_read_index": 12,
+            "read_address": 4026532636,
+            "and_mask": 4294967295,
+            "or_mask": 16777216
+          }
+        },
+        {
+          "instruction": 4828,
+          "address": 4026532636,
+          "value_expression": {
+            "fresh_read_index": 13,
+            "read_address": 4026532636,
+            "and_mask": 4278190079,
+            "or_mask": 0
+          }
+        },
+        {
+          "instruction": 4992,
+          "address": 4026532636,
+          "value_expression": {
+            "fresh_read_index": 18,
+            "read_address": 4026532636,
+            "and_mask": 4293922815,
+            "or_mask": 487424
+          }
+        }
+      ],
+      "0xf0000320": [
+        {
+          "instruction": 4864,
+          "address": 4026532640,
+          "value_expression": {
+            "fresh_read_index": 14,
+            "read_address": 4026532640,
+            "and_mask": 4294967295,
+            "or_mask": 32768
+          }
+        },
+        {
+          "instruction": 4876,
+          "address": 4026532640,
+          "value_expression": {
+            "fresh_read_index": 15,
+            "read_address": 4026532640,
+            "and_mask": 4294967295,
+            "or_mask": 65536
+          }
+        },
+        {
+          "instruction": 4888,
+          "address": 4026532640,
+          "value_expression": {
+            "fresh_read_index": 16,
+            "read_address": 4026532640,
+            "and_mask": 4294950911,
+            "or_mask": 0
+          }
+        },
+        {
+          "instruction": 4900,
+          "address": 4026532640,
+          "value_expression": {
+            "fresh_read_index": 17,
+            "read_address": 4026532640,
+            "and_mask": 4294959103,
+            "or_mask": 0
+          }
+        }
+      ],
+      "0xf000032c": [
+        {
+          "instruction": 4832,
+          "address": 4026532652,
+          "value_expression": {
+            "constant": 0
+          }
+        },
+        {
+          "instruction": 4836,
+          "address": 4026532652,
+          "value_expression": {
+            "constant": 1
+          }
+        }
+      ]
+    },
+    "all_register_reads_are_fresh_symbolic_inputs": true,
+    "no_read_back_equals_written_value_assumption": true,
+    "readiness_status_poll_or_timeout_found": false,
+    "register_function_established": false,
+    "full_write_sequence_exported": false
+  },
+  "independent_static_review": {
+    "reviewer": "notfunk_pruefer",
+    "scope": "function 0x530 and helper 0x219a4",
+    "files_or_hardware_modified": false
+  },
+  "unknown_peripheral_writes_replayed": false,
+  "limits": [
+    "This interpreter is a focused static symbolic trace, not independent CPU or hardware emulation.",
+    "Original register names, side effects and memory initialization readiness are not established by numerical addresses or elapsed countdowns.",
+    "Read-modify-write ordering and repeated writes are retained; they must not be collapsed to a single presumed final state.",
+    "No original routine or peripheral initialization was executed by this audit."
+  ]
+}

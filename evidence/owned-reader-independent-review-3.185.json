@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "reviewer": "notfunk_pruefer",
+  "mode": "independent read-only static code and fixture review",
+  "new_substantiated_program_defects": [],
+  "hardware_access": false,
+  "reviewer_built_or_ran_models": false,
+  "reviewed_sha256": {
+    "build_owned_reader_3_182.py": "459aca42ee147cf35a4865663240b5ec0bf8a5b773409caaa20202c4331dd943",
+    "firmware-draft-3.182/notfunk_owned_reader.S": "772664d78a10916822fbd4ef9f77dbf3e5e04b853b2f5d76e29efc0a441d4530",
+    "firmware-draft-3.182/notfunk_owned_reader.arm-fixture": "700a4af153a8a191666977cee3439eeee3b93d248b7edaff05f822d5d3ab4754",
+    "firmware-draft-3.183/notfunk_owned_reader_host.c": "1fe62b63a8879338667ddc62cf53cf1648ac2cca39104e5ee3ecbdffa66f4118",
+    "firmware-draft-3.183/notfunk_owned_reader_host.ppc-fixture": "dc5b7f24b6f3899445b1105934c24f4ff379387c20af09456479f313b3419e8d"
+  },
+  "findings": [
+    "Count 1..4 is checked before offset+count<=8; byte fields cannot overflow the 32-bit sum.",
+    "The only service load is post-index LDR within the linked owned buffer [0x5a4,0x5c4). Invalid requests perform no load.",
+    "Four requests, statuses 0/0/2/1, eight words and thirteen extra ACKs match stages49..61.",
+    "Wrong opcode or sequence waits; the host bounds its wait and reports failure.",
+    "No new MMIO or CP15 write destination;13 DMA operations and1612 stream bytes match the linked image."
+  ],
+  "reviewer_extra_arithmetic_check": {
+    "offset_count_field_pairs": 65536,
+    "valid_pairs": 26,
+    "is_CPU_model_execution": false
+  },
+  "private_native_helpers_sha256_only": {
+    "read_before_owned_reader_3_186.py": "a6eacbc67d00438a173c27fd27a2f4fe78d57a7bce92608b7eab3212281dfbb3",
+    "read_owned_reader_back_3_188.py": "fbc653f9f5f1401d12141722ddf6811ac3eb3ab03774c193487b9977c23bed96",
+    "install_owned_reader_3_187.py": "24dca8b4b0b7f9a8a78fe99f9c331f7b83f1fb6fce279b2e426177f47e21acde"
+  },
+  "limits": [
+    "Static review is not native proof; owned test patterns are not RF samples."
+  ]
+}

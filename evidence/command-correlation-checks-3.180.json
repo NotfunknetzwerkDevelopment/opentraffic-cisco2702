@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "name": "stale prompt before current echo",
+      "ok": true
+    },
+    {
+      "name": "wrong echo cannot complete",
+      "ok": true
+    },
+    {
+      "name": "wrong host cannot complete",
+      "ok": true
+    },
+    {
+      "name": "command echo is not a prompt",
+      "ok": true
+    },
+    {
+      "name": "partial echo cannot complete",
+      "ok": true
+    },
+    {
+      "name": "prompt-prefixed exact command",
+      "ok": true
+    },
+    {
+      "name": "disable requires matching echo",
+      "ok": true
+    },
+    {
+      "name": "actual asynchronous tail bytes preserved",
+      "ok": true
+    }
+  ],
+  "hardware_access": false,
+  "private_helper_sha256": "4c22bbcd31f218f583a35eccf8e4578408a5c83546b8049b0e4cd13b4e93cb0e"
+}
