@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "hardware_access": false,
+  "ARM_changed_words": [
+    {
+      "offset": 948,
+      "before": 3808583728,
+      "after": 3808583716
+    },
+    {
+      "offset": 972,
+      "before": 3808583744,
+      "after": 3808583720
+    },
+    {
+      "offset": 996,
+      "before": 3808453376,
+      "after": 3808583724
+    },
+    {
+      "offset": 1000,
+      "before": 3813629952,
+      "after": 3813171200
+    },
+    {
+      "offset": 1020,
+      "before": 3808453404,
+      "after": 3808583752
+    },
+    {
+      "offset": 1024,
+      "before": 3813629952,
+      "after": 3813171200
+    },
+    {
+      "offset": 1044,
+      "before": 3808453408,
+      "after": 3808583728
+    },
+    {
+      "offset": 1048,
+      "before": 3813629952,
+      "after": 3813171200
+    }
+  ],
+  "changed_ARM_words_are_only_address_MOVW_MOVT": true,
+  "ARM_bytes": 1608,
+  "unchanged_str_and_MCR": true,
+  "ARM_model_cases": 1805,
+  "compiled_PPC_ARM_cases": 130,
+  "model_instructions_and_fixtures_are_synthetic": true,
+  "model_PPC_steps": 93233080,
+  "report_wording_correction": "208 narrows the inherited all-read buffer assertion label to request_service_reads_within_owned_buffer. MMIO probe reads are separate. Historical frozen196 is unchanged.",
+  "development_corrections_before_first_build": [
+    "The first generator invocation stopped on the existing frozen194 output path before writing it. New output target corrected to206.",
+    "The bounded205 trace initially rejected BFI and immediate STRH because its masks were too narrow. Both were corrected before producing its first report. No original code was executed.",
+    "The205 report text conditional address was corrected to3009c, matching the already correct numeric store."
+  ],
+  "firmware_changed_for_model_reporting_correction": false,
+  "prior_source_sha256": "85929a333a58abe70a10acf8b974b5ad1bfe149fe0d2f425f42f10b670dbda90",
+  "new_source_sha256": "fcf903bffc82240554f7b0314294495ed814a9dd4d6c4759d785119347ee7254"
+}

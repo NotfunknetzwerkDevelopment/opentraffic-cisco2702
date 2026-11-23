@@ -1,0 +1,552 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T18:43:52.580624+00:00",
+  "hardware_access": true,
+  "own_ARM_and_PPC_native_executed": true,
+  "fixed_register_comparison_complete": true,
+  "comparison": [
+    {
+      "address": 2147491876,
+      "own_value": 0,
+      "stock_value": 251658240,
+      "equal": false
+    },
+    {
+      "address": 2147491880,
+      "own_value": 168430090,
+      "stock_value": 4042322160,
+      "equal": false
+    },
+    {
+      "address": 2147491884,
+      "own_value": 168430090,
+      "stock_value": 4042322160,
+      "equal": false
+    },
+    {
+      "address": 2147491912,
+      "own_value": 16922687,
+      "stock_value": 19806271,
+      "equal": false
+    },
+    {
+      "address": 2147491888,
+      "own_value": 265236,
+      "stock_value": 269940,
+      "equal": false
+    }
+  ],
+  "compare_rows": [
+    [
+      62,
+      1313233726,
+      0
+    ],
+    [
+      63,
+      1313233727,
+      168430090
+    ],
+    [
+      64,
+      1313233728,
+      168430090
+    ],
+    [
+      65,
+      1313233729,
+      16922687
+    ],
+    [
+      66,
+      1313233730,
+      265236
+    ],
+    [
+      67,
+      1313233731,
+      1129140273
+    ]
+  ],
+  "compare_PRE_rows": [],
+  "compare_ACK_rows": [
+    [
+      62,
+      62,
+      62
+    ],
+    [
+      63,
+      63,
+      63
+    ],
+    [
+      64,
+      64,
+      64
+    ],
+    [
+      65,
+      65,
+      65
+    ],
+    [
+      66,
+      66,
+      66
+    ],
+    [
+      67,
+      67,
+      67
+    ]
+  ],
+  "compare_end": [
+    0,
+    6,
+    6,
+    1313233731,
+    1129140273,
+    0,
+    68,
+    2,
+    1056784,
+    6,
+    67
+  ],
+  "baseline_context_stages": 49,
+  "baseline_rows": [
+    [
+      0,
+      1313233664,
+      1094697104
+    ],
+    [
+      1,
+      1313233665,
+      12918904
+    ],
+    [
+      2,
+      1313233666,
+      1610613203
+    ],
+    [
+      3,
+      1313233667,
+      0
+    ],
+    [
+      4,
+      1313233668,
+      3490725890
+    ],
+    [
+      5,
+      1313233669,
+      2986344458
+    ],
+    [
+      6,
+      1313233670,
+      0
+    ],
+    [
+      7,
+      1313233671,
+      2201190403
+    ],
+    [
+      8,
+      1313233672,
+      0
+    ],
+    [
+      9,
+      1313233673,
+      12910712
+    ],
+    [
+      10,
+      1313233674,
+      0
+    ],
+    [
+      11,
+      1313233675,
+      3925868558
+    ],
+    [
+      12,
+      1313233676,
+      2147483647
+    ],
+    [
+      13,
+      1313233677,
+      67108870
+    ],
+    [
+      14,
+      1313233678,
+      0
+    ],
+    [
+      15,
+      1313233679,
+      59
+    ],
+    [
+      16,
+      1313233680,
+      2000123703
+    ],
+    [
+      17,
+      1313233681,
+      1610613203
+    ],
+    [
+      18,
+      1313233682,
+      1610613211
+    ],
+    [
+      19,
+      1313233683,
+      1610613203
+    ],
+    [
+      20,
+      1313233684,
+      424
+    ],
+    [
+      21,
+      1313233685,
+      1610613203
+    ],
+    [
+      22,
+      1313233686,
+      12910712
+    ],
+    [
+      23,
+      1313233687,
+      0
+    ],
+    [
+      24,
+      1313233688,
+      1430537777
+    ],
+    [
+      25,
+      1313233689,
+      12910712
+    ],
+    [
+      26,
+      1313233690,
+      12910714
+    ],
+    [
+      27,
+      1313233691,
+      1610613203
+    ],
+    [
+      28,
+      1313233692,
+      1
+    ],
+    [
+      29,
+      1313233693,
+      1
+    ],
+    [
+      30,
+      1313233694,
+      1610613207
+    ],
+    [
+      31,
+      1313233695,
+      1610613203
+    ],
+    [
+      32,
+      1313233696,
+      548
+    ],
+    [
+      33,
+      1313233697,
+      1610613203
+    ],
+    [
+      34,
+      1313233698,
+      12910712
+    ],
+    [
+      35,
+      1313233699,
+      3925868558
+    ],
+    [
+      36,
+      1313233700,
+      1145127473
+    ],
+    [
+      37,
+      1313233701,
+      17
+    ],
+    [
+      38,
+      1313233702,
+      0
+    ],
+    [
+      39,
+      1313233703,
+      0
+    ],
+    [
+      40,
+      1313233704,
+      0
+    ],
+    [
+      41,
+      1313233705,
+      571818528
+    ],
+    [
+      42,
+      1313233706,
+      0
+    ],
+    [
+      43,
+      1313233707,
+      49152
+    ],
+    [
+      44,
+      1313233708,
+      1610613203
+    ],
+    [
+      45,
+      1313233709,
+      12910712
+    ],
+    [
+      46,
+      1313233710,
+      0
+    ],
+    [
+      47,
+      1313233711,
+      3925868558
+    ],
+    [
+      48,
+      1313233712,
+      1397048113
+    ]
+  ],
+  "baseline_end": [
+    0,
+    49,
+    49,
+    1313233712,
+    1397048113,
+    2,
+    1056784,
+    0,
+    49,
+    48
+  ],
+  "baseline_ACKs": 49,
+  "SRAM_requests": [
+    [
+      0,
+      2768240644,
+      2768240644
+    ],
+    [
+      1,
+      2768307204,
+      2768307204
+    ],
+    [
+      2,
+      2768373506,
+      2768373506
+    ],
+    [
+      3,
+      2768437248,
+      2768437248
+    ]
+  ],
+  "SRAM_status_rows": [
+    [
+      0,
+      49,
+      0
+    ],
+    [
+      1,
+      54,
+      0
+    ],
+    [
+      2,
+      59,
+      2
+    ],
+    [
+      3,
+      60,
+      1
+    ]
+  ],
+  "SRAM_data_rows": [
+    [
+      0,
+      0,
+      1313231426
+    ],
+    [
+      0,
+      1,
+      19088743
+    ],
+    [
+      0,
+      2,
+      2309737967
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      4294967295
+    ],
+    [
+      1,
+      1,
+      2147483648
+    ],
+    [
+      1,
+      2,
+      324508639
+    ],
+    [
+      1,
+      3,
+      610839776
+    ]
+  ],
+  "synthetic_words_received": 8,
+  "invalid_requests_rejected": 2,
+  "request_register_readbacks": 4,
+  "SRAM_service_ACKs": 13,
+  "all_ACK_readbacks": 68,
+  "own_ARM_bytes": 1608,
+  "own_data_records": 7,
+  "DMA_operations": [
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    100,
+    16
+  ],
+  "DMA_attempts": 15,
+  "DMA_stream_bytes": 1764,
+  "CRC_retries": 0,
+  "image_name": "notfunk-init-compare-host-3.207.mzip",
+  "image_bytes": 10368,
+  "image_sha256": "124d51856fb1428fe9604d8128a33f5bff91577643272d678822878b0e46015d",
+  "native_flash_MD5": "fc677bc20c1ba72fb841f40813fce70f",
+  "own_ARM_sha256": "fcf903bffc82240554f7b0314294495ed814a9dd4d6c4759d785119347ee7254",
+  "ARM_model_cases": 1805,
+  "compiled_PPC_ARM_model_cases": 130,
+  "model_PPC_steps": 93233080,
+  "PPC_BAR_writes": {
+    "DMA_loader": 45,
+    "baseline_ACK": 49,
+    "SRAM_requests": 4,
+    "SRAM_ACK": 13,
+    "compare_ACK": 6,
+    "total": 117
+  },
+  "PCI_master_before_return": 2,
+  "Transactions_Pending_before_return": 0,
+  "HID0_and_MAS_restored": true,
+  "TLB_writes": 0,
+  "private_provenance": [
+    {
+      "receipt": "ios-own-firmware-readback-3.211.json",
+      "receipt_sha256": "dfdcb1e4ac9bf675dfc63019c4d1be2a5f7ea375e96cb951d08a0f6f337aa82a",
+      "transcript_sha256": "d7c9d1d65ebbdffc4b0e32bba619415d323fc6bb89e054caefa80676c1658555"
+    },
+    {
+      "receipt": "ios-own-boot-test-3.212.json",
+      "receipt_sha256": "04b65407dd6b4a1a7f0ffa55135ffe9c5eac0ef42dd49e6626402bf7156f7807",
+      "transcript_sha256": "b83c7c4e7c8d7f8bad4ea24066d0fd69eb7b593378b213575bae0a302c90f3df"
+    },
+    {
+      "receipt": "ios-own-firmware-readback-3.213.json",
+      "receipt_sha256": "4c19fb924f8ffa96e7c07da8688fb621f409cd269c39f2a2be1e9ede42ffa58a",
+      "transcript_sha256": "460ff3fbe7e60e4a063bd03aaf58a59cf8a912df7ce921ebd40161c107d2181e"
+    }
+  ],
+  "private_helpers_sha256_only": {
+    "read_prefill_3_211.py": "780eb18948f834bdf7cd287861379b5394b0747e9c9e124427cfe416d0b685e3",
+    "install_prefill_compare_3_212.py": "69baa8ebaf061642b12b8132f1fdbe427813d4c25d4fbdea5e8a7682d910ee06",
+    "read_prefill_3_213.py": "739eff42d67871d04d25f329072b8acfe65944652c1cc531fb03bf7dec3309b8"
+  },
+  "current_state": {
+    "original_Cisco_IOS_active": true,
+    "original_default_boot_path_unchanged": true,
+    "both_original_radio_interfaces_up": true,
+    "User_EXEC_restored": true,
+    "all_serial_ports_closed": true
+  },
+  "unknown_initialization_writes_replayed": false,
+  "RF_initialization_or_transmit_command_sent": false,
+  "high_D103_access_from_own_context_retested": false,
+  "real_RF_reception_proven": false,
+  "functional_Notfunk_radio_receiver": false,
+  "limits": [
+    "Register values are observations of distinct reset/runtime contexts; functions, readiness and causal effects remain unproven.",
+    "Fixed LDR addresses do not expose an arbitrary memory service. Read side effects are not independently established.",
+    "No original initialization writes were copied. No MMU enable was added. The fixed pre-fill readbacks do not establish memory readiness or register semantics.",
+    "Models use synthetic register fixtures and focused owned instruction models, not independent CPU emulation.",
+    "RF initialization, real receive DMA, actual RF samples,5.9GHz/10MHz and physical sample timing remain open."
+  ]
+}

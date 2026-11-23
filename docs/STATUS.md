@@ -1,27 +1,35 @@
-# Entwicklungsstand 3.204
+# Entwicklungsstand 3.215
 
-Letzter nativer Prüfstand: 3.202. Die eigene feste Registerdiagnose wurde vollständig auf dem AP ausgeführt. Die Originalfirmware ist wiederhergestellt und nachgeprüft.
+Die neue eigene Registerdiagnose 206/207 wurde einmalig vollständig auf dem AP ausgeführt. Original-IOS, BOOT, beide Interfaces, User EXEC und Portschluss wurden anschließend vollständig geprüft.
 
 | Prüfung | Ergebnis |
 | --- | --- |
 | Eigener ARM-Code / Datenrecords | 1608 Byte / 7 |
 | DMA-Operationen / Streambytes / CRC-Retries | 15 / 1764 / 0 |
-| Kontextstufen und deren ACKs | 49 |
-| Eigene SRAM-Anfragen / Musterdatenwörter / Fehlerantworten | 4 / 8 / 2 |
-| Neue feste Register-LDRs / zusätzliche ACKs samt Cookie | 5 / 6 |
-| Alle ACK-Readbacks / Request-Readbacks | 68 / 4 |
+| Kontextstufen / alle ACK-Readbacks | 49 / 68 |
+| SRAM-Anfragen / Musterdatenwörter / erwartete Fehlerantworten | 4 / 8 / 2 |
+| Feste Registerlesungen / Cookie | 5 / CMP1, Status 0 |
 | ARM-Modellfälle / kompilierte PPC-ARM-Fälle | 1805 / 130 |
 | Modellierte PPC-Schritte | 93.233.080 |
-| Original-IOS, BOOT, beide Interfaces, User EXEC, Portschluss | vollständig nachgeprüft |
 
-Image `notfunk-init-compare-host-3.195.mzip`, 10368 Byte; auf dem AP bestätigte MD5 `6ddcc8037482822c0b94129aadb76d60`. [Nativer Beleg](../evidence/native-init-compare-3.201.json).
+Image `notfunk-init-compare-host-3.207.mzip`, 10368 Byte; native MD5 `fc677bc20c1ba72fb841f40813fce70f`. [Nativer Beleg](../evidence/native-prefill-compare-3.214.json).
 
-Vier der fünf Registerwerte unterscheiden sich vom Originalbetrieb. [Vergleich, Tabellenreferenz und Grenzen](REGISTER-COMPARISON.md). Die neue Firmware ergänzt feste Lesungen; keine unbekannten Initialisierungswrites, MMU-Aktivierung oder Sendekommandos wurden hinzugefügt. Die hohe Adresse `d1032028` wurde in diesem eigenen Lauf nicht erneut gelesen.
+| Adresse | Eigener Reset | Originalbetrieb |
+| --- | --- | --- |
+| `80002024` | `00000000` | `0f000000` |
+| `80002028` | `0a0a0a0a` | `f0f0f0f0` |
+| `8000202c` | `0a0a0a0a` | `f0f0f0f0` |
+| `80002048` | `0102383f` | `012e383f` |
+| `80002030` | `00040c14` | `00041e74` |
 
-Die unabhängige statische Prüfung fand keinen neuen belastbaren Programmfehler. Eine erste Checkerannahme ließ die zusätzliche absichtlich injizierte DataAbort-Ausnahme nicht zu. Sie wurde korrigiert; exakte frühere Kontextrestaurierung bleibt geprüft. Erster Checker und Fehlbericht sind im Archiv erhalten, die Firmware blieb dafür unverändert. [Modellentwicklung](../evidence/init-compare-model-evolution-3.196.json). Die Modelle verwenden eigene fokussierte Instruktionsmodelle und synthetische Registerwerte, keine unabhängige CPU-Emulation.
+Alle fünf Werte unterscheiden sich. Drei korrespondieren mit festen Stores im Original vor dessen hoher Nullfüllung. Das belegt unterschiedliche Zustände, noch keine Registerfunktion, Bereitschaft oder Ursache des alten Wortlesehängers. Gegen die vorherige eigene Firmware ändern sich ausschließlich acht MOVW/MOVT-Adressworte; STR/MCR und Hostablauf bleiben gleich. Keine unbekannten Initialisierungswrites, MMU-Aktivierung oder RF-Kommandos wurden ergänzt.
 
-Offen sind Registerfunktionen, Voraussetzungen des hohen Speichers, passive RF-Initialisierung, Empfangs-DMA, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt. Es gibt noch keinen funktionsfähigen Notfunk-Empfänger.
+Der neue begrenzte Originaltrace erfasst sechs Calls und 96 unbedingte MMIO-Stores innerhalb von `cd0..dc8` einschließlich der zwei untersuchten Registerfunktionen. Der erste hohe Store ist ein **STRB**, 37580 Nullbytes in `[d103047c,d1039748)`. Der bisherige eigene Hänger betraf einen **Wort-LDR**. Zugriffbreite und Schreiben-vor-Lesen sind getrennte, ungetestete Ursachenhypothesen. [Statischer Trace](../evidence/prefill-path-3.205.json).
 
-Der anschließende Offlinebefund 3.203 belegt einen weiteren Original-OR-`80`-Store an `80002040` bei `1d990`, statisch aus dem Startup über `ff8 → 1da30 → 1da48 → 1d980` erreichbar. Er ergänzt das zuvor fehlende Bit in der hypothetischen Rechnung. Der Call liegt nach der hohen Nullfüllung und dem späteren MMU-Setup; er allein beweist keine Voraussetzung der früheren Nullfüllung. Registerfunktion, tatsächliche Ausführung und Hardwarewirkung sind weiterhin offen. Kein zusätzlicher Hardwarezugriff oder Registerwrite. [Statischer Beleg](../evidence/late-bit7-writer-3.203.json).
+Einfach angehängte D1/D3-Records würden vom eigenen Initial-Lader übersprungen. Das Original verarbeitet hohe Records in einem späteren Commandpfad; daraus folgt keine frühe Bankinitialisierung. [Recordklassen](../evidence/initial-vs-postboot-records-3.214.json).
 
-Alle 51 vorherigen Checkpoints sind unverändert. [Vorheriger Status 3.202](STATUS-3.202.md).
+Die unabhängige Prüfung fand keinen Funktionsblocker. Zwei Berichtspräzisierungen sind vor dem Einfrieren erledigt: RAM-Adressbezeichnung `3009c` und Begrenzung des Bufferbereichs-Flags auf den SRAM-Requestservice. Historische Snapshots bleiben unverändert. Modelle enthalten synthetische Werte und sind keine unabhängige CPU-Emulation.
+
+Offen bleiben Registersemantik, nachgewiesene minimale Speicherinitialisierung, passive RF-Steuerung, Empfangs-DMA, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt. **Es gibt noch keinen funktionsfähigen Notfunk-Empfänger.**
+
+Alle 52 vorherigen Checkpoints sind unverändert. [Vorheriger Stand](STATUS-3.204.md).

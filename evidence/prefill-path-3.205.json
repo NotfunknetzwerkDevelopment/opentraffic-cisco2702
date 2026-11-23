@@ -1,0 +1,227 @@
+{
+  "calls": [
+    {
+      "instruction": 3320,
+      "target": 908,
+      "r0_r1_r2": null
+    },
+    {
+      "instruction": 3332,
+      "target": 940,
+      "r0_r1_r2": null
+    },
+    {
+      "instruction": 3344,
+      "target": 1020,
+      "r0_r1_r2": null
+    },
+    {
+      "instruction": 3348,
+      "target": 1328,
+      "r0_r1_r2": null
+    },
+    {
+      "instruction": 3448,
+      "target": 4412,
+      "r0_r1_r2": null
+    },
+    {
+      "instruction": 3528,
+      "target": 12460,
+      "r0_r1_r2": [
+        3506635900,
+        0,
+        37580
+      ]
+    }
+  ],
+  "direct_stores": [
+    {
+      "instruction": 3300,
+      "address": 2415951880,
+      "width_bits": 32,
+      "condition": null,
+      "constant": 0
+    },
+    {
+      "instruction": 3308,
+      "address": 2415951884,
+      "width_bits": 32,
+      "condition": null,
+      "constant": 4294967295
+    },
+    {
+      "instruction": 3364,
+      "address": 2147491876,
+      "width_bits": 32,
+      "condition": null,
+      "constant": 251658240
+    },
+    {
+      "instruction": 3376,
+      "address": 2147491880,
+      "width_bits": 32,
+      "condition": null,
+      "constant": 4042322160
+    },
+    {
+      "instruction": 3388,
+      "address": 2147491884,
+      "width_bits": 32,
+      "condition": null,
+      "constant": 4042322160
+    },
+    {
+      "instruction": 3404,
+      "address": 2952792576,
+      "width_bits": 16,
+      "constant": 21845,
+      "condition": null
+    },
+    {
+      "instruction": 3412,
+      "address": 2952792580,
+      "width_bits": 16,
+      "constant": 21845,
+      "condition": null
+    },
+    {
+      "instruction": 3424,
+      "address": 2952792588,
+      "width_bits": 16,
+      "constant": 16392,
+      "condition": null
+    },
+    {
+      "instruction": 3436,
+      "address": 2147491912,
+      "width_bits": 32,
+      "condition": null,
+      "fresh_read_expression": {
+        "address": 2147491912,
+        "index": 0,
+        "and_mask": 4261412863,
+        "or_mask": 0
+      }
+    },
+    {
+      "instruction": 3456,
+      "address": 2952792584,
+      "width_bits": 16,
+      "constant": 65535,
+      "condition": null
+    },
+    {
+      "instruction": 3488,
+      "address": 196764,
+      "width_bits": 32,
+      "condition": {
+        "instruction": 3472,
+        "kind": "runtime_byte_equals",
+        "address": 177820,
+        "value": 97,
+        "payload_byte": 56
+      },
+      "constant": 1
+    }
+  ],
+  "direct_reads": [
+    {
+      "instruction": 3428,
+      "address": 2147491912,
+      "width_bits": 32
+    },
+    {
+      "instruction": 3468,
+      "address": 177820,
+      "width_bits": 8
+    }
+  ],
+  "stack": [
+    {
+      "instruction": 3280,
+      "kind": "push_r4_r5_lr"
+    },
+    {
+      "instruction": 3284,
+      "kind": "reserve_12_bytes"
+    }
+  ],
+  "ok": true,
+  "hardware_access": false,
+  "original_container_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "source_window_sha256": "496ebd16d60addaf964e90081ef587d3d58e407c0eab8bd2a4c2e4eb70e29e52",
+  "trace_scope": "A32 cd0 through dc8; exact direct-call set and callee preservation, not the entire reset graph",
+  "direct_unconditional_store_count": 10,
+  "direct_conditional_RAM_store_count": 1,
+  "early_530_MMIO_stores": 5,
+  "later_113c_MMIO_stores": 81,
+  "unconditional_MMIO_stores_in_this_scope": 96,
+  "core_CP15_write_count": 3,
+  "core_CP15_encodings": [
+    {
+      "address": 908,
+      "word": 3994619676
+    },
+    {
+      "address": 912,
+      "word": 3816816641
+    },
+    {
+      "address": 916,
+      "word": 3993571100
+    },
+    {
+      "address": 920,
+      "word": 3778019102
+    },
+    {
+      "address": 940,
+      "word": 3994619678
+    },
+    {
+      "address": 944,
+      "word": 3816816641
+    },
+    {
+      "address": 948,
+      "word": 3993571102
+    },
+    {
+      "address": 952,
+      "word": 3778019102
+    },
+    {
+      "address": 1020,
+      "word": 3818914050
+    },
+    {
+      "address": 1024,
+      "word": 3993571132
+    },
+    {
+      "address": 1028,
+      "word": 3778019102
+    }
+  ],
+  "first_high_fill": {
+    "call": 3528,
+    "function": 12460,
+    "first_store_instruction": 12472,
+    "width_bits": 8,
+    "first_address": 3506635900,
+    "exclusive_end": 3506673480,
+    "byte_count": 37580,
+    "value": 0,
+    "return_after_last_byte": 12484,
+    "actual_hardware_success_measured_in_this_audit": false
+  },
+  "high_data_boot_staging_hypothesis": "Original3.111 separates initial low class from postboot high-record commands; no evidence that simply appending high records to the own initial stream is supported.",
+  "limits": [
+    "Exact numerical addresses, operand widths and call ordering do not establish register functions, readiness or read/write side effects.",
+    "No unknown write is replayed. The original byte fill is statically traced, not executed.",
+    "The conditional store to3009c depends on runtime byte2b69c; payload byte is a reference, not a runtime measurement.",
+    "Earlier reset/Thumb paths outside this bounded function and host postboot command execution require separate evidence.",
+    "No ECC function or causal memory-enable mechanism is established. Byte writes versus own prior word reads are distinct operations."
+  ]
+}

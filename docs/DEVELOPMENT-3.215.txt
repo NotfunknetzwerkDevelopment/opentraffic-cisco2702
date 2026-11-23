@@ -1,0 +1,62 @@
+Gesicherter nativer Vergleich des früheren Initialisierungspfads.
+
+Entwicklungsstand 3.215
+
+Die neue eigene Diagnose 206/207 wurde einmalig vollständig auf dem AP
+ausgeführt. ARM1608Byte, sieben Datenrecords,15DMA-Operationen,1764Streambytes,
+15Versuche und nullCRC-Retries. Image notfunk-init-compare-host-3.207.mzip,10368Byte,
+auf dem AP bestätigte MD5 fc677bc20c1ba72fb841f40813fce70f.
+49Kontextstufen,vier eigene SRAM-Anfragen,achtMusterdatenwörter und zwei
+erwartete Fehlerantworten bleiben korrekt. Fünf feste Register-LDRs plus
+CMP1-Cookie liefern sechs weitere Normal-/ACK-Zeilen;insgesamt68ACKs,
+vierRequest-Readbacks,Status0,nächsteStufe68,letzterACK67. PRE-Marker waren
+im erfolgreichen Lauf zu kurz sichtbar und wurden nicht beobachtet.
+
+Adresse    eigener Reset    Originalbetrieb
+80002024   00000000   0f000000   XOR 0f000000
+80002028   0a0a0a0a   f0f0f0f0   XOR fafafafa
+8000202c   0a0a0a0a   f0f0f0f0   XOR fafafafa
+80002048   0102383f   012e383f   XOR 002c0000
+80002030   00040c14   00041e74   XOR 00001260
+
+Alle alten STR-/MCR-Instruktionen sind unverändert. Nur acht MOVW/MOVT-Worte
+setzen die neue Adressliste. Keine unbekannten Initialisierungswrites,keine
+MMU-Aktivierung oder RF-Kommandos hinzugefügt. Es handelt sich weiterhin um
+eine eigene Diagnose,noch nicht um einen RF-Empfänger. Kein erneuter eigener
+D103-Hochzugriff in diesem Lauf. Vergleichswerte belegen Zustände,keine
+Registerfunktion oder Ursache des früheren Hängers.
+
+1805ARM- und130kompiliertePPC/ARM-Modellfälle,93.233.080PPC-Modellschritte
+bestanden. Unabhängige statische Prüfung210 ohne Funktionsblocker. Zwei
+Berichtspräzisierungen vor dem Einfrieren: bedingter RAM-Store heißt3009c;
+der boolesche Bufferbereichsbeleg in208 ist ausdrücklich auf den SRAM-
+Requestservice beschränkt. Feste MMIO-Lesungen sind gesondert aufgeführt.
+Die alte pauschale Feldbezeichnung in eingefrorenem196 bleibt historisch.
+
+Der begrenzte Originaltrace205 erfasst genau cd0..dc8 mit sechs Calls:
+38c,3ac,3fc,530,113c,30ac. Direkte zehn unbedingte Stores plus ein bedingter
+RAM-Store; mit530 und113c insgesamt96unbedingteMMIO-Stores in diesem Scope.
+R4/R5-Erhalt wurde geprüft. Wichtige exakte Direktwerte:90008008=0,
+9000800c=ffffffff,80002024=0f000000,28/2c=f0f0f0f0. BFI dupliziert F0F0
+in beide Halbwerte;kein bloßes Zero-Extend. STRH anB0000a00/a04 schreibt
+je5555,a0c=4008,a08=ffff.80002048 liest frisch und löscht02000000.
+Vor dem ersten hohen Byte liegen weitere Registerzugriffe;deren Semantik
+und Bereitschaft ist nicht bewiesen. Keine ECC-Bedeutung aus Adressen ableiten.
+
+Originalnullfill30ac schreibt STRB bei30b8:37580Nullbytes in
+[D103047c,D1039748). Das ist ein Byte-Schreibpfad;der alte eigene Hänger
+betraf einen Wort-LDR. Breite und Schreiben-vor-Lesen sind mögliche getrennte
+Unterschiede,ohne Beleg einer kausalen Lösung. Kein Originalcode ausgeführt.
+
+Recordklassen:733Low-Records inklusiveTerminal,3594High-Records(D1/D3).
+Initialfilter wählt Startadressen<=3ffff. Der eigene Initial-Lader überspringt
+höhere Starts ebenfalls;einfaches Anhängen würde keinen hohen Speicher laden.
+Der ursprüngliche Postbootpfad erreicht dagegen Commands52/46/47 für High-
+Records. Das beweist weder frühe Datenresidenz noch implizite ROM-Bankinitialisierung.
+
+Nach dem eigenen Test voller bestätigter Monitorreset zur Originalfirmware.
+Readback213 prüft ImageMD5,OriginalBOOT,beideInterfacesup,UserEXEC und
+COM15geschlossen. Keine physischenPowercycle-Aussagen. Private Zugangshelfer,
+Rohlogs und vollständige Originalimages werden nicht exportiert. Alle52
+vorherigen Checkpoints bleiben unverändert. GitHub-Fortschritt wird lokal
+committed;ohne bestätigtenPush keinen Upload behaupten.

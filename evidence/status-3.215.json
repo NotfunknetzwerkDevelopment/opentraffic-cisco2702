@@ -1,0 +1,95 @@
+{
+  "own_ARM_bytes": 1608,
+  "own_data_records": 7,
+  "DMA_operations": [
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    100,
+    16
+  ],
+  "DMA_stream_bytes": 1764,
+  "DMA_attempts": 15,
+  "CRC_retries": 0,
+  "baseline_context_stages": 49,
+  "synthetic_words_received": 8,
+  "invalid_requests_rejected": 2,
+  "all_ACK_readbacks": 68,
+  "image_name": "notfunk-init-compare-host-3.207.mzip",
+  "image_bytes": 10368,
+  "native_flash_MD5": "fc677bc20c1ba72fb841f40813fce70f",
+  "ARM_model_cases": 1805,
+  "compiled_PPC_ARM_model_cases": 130,
+  "model_PPC_steps": 93233080,
+  "comparison": [
+    {
+      "address": 2147491876,
+      "own_value": 0,
+      "stock_value": 251658240,
+      "equal": false
+    },
+    {
+      "address": 2147491880,
+      "own_value": 168430090,
+      "stock_value": 4042322160,
+      "equal": false
+    },
+    {
+      "address": 2147491884,
+      "own_value": 168430090,
+      "stock_value": 4042322160,
+      "equal": false
+    },
+    {
+      "address": 2147491912,
+      "own_value": 16922687,
+      "stock_value": 19806271,
+      "equal": false
+    },
+    {
+      "address": 2147491888,
+      "own_value": 265236,
+      "stock_value": 269940,
+      "equal": false
+    }
+  ],
+  "ok": true,
+  "milestone": "3.215",
+  "fixed_register_LDRs_completed": 5,
+  "comparison_cookie": 1129140273,
+  "original_Cisco_IOS_active": true,
+  "original_default_boot_path_unchanged": true,
+  "both_original_radio_interfaces_up": true,
+  "User_EXEC_restored": true,
+  "all_serial_ports_closed": true,
+  "pre_fill_direct_calls": 6,
+  "pre_fill_unconditional_MMIO_store_count": 96,
+  "first_high_zero_store_width_bits": 8,
+  "high_zero_range": [
+    3506635900,
+    3506673480
+  ],
+  "initial_loader_supports_high_record_starts": false,
+  "register_function_or_ECC_meaning_established": false,
+  "unknown_initialization_writes_replayed": false,
+  "own_MMU_enable_added": false,
+  "RF_initialization_or_transmit_command_sent": false,
+  "high_D103_access_from_own_context_retested": false,
+  "real_RF_reception_proven": false,
+  "functional_Notfunk_radio_receiver": false,
+  "next_work": [
+    "Compare the now measured pre-fill register differences against exact original operations and establish register meaning/readiness.",
+    "Keep the original byte-fill operation distinct from earlier own word-read stalls; access width and write-before-read remain untested causal hypotheses.",
+    "Do not append high records to the existing initial loader: it skips them. A separate own bounded high-memory path needs explicit evidence and review."
+  ]
+}

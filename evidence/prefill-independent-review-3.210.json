@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "reviewer": "independent read-only agent notfunk_pruefer",
+  "hardware_access": false,
+  "new_substantiated_program_defects": [],
+  "reviewed_sha256": {
+    "firmware-draft-3.206/notfunk_init_compare.S": "8e24966248b179c88cb9b38ad593e9def0c78939a4c68b0062b0113ef6f548b8",
+    "firmware-draft-3.206/notfunk_init_compare.ld": "a069afbdb53452ee5d5a896203990e6675e04b362d24d7663e0e2d5a1c65ddde",
+    "firmware-draft-3.206/notfunk_init_compare.arm-fixture": "fcf903bffc82240554f7b0314294495ed814a9dd4d6c4759d785119347ee7254",
+    "firmware-draft-3.206/notfunk_init_compare.radio-records": "dbfa46580aaca29bd02a769568a47c33a722e038da1ebea953eabdf5412526db",
+    "firmware-draft-3.207/notfunk_init_compare_host.S": "114ac6485f77ecc6151f891ff051125419cc77e161713f82034d837272eae960",
+    "firmware-draft-3.207/notfunk_init_compare_host.c": "11e9a960de1c6ef638b760300b0e39fbd2a85350c3effc28c06fb999034ee3e9",
+    "firmware-draft-3.207/notfunk_init_compare_host.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea",
+    "firmware-draft-3.207/notfunk_init_compare_host.ppc-fixture": "43dcf5666b0b0a4b0e425a1276ff31f696c045612cec277905fd8be078a0ee32",
+    "firmware-draft-3.207/notfunk-init-compare-host-3.207.mzip": "124d51856fb1428fe9604d8128a33f5bff91577643272d678822878b0e46015d"
+  },
+  "findings": [
+    "Only eight ARM MOVW/MOVT words differ from194, representing the five fixed addresses. All stores and MCR words are unchanged.",
+    "Host .S/.ld unchanged; C outside embedded record input changes only the address array. All manifest/source/ELF/fixture/container bindings agree.",
+    "PRE/DSB/LDR/publication and coherent signature/data/signature host checks preserve ordering. Fault/timeout/bad ACK prevent success.",
+    "Full success requires status0, six normal/cookie rows,six ACK readbacks,next stage68,last67; done alone is insufficient.",
+    "Prefill205 addresses/widths/values and R4/R5 preservation agree with original; first high fill uses STRB, no ECC or readiness meaning established."
+  ],
+  "resolved_reporting_findings": [
+    {
+      "severity": "P3",
+      "finding": "Text3309c while numeric store correctly3009c.",
+      "resolution": "Corrected text to3009c in unfrozen205 source and report."
+    },
+    {
+      "severity": "P3",
+      "finding": "Inherited ARM report boolean was worded as applying to all reads.",
+      "resolution": "Narrowed208 checker/report field to request_service_reads_within_owned_buffer; fixed MMIO probes remain separately listed. Earlier frozen196 wording preserved."
+    }
+  ],
+  "firmware_changed_for_reporting_findings": false,
+  "models_are_not_native_proof": true
+}

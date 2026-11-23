@@ -363,6 +363,13 @@
       "summary": "Offlinebeleg des späteren Original-Bit7-Schreibers; native Messungen unverändert.",
       "manifest_sha256": "4837aaf2f46017d02a566177662b53e4221870e2d3ad0ca4bef619309337aef3",
       "verified_file_count": 14
+    },
+    {
+      "version": "3.215",
+      "created_utc": "2026-11-23T18:44:00.204639+00:00",
+      "summary": "Nativer Vergleich früherer Initialisierungsregister und exakter begrenzter Nullfüllpfad.",
+      "manifest_sha256": "788226384b2ba5340eaa0f22e4eaf37303a4b203d9645cd2c8d7b4b03e88e437",
+      "verified_file_count": 57
     }
   ]
 }

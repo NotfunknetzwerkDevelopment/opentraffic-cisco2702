@@ -23,3 +23,19 @@ Keine unbekannten Originalinitialisierungswrites oder eigene MMU-Aktivierung wur
 Ein weiterer Originalzugriff liest `80002040` bei `1d988`, ORRt den frischen Wert mit `80` bei `1d98c` und schreibt ihn bei `1d990` zurück. Der lokale Startup-Pfad `ff8 → 1da30 → 1da48 → 1d980` ist statisch belegt. Damit passt auch der fünfte Wert in der ausdrücklich hypothetischen stabilen RW-Rechnung. [Anker und Grenzen](../evidence/late-bit7-writer-3.203.json).
 
 Dieser Call liegt nach der hohen Nullfüllung und dem späteren MMU-Setup. Er allein kann deshalb die Voraussetzung der früheren Nullfüllung nicht beweisen. Die reale Ausführung und Wirkung wurden nicht gemessen. Benachbarte Bit-7-Stores an `80002048` sind getrennt; dynamische Adresspfade und weitere indirekte Aufrufe bleiben offen. Keine zusätzlichen Hardwarezugriffe oder Initialisierungswrites wurden vorgenommen.
+
+## Früherer Initialisierungspfad: Stand 3.215
+
+Der nächste eigene Test liest eine andere feste Adressliste; der Ablauf mit fünf Ergebnissen, CMP1 und 68 Gesamt-ACKs bleibt gleich.
+
+| Adresse | Eigener Reset | Originalbetrieb |
+| --- | --- | --- |
+| `80002024` | `00000000` | `0f000000` |
+| `80002028` | `0a0a0a0a` | `f0f0f0f0` |
+| `8000202c` | `0a0a0a0a` | `f0f0f0f0` |
+| `80002048` | `0102383f` | `012e383f` |
+| `80002030` | `00040c14` | `00041e74` |
+
+Der statische Originalpfad schreibt vor dem hohen Nullfill unter anderem `80002024=0f000000`, `28/2c=f0f0f0f0`. BFI verdoppelt dabei den 16-Bit-Wert F0F0. Vier STRH-Zugriffe auf B0000a00/a04/a0c/a08 und ein frischer RMW auf 80002048 gehören ebenfalls zu diesem Pfad. Ihre Funktionen sind weiterhin unbekannt; keine dieser Writes wurde in die eigene Firmware kopiert. [Trace](../evidence/prefill-path-3.205.json), [native Messung](../evidence/native-prefill-compare-3.214.json).
+
+Die erste hohe Nullfüllung verwendet STRB. Die frühere eigene Blockade betraf LDR eines Worts. Kein kausaler Beleg für ECC, Zugriffsbreite oder Schreiben-vor-Lesen liegt vor. D1/D3-Daten lassen sich nicht durch einfaches Anhängen an den Initialstrom laden, weil dessen Adressfilter sie überspringt. Dafür wären ein begründeter eigener Datenpfad und weitere Prüfung nötig.

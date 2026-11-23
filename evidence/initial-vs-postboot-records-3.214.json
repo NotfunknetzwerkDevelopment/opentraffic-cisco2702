@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "hardware_access": false,
+  "initial_selection_limit": 262143,
+  "original_low_records": 733,
+  "original_high_records": 3594,
+  "original_high_groups": [
+    "0xd1000000",
+    "0xd3000000"
+  ],
+  "native_class_model_cases": 30,
+  "postboot_high_record_path": {
+    "class_call_FILE": "0x92bf08",
+    "nonzero_class_result_skips_record_FILE": "0x92bf10",
+    "command52_FILE": "0x92bf70",
+    "command46_FILE": "0x92c02c",
+    "command47_FILE": "0x92bea8"
+  },
+  "own_initial_loader_skips_high_record_start_addresses": true,
+  "evidence_sha256": {
+    "firmware-draft-3.111/native-record-classes-3.111.json": "d837689170c5c1c7232285d1408e0828a0efff2e07c0fa8aa386f5dbbed2c06c",
+    "firmware-draft-3.111/native-record-class-check-3.111.json": "bda8a3587081e8ffed6ff3322981f93c820468af83f81e9c3e4cfcd4cd4f08cf",
+    "firmware-draft-3.59/notfunk_radio_fwdl.c": "9a99481e1d4440252cfa744620bbca2a80d6d887f97222d2523f1afa4d22baf2"
+  },
+  "limits": [
+    "Appending D100/D300 records to the current own initial stream would skip them; it is not a supported high-memory loader.",
+    "The historical original host path uses postboot commands52/46/47. That does not demonstrate actual high data residency before the first zero fill.",
+    "Radio ROM internal bank setup and causal readiness are not established by host-side selection. No original high code or command path was executed here."
+  ],
+  "original_host_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "sparse_host_FILE_anchors": [
+    {
+      "FILE": 9618528,
+      "word": 1275006553
+    },
+    {
+      "FILE": 9618532,
+      "word": 797114368
+    },
+    {
+      "FILE": 9618536,
+      "word": 1084096616
+    },
+    {
+      "FILE": 9618592,
+      "word": 2141913620
+    },
+    {
+      "FILE": 9618596,
+      "word": 1275067708
+    },
+    {
+      "FILE": 9618644,
+      "word": 987758592
+    },
+    {
+      "FILE": 9617160,
+      "word": 1275007921
+    },
+    {
+      "FILE": 9617164,
+      "word": 797114368
+    },
+    {
+      "FILE": 9617168,
+      "word": 1084161728
+    }
+  ]
+}

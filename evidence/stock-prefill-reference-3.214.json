@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "hardware_access": true,
+  "stock_register_words": [
+    {
+      "address": 0,
+      "value": 3852464948,
+      "payload_positive_control": true
+    },
+    {
+      "address": 824,
+      "value": 3852464200,
+      "payload_positive_control": true
+    },
+    {
+      "address": 904,
+      "value": 1232,
+      "payload_positive_control": true
+    },
+    {
+      "address": 3506438144,
+      "value": 3808443992,
+      "payload_positive_control": true
+    },
+    {
+      "address": 2147491876,
+      "value": 251658240,
+      "payload_positive_control": false
+    },
+    {
+      "address": 2147491880,
+      "value": 4042322160,
+      "payload_positive_control": false
+    },
+    {
+      "address": 2147491884,
+      "value": 4042322160,
+      "payload_positive_control": false
+    },
+    {
+      "address": 2147491912,
+      "value": 19806271,
+      "payload_positive_control": false
+    },
+    {
+      "address": 2147491888,
+      "value": 269940,
+      "payload_positive_control": false
+    }
+  ],
+  "payload_positive_controls": 4,
+  "original_source_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "private_receipt_sha256": "0e5f8b7ee1fd7e2de7c71b6f5b9fd4b5b227969d8b220fe6c81c6bf63c48afd3",
+  "private_transcript_sha256": "30c26ee6df5c216aa621ab5faaf9a41c43db2fe13634f250b0a3b2e139b74d05",
+  "stock_BOOT_interfaces_UserEXEC_port_verified": true,
+  "new_peripheral_writes": false,
+  "RF_setup_or_transmit_command_sent": false,
+  "limits": [
+    "Stock runtime readbacks match three constants in the static pre-fill path; no runtime PC trace or register semantics is established.",
+    "The later runtime may contain other writers. These observations do not prove the prerequisites of the first high byte store."
+  ]
+}
