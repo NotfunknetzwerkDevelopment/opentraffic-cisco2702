@@ -1,8 +1,7 @@
-# Cisco2702-Notfunk
+# OpenTraffic auf Cisco Aironet 2702 – Entwicklungsprojekt
 
-Eigene experimentelle Notfunk-Firmware für den Cisco AIR-CAP2702I-E-K9.
-Ziel: passiver Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
-**Ein funktionsfähiger Notfunk-Empfänger ist noch nicht vorhanden.**
+Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
+**Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
 ## Aktueller Stand: 3.255
 
@@ -27,6 +26,6 @@ Die aktuelle Projektdokumentation und neue Commit-Nachrichten werden auf Deutsch
 
 ## English summary
 
-**Cisco2702-Notfunk** is a private experimental receive-only firmware project for the Cisco AIR-CAP2702I-E-K9. Milestone **3.255** adds a bounds-checked reader for immutable snapshots of a statically identified Cisco RX transport layout. Its synthetic C selftest passed 14,132 checks on the AP; Windows and focused PPC-model checks also passed. Stock operation was restored and verified. A boot-log line-boundary error was corrected transparently while preserving the failed automation receipt.
+**OpenTraffic on Cisco Aironet 2702** is a private experimental project investigating a receive-only OpenTraffic receiver based on the Cisco AIR-CAP2702I-E-K9. Milestone **3.255** adds a bounds-checked RX snapshot adapter. Its synthetic C self-test passed **14,132 checks on the AP**, with additional Windows C and focused PPC-model tests. Original Cisco operation was restored and verified. Historical failures and corrected test reports remain documented.
 
 **This is not a working radio receiver.** Live-ring ownership, DMA/cache synchronization, high-memory readiness, RF reception, 5.9 GHz / 10 MHz operation and physical sampling remain unproven. The primary documentation is in German; historical evidence is preserved.
