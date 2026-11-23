@@ -1,0 +1,67 @@
+Notfunk Entwicklungsstand 3.202
+
+GesichertervollständigerRegistervergleich undOriginal-Recovery.
+
+Stand 3.202: Eigene feste Registerdiagnose nativ vollständig abgeschlossen.
+
+ARM3.194:1608Byte, eigener Musterdatenpuffer[628,648). Host3.195:
+notfunk-init-compare-host-3.195.mzip,10368Byte, native MD5
+6ddcc8037482822c0b94129aadb76d60. 15DMA-Operationen,1764Streambytes,
+7Datenrecords,15Versuche,nullCRC-Retries. Bewährte49Kontextstufen,
+vierA5-SRAM-Requests,achtMusterdatenwörter und zweiFehlerantworten unverändert
+bestätigt. Danach fünf feste LDRs mit Stufen62..66 und CookieCMP1auf67:
+
+Adresse      eigenerReset  Originalbetrieb
+80002030     00040c14      00041e74
+80002040     00022c2f      00000caf
+f0000300     00030003      00030002
+f000031c     0203333e      0207733e
+f0000320     00019000      00019000
+
+Alle sechs zusätzlichen Normal-/ACK-Zeilen vollständig,Status0,Stufe68,
+letzterACK67. Insgesamt68ACK-Readbacks und4Request-Readbacks;117BAR-Writes
+(45Lader,49KontextACK,4Requests,13SRAM-ACK,6VergleichACK). PCI-Master2,
+TransactionsPending0,HID0/MAS restauriert,keineTLB-Schreiboperation.
+Es wurden keine neuen MMIO-Schreibziele,MMU-Aktivierung oder unbekannten
+Originalinitialisierungswrites hinzugefügt. PRE-Marker wurden im erfolgreichen
+Livevergleich wegen kurzer Sichtbarkeit nicht beobachtet; Normalwerte/ACKs
+sind belegt. Keine erneute eigene HochadresslesungD1032028 in dieser Version.
+
+1805ARM-Modellfälle und130Fälle des tatsächlich kompilierten PPC-Laders,
+93.233.080modelliertePPC-Schritte. Zusätzliche Fälle: fünf Hänger,fünf
+DataAborts,gehaltene/verlorene/falsch zurückgeleseneACKs,legitimeffffffff-Daten,
+falscherCookie undCRC-Fehler der beiden neuenDMA-Operationen. Der erste
+Checker ließ die absichtlich zusätzliche DataAbort-Ausnahme am Ende nicht zu.
+Checkerannahme korrigiert; exakte frühere Kontextrestaurierung bleibt geprüft.
+Erster Checker/Fehlbericht erhalten,keineFirmwareänderung dafür. Modelle
+sind eigene fokussierte Instruktionsmodelle,keine unabhängige CPU-Emulation.
+Unabhängige statische Prüfung197 fand keine neuen belastbaren Codefehler.
+
+Neue Originalreferenz191/193: vierCodekontrollen und achtRegister/RAM-Wörter;
+Tabellenpointer2f898=d0104000 vor und nach sechs passendenDeskriptoren.
+TTBCR0/N0-Profil aus Originalcode,16KiB-Tabelle,46Decoderprüfungen. Für die
+interpretierten Sektionen sind 0,80002030,d0104000,d1032028,d3000000 und
+f000031c identisch abgebildet. Dies sind virtuelle `local`-LDRs,keine
+unabhängigen physischen Tabellenlesungen;D01-Identität ist Teil der bedingten
+Interpretation. AktuelleStock-SCTLR/TTBCR nicht unabhängig gelesen.
+
+Belegter Originalablauf: hoherNullfill bei dc8 vor späterer16KiB-Allokation,
+Builderaufruff5c->5b0 undMMU-Setupf68->1f4. DortTTBCR0,TTBR0aus2f898|2,
+DACR55555555,ACTLR|4,SCTLR|M|Z,ISB. Eine zuvor gemeldeteThumbstelle222 ist
+nur Überlappung zweierA32-Instruktionen;kein bewiesener früherMMU-Schalter.
+FrühereindirekteCallpfade sind nicht vollständig bewiesen. Die bisherige
+Hochadressblockade ist damit nicht als reinesMMU-Mappingproblem erklärt.
+
+ReineOffline-Bitrechnung mit ausdrücklich hypothetisch stabiler normaler
+RW-Semantik: die bekanntenOriginalmasken gleichen vierderfünfRegisterwerte
+rechnerisch an. Bei80002040 bleibtBit7(80)offen. Originalcode liest jedoch
+jedenZwischenwert frisch;Registersemantik,Seiteneffekte,Ready-Signale und
+andereSchreiber sind offen. DieseKonsistenzrechnung rechtfertigt keinen
+Hardwarewrite und beweist keineRegisterfunktion.
+
+Nach einmaligemTest vollständigerMonitorresetzurOriginalfirmware,anschließend
+frischeReadback200:ImageMD5,OriginalBOOT,beideInterfacesup,UserEXEC und
+COM15geschlossen vollständig bestätigt. Kein physischerPowercycle behauptet.
+PrivateKonsolenprotokolle,Zugangshelfer und vollständigeCisco-Abbilder bleiben
+privat. NochkeinrealerFunkempfang,keineRX-DMA,echtenSamples,5.9GHz/10MHz oder
+physischerSampletakt nachgewiesen.

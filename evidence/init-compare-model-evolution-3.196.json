@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "first_checker_sha256": "8ae6eecdce4d2e555e3dbe037c1eb0fe76e03ca891c6107785b8755259ad68fc",
+  "preserved_failures": {
+    "init-compare-host-failure-1795457328426.json": "3097c72055fb912c599baeabba14a9825dba4692d513c1f891bdf9d1651a274a"
+  },
+  "correction": "Allow the deliberately injected additional comparison DataAbort after the successful baseline. Keep exact baseline restoration row44 and baseline returned-exception prefix checked; live final mode is ABT only for that injected case.",
+  "firmware_changed_for_checker_correction": false,
+  "ARM_cases": 1805,
+  "compiled_PPC_ARM_cases": 130,
+  "models_are_focused_owned_models_not_independent_CPU_emulators": true
+}

@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "reviewer": "independent read-only agent notfunk_pruefer",
+  "scope": "Static source/fixture/manifest review; no hardware, builds or model execution by reviewer",
+  "new_substantiated_program_defects": [],
+  "findings": [
+    "Five fixed addresses and PRE/LDR/normal-publication sequence agree with manifest.",
+    "Coherent signature/data/signature sampling ignores PRE payload transitions until a normal result.",
+    "Negative compare exits prevent NFCOREALLDONE1.",
+    "done counts normal rows including cookie before ACK validation; complete success requires status0 and all ACKs.",
+    "Owned buffer [0x628,0x648); no new peripheral write destinations or MMU enable."
+  ],
+  "reviewed_sha256": {
+    "firmware-draft-3.194/notfunk_init_compare.S": "e4ceeb2e05c8405c15d4238810c7bf98a16e964c26e04d058173367c3d63f001",
+    "firmware-draft-3.194/notfunk_init_compare.ld": "a069afbdb53452ee5d5a896203990e6675e04b362d24d7663e0e2d5a1c65ddde",
+    "firmware-draft-3.194/notfunk_init_compare.arm-fixture": "85929a333a58abe70a10acf8b974b5ad1bfe149fe0d2f425f42f10b670dbda90",
+    "firmware-draft-3.194/notfunk_init_compare.radio-records": "7f0631e0640f874cf2be93f6548883109215b480ac9b832fbae9fd26e190a02f",
+    "firmware-draft-3.195/notfunk_init_compare_host.S": "114ac6485f77ecc6151f891ff051125419cc77e161713f82034d837272eae960",
+    "firmware-draft-3.195/notfunk_init_compare_host.c": "d176c4974285e71f8bbe11b0d49bd5ae06e76bab6f7143c2127676493196e7f9",
+    "firmware-draft-3.195/notfunk_init_compare_host.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea",
+    "firmware-draft-3.195/notfunk_init_compare_host.ppc-fixture": "32c1563f881a37527a6e711ae447571a9e2da94a54a0b0c7e8a8c8f89e7ca63b",
+    "firmware-draft-3.195/notfunk-init-compare-host-3.195.mzip": "b6d6d351056a2b96ab9f3c7672099c7659122f061bf01d3806424d5f20dc9bb3"
+  },
+  "hardware_access": false,
+  "functional_RF_receiver_proven": false
+}

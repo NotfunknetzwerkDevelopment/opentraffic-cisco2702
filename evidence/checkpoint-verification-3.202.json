@@ -1,0 +1,391 @@
+{
+  "ok": true,
+  "mode": "read_only_local_checkpoint_verification",
+  "created_utc": "2026-11-23T18:21:14.854480+00:00",
+  "manifest": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\research-3.202-sha256.json",
+  "manifest_sha256": "42175d7701bd7f7c1df54cd862a764727c720aef12e3687aa83d96cd7d936efa",
+  "files": [
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\audit_compare_constraints_3_201.py",
+      "expected_sha256": "4c6e3026d463495ebc2b85b0e40e171d9316b1f0cca6c03d9ccb9766b129aae4",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\audit_init_compare_native_3_201.py",
+      "expected_sha256": "4a0e9ef8d497eafd3baaa5d6a51bf7f52572c17ee400cabe2f8f5bcd1f015f3c",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\audit_stock_init_reference_3_201.py",
+      "expected_sha256": "8599385a03895d5f44edddd92493973c2c0addd90926a1773fc212e50f80b38c",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\build_init_compare_3_194.py",
+      "expected_sha256": "22794db04814a92419e809aff702d00f282c7e404dac27a8c11af5debad74099",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\check_short_descriptor_3_192.py",
+      "expected_sha256": "fd43d021138f66aec052ecada9c474ebed04c08ff6997bf362813cadc1958607",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\checkpoint-3.190-final-verification.json",
+      "expected_sha256": "b2774c29a1d015c2f688d162074d2fd6d5c112d1c146c5539d2136d27d14224a",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\checkpoint-chain-preservation-3.202.json",
+      "expected_sha256": "1c50a3bfa139f29d45e9f301f90a3f21ae0cb922e0d327ff1867bb37322f7103",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\create_init_compare_3_194.py",
+      "expected_sha256": "38c849b33d2140f795fae107e331e7d775cffb9223920ff3350113e851608a41",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\create_init_compare_models_3_196.py",
+      "expected_sha256": "3551460766f0036b8dcb0a4d85886b341fad51474fd23f288c09f569274b09ec",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\finalize_integration_3_202.py",
+      "expected_sha256": "a3fc352d40f16ed0fcd2e5858a0b1b74bffc7197b1b37199d98a90245fea9f78",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.192\\short-descriptor-check-3.192.json",
+      "expected_sha256": "418d616f3730d0ccecfd1d90f0e180083709f7aa2ffbb1650aebde149253f63e",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.194\\notfunk_init_compare.arm-fixture",
+      "expected_sha256": "85929a333a58abe70a10acf8b974b5ad1bfe149fe0d2f425f42f10b670dbda90",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.194\\notfunk_init_compare.elf",
+      "expected_sha256": "e1d5e254b86705dc0d4bf1e2c07129f91adec09b8ec9c6e6749df2b78976c9d0",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.194\\notfunk_init_compare.ld",
+      "expected_sha256": "a069afbdb53452ee5d5a896203990e6675e04b362d24d7663e0e2d5a1c65ddde",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.194\\notfunk_init_compare.o",
+      "expected_sha256": "de088b40728d7ec8ef63e5282aff84efc8d63328c68d837247fb554940ab34f9",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.194\\notfunk_init_compare.radio-records",
+      "expected_sha256": "7f0631e0640f874cf2be93f6548883109215b480ac9b832fbae9fd26e190a02f",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.194\\notfunk_init_compare.S",
+      "expected_sha256": "e4ceeb2e05c8405c15d4238810c7bf98a16e964c26e04d058173367c3d63f001",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.194\\owned-reader-build-3.194.json",
+      "expected_sha256": "eb1cb46ce01ff1357c1c9a5b160007e31b854ffeab007012ff94136f51372d41",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.195\\boot-build-3.195.json",
+      "expected_sha256": "f3eb9532fd31e401b3d4c83e3f8c8c3ed3b024fe03fe5006decb829ffa009ccc",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.195\\notfunk-init-compare-host-3.195.mzip",
+      "expected_sha256": "b6d6d351056a2b96ab9f3c7672099c7659122f061bf01d3806424d5f20dc9bb3",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.195\\notfunk_init_compare_host.asm.o",
+      "expected_sha256": "3eb862f4f0a34366b00fa7282e0bdf7376fc1ae21b1e84c4bdb8ddc58ff5550d",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.195\\notfunk_init_compare_host.c",
+      "expected_sha256": "d176c4974285e71f8bbe11b0d49bd5ae06e76bab6f7143c2127676493196e7f9",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.195\\notfunk_init_compare_host.c.o",
+      "expected_sha256": "543081ede91de78833f6a974eff29d168cbc923084411b15f7d719893b54adde",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.195\\notfunk_init_compare_host.elf",
+      "expected_sha256": "031b92e2932492d4d469094ccce1438d61eecdf95c4f88b35013541386fd7b2e",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.195\\notfunk_init_compare_host.ld",
+      "expected_sha256": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.195\\notfunk_init_compare_host.ppc-fixture",
+      "expected_sha256": "32c1563f881a37527a6e711ae447571a9e2da94a54a0b0c7e8a8c8f89e7ca63b",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.195\\notfunk_init_compare_host.S",
+      "expected_sha256": "114ac6485f77ecc6151f891ff051125419cc77e161713f82034d837272eae960",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.196\\check_init_compare_arm.mjs",
+      "expected_sha256": "c7dc12e3c4ca30ef3b16f4c834fb7938f34d23ca87a50ed7833c65b94891b366",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.196\\check_init_compare_host.mjs",
+      "expected_sha256": "1b7868c16dbf9a742400510dd037c41c3ed8fe1c13bc9db48b39e58b8225eba6",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.196\\check_init_compare_host_first_3_196.mjs",
+      "expected_sha256": "8ae6eecdce4d2e555e3dbe037c1eb0fe76e03ca891c6107785b8755259ad68fc",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.196\\init-compare-arm-check-3.196.json",
+      "expected_sha256": "252ff4bf9d2ccb88c2df8c7745a7ee0ba54340fc4ed03cc084bfd06e69eab429",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.196\\init-compare-host-check-3.196.json",
+      "expected_sha256": "894ee274edf5466b70ada4d15ac2f03fe22c15aba542db399eb76667ac22e87e",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.196\\init-compare-host-failure-1795457328426.json",
+      "expected_sha256": "3097c72055fb912c599baeabba14a9825dba4692d513c1f891bdf9d1651a274a",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.196\\init_compare_arm_model.mjs",
+      "expected_sha256": "b720dae3083c21bfee7026475d320d74fda885b3131b3260dd133bd6c68ec341",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.196\\model-evolution-3.196.json",
+      "expected_sha256": "f67392136f743db13d0a383a2cc4af9c43250937984fd6f283d032e766fd5bc4",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.197\\init-compare-independent-review-3.197.json",
+      "expected_sha256": "3bba7018d12967652a3d630624b3879bfab97a47d7080a051c81000200c8dfdb",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.201\\actual-init-compare-native-3.201.json",
+      "expected_sha256": "a0f25d875fb0fbfe5986bbfc20771c180716f86aa28c975f6ddb6a481246b55d",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.201\\compare-bit-algebra-3.201.json",
+      "expected_sha256": "eb430949336b8bcde5f41564e411d3924e82b37c28cbc95f3b3daa8cb3bbb245",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.201\\stock-init-and-table-reference-3.201.json",
+      "expected_sha256": "7c00c7e15846e3372b2847924f2518a9062a5ef45559ef1f00c530fa4d2ef19e",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.202\\Einsatzstatus-3.202.json",
+      "expected_sha256": "360408e7a18bd5d6ce5dfbdfe8d4954adb979c64d5ac3a8b35c3690565d93c29",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.191.txt",
+      "expected_sha256": "a9c51e8c67c40afcffd4f1433cb4ad28496c4555d41b6b47150b30ceed33ccc8",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.192.txt",
+      "expected_sha256": "a9c51e8c67c40afcffd4f1433cb4ad28496c4555d41b6b47150b30ceed33ccc8",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.193.txt",
+      "expected_sha256": "a9c51e8c67c40afcffd4f1433cb4ad28496c4555d41b6b47150b30ceed33ccc8",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.194.txt",
+      "expected_sha256": "a9c51e8c67c40afcffd4f1433cb4ad28496c4555d41b6b47150b30ceed33ccc8",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.195.txt",
+      "expected_sha256": "a9c51e8c67c40afcffd4f1433cb4ad28496c4555d41b6b47150b30ceed33ccc8",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.196.txt",
+      "expected_sha256": "a9c51e8c67c40afcffd4f1433cb4ad28496c4555d41b6b47150b30ceed33ccc8",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.197.txt",
+      "expected_sha256": "a9c51e8c67c40afcffd4f1433cb4ad28496c4555d41b6b47150b30ceed33ccc8",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.201.txt",
+      "expected_sha256": "a9c51e8c67c40afcffd4f1433cb4ad28496c4555d41b6b47150b30ceed33ccc8",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.202.txt",
+      "expected_sha256": "4056c7a0d32f4f8d30442da7409e70471ada4506cadebb2591aca091467be76c",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\freeze_hardware_checkpoint_3_47.py",
+      "expected_sha256": "4c58243a64cd864b404a9dd20ce519798598792bad619774262520dbabc24016",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Notfunk-Registervergleich-3.202.zip",
+      "expected_sha256": "6567ecb908435a3bb2ed3fb0cb0688ddea9432907cb200301c95c0356c4e15ae",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.191.txt",
+      "expected_sha256": "db0eeb2867125a699a7636bf3c7ac00dd54055d29109d5737d7659feb1ccc5c3",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.192.txt",
+      "expected_sha256": "4be895a2d8632c31c1284ff4cb253fb75d60809b06a956503b3954e3d6e40318",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.193.txt",
+      "expected_sha256": "c49cc8d011c7deefc3e7ce0bd4b5af63702bbf324041aa9be119adcad3516ca0",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.194.txt",
+      "expected_sha256": "929ede21cc990a7bb359710349bd1762001f303b0039df988860550a528cfbf7",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.195.txt",
+      "expected_sha256": "aab60d343a7c85dd69ca3928cea8b66f65ca5c3dbd08a5d087082c9d980f75e0",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.196.txt",
+      "expected_sha256": "e2b3c45739df9de340cc03a338ed67cd037f97c4207574bcdbb16e3d10028717",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.197.txt",
+      "expected_sha256": "74132d05147aac0c68091e1edb35d917297eff14a7a59fa17641729807f84884",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.201.txt",
+      "expected_sha256": "9a6a4ab07f5cb95f24008fdc6ac45d751ce6a8c7ddb0fe35f1b0f217815fbb02",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.202.txt",
+      "expected_sha256": "832322520f5e490d3f5921bc1b4cc750b0b4f9e99cca9a1c8730a0bac6f7e764",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Registervergleich-Paket-3.202.json",
+      "expected_sha256": "7160e20a3d6e2e4d82d42f51ec6f85767bec83f2ce4fa5dee34ea27598d69e61",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\research-3.190-sha256.json",
+      "expected_sha256": "e9f00128386545abe8b2b196b0776bbe1314b4878b033cb1442980972274ad17",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\short_descriptor_3_192.py",
+      "expected_sha256": "3fcf116742fe4cfddc09d4f08f388127a63ac66db8ff2c829cdac57f0c927947",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    }
+  ],
+  "current_unchanged": 63,
+  "superseded_versions_preserved": 0,
+  "hardware_access": false,
+  "files_modified": false
+}

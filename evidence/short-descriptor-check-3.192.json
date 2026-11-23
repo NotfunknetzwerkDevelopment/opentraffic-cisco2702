@@ -1,0 +1,291 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "table_base": 0,
+      "virtual": 0,
+      "entry": 0,
+      "ok": true
+    },
+    {
+      "table_base": 0,
+      "virtual": 2147491888,
+      "entry": 8192,
+      "ok": true
+    },
+    {
+      "table_base": 0,
+      "virtual": 3490725888,
+      "entry": 13316,
+      "ok": true
+    },
+    {
+      "table_base": 0,
+      "virtual": 3506642984,
+      "entry": 13376,
+      "ok": true
+    },
+    {
+      "table_base": 0,
+      "virtual": 3539992576,
+      "entry": 13504,
+      "ok": true
+    },
+    {
+      "table_base": 0,
+      "virtual": 4026532636,
+      "entry": 15360,
+      "ok": true
+    },
+    {
+      "table_base": 0,
+      "virtual": 4294967295,
+      "entry": 16380,
+      "ok": true
+    },
+    {
+      "table_base": 3490725888,
+      "virtual": 0,
+      "entry": 3490725888,
+      "ok": true
+    },
+    {
+      "table_base": 3490725888,
+      "virtual": 2147491888,
+      "entry": 3490734080,
+      "ok": true
+    },
+    {
+      "table_base": 3490725888,
+      "virtual": 3490725888,
+      "entry": 3490739204,
+      "ok": true
+    },
+    {
+      "table_base": 3490725888,
+      "virtual": 3506642984,
+      "entry": 3490739264,
+      "ok": true
+    },
+    {
+      "table_base": 3490725888,
+      "virtual": 3539992576,
+      "entry": 3490739392,
+      "ok": true
+    },
+    {
+      "table_base": 3490725888,
+      "virtual": 4026532636,
+      "entry": 3490741248,
+      "ok": true
+    },
+    {
+      "table_base": 3490725888,
+      "virtual": 4294967295,
+      "entry": 3490742268,
+      "ok": true
+    },
+    {
+      "table_base": 4294950912,
+      "virtual": 0,
+      "entry": 4294950912,
+      "ok": true
+    },
+    {
+      "table_base": 4294950912,
+      "virtual": 2147491888,
+      "entry": 4294959104,
+      "ok": true
+    },
+    {
+      "table_base": 4294950912,
+      "virtual": 3490725888,
+      "entry": 4294964228,
+      "ok": true
+    },
+    {
+      "table_base": 4294950912,
+      "virtual": 3506642984,
+      "entry": 4294964288,
+      "ok": true
+    },
+    {
+      "table_base": 4294950912,
+      "virtual": 3539992576,
+      "entry": 4294964416,
+      "ok": true
+    },
+    {
+      "table_base": 4294950912,
+      "virtual": 4026532636,
+      "entry": 4294966272,
+      "ok": true
+    },
+    {
+      "table_base": 4294950912,
+      "virtual": 4294967295,
+      "entry": 4294967292,
+      "ok": true
+    },
+    {
+      "physical_section": 0,
+      "offset": 0,
+      "translated": 0,
+      "ok": true
+    },
+    {
+      "physical_section": 0,
+      "offset": 4,
+      "translated": 4,
+      "ok": true
+    },
+    {
+      "physical_section": 0,
+      "offset": 204840,
+      "translated": 204840,
+      "ok": true
+    },
+    {
+      "physical_section": 0,
+      "offset": 1048575,
+      "translated": 1048575,
+      "ok": true
+    },
+    {
+      "physical_section": 305135616,
+      "offset": 0,
+      "translated": 305135616,
+      "ok": true
+    },
+    {
+      "physical_section": 305135616,
+      "offset": 4,
+      "translated": 305135620,
+      "ok": true
+    },
+    {
+      "physical_section": 305135616,
+      "offset": 204840,
+      "translated": 305340456,
+      "ok": true
+    },
+    {
+      "physical_section": 305135616,
+      "offset": 1048575,
+      "translated": 306184191,
+      "ok": true
+    },
+    {
+      "physical_section": 3506438144,
+      "offset": 0,
+      "translated": 3506438144,
+      "ok": true
+    },
+    {
+      "physical_section": 3506438144,
+      "offset": 4,
+      "translated": 3506438148,
+      "ok": true
+    },
+    {
+      "physical_section": 3506438144,
+      "offset": 204840,
+      "translated": 3506642984,
+      "ok": true
+    },
+    {
+      "physical_section": 3506438144,
+      "offset": 1048575,
+      "translated": 3507486719,
+      "ok": true
+    },
+    {
+      "physical_section": 4293918720,
+      "offset": 0,
+      "translated": 4293918720,
+      "ok": true
+    },
+    {
+      "physical_section": 4293918720,
+      "offset": 4,
+      "translated": 4293918724,
+      "ok": true
+    },
+    {
+      "physical_section": 4293918720,
+      "offset": 204840,
+      "translated": 4294123560,
+      "ok": true
+    },
+    {
+      "physical_section": 4293918720,
+      "offset": 1048575,
+      "translated": 4294967295,
+      "ok": true
+    },
+    {
+      "name": "independent attribute bits",
+      "ok": true
+    },
+    {
+      "name": "fault",
+      "no_speculative_translation": true,
+      "ok": true
+    },
+    {
+      "name": "coarse_page_table",
+      "no_speculative_translation": true,
+      "ok": true
+    },
+    {
+      "name": "unsupported_PXN_or_reserved_encoding",
+      "no_speculative_translation": true,
+      "ok": true
+    },
+    {
+      "name": "supersection_not_supported",
+      "no_speculative_translation": true,
+      "ok": true
+    },
+    {
+      "name": "reject unsupported profile or bounds",
+      "arguments": [
+        4096,
+        0
+      ],
+      "ok": true
+    },
+    {
+      "name": "reject unsupported profile or bounds",
+      "arguments": [
+        0,
+        0,
+        1
+      ],
+      "ok": true
+    },
+    {
+      "name": "reject unsupported profile or bounds",
+      "arguments": [
+        0,
+        -1
+      ],
+      "ok": true
+    },
+    {
+      "name": "reject unsupported profile or bounds",
+      "arguments": [
+        4294967296,
+        0
+      ],
+      "ok": true
+    }
+  ],
+  "hardware_access": false,
+  "decoder_sha256": "3fcf116742fe4cfddc09d4f08f388127a63ac66db8ff2c829cdac57f0c927947",
+  "profile": "TTBCR=0, short descriptor,1MiB sections; other formats are not speculatively translated",
+  "primary_references": [
+    "https://documentation-service.arm.com/static/5f8daeb7f86e16515cdb8c4e",
+    "https://raw.githubusercontent.com/torvalds/linux/master/arch/arm/include/asm/pgtable-2level-hwdef.h"
+  ]
+}

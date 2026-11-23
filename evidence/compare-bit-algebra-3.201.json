@@ -1,0 +1,226 @@
+{
+  "ok": true,
+  "hardware_access": false,
+  "unknown_initialization_writes_replayed": false,
+  "inputs_sha256": {
+    "firmware-draft-3.180/early-init-footprint-3.180.json": "219c824903b6a2c1f8c7ae389202e75b536959287da875233b9bfcad50639c6c",
+    "firmware-draft-3.201/actual-init-compare-native-3.201.json": "a0f25d875fb0fbfe5986bbfc20771c180716f86aa28c975f6ddb6a481246b55d"
+  },
+  "comparison": [
+    {
+      "address": 2147491888,
+      "own_value": 265236,
+      "stock_value": 269940,
+      "equal": false,
+      "observed_XOR": 4704,
+      "hypothetical_stable_RW_composition": [
+        {
+          "instruction": 1380,
+          "and_mask": 4294965503,
+          "or_mask": 1536,
+          "hypothetical_input": 265236,
+          "hypothetical_output": 265748
+        },
+        {
+          "instruction": 1420,
+          "and_mask": 4294967295,
+          "or_mask": 112,
+          "hypothetical_input": 265748,
+          "hypothetical_output": 265844
+        },
+        {
+          "instruction": 1440,
+          "and_mask": 4294967295,
+          "or_mask": 4096,
+          "hypothetical_input": 265844,
+          "hypothetical_output": 269940
+        }
+      ],
+      "hypothetical_final": 269940,
+      "hypothetical_remaining_XOR_to_stock": 0
+    },
+    {
+      "address": 2147491904,
+      "own_value": 142383,
+      "stock_value": 3247,
+      "equal": false,
+      "observed_XOR": 139392,
+      "hypothetical_stable_RW_composition": [
+        {
+          "instruction": 1348,
+          "and_mask": 4294967295,
+          "or_mask": 12288,
+          "hypothetical_input": 142383,
+          "hypothetical_output": 146479
+        },
+        {
+          "instruction": 1400,
+          "and_mask": 4294758399,
+          "or_mask": 0,
+          "hypothetical_input": 146479,
+          "hypothetical_output": 3119
+        }
+      ],
+      "hypothetical_final": 3119,
+      "hypothetical_remaining_XOR_to_stock": 128
+    },
+    {
+      "address": 4026532608,
+      "own_value": 196611,
+      "stock_value": 196610,
+      "equal": false,
+      "observed_XOR": 1,
+      "hypothetical_stable_RW_composition": [
+        {
+          "instruction": 4696,
+          "and_mask": 4294967294,
+          "or_mask": 0,
+          "hypothetical_input": 196611,
+          "hypothetical_output": 196610
+        }
+      ],
+      "hypothetical_final": 196610,
+      "hypothetical_remaining_XOR_to_stock": 0
+    },
+    {
+      "address": 4026532636,
+      "own_value": 33764158,
+      "stock_value": 34042686,
+      "equal": false,
+      "observed_XOR": 278528,
+      "hypothetical_stable_RW_composition": [
+        {
+          "instruction": 4708,
+          "and_mask": 4294967295,
+          "or_mask": 33554432,
+          "hypothetical_input": 33764158,
+          "hypothetical_output": 33764158
+        },
+        {
+          "instruction": 4720,
+          "and_mask": 4261412863,
+          "or_mask": 0,
+          "hypothetical_input": 33764158,
+          "hypothetical_output": 209726
+        },
+        {
+          "instruction": 4732,
+          "and_mask": 4261412863,
+          "or_mask": 0,
+          "hypothetical_input": 209726,
+          "hypothetical_output": 209726
+        },
+        {
+          "instruction": 4744,
+          "and_mask": 4294967295,
+          "or_mask": 33554432,
+          "hypothetical_input": 209726,
+          "hypothetical_output": 33764158
+        },
+        {
+          "instruction": 4756,
+          "and_mask": 4278190079,
+          "or_mask": 0,
+          "hypothetical_input": 33764158,
+          "hypothetical_output": 33764158
+        },
+        {
+          "instruction": 4768,
+          "and_mask": 4294967295,
+          "or_mask": 16777216,
+          "hypothetical_input": 33764158,
+          "hypothetical_output": 50541374
+        },
+        {
+          "instruction": 4780,
+          "and_mask": 4294967295,
+          "or_mask": 16777216,
+          "hypothetical_input": 50541374,
+          "hypothetical_output": 50541374
+        },
+        {
+          "instruction": 4792,
+          "and_mask": 4294967295,
+          "or_mask": 16777216,
+          "hypothetical_input": 50541374,
+          "hypothetical_output": 50541374
+        },
+        {
+          "instruction": 4804,
+          "and_mask": 4294967295,
+          "or_mask": 16777216,
+          "hypothetical_input": 50541374,
+          "hypothetical_output": 50541374
+        },
+        {
+          "instruction": 4816,
+          "and_mask": 4294967295,
+          "or_mask": 16777216,
+          "hypothetical_input": 50541374,
+          "hypothetical_output": 50541374
+        },
+        {
+          "instruction": 4828,
+          "and_mask": 4278190079,
+          "or_mask": 0,
+          "hypothetical_input": 50541374,
+          "hypothetical_output": 33764158
+        },
+        {
+          "instruction": 4992,
+          "and_mask": 4293922815,
+          "or_mask": 487424,
+          "hypothetical_input": 33764158,
+          "hypothetical_output": 34042686
+        }
+      ],
+      "hypothetical_final": 34042686,
+      "hypothetical_remaining_XOR_to_stock": 0
+    },
+    {
+      "address": 4026532640,
+      "own_value": 102400,
+      "stock_value": 102400,
+      "equal": true,
+      "observed_XOR": 0,
+      "hypothetical_stable_RW_composition": [
+        {
+          "instruction": 4864,
+          "and_mask": 4294967295,
+          "or_mask": 32768,
+          "hypothetical_input": 102400,
+          "hypothetical_output": 102400
+        },
+        {
+          "instruction": 4876,
+          "and_mask": 4294967295,
+          "or_mask": 65536,
+          "hypothetical_input": 102400,
+          "hypothetical_output": 102400
+        },
+        {
+          "instruction": 4888,
+          "and_mask": 4294950911,
+          "or_mask": 0,
+          "hypothetical_input": 102400,
+          "hypothetical_output": 102400
+        },
+        {
+          "instruction": 4900,
+          "and_mask": 4294959103,
+          "or_mask": 0,
+          "hypothetical_input": 102400,
+          "hypothetical_output": 102400
+        }
+      ],
+      "hypothetical_final": 102400,
+      "hypothetical_remaining_XOR_to_stock": 0
+    }
+  ],
+  "explicit_hypothesis": "Only this arithmetic experiment assumes stable ordinary RW storage across fresh reads. This assumption is not established for these registers.",
+  "limits": [
+    "Original code performs fresh reads. This arithmetic fold does not model actual MMIO semantics, device transitions, read side effects, W1C bits, delays, readiness or other writers.",
+    "Matching arithmetic results are consistency observations, not proof of register purpose or an authorized firmware initialization sequence.",
+    "Residual 80002040 bit7 may arise from another writer, device behavior or context; none is established here."
+  ]
+}

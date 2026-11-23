@@ -1,0 +1,399 @@
+{
+  "ok": true,
+  "original_container_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "hardware_access": true,
+  "stock_register_words": [
+    {
+      "address": 0,
+      "value": 3852464948,
+      "payload_positive_control": true
+    },
+    {
+      "address": 824,
+      "value": 3852464200,
+      "payload_positive_control": true
+    },
+    {
+      "address": 904,
+      "value": 1232,
+      "payload_positive_control": true
+    },
+    {
+      "address": 3506438144,
+      "value": 3808443992,
+      "payload_positive_control": true
+    },
+    {
+      "address": 2147491852,
+      "value": 4294967295,
+      "payload_positive_control": false
+    },
+    {
+      "address": 2147491888,
+      "value": 269940,
+      "payload_positive_control": false
+    },
+    {
+      "address": 2147491904,
+      "value": 3247,
+      "payload_positive_control": false
+    },
+    {
+      "address": 4026532608,
+      "value": 196610,
+      "payload_positive_control": false
+    },
+    {
+      "address": 4026532636,
+      "value": 34042686,
+      "payload_positive_control": false
+    },
+    {
+      "address": 4026532640,
+      "value": 102400,
+      "payload_positive_control": false
+    },
+    {
+      "address": 194712,
+      "value": 3490725888,
+      "payload_positive_control": false
+    },
+    {
+      "address": 260848,
+      "value": 16777216,
+      "payload_positive_control": false
+    }
+  ],
+  "positive_controls": 4,
+  "stock_table_observations": [
+    {
+      "name": "table_pointer_before",
+      "address": 194712,
+      "value": 3490725888
+    },
+    {
+      "name": "known_reset_literal",
+      "address": 904,
+      "value": 1232
+    },
+    {
+      "name": "descriptor_000",
+      "address": 3490725888,
+      "value": 5134
+    },
+    {
+      "name": "descriptor_800",
+      "address": 3490734080,
+      "value": 2147484678
+    },
+    {
+      "name": "descriptor_d01",
+      "address": 3490739204,
+      "value": 3490710530
+    },
+    {
+      "name": "descriptor_d10",
+      "address": 3490739264,
+      "value": 3506439170
+    },
+    {
+      "name": "descriptor_d30",
+      "address": 3490739392,
+      "value": 3539993602
+    },
+    {
+      "name": "descriptor_f00",
+      "address": 3490741248,
+      "value": 4026532870
+    },
+    {
+      "name": "high_word_after_descriptors",
+      "address": 3506642984,
+      "value": 0
+    },
+    {
+      "name": "table_pointer_after",
+      "address": 194712,
+      "value": 3490725888
+    }
+  ],
+  "table_descriptors": [
+    {
+      "read_address": 3490725888,
+      "virtual_address_under_test": 0,
+      "raw_descriptor": 5134,
+      "expected_from_static_builder": 5134,
+      "matches_static_builder": true,
+      "conditional_decode": {
+        "raw": 5134,
+        "virtual_address": 0,
+        "physical_address": 0,
+        "kind": "section_1MiB",
+        "section_base": 0,
+        "identity_at_this_address": true,
+        "AP_raw": 1,
+        "domain": 0,
+        "TEX_raw": 1,
+        "C": 1,
+        "B": 1,
+        "XN": 0,
+        "shareable_bit": 0,
+        "not_global": 0,
+        "nonsecure_bit": 0,
+        "fields_are_not_an_effective_permission_decision": true
+      }
+    },
+    {
+      "read_address": 3490734080,
+      "virtual_address_under_test": 2147491888,
+      "raw_descriptor": 2147484678,
+      "expected_from_static_builder": 2147484678,
+      "matches_static_builder": true,
+      "conditional_decode": {
+        "raw": 2147484678,
+        "virtual_address": 2147491888,
+        "physical_address": 2147491888,
+        "kind": "section_1MiB",
+        "section_base": 2147483648,
+        "identity_at_this_address": true,
+        "AP_raw": 1,
+        "domain": 0,
+        "TEX_raw": 0,
+        "C": 0,
+        "B": 1,
+        "XN": 0,
+        "shareable_bit": 0,
+        "not_global": 0,
+        "nonsecure_bit": 0,
+        "fields_are_not_an_effective_permission_decision": true
+      }
+    },
+    {
+      "read_address": 3490739204,
+      "virtual_address_under_test": 3490725888,
+      "raw_descriptor": 3490710530,
+      "expected_from_static_builder": 3490710530,
+      "matches_static_builder": true,
+      "conditional_decode": {
+        "raw": 3490710530,
+        "virtual_address": 3490725888,
+        "physical_address": 3490725888,
+        "kind": "section_1MiB",
+        "section_base": 3490709504,
+        "identity_at_this_address": true,
+        "AP_raw": 1,
+        "domain": 0,
+        "TEX_raw": 0,
+        "C": 0,
+        "B": 0,
+        "XN": 0,
+        "shareable_bit": 0,
+        "not_global": 0,
+        "nonsecure_bit": 0,
+        "fields_are_not_an_effective_permission_decision": true
+      }
+    },
+    {
+      "read_address": 3490739264,
+      "virtual_address_under_test": 3506642984,
+      "raw_descriptor": 3506439170,
+      "expected_from_static_builder": 3506439170,
+      "matches_static_builder": true,
+      "conditional_decode": {
+        "raw": 3506439170,
+        "virtual_address": 3506642984,
+        "physical_address": 3506642984,
+        "kind": "section_1MiB",
+        "section_base": 3506438144,
+        "identity_at_this_address": true,
+        "AP_raw": 1,
+        "domain": 0,
+        "TEX_raw": 0,
+        "C": 0,
+        "B": 0,
+        "XN": 0,
+        "shareable_bit": 0,
+        "not_global": 0,
+        "nonsecure_bit": 0,
+        "fields_are_not_an_effective_permission_decision": true
+      }
+    },
+    {
+      "read_address": 3490739392,
+      "virtual_address_under_test": 3539992576,
+      "raw_descriptor": 3539993602,
+      "expected_from_static_builder": 3539993602,
+      "matches_static_builder": true,
+      "conditional_decode": {
+        "raw": 3539993602,
+        "virtual_address": 3539992576,
+        "physical_address": 3539992576,
+        "kind": "section_1MiB",
+        "section_base": 3539992576,
+        "identity_at_this_address": true,
+        "AP_raw": 1,
+        "domain": 0,
+        "TEX_raw": 0,
+        "C": 0,
+        "B": 0,
+        "XN": 0,
+        "shareable_bit": 0,
+        "not_global": 0,
+        "nonsecure_bit": 0,
+        "fields_are_not_an_effective_permission_decision": true
+      }
+    },
+    {
+      "read_address": 3490741248,
+      "virtual_address_under_test": 4026532636,
+      "raw_descriptor": 4026532870,
+      "expected_from_static_builder": 4026532870,
+      "matches_static_builder": true,
+      "conditional_decode": {
+        "raw": 4026532870,
+        "virtual_address": 4026532636,
+        "physical_address": 4026532636,
+        "kind": "section_1MiB",
+        "section_base": 4026531840,
+        "identity_at_this_address": true,
+        "AP_raw": 1,
+        "domain": 0,
+        "TEX_raw": 0,
+        "C": 0,
+        "B": 1,
+        "XN": 0,
+        "shareable_bit": 0,
+        "not_global": 0,
+        "nonsecure_bit": 0,
+        "fields_are_not_an_effective_permission_decision": true
+      }
+    }
+  ],
+  "table_pointer_before_and_after": 3490725888,
+  "table_allocation_bytes": 16384,
+  "descriptor_cases": 46,
+  "read_backend": "Original firmware command5 action0 variant0, normal ARM LDR anchor0x1784; no measured PC trace",
+  "static_startup": {
+    "zero_fill_call": 3528,
+    "zero_fill_range": [
+      3506635900,
+      3506673480
+    ],
+    "later_allocation_call": 3908,
+    "requested_size_and_alignment": 16384,
+    "allocation_pointer_store": 3920,
+    "nonnull_table_builder_call": 3932,
+    "table_builder": 1456,
+    "later_BLX_to_MMU_setup": 3944,
+    "MMU_setup_entry": 500,
+    "TTBCR_write": 504,
+    "TTBR0_write": 524,
+    "TTBR0_pointer_literal": 888,
+    "TTBR0_pointer_location": 194712,
+    "DACR_write": 532,
+    "DACR_literal": 1431655765,
+    "ACTLR_write": 544,
+    "SCTLR_M_and_Z_write": 560,
+    "ISB": 564,
+    "observed_path_enables_MMU_after_high_zero_fill": true,
+    "earlier_indirect_paths_exhaustively_proven": false,
+    "false_Thumb_candidate_0x222_overlaps_A32": true
+  },
+  "sparse_original_anchors": [
+    {
+      "address": 504,
+      "word": 3993112400
+    },
+    {
+      "address": 524,
+      "word": 3993112336
+    },
+    {
+      "address": 532,
+      "word": 3993177872
+    },
+    {
+      "address": 544,
+      "word": 3993046832
+    },
+    {
+      "address": 560,
+      "word": 3993046800
+    },
+    {
+      "address": 564,
+      "word": 4118802543
+    },
+    {
+      "address": 884,
+      "word": 260848
+    },
+    {
+      "address": 888,
+      "word": 194712
+    },
+    {
+      "address": 892,
+      "word": 1431655765
+    },
+    {
+      "address": 3528,
+      "word": 3778019123
+    },
+    {
+      "address": 3884,
+      "word": 3818916097
+    },
+    {
+      "address": 3888,
+      "word": 3785363456
+    },
+    {
+      "address": 3908,
+      "word": 3778019123
+    },
+    {
+      "address": 3920,
+      "word": 3850567680
+    },
+    {
+      "address": 3924,
+      "word": 3813670912
+    },
+    {
+      "address": 3928,
+      "word": 167772163
+    },
+    {
+      "address": 3932,
+      "word": 3959422355
+    },
+    {
+      "address": 3936,
+      "word": 3808440820
+    },
+    {
+      "address": 3940,
+      "word": 3812634624
+    },
+    {
+      "address": 3944,
+      "word": 3778019123
+    }
+  ],
+  "interpretation_limits": [
+    "local table reads are virtual loads, not independent physical accesses.",
+    "Section interpretation assumes the intended identity mapping for the D01 table location and TTBCR0 profile from source.",
+    "Current stock SCTLR/TTBCR were not independently read. Descriptor attributes are not an effective permission decision.",
+    "The measured entries imply identity at D1032028 under that interpretation; MMU mapping alone is not an established cause of the own-context stall.",
+    "Observed startup enables MMU after high zero fill; this does not prove all earlier indirect call paths.",
+    "Register semantics/read side effects are not independently established. No unknown initialization writes were replayed."
+  ],
+  "private_receipt_sha256": {
+    "ios-stock-init-reference-3.191.json": "7ca045f1526d92839f9d3b01d582ad13c926eb0a5ba06494467d49099194e47a",
+    "ios-stock-translation-3.193.json": "6e5d96eb71a1d35594e04370b57b39581326a919b59cd0cffcb59a4a95242257"
+  },
+  "stock_BOOT_interfaces_UserEXEC_port_verified": true,
+  "unknown_initialization_writes_replayed": false,
+  "real_RF_reception_proven": false
+}

@@ -5,6 +5,6 @@ Gewünschte Sichtbarkeit: **privat**. Der Benutzer bestätigt den erfolgreichen 
 
 Der bisherige Snapshot wurde laut lokalem Git-Pushprotokoll unter `a3062c90e2b28ab8dad7e240a5095e0e48b80a56` übertragen; die Veröffentlichungshinweise folgten unter `0228c4d892a281c40bb6b8495d89541c61f89487`.
 
-Die neuen Meilensteine **3.173 und 3.190** sind lokal gespeichert. Der lesende Git-Zugriff dieser Sitzung konnte `github.com:443` weiterhin nicht erreichen. Der neue Stand ist deshalb noch nicht als remote hochgeladen bestätigt.
+Die neuen Meilensteine **3.173, 3.190 und 3.202** sind lokal gespeichert. Der lesende Git-Zugriff dieser Sitzung konnte `github.com:443` weiterhin nicht erreichen. Der neue Stand ist deshalb noch nicht als remote hochgeladen bestätigt.
 
-Vor dem nächsten Push Sichtbarkeit, Standardbranch und aktuellen Remote-Stand prüfen; vorhandene Änderungen erhalten, kein Force-Push. Alle Snapshot-Prüfsummen aus `evidence/export-inventory-3.190.json` prüfen. Erst einen tatsächlich bestätigten Upload als veröffentlicht eintragen.
+Vor dem nächsten Push Sichtbarkeit, Standardbranch und aktuellen Remote-Stand prüfen; vorhandene Änderungen erhalten, kein Force-Push. Alle Snapshot-Prüfsummen aus `evidence/export-inventory-3.202.json` prüfen. Erst einen tatsächlich bestätigten Upload als veröffentlicht eintragen.

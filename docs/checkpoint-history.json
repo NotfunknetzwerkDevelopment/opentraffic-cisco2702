@@ -349,6 +349,13 @@
       "summary": "Eigener SRAM-Lesekanal nativ geprüft und ursprünglicher hoher Lesepfad geklärt.",
       "manifest_sha256": "e9f00128386545abe8b2b196b0776bbe1314b4878b033cb1442980972274ad17",
       "verified_file_count": 64
+    },
+    {
+      "version": "3.202",
+      "created_utc": "2026-11-23T18:21:14.720734+00:00",
+      "summary": "Nativer fester Registervergleich und bedingte Original-Tabellenreferenz.",
+      "manifest_sha256": "42175d7701bd7f7c1df54cd862a764727c720aef12e3687aa83d96cd7d936efa",
+      "verified_file_count": 63
     }
   ]
 }
