@@ -3,7 +3,7 @@
 This repository records an experimental,owned Notfunk firmware project for Cisco AIR-CAP2702I-E-K9. A functional RF receiver,5.9GHz/10MHz capability and physical sample timing have not yet been demonstrated.
 
 - Read `README.md`, `docs/STATUS.md` and `docs/PROGRESS.md` before changes. For initial GitHub publication,read `docs/PUBLICATION.md`.
-- The user authorized creation of a **private** GitHub repository named `cisco2702-notfunk` in their authenticated account. A local preparation is not proof that the remote repository or upload exists. Verify and record the actual GitHub URL after creation.
+- The user reports that the authorized repository now exists at `https://github.com/NotfunknetzwerkDevelopment/cisco2702-notfunk`. Use that existing target;do not create a duplicate. The requested visibility is **private**. Read its visibility,default branch and current tree before publishing. A configured local remote is not proof of a completed upload. Preserve existing remote changes and never force-push.
 - Record each completed milestone with its evidence and a distinct commit. Distinguish model checks,static reviews,native hardware measurements and unresolved assumptions. Preserve historical failures and frozen archives;add new versions instead of overwriting evidence.
 - Preserve snapshot bytes and hashes. `.gitattributes` disables automatic text conversion deliberately.
 - Do not add private serial-access scripts,raw console transcripts,credentials,tokens,or full original Cisco firmware images. Curated own code,own diagnostic images,numerical evidence and hash provenance are included intentionally.
