@@ -1,11 +1,13 @@
 # GitHub-Veröffentlichung
 
-Repository: https://github.com/NotfunknetzwerkDevelopment/cisco2702-notfunk
-Gewünschte Sichtbarkeit: **privat**. Der Benutzer bestätigt den erfolgreichen bisherigen GitHub-Aufbau und Upload. Branch: `main`.
+Aktuelles Repository nach Benutzeranweisung: https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702
+Gewünschte Sichtbarkeit: **privat**. Branch: `main`. `origin` ist auf die neue Adresse umgestellt; die aktuelle Remote-Sichtbarkeit konnte in dieser Sitzung nicht neu bestätigt werden.
 
 Der bisherige Snapshot wurde laut lokalem Git-Pushprotokoll unter `a3062c90e2b28ab8dad7e240a5095e0e48b80a56` übertragen; die Veröffentlichungshinweise folgten unter `0228c4d892a281c40bb6b8495d89541c61f89487`.
 
-Die neuen Meilensteine **3.173, 3.190, 3.202, 3.204, 3.215, 3.225, 3.235, 3.245 und 3.255** sind lokal gespeichert. Der lesende Git-Zugriff dieser Sitzung konnte `github.com:443` weiterhin nicht erreichen. Der neue Stand ist deshalb noch nicht als remote hochgeladen bestätigt.
+Die Meilensteine **3.173, 3.190, 3.202, 3.204, 3.215, 3.225, 3.235, 3.245 und 3.255** waren beim Abschluss von 3.255 nur lokal bestätigt. Inzwischen enthält der lokale Branch den Merge `4e31909375869525167d677968b3bd90668ca6d7` mit dem OpenTraffic-Projektnamen; auch der lokal gespeicherte Verweis `origin/main` zeigt darauf. Diese vorhandene Trackinginformation ersetzt keine neue Abfrage des GitHub-Servers.
+
+Der erneute `fetch origin` an die neue Adresse scheiterte weiterhin vor der Anmeldung an `github.com:443`. Der aktuelle Remote-Stand und ein Upload aus dieser Sitzung sind deshalb nicht neu bestätigt. Die vom Benutzer zusammengeführten Änderungen und die neue README bleiben erhalten.
 
 Vor dem nächsten Push Sichtbarkeit, Standardbranch und aktuellen Remote-Stand prüfen; vorhandene Änderungen erhalten, kein Force-Push. Alle Snapshot-Prüfsummen aus `evidence/export-inventory-3.255.json` prüfen. Erst einen tatsächlich bestätigten Upload als veröffentlicht eintragen.
 
