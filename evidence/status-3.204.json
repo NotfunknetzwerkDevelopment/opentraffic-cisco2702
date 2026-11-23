@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "milestone": "3.204",
+  "hardware_access_this_milestone": false,
+  "last_native_milestone": "3.202",
+  "last_native_register_comparison_complete": true,
+  "last_native_ACK_readbacks": 68,
+  "late_original_bit7_writer_statically_verified": true,
+  "writer": 121232,
+  "register": 2147491904,
+  "OR_mask": 128,
+  "static_caller_chain": [
+    4088,
+    121392,
+    121416,
+    121216
+  ],
+  "actual_PC_trace": false,
+  "register_function_established": false,
+  "hypothetical_bit_algebra_is_hardware_proof": false,
+  "late_call_alone_proves_early_high_memory_prerequisite": false,
+  "new_unknown_register_writes": false,
+  "new_firmware_installed_in_this_milestone": false,
+  "current_state_from_readback_3_200": {
+    "original_Cisco_IOS_active": true,
+    "original_default_boot_path_unchanged": true,
+    "both_original_radio_interfaces_up": true,
+    "User_EXEC_restored": true,
+    "all_serial_ports_closed": true
+  },
+  "real_RF_reception_proven": false,
+  "functional_Notfunk_radio_receiver": false,
+  "next_work": [
+    "Trace the exact original high-memory zero-fill prerequisites before dc8, distinguishing late post-MMU bit7 setup.",
+    "Resolve semantics and readiness of early 80002030/40 and F000 block without assuming stable RW behavior.",
+    "Only then implement the minimum verified memory setup and test high memory before passive RF/receive DMA work."
+  ]
+}

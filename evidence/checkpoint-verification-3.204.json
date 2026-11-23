@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "mode": "read_only_local_checkpoint_verification",
+  "created_utc": "2026-11-23T18:26:00.821093+00:00",
+  "manifest": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\research-3.204-sha256.json",
+  "manifest_sha256": "4837aaf2f46017d02a566177662b53e4221870e2d3ad0ca4bef619309337aef3",
+  "files": [
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\audit_bit7_startup_3_203.py",
+      "expected_sha256": "a5f67177b3e1881fc813ac1030931ace2ec7fdb22cc15b7efb416862b7477cbe",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\checkpoint-3.202-final-verification.json",
+      "expected_sha256": "e61c2afba03163f9be1440912d695c72f52423e91faa1c13c0097259386c926e",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\checkpoint-chain-preservation-3.204.json",
+      "expected_sha256": "139842d38162c0c5324dce03fe0335d9a2ceb7a92de8047079eed3b8be6a42f1",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\finalize_integration_3_204.py",
+      "expected_sha256": "dd36ba8a21ad7a9ee3f72f3e9c75e3e17f4cca24ea09ce663a36e7268e7638a3",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.203\\late-bit7-writer-3.203.json",
+      "expected_sha256": "bc08ef504654545d55aeb9b52056d430bbae8b588f4730a56b5e78b9f14eb142",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.204\\Einsatzstatus-3.204.json",
+      "expected_sha256": "4d1e52173b295f189ae8769900ffe304b475162a005fc6ac29fd5d040352a72a",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.203.txt",
+      "expected_sha256": "81f54de3c398a9534f13f2929718a67257905f28017a52cb2ea0b37ac536980a",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.204.txt",
+      "expected_sha256": "81f54de3c398a9534f13f2929718a67257905f28017a52cb2ea0b37ac536980a",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\freeze_hardware_checkpoint_3_47.py",
+      "expected_sha256": "4c58243a64cd864b404a9dd20ce519798598792bad619774262520dbabc24016",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Notfunk-Speicherpfad-3.204.zip",
+      "expected_sha256": "aa933d61eed15491b7a93ac8e03ad4b8af45dd48ecf006e8c6e9ce7d235a5737",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.203.txt",
+      "expected_sha256": "2886cedebfe1228ae4c446e0bbedfc1843faa6c8e32f4aa95c42b73642d9f1a8",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.204.txt",
+      "expected_sha256": "33c8ac563eddcb404291562bc9a6a5b3aa22a6ab54451ce749a15f0a4f9d49cb",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\research-3.202-sha256.json",
+      "expected_sha256": "42175d7701bd7f7c1df54cd862a764727c720aef12e3687aa83d96cd7d936efa",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Speicherpfad-Paket-3.204.json",
+      "expected_sha256": "a06c254113259bf4fd5c665e8dcd73f46c9a009f44d7b37ff3d5e7933b710f67",
+      "current_file_matches": true,
+      "status": "current_unchanged"
+    }
+  ],
+  "current_unchanged": 14,
+  "superseded_versions_preserved": 0,
+  "hardware_access": false,
+  "files_modified": false
+}

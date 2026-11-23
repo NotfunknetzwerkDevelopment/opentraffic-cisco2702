@@ -12,8 +12,14 @@ Die eigene Diagnose liest nach dem bewährten Kontext- und SRAM-Test fünf zusä
 
 Alle fünf Ergebnisse und das Cookie wurden nativ bestätigt: Status 0, sechs zusätzliche ACK-Readbacks, letzte Stufe 68. PRE war im erfolgreichen Lauf zu kurz sichtbar und wurde nicht beobachtet. Die Modelle prüfen gesondert Hänger, Aborts, ACK-Probleme, legitime `ffffffff`-Daten und einen falschen Cookie. `done` allein beweist keinen Erfolg, weil es vor der ACK-Prüfung wächst. [Nativer Beleg](../evidence/native-init-compare-3.201.json).
 
-Eine ausdrücklich hypothetische Bitrechnung unter gewöhnlicher stabiler RW-Semantik gleicht mit den bekannten Originalmasken vier Werte rechnerisch an. Bei `80002040` bleibt Bit 7 offen. Tatsächlich liest der Originalcode jeden Zwischenwert frisch; Semantik, Seiteneffekte, Geräteübergänge und andere Schreiber sind nicht bewiesen. Die Rechnung erlaubt keine ungeprüfte Initialisierung. [Bitrechnung und Grenzen](../evidence/compare-bit-algebra-3.201.json).
+Eine ausdrücklich hypothetische Bitrechnung unter gewöhnlicher stabiler RW-Semantik gleicht mit den bekannten Originalmasken vier Werte rechnerisch an. Im Prüfstand 3.202 blieb bei `80002040` Bit 7 offen. Tatsächlich liest der Originalcode jeden Zwischenwert frisch; Semantik, Seiteneffekte, Geräteübergänge und andere Schreiber sind nicht bewiesen. Die Rechnung erlaubt keine ungeprüfte Initialisierung. [Bitrechnung und Grenzen](../evidence/compare-bit-algebra-3.201.json).
 
 Im Originalbetrieb wurden außerdem sechs Tabellenwörter gelesen. Sie passen zum statischen Builder und ergeben unter dessen TTBCR0-/Identitätsannahmen identische Sektionen, auch für `d1032028`. Die Abfragen sind virtuelle `local`-LDRs, keine unabhängigen physischen Tabellenlesungen. Stock-SCTLR/TTBCR wurden nicht direkt gelesen. Der belegte spätere Original-MMU-Aufruf liegt nach der hohen Nullfüllung; frühere indirekte Wege sind nicht vollständig geklärt. Ein reines MMU-Mappingproblem ist damit als Ursache des eigenen Hängers nicht belegt. [Originalreferenz](../evidence/stock-init-and-table-reference-3.201.json).
 
 Keine unbekannten Originalinitialisierungswrites oder eigene MMU-Aktivierung wurden hinzugefügt. Der eigene SRAM-Dienst akzeptiert weiterhin ausschließlich seinen verlinkten Musterpuffer. Es gibt noch keine RF-Initialisierung, Empfangs-DMA oder echten Samples.
+
+## Statische Ergänzung 3.203
+
+Ein weiterer Originalzugriff liest `80002040` bei `1d988`, ORRt den frischen Wert mit `80` bei `1d98c` und schreibt ihn bei `1d990` zurück. Der lokale Startup-Pfad `ff8 → 1da30 → 1da48 → 1d980` ist statisch belegt. Damit passt auch der fünfte Wert in der ausdrücklich hypothetischen stabilen RW-Rechnung. [Anker und Grenzen](../evidence/late-bit7-writer-3.203.json).
+
+Dieser Call liegt nach der hohen Nullfüllung und dem späteren MMU-Setup. Er allein kann deshalb die Voraussetzung der früheren Nullfüllung nicht beweisen. Die reale Ausführung und Wirkung wurden nicht gemessen. Benachbarte Bit-7-Stores an `80002048` sind getrennt; dynamische Adresspfade und weitere indirekte Aufrufe bleiben offen. Keine zusätzlichen Hardwarezugriffe oder Initialisierungswrites wurden vorgenommen.

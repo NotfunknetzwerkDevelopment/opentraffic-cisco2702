@@ -356,6 +356,13 @@
       "summary": "Nativer fester Registervergleich und bedingte Original-Tabellenreferenz.",
       "manifest_sha256": "42175d7701bd7f7c1df54cd862a764727c720aef12e3687aa83d96cd7d936efa",
       "verified_file_count": 63
+    },
+    {
+      "version": "3.204",
+      "created_utc": "2026-11-23T18:26:00.763688+00:00",
+      "summary": "Offlinebeleg des späteren Original-Bit7-Schreibers; native Messungen unverändert.",
+      "manifest_sha256": "4837aaf2f46017d02a566177662b53e4221870e2d3ad0ca4bef619309337aef3",
+      "verified_file_count": 14
     }
   ]
 }

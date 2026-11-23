@@ -1,0 +1,169 @@
+{
+  "ok": true,
+  "hardware_access": false,
+  "new_firmware_executed": false,
+  "reviewer": "independent read-only agent notfunk_pruefer; sparse words and A32 targets recomputed by root audit",
+  "original_container_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "inputs_sha256": {
+    "firmware-draft-3.201/compare-bit-algebra-3.201.json": "eb430949336b8bcde5f41564e411d3924e82b37c28cbc95f3b3daa8cb3bbb245",
+    "firmware-draft-3.201/actual-init-compare-native-3.201.json": "a0f25d875fb0fbfe5986bbfc20771c180716f86aa28c975f6ddb6a481246b55d"
+  },
+  "sparse_A32_anchors": [
+    {
+      "address": 4068,
+      "word": 3778019123
+    },
+    {
+      "address": 4072,
+      "word": 3808428192
+    },
+    {
+      "address": 4076,
+      "word": 3812622339
+    },
+    {
+      "address": 4080,
+      "word": 3809294896
+    },
+    {
+      "address": 4084,
+      "word": 3812634625
+    },
+    {
+      "address": 4088,
+      "word": 3778019123
+    },
+    {
+      "address": 121392,
+      "word": 3912056848
+    },
+    {
+      "address": 121396,
+      "word": 3785375744
+    },
+    {
+      "address": 121400,
+      "word": 3808640660
+    },
+    {
+      "address": 121404,
+      "word": 3812634627
+    },
+    {
+      "address": 121408,
+      "word": 3818921984
+    },
+    {
+      "address": 121412,
+      "word": 3850575872
+    },
+    {
+      "address": 121416,
+      "word": 3959422924
+    },
+    {
+      "address": 121216,
+      "word": 3818928642
+    },
+    {
+      "address": 121220,
+      "word": 3813158912
+    },
+    {
+      "address": 121224,
+      "word": 3851624512
+    },
+    {
+      "address": 121228,
+      "word": 3816956032
+    },
+    {
+      "address": 121232,
+      "word": 3850575936
+    },
+    {
+      "address": 121236,
+      "word": 3818929789
+    },
+    {
+      "address": 121240,
+      "word": 3797102593
+    },
+    {
+      "address": 121244,
+      "word": 452984829
+    },
+    {
+      "address": 121360,
+      "word": 3778019102
+    },
+    {
+      "address": 5868,
+      "word": 3851694096
+    },
+    {
+      "address": 5872,
+      "word": 3850383360
+    },
+    {
+      "address": 124764,
+      "word": 3816956032
+    },
+    {
+      "address": 124768,
+      "word": 3850575944
+    }
+  ],
+  "bit7_RMW": {
+    "entry": 121216,
+    "base": 2147491840,
+    "offset": 64,
+    "address": 2147491904,
+    "load": 121224,
+    "ORR": 121228,
+    "OR_mask": 128,
+    "store": 121232,
+    "fresh_read": true,
+    "following_countdown_iterations": 2000,
+    "physical_delay_established": false
+  },
+  "local_call_chain": {
+    "startup_function": 3280,
+    "after_prior_call_at": 4068,
+    "caller_BLX": 4088,
+    "caller_target": 121392,
+    "argument_r0": 196768,
+    "direct_BL": 121416,
+    "direct_target": 121216,
+    "local_calls_are_unconditional": true,
+    "prior_calls_must_return_for_this_path": true,
+    "static_position_after_high_zero_fill_and_late_MMU_setup": true,
+    "actual_execution_PC_trace": false
+  },
+  "hypothetical_stable_RW_extension": {
+    "input_from_own_measurement": 142383,
+    "after_previous_masks": 3119,
+    "after_additional_OR80": 3247,
+    "stock_observation": 3247,
+    "remaining_XOR": 0,
+    "all_five_previous_arithmetic_comparisons_now_match": true
+  },
+  "negative_controls": {
+    "neighboring_OR80_store_address": 2147491912,
+    "neighboring_store": 124768,
+    "dynamic_command5_write_load_store": [
+      5868,
+      5872
+    ],
+    "dynamic_request_for_80002040_observed": false
+  },
+  "unknown_initialization_writes_replayed": false,
+  "limits": [
+    "This late startup store supplies the missing arithmetic operand; it does not establish register function or hardware causality.",
+    "Its static position after high zero fill makes this late call alone insufficient evidence that bit7 is a prerequisite for that earlier fill.",
+    "Successful runtime execution, prior call returns, physical delay, read side effects and register write semantics were not measured.",
+    "A stable ordinary RW fold is explicitly hypothetical; original intermediate reads may differ.",
+    "Search patterns do not exhaust calculated bases, indirect calls or code/data boundaries. Command5 also has a dynamic write branch; no use for this address was observed.",
+    "No hardware access or firmware change is justified by this static finding alone."
+  ]
+}

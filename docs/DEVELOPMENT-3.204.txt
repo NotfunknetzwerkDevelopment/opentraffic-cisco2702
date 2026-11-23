@@ -1,0 +1,28 @@
+GesicherteOffline-Ergänzung zur erfolgreichen nativenRegisterdiagnose.
+
+Stand3.204: Später Original-Bit7-Schreiber statisch belegt,kein neuerHardwarezugriff.
+
+NativerStand3.202 bleibt unverändert:5Registerlesungen,68ACKs,Image3.195,
+Originalbetrieb überReadback200 vollständig geprüft. Ein unabhängiger lesender
+Prüfer fand einen weiterenA32-Zugriff; Rootaudit203 verifiziert die kleinen
+Instruktionsanker und berechnet MOVW/MOVT-,Immediate- undBL-Ziele erneut.
+
+1d980/1d984 bilden Basis80002000. 1d988 liestfrisch[+40],1d98c ORRt80,
+1d990 schreibt[+40]. Danach festerCountdown2000,keinephysischeZeitbelegung.
+Startupff0/ff4 bilden1da30,ff8:BLXr3. In1da30 ruft1da48 direkt1d980 auf.
+Vorff0 liegtnochCall2334; nachdessenRückkehr istderlokaleAufrufgeradlinig.
+DiePosition liegt nachhoherNullfüllung undspäteremMMU-Setup. Derbelegte
+späteCall allein beweist deshalb keineVoraussetzung derfrüherenNullfüllung.
+
+HypothetischstabilegewöhnlicheRW-Semantik: derzusätzlicheOperand80 liefert
+ausdemfrüherenRechenergebnisc2f genauStockcaf. Allefünf Vergleichswerte sind
+damit rechnerisch konsistent. KeineRegisterfunktion,Gerätebereitschaft oder
+tatsächlicheHardwarewirkung ist bewiesen. DerOriginalcode liestZwischenwerte
+frisch; diesesModell darf nichtalsInitialisierungsvorschrift benutztwerden.
+
+Nachbar-OR80bei1e75c/Store1e760betrifft80002048,nicht2040. Einbekannter
+dynamischerCommand5-Schreibpfad16ec/16f0bleibtoffen;keineentsprechendeRequest
+für2040wurdebeobachtet. SuchmusterdeckenberechneteBasen,indirekteAufrufe
+undCode-/Datengrenzennichtvollständigab. KeinneuerHardwarewrite,keinneuer
+Bootversuch. NächsterSchritt: vorNullfilldc8 tatsächlichnötigeSpeicher-
+initialisierungbelegen;späteBit7-Einrichtungdavontrennen. KeinRF-Empfänger.

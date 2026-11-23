@@ -1,6 +1,6 @@
-# Entwicklungsstand 3.202
+# Entwicklungsstand 3.204
 
-Die eigene feste Registerdiagnose wurde vollständig auf dem AP ausgeführt. Die Originalfirmware ist wiederhergestellt und nachgeprüft.
+Letzter nativer Prüfstand: 3.202. Die eigene feste Registerdiagnose wurde vollständig auf dem AP ausgeführt. Die Originalfirmware ist wiederhergestellt und nachgeprüft.
 
 | Prüfung | Ergebnis |
 | --- | --- |
@@ -22,4 +22,6 @@ Die unabhängige statische Prüfung fand keinen neuen belastbaren Programmfehler
 
 Offen sind Registerfunktionen, Voraussetzungen des hohen Speichers, passive RF-Initialisierung, Empfangs-DMA, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt. Es gibt noch keinen funktionsfähigen Notfunk-Empfänger.
 
-Alle 50 vorherigen Checkpoints sind unverändert. [Vorheriger Status 3.190](STATUS-3.190.md).
+Der anschließende Offlinebefund 3.203 belegt einen weiteren Original-OR-`80`-Store an `80002040` bei `1d990`, statisch aus dem Startup über `ff8 → 1da30 → 1da48 → 1d980` erreichbar. Er ergänzt das zuvor fehlende Bit in der hypothetischen Rechnung. Der Call liegt nach der hohen Nullfüllung und dem späteren MMU-Setup; er allein beweist keine Voraussetzung der früheren Nullfüllung. Registerfunktion, tatsächliche Ausführung und Hardwarewirkung sind weiterhin offen. Kein zusätzlicher Hardwarezugriff oder Registerwrite. [Statischer Beleg](../evidence/late-bit7-writer-3.203.json).
+
+Alle 51 vorherigen Checkpoints sind unverändert. [Vorheriger Status 3.202](STATUS-3.202.md).

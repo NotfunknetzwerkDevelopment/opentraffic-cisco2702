@@ -1,0 +1,93 @@
+{
+  "version": "3.204",
+  "included_work_versions": [
+    "3.203",
+    "3.204"
+  ],
+  "created_utc": "2026-11-23T18:26:00.763688+00:00",
+  "previous_manifest": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\research-3.202-sha256.json",
+  "previous_manifest_sha256": "42175d7701bd7f7c1df54cd862a764727c720aef12e3687aa83d96cd7d936efa",
+  "previous_preservation_report": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\checkpoint-chain-preservation-3.204.json",
+  "mode": "new_artifacts_plus_verified_checkpoint_chain",
+  "files": [
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\audit_bit7_startup_3_203.py",
+      "bytes": 5593,
+      "sha256": "a5f67177b3e1881fc813ac1030931ace2ec7fdb22cc15b7efb416862b7477cbe"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\checkpoint-3.202-final-verification.json",
+      "bytes": 19547,
+      "sha256": "e61c2afba03163f9be1440912d695c72f52423e91faa1c13c0097259386c926e"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\checkpoint-chain-preservation-3.204.json",
+      "bytes": 961869,
+      "sha256": "139842d38162c0c5324dce03fe0335d9a2ceb7a92de8047079eed3b8be6a42f1"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\finalize_integration_3_204.py",
+      "bytes": 5701,
+      "sha256": "dd36ba8a21ad7a9ee3f72f3e9c75e3e17f4cca24ea09ce663a36e7268e7638a3"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.203\\late-bit7-writer-3.203.json",
+      "bytes": 4494,
+      "sha256": "bc08ef504654545d55aeb9b52056d430bbae8b588f4730a56b5e78b9f14eb142"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.204\\Einsatzstatus-3.204.json",
+      "bytes": 1394,
+      "sha256": "4d1e52173b295f189ae8769900ffe304b475162a005fc6ac29fd5d040352a72a"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.203.txt",
+      "bytes": 1272,
+      "sha256": "81f54de3c398a9534f13f2929718a67257905f28017a52cb2ea0b37ac536980a"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Fortsetzung-3.204.txt",
+      "bytes": 1272,
+      "sha256": "81f54de3c398a9534f13f2929718a67257905f28017a52cb2ea0b37ac536980a"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\freeze_hardware_checkpoint_3_47.py",
+      "bytes": 7517,
+      "sha256": "4c58243a64cd864b404a9dd20ce519798598792bad619774262520dbabc24016"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Notfunk-Speicherpfad-3.204.zip",
+      "bytes": 8316276,
+      "sha256": "aa933d61eed15491b7a93ac8e03ad4b8af45dd48ecf006e8c6e9ce7d235a5737"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.203.txt",
+      "bytes": 1756,
+      "sha256": "2886cedebfe1228ae4c446e0bbedfc1843faa6c8e32f4aa95c42b73642d9f1a8"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Projektstand-3.204.txt",
+      "bytes": 1761,
+      "sha256": "33c8ac563eddcb404291562bc9a6a5b3aa22a6ab54451ce749a15f0a4f9d49cb"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\research-3.202-sha256.json",
+      "bytes": 16194,
+      "sha256": "42175d7701bd7f7c1df54cd862a764727c720aef12e3687aa83d96cd7d936efa"
+    },
+    {
+      "path": "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\Speicherpfad-Paket-3.204.json",
+      "bytes": 362298,
+      "sha256": "a06c254113259bf4fd5c665e8dcd73f46c9a009f44d7b37ff3d5e7933b710f67"
+    }
+  ],
+  "hardware_access": false,
+  "PPC_execution": false,
+  "original_firmware_modified": false,
+  "native_worker_installed": false,
+  "binding_enabled": false,
+  "own_diagnostic_files_installed": false,
+  "own_C_decoder_native_tested": false,
+  "functional_Notfunk_radio_receiver": false,
+  "original_default_boot_image_replaced": false
+}
