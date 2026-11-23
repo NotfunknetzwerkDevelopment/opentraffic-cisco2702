@@ -1,0 +1,58 @@
+Gesicherter hoher Byte-Leseversuch und vollständige Original-Recovery.
+
+Entwicklungsstand 3.225: Byte-/Wortvergleich mit begrenztem Teilergebnis.
+
+Die eigene Firmware217/218 lief einmalig auf dem AP. Image
+notfunk-init-compare-host-3.218.mzip,10368Byte, auf dem AP bestätigte MD5
+45524bc5bb22e72ef06b0e4ab3fa6e67. ARM1608Byte,7Datenrecords,15DMA-Operationen,
+1764Streambytes,15Versuche,nullCRC-Retries. Die49Kontextstufen und der
+eigeneSRAM-Dienst mit4Requests,8Musterdatenwörtern und2Fehlerantworten
+sind vollständig. Danach war die niedrige LDRB-Kontrolle ausAdresse0
+korrekt:0e,Stufe62,ACK62. Insgesamt63ACK-Readbacks und4Request-Readbacks.
+
+Geplante feste Probes:
+62 LDRB[0]                 eigener niedriger Code als Bytekontrolle
+63 LDRB[D1032028]          dieselbe hohe Adresse wie im früheren Worttest
+64 LDR [D1032028]          nach erfolgreicher Byteantwort
+65 LDRB[D103047c]          Anfang des Original-Nullfüllbereichs
+66 LDR [0]                 niedrige Wortkontrolle
+67 CMP1-Cookie
+
+Nativ kam nur Stufe62 als Normalantwort. Vor Stufe63 wurde die passende
+PRE-Signatur mitAdresseD1032028 beobachtet; innerhalb der begrenzten
+Hostpolls folgte keine Normalantwort. Hoststatus-704,done1,ACK1,stage63,
+letzterACK62. Kein vollständiger Probe-/Cookie-Abschluss. Die späteren
+Probes64..66 sind nicht bestätigt. Es wurde kein eigener hoher Speicher-
+store hinzugefügt. Ein Wechsel vom früheren Wort-LDR auf LDRB reicht in
+diesem eigenen Startkontext noch nicht für ein Ergebnis. Das liefert
+keineDFSR-,Bus- oder PC-Spur und beweist keine konkrete Fehlerursache.
+
+12ARM-Worte unterscheiden sich von206:Adress-MOVs und3LDRB-Breitenbits.
+Alle STR/MCR und Schreibziele sind identisch. Keine MMU-Aktivierung,
+unbekannten Initialisierungswrites oder RF-Kommandos. Hoststatus0 wäre
+Protokollabschluss; die Kontrollwerte0e/ea00000e prüft die native Auswertung
+zusätzlich. UnabhängigerReview220 fand keinen funktionalen Blocker.
+
+1805ARM- und130kompiliertePPC/ARM-Modellfälle bestanden,93.233.080PPC-
+Modellschritte. Highwerte und Busausgänge sind synthetisch. Stall/Abort
+werden jetzt proStufe statt proAdresse injiziert, damit Byte- und Wortread
+derselbenAdresse unabhängig geprüft sind. LDRB maskiert auf8Bit,auchFF.
+Die Modelle sind eigene fokussierte Instruktionsmodelle,keine unabhängige
+Hardwareemulation. Modelle mit voller synthetischer Antwortfolge beweisen
+keinen tatsächlichen Hochspeicherzugang auf dem AP.
+
+Der PPC-Host kehrte nach dem Timeout begrenzt zum Monitor zurück. Danach
+voller bestätigterMonitorreset ins OriginalIOS. FrischerReadback223 prüft
+ImageMD5,OriginalBOOT,beideInterfacesup,UserEXEC undCOM15geschlossen.
+PCI-Master2,TransactionsPending0,HID0/MAS restauriert,keineTLB-Schreib-
+operation.112BAR-Writes:45Lader,49KontextACK,4Requests,13SRAM-ACK,1ProbeACK.
+Kein physischerPowercycle behauptet. Alle53älterenCheckpoints unverändert.
+
+Weitere Arbeit: tatsächliche frühe Speichervoraussetzungen und Bedeutung
+der gemessenen Registerunterschiede klären. Die drei Originalkonstanten
+80002024/28/2c und weitere96MMIO-Stores im begrenztenOriginalpfad sind
+kein Nachweis einer sicheren eigenen Initialisierungsfolge. MMU-Identität,
+Schreiben-vor-Lesen undECC sind getrennte,unvollständig belegte Fragen.
+Kein realerRF-Empfang,keineRX-DMA,echtenSamples,5.9GHz/10MHz oderphysischer
+Sampletakt. GitHub-TCP443 war beim direktenVerbindungstest nicht erreichbar;
+lokaleCommits nicht alsUpload melden. PrivateLogs/Zugangshelfer bleiben privat.

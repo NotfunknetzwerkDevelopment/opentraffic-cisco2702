@@ -1,0 +1,140 @@
+{
+  "ok": true,
+  "hardware_access": false,
+  "ARM_before_sha256": "fcf903bffc82240554f7b0314294495ed814a9dd4d6c4759d785119347ee7254",
+  "ARM_after_sha256": "aa78ffafa91dfc356fad52f94f7243540eab10fdbcb1687fc8dfc17838c8503d",
+  "changed_words": [
+    {
+      "offset": 948,
+      "before": 3808583716,
+      "after": 3808452608
+    },
+    {
+      "offset": 952,
+      "before": 3813171200,
+      "after": 3812646912
+    },
+    {
+      "offset": 964,
+      "before": 3851816960,
+      "after": 3856011264
+    },
+    {
+      "offset": 976,
+      "before": 3813171200,
+      "after": 3813499139
+    },
+    {
+      "offset": 988,
+      "before": 3851816960,
+      "after": 3856011264
+    },
+    {
+      "offset": 996,
+      "before": 3808583724,
+      "after": 3808583720
+    },
+    {
+      "offset": 1000,
+      "before": 3813171200,
+      "after": 3813499139
+    },
+    {
+      "offset": 1020,
+      "before": 3808583752,
+      "after": 3808453756
+    },
+    {
+      "offset": 1024,
+      "before": 3813171200,
+      "after": 3813499139
+    },
+    {
+      "offset": 1036,
+      "before": 3851816960,
+      "after": 3856011264
+    },
+    {
+      "offset": 1044,
+      "before": 3808583728,
+      "after": 3808452608
+    },
+    {
+      "offset": 1048,
+      "before": 3813171200,
+      "after": 3812646912
+    }
+  ],
+  "unchanged_STR_MCR_entries": [
+    [
+      220,
+      3993054992
+    ],
+    [
+      492,
+      3993054992
+    ],
+    [
+      764,
+      3850375212
+    ],
+    [
+      784,
+      3850379264
+    ],
+    [
+      1084,
+      3850375212
+    ],
+    [
+      1096,
+      3850379264
+    ],
+    [
+      1124,
+      3850375212
+    ],
+    [
+      1144,
+      3850379264
+    ],
+    [
+      1524,
+      3993054992
+    ],
+    [
+      1556,
+      3850375212
+    ],
+    [
+      1564,
+      3850379264
+    ]
+  ],
+  "probe_addresses": [
+    0,
+    3506642984,
+    3506642984,
+    3506635900,
+    0
+  ],
+  "probe_widths": [
+    8,
+    8,
+    32,
+    8,
+    32
+  ],
+  "expected_low_byte_control": 14,
+  "expected_low_word_control": 3925868558,
+  "ARM_model_cases": 1805,
+  "compiled_PPC_ARM_model_cases": 130,
+  "failure_injection_key": "stage rather than address,so byte and word accesses to identical addresses are independently tested",
+  "model_byte_all_ones_value": 255,
+  "model_word_all_ones_value": 4294967295,
+  "limits": [
+    "High BSS model values and bus outcomes are synthetic. They do not establish actual memory readiness.",
+    "Host success is protocol completion only; native audit separately verifies own SRAM control values.",
+    "No new memory/peripheral stores,MMU enable or RF setup/transmit commands."
+  ]
+}

@@ -35,3 +35,5 @@ Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-
 - Eigene Registerwerte aus 3.214 belegen noch keine Semantik. Hohe Records werden vom eigenen Initial-Lader übersprungen. Ihr einfaches Anhängen darf nicht als unterstützte Bankinitialisierung ausgelegt werden.
 
 **Unverändert offen:** Registersemantik, begründete minimale Speicherinitialisierung, passive RF-Steuerung, Empfangs-DMA, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt. Es gibt weiterhin keinen funktionsfähigen Notfunk-Empfänger.
+
+- Width probe225 is partial: low byte0E confirmed,PRE63/D1032028@8 persisted with status-704;63ACKs. Do not call the high-byte read successful or later probes executed. Evidence ok means validated observation/recovery,not full cookie success. No DFSR/bus/PC cause was measured.

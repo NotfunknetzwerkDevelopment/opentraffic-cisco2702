@@ -1,6 +1,6 @@
 # Gesicherter Entwicklungsfortschritt
 
-Alle 53 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die früheren Entwicklungsartefakte; `checkpoint-history.json` hält Zeitpunkte und Manifestprüfsummen fest.
+Alle 54 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die früheren Entwicklungsartefakte; `checkpoint-history.json` hält Zeitpunkte und Manifestprüfsummen fest.
 
 | Stand | Gesicherter Meilenstein |
 | --- | --- |
@@ -57,6 +57,7 @@ Alle 53 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die 
 | 3.202 | Fünf zusätzliche feste Registerlesungen nativ, 68 ACKs; Original-Tabellenreferenz bedingt interpretiert, vollständige Original-Recovery. |
 | 3.204 | Später Original-Bit7-Schreiber und lokaler Startup-Call statisch belegt; keine weiteren Hardwarezugriffe. |
 | 3.215 | Frühere feste Registerwerte nativ verglichen, 68 ACKs; Original-STRB-Pfad und Initial-/Postboot-Recordklassen eingegrenzt. |
+| 3.225 | Niedrige Bytekontrolle nativ korrekt; hohe Byteantwort blieb aus, Status-704; begrenzter Hostabschluss und vollständige Original-Recovery. |
 
 
 ## Fortschritte künftig festhalten

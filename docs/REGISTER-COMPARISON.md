@@ -39,3 +39,11 @@ Der nächste eigene Test liest eine andere feste Adressliste; der Ablauf mit fü
 Der statische Originalpfad schreibt vor dem hohen Nullfill unter anderem `80002024=0f000000`, `28/2c=f0f0f0f0`. BFI verdoppelt dabei den 16-Bit-Wert F0F0. Vier STRH-Zugriffe auf B0000a00/a04/a0c/a08 und ein frischer RMW auf 80002048 gehören ebenfalls zu diesem Pfad. Ihre Funktionen sind weiterhin unbekannt; keine dieser Writes wurde in die eigene Firmware kopiert. [Trace](../evidence/prefill-path-3.205.json), [native Messung](../evidence/native-prefill-compare-3.214.json).
 
 Die erste hohe Nullfüllung verwendet STRB. Die frühere eigene Blockade betraf LDR eines Worts. Kein kausaler Beleg für ECC, Zugriffsbreite oder Schreiben-vor-Lesen liegt vor. D1/D3-Daten lassen sich nicht durch einfaches Anhängen an den Initialstrom laden, weil dessen Adressfilter sie überspringt. Dafür wären ein begründeter eigener Datenpfad und weitere Prüfung nötig.
+
+## Byte-/Wortvergleich: Stand 3.225
+
+Geplante feste Folge: LDRB aus0 als Kontrolle, LDRB ausd1032028, LDR aus derselben Adresse, LDRB ausd103047c, LDR aus0 als Kontrolle, CMP1-Cookie. Sie ergänzt ausschließlich Lesezugriffe; keine Store- oder MMU-Schreibziele ändern sich.
+
+Nativ erschien die niedrige Bytekontrolle `0e` korrekt auf Stufe62. Vor Stufe63 persistierte die passende PRE-Signatur mit d1032028; ein Normalergebnis blieb innerhalb der Hostgrenze aus. Status `-704`, eine bestätigte Probe, insgesamt63ACKs. Die späteren Probes und der Cookie sind nicht bestätigt. [Teilbefund](../evidence/native-width-probe-3.224.json).
+
+Der Bytewechsel allein reicht in diesem eigenen Kontext somit noch nicht für ein Ergebnis. Timeout erklärt keine Ursache und liefert keinen DFSR oder Bus-/PC-Trace. Schreiben-vor-Lesen, ECC, Bankbereitschaft und frühe Registerfunktionen bleiben getrennte offene Fragen. Der Host beendete den Test begrenzt; Originalbetrieb und Portschluss wurden vollständig restauriert und nachgeprüft.

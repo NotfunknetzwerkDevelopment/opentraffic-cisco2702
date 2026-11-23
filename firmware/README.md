@@ -1,5 +1,5 @@
-# Getestete eigene Diagnoseimages
+# Eigene Diagnoseimages mit nativen Belegen
 
-Aktuell: `notfunk-init-compare-host-3.207.mzip`, 10368 Byte, MD5 `fc677bc20c1ba72fb841f40813fce70f`. Fünf feste frühere Registerreferenzen, SRAM-Musterdaten und 68 ACK-Readbacks wurden nativ bestätigt. [Beleg](../evidence/native-prefill-compare-3.214.json).
+Aktuell: `notfunk-init-compare-host-3.218.mzip`, 10368 Byte, MD5 `45524bc5bb22e72ef06b0e4ab3fa6e67`. Der eigene Kontext-/SRAM-Teil und die niedrige Bytekontrolle sind nativ bestätigt. Die hohe LDRB-Probe blieb bei d1032028 ohne Normalantwort innerhalb der Hostgrenze; Status-704, kein voller Probe-/Cookie-Abschluss. [Teilbefund und Recovery](../evidence/native-width-probe-3.224.json).
 
-Frühere Images bleiben erhalten. Alle Images sind Diagnoseprogramme. Nach dem Test wurde die Originalfirmware wiederhergestellt und vollständig nachgeprüft. Ein funktionsfähiger Notfunk-Empfänger ist noch nicht vorhanden.
+Die vorherige vollständige Registerdiagnose3.207 bleibt erhalten. Nach dem neuen Versuch wurde Original-IOS vollständig wiederhergestellt und geprüft. Ein funktionsfähiger Notfunk-Empfänger ist noch nicht vorhanden.

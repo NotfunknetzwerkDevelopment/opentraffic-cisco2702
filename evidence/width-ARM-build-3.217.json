@@ -1,0 +1,522 @@
+{
+  "ok": true,
+  "source_sha256": "9999f92adb2f747e6b570c47ca416220233a2f383e24cc416dea4846249b3a43",
+  "object_sha256": "e2cb131f8104420c8ad38a2e704dbfeb625af2422c6070623a55c2ae0fca2240",
+  "ELF_sha256": "0cb74e4f125b404cf0c323570fadf2c00b57914859d7021b43d26f46022c9da1",
+  "linker_sha256": "a069afbdb53452ee5d5a896203990e6675e04b362d24d7663e0e2d5a1c65ddde",
+  "ARM_sha256": "aa78ffafa91dfc356fad52f94f7243540eab10fdbcb1687fc8dfc17838c8503d",
+  "ARM_bytes": 1608,
+  "record_input_sha256": "de0c5fd7fbb39d8467acf4514bff1ee64aaea04e7724b24166ccc3727fead0ad",
+  "record_input_bytes": 2020,
+  "record_stream_bytes": 1764,
+  "data_records": 7,
+  "DMA_operations": [
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    100,
+    16
+  ],
+  "data_record_addresses": [
+    0,
+    252,
+    504,
+    756,
+    1008,
+    1260,
+    1512
+  ],
+  "symbols": {
+    "nf_radio_main": 64,
+    "nf_publish": 1084,
+    "nf_guard": 1156,
+    "nf_preload": 1124,
+    "nf_request_bad_count": 904,
+    "nf_request_bad_range": 916,
+    "nf_done": 1080,
+    "nf_wait_ack": 1104,
+    "nf_fault": 1548,
+    "nf_scr_undefined": 1284,
+    "nf_mvbar_undefined": 1296,
+    "nf_nsacr_undefined": 1308,
+    "nf_unexpected_undefined": 1272,
+    "nf_context_undefined": 1320,
+    "nf_unexpected_abort": 1540,
+    "nf_radio_entry": 0,
+    "nf_undefined": 1164,
+    "nf_data_abort": 1376,
+    "nf_udf_test": 420,
+    "nf_udf_resume": 424,
+    "nf_alignment_test": 540,
+    "nf_abort_resume": 544,
+    "nf_scr_probe": 620,
+    "nf_scr_resume": 624,
+    "nf_mvbar_probe": 652,
+    "nf_mvbar_resume": 656,
+    "nf_nsacr_probe": 684,
+    "nf_nsacr_resume": 688,
+    "nf_request_ready": 760,
+    "nf_request_wait": 792,
+    "nf_request_load": 884,
+    "nf_request_end": 924,
+    "nf_request_buffer": 1576,
+    "nf_compare_start": 948
+  },
+  "stages": [
+    {
+      "index": 0,
+      "name": "MIDR"
+    },
+    {
+      "index": 1,
+      "name": "SCTLR"
+    },
+    {
+      "index": 2,
+      "name": "CPSR_after_IRQ_FIQ_mask"
+    },
+    {
+      "index": 3,
+      "name": "VBAR"
+    },
+    {
+      "index": 4,
+      "name": "TTBR0"
+    },
+    {
+      "index": 5,
+      "name": "TTBR1"
+    },
+    {
+      "index": 6,
+      "name": "TTBCR"
+    },
+    {
+      "index": 7,
+      "name": "CTR"
+    },
+    {
+      "index": 8,
+      "name": "ACTLR"
+    },
+    {
+      "index": 9,
+      "name": "SCTLR_after_own_low_vectors"
+    },
+    {
+      "index": 10,
+      "name": "VBAR_after_own_low_vectors"
+    },
+    {
+      "index": 11,
+      "name": "own_SRAM_reset_vector_word",
+      "ARM_address": 0,
+      "expected_own_word": 3925868558,
+      "origin": "own code"
+    },
+    {
+      "index": 12,
+      "name": "boot_register_0x8000200c",
+      "ARM_address": 2147491852,
+      "expected_value": null,
+      "origin": "original boot/table register;semantics unassigned"
+    },
+    {
+      "index": 13,
+      "name": "boot_register_0x8000201c",
+      "ARM_address": 2147491868,
+      "expected_value": null,
+      "origin": "original boot/table register;semantics unassigned"
+    },
+    {
+      "index": 14,
+      "name": "boot_register_0x8000206c",
+      "ARM_address": 2147491948,
+      "expected_value": null,
+      "origin": "original boot/table register;semantics unassigned"
+    },
+    {
+      "index": 15,
+      "name": "boot_register_0x800020c0",
+      "ARM_address": 2147492032,
+      "expected_value": null,
+      "origin": "original boot/table register;semantics unassigned"
+    },
+    {
+      "index": 16,
+      "name": "boot_register_0x80002020",
+      "ARM_address": 2147491872,
+      "expected_value": null,
+      "origin": "original boot/table register;semantics unassigned"
+    },
+    {
+      "index": 17,
+      "name": "CPSR_before_controlled_UDF",
+      "expected_own_value": 1610613203
+    },
+    {
+      "index": 18,
+      "name": "CPSR_at_controlled_UDF_entry",
+      "expected_own_value": 1610613211
+    },
+    {
+      "index": 19,
+      "name": "SPSR_und_saved_before_UDF",
+      "expected_own_value": 1610613203
+    },
+    {
+      "index": 20,
+      "name": "LR_und_before_handler_calls",
+      "expected_own_value": 424
+    },
+    {
+      "index": 21,
+      "name": "CPSR_after_exception_return",
+      "expected_own_value": 1610613203
+    },
+    {
+      "index": 22,
+      "name": "SCTLR_after_exception_return",
+      "expected_own_value": 12910712
+    },
+    {
+      "index": 23,
+      "name": "VBAR_after_exception_return",
+      "expected_own_value": 0
+    },
+    {
+      "index": 24,
+      "name": "own_UDF_completion_cookie",
+      "expected_own_value": 1430537777
+    },
+    {
+      "index": 25,
+      "name": "SCTLR_before_alignment_test",
+      "expected_own_value": 12910712
+    },
+    {
+      "index": 26,
+      "name": "SCTLR_with_alignment_check",
+      "expected_own_value": 12910714
+    },
+    {
+      "index": 27,
+      "name": "CPSR_before_alignment_abort",
+      "expected_own_value": 1610613203
+    },
+    {
+      "index": 28,
+      "name": "DFSR_controlled_alignment_fault",
+      "expected_own_value": null,
+      "expected_mask": 3087,
+      "expected_masked_value": 1
+    },
+    {
+      "index": 29,
+      "name": "DFAR_controlled_alignment_fault",
+      "expected_own_value": 1
+    },
+    {
+      "index": 30,
+      "name": "CPSR_at_DataAbort_entry",
+      "expected_own_value": 1610613207
+    },
+    {
+      "index": 31,
+      "name": "SPSR_abt_saved_before_alignment_fault",
+      "expected_own_value": 1610613203
+    },
+    {
+      "index": 32,
+      "name": "LR_abt_before_handler_calls",
+      "expected_own_value": 548
+    },
+    {
+      "index": 33,
+      "name": "CPSR_after_DataAbort_return",
+      "expected_own_value": 1610613203
+    },
+    {
+      "index": 34,
+      "name": "SCTLR_after_alignment_check_restored",
+      "expected_own_value": 12910712
+    },
+    {
+      "index": 35,
+      "name": "own_SRAM_word_after_faults",
+      "expected_own_value": 3925868558
+    },
+    {
+      "index": 36,
+      "name": "own_DataAbort_completion_cookie",
+      "expected_own_value": 1145127473
+    },
+    {
+      "index": 37,
+      "name": "ID_PFR1",
+      "expected_own_value": null
+    },
+    {
+      "index": 38,
+      "name": "SCR_read_status",
+      "expected_own_value": null,
+      "allowed_values": [
+        0,
+        1
+      ],
+      "status_meaning": {
+        "0": "MRC completed",
+        "1": "exact own optional-read UDF caught and skipped"
+      }
+    },
+    {
+      "index": 39,
+      "name": "SCR_value_or_zero",
+      "expected_own_value": null,
+      "zero_required_if_status_is_one": 38
+    },
+    {
+      "index": 40,
+      "name": "MVBAR_read_status",
+      "expected_own_value": null,
+      "allowed_values": [
+        0,
+        1
+      ],
+      "status_meaning": {
+        "0": "MRC completed",
+        "1": "exact own optional-read UDF caught and skipped"
+      }
+    },
+    {
+      "index": 41,
+      "name": "MVBAR_value_or_zero",
+      "expected_own_value": null,
+      "zero_required_if_status_is_one": 40
+    },
+    {
+      "index": 42,
+      "name": "NSACR_read_status",
+      "expected_own_value": null,
+      "allowed_values": [
+        0,
+        1
+      ],
+      "status_meaning": {
+        "0": "MRC completed",
+        "1": "exact own optional-read UDF caught and skipped"
+      }
+    },
+    {
+      "index": 43,
+      "name": "NSACR_value_or_zero",
+      "expected_own_value": null,
+      "zero_required_if_status_is_one": 42
+    },
+    {
+      "index": 44,
+      "name": "CPSR_after_context_reads",
+      "expected_own_value": 1610613203
+    },
+    {
+      "index": 45,
+      "name": "SCTLR_after_context_reads",
+      "expected_own_value": 12910712
+    },
+    {
+      "index": 46,
+      "name": "VBAR_after_context_reads",
+      "expected_own_value": 0
+    },
+    {
+      "index": 47,
+      "name": "own_SRAM_word_after_context_reads",
+      "expected_own_value": 3925868558
+    },
+    {
+      "index": 48,
+      "name": "own_context_completion_cookie",
+      "expected_own_value": 1397048113
+    }
+  ],
+  "read_addresses": [
+    0,
+    2147491852,
+    2147491868,
+    2147491948,
+    2147492032,
+    2147491872
+  ],
+  "signature_base": 1313233664,
+  "preload_signature_base": 1313235712,
+  "optional_reads": [
+    {
+      "name": "SCR",
+      "status_stage": 38,
+      "value_stage": 39,
+      "instruction": 620,
+      "resume": 624
+    },
+    {
+      "name": "MVBAR",
+      "status_stage": 40,
+      "value_stage": 41,
+      "instruction": 652,
+      "resume": 656
+    },
+    {
+      "name": "NSACR",
+      "status_stage": 42,
+      "value_stage": 43,
+      "instruction": 684,
+      "resume": 688
+    }
+  ],
+  "extra_CP15_read_encodings": {
+    "ID_PFR1": 3994033969,
+    "SCR": 3994099473,
+    "MVBAR": 3994820400,
+    "NSACR": 3994099537
+  },
+  "optional_status_is_not_a_raw_register_value": true,
+  "only_CP15_write_destination": "SCTLR",
+  "CP15_write_count": 3,
+  "stack_used": false,
+  "hardware_access": false,
+  "RF_setup_or_transmit_code": false,
+  "unknown_peripheral_writes": false,
+  "vendor_radio_body_bytes": 0,
+  "high_external_data_read_added": true,
+  "prior_source_sha256": "28423a886d96b7e5e4149a50c50e912ea8197ee1417e2bdee0d300a126d0f5c2",
+  "runs": [
+    {
+      "command": [
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\tools-local-2.24\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "cc",
+        "-target",
+        "arm-freestanding-eabi",
+        "-mcpu=cortex_a9",
+        "-g0",
+        "-c",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.217\\notfunk_init_compare.S",
+        "-o",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.217\\notfunk_init_compare.o"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\tools-local-2.24\\zig-windows-x86_64-0.13.0\\zig.exe",
+        "build-exe",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.217\\notfunk_init_compare.o",
+        "-target",
+        "arm-freestanding-eabi",
+        "-fno-compiler-rt",
+        "-flld",
+        "-fentry=nf_radio_entry",
+        "-T",
+        "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.217\\notfunk_init_compare.ld",
+        "-femit-bin=C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.217\\notfunk_init_compare.elf"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    }
+  ],
+  "primary_references": [
+    "https://documentation-service.arm.com/static/5e7e23ffb471823cb9de5920",
+    "https://documentation-service.arm.com/static/5f8daeb7f86e16515cdb8c4e"
+  ],
+  "limits": [
+    "Build and models are not native measurements.",
+    "An unavailable SCR read does not reveal its EA bit.",
+    "Read-only security context may constrain external-abort routing; it does not establish the high memory mapping or make arbitrary bus stalls recoverable.",
+    "The service reads only the linked owned eight-word buffer, never an arbitrary peripheral or high address.",
+    "Two valid reads and two invalid requests are exercised in the diagnostic; source patterns are synthetic, not RF samples.",
+    "Fixed high-BSS read probes only; no stores or arbitrary address API."
+  ],
+  "controlled_DataAbort_LR": 548,
+  "controlled_DataAbort_return_address": 544,
+  "request_ready_base": 1313234944,
+  "request_opcode": 165,
+  "request_format": "A5:sequence:u8_word_offset:u8_word_count; exactly four requests in this diagnostic",
+  "request_count": 4,
+  "maximum_words_per_request": 4,
+  "owned_buffer_words": [
+    1313231426,
+    19088743,
+    2309737967,
+    0,
+    4294967295,
+    2147483648,
+    324508639,
+    610839776
+  ],
+  "owned_buffer_address": 1576,
+  "owned_buffer_bytes": 32,
+  "request_status": {
+    "0": "valid read",
+    "1": "count outside 1..4",
+    "2": "range outside owned eight-word buffer"
+  },
+  "request_diagnostic_cases": [
+    {
+      "sequence": 0,
+      "offset": 0,
+      "count": 4,
+      "status": 0
+    },
+    {
+      "sequence": 1,
+      "offset": 4,
+      "count": 4,
+      "status": 0
+    },
+    {
+      "sequence": 2,
+      "offset": 7,
+      "count": 2,
+      "status": 2
+    },
+    {
+      "sequence": 3,
+      "offset": 0,
+      "count": 0,
+      "status": 1
+    }
+  ],
+  "request_first_status_stage": 49,
+  "request_last_cookie_stage": 61,
+  "request_completion_cookie": 1380209201,
+  "request_buffer_is_owned_synthetic_data": true,
+  "arbitrary_address_command_supported": false,
+  "request_GP_register": 2147486736,
+  "compare_addresses": [
+    0,
+    3506642984,
+    3506642984,
+    3506635900,
+    0
+  ],
+  "compare_widths": [
+    8,
+    8,
+    32,
+    8,
+    32
+  ],
+  "compare_first_stage": 62,
+  "compare_cookie_stage": 67,
+  "compare_completion_cookie": 1129140273,
+  "fixed_reference_reads_are_not_initialization_writes": true
+}

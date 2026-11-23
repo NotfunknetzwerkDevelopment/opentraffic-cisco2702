@@ -370,6 +370,13 @@
       "summary": "Nativer Vergleich früherer Initialisierungsregister und exakter begrenzter Nullfüllpfad.",
       "manifest_sha256": "788226384b2ba5340eaa0f22e4eaf37303a4b203d9645cd2c8d7b4b03e88e437",
       "verified_file_count": 57
+    },
+    {
+      "version": "3.225",
+      "created_utc": "2026-11-23T19:15:56.318347+00:00",
+      "summary": "Begrenzter hoher Byte-Leseversuch nach korrekter niedriger Kontrolle; Originalbetrieb vollständig geprüft.",
+      "manifest_sha256": "6c8c05a80ee73bf692e92319916602f531e0cc60ff4ec044a913df3caa1a14a1",
+      "verified_file_count": 51
     }
   ]
 }

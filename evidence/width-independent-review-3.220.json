@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "reviewer": "independent read-only agent notfunk_pruefer",
+  "hardware_access": false,
+  "new_substantiated_program_defects": [],
+  "reviewed_sha256": {
+    "firmware-draft-3.217/notfunk_init_compare.S": "9999f92adb2f747e6b570c47ca416220233a2f383e24cc416dea4846249b3a43",
+    "firmware-draft-3.217/notfunk_init_compare.ld": "a069afbdb53452ee5d5a896203990e6675e04b362d24d7663e0e2d5a1c65ddde",
+    "firmware-draft-3.217/notfunk_init_compare.arm-fixture": "aa78ffafa91dfc356fad52f94f7243540eab10fdbcb1687fc8dfc17838c8503d",
+    "firmware-draft-3.217/notfunk_init_compare.radio-records": "de0c5fd7fbb39d8467acf4514bff1ee64aaea04e7724b24166ccc3727fead0ad",
+    "firmware-draft-3.218/notfunk_init_compare_host.S": "114ac6485f77ecc6151f891ff051125419cc77e161713f82034d837272eae960",
+    "firmware-draft-3.218/notfunk_init_compare_host.c": "db8e0b6da7615a0ff7648774ebeb1db8cd42f4633397a69ad73c7c75f6051639",
+    "firmware-draft-3.218/notfunk_init_compare_host.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea",
+    "firmware-draft-3.218/notfunk_init_compare_host.ppc-fixture": "2d6eec47143a3dee1f6d2193073136c61c740743c9d9a2da99d39e890568e186",
+    "firmware-draft-3.218/notfunk-init-compare-host-3.218.mzip": "49e1cbedb1221e1a5e74df48ed9ff1db10d458a9fbfa3f90f721d8efd36002cc"
+  },
+  "findings": [
+    "LDRB E5D61000 at3c4/3dc/40c and LDR E5961000 at3f4/424 match stages62..66 and their explicit addresses.",
+    "No new STR/MCR instructions or write destinations. Sources/objects/ELFs/fixtures/container/embedded records match manifests.",
+    "PRE,DSB,load,normal publication,ACK order and coherent host sampling are preserved. Fault/timeout prevent final success and do not restart ARM.",
+    "1805ARM/130compiledPPC-ARM cases bound to reviewed images; stage-based stalls/aborts independently cover both accesses to the same high address.",
+    "LDRB fixtures are masked to eight bits,including all-ones becomingFF. Partial prefix and negative status remain distinct from cookie completion."
+  ],
+  "native_auditor_requirements": [
+    "Host logs control values but does not compare them with0E/EA00000E; native private parser and public audit must do so.",
+    "Timeout alone does not provide DFSR or establish cause. Stock word-zero observations are not direct LDRB measurements."
+  ],
+  "functional_RF_receiver_proven": false
+}

@@ -1,0 +1,429 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T19:15:48.555026+00:00",
+  "hardware_access": true,
+  "measurement_evidence_valid": true,
+  "all_planned_probes_and_cookie_complete": false,
+  "host_result_signed": -704,
+  "probe_results": [
+    {
+      "stage": 62,
+      "address": 0,
+      "width_bits": 8,
+      "value": 14
+    }
+  ],
+  "pending_probe": {
+    "stage": 63,
+    "address": 3506642984,
+    "width_bits": 8
+  },
+  "matching_PRE_persisted_to_timeout": true,
+  "probe_rows": [
+    [
+      62,
+      1313233726,
+      14
+    ]
+  ],
+  "probe_PRE_rows": [
+    [
+      63,
+      1313235775,
+      3506642984
+    ]
+  ],
+  "probe_ACK_rows": [
+    [
+      62,
+      62,
+      62
+    ]
+  ],
+  "probe_end": [
+    4294966592,
+    1,
+    1,
+    1313235775,
+    3506642984,
+    2,
+    63,
+    2,
+    1056784,
+    1,
+    62
+  ],
+  "probe_fault_rows": [],
+  "baseline_context_stages": 49,
+  "baseline_rows": [
+    [
+      0,
+      1313233664,
+      1094697104
+    ],
+    [
+      1,
+      1313233665,
+      12918904
+    ],
+    [
+      2,
+      1313233666,
+      1610613203
+    ],
+    [
+      3,
+      1313233667,
+      0
+    ],
+    [
+      4,
+      1313233668,
+      3490725890
+    ],
+    [
+      5,
+      1313233669,
+      2986344458
+    ],
+    [
+      6,
+      1313233670,
+      0
+    ],
+    [
+      7,
+      1313233671,
+      2201190403
+    ],
+    [
+      8,
+      1313233672,
+      0
+    ],
+    [
+      9,
+      1313233673,
+      12910712
+    ],
+    [
+      10,
+      1313233674,
+      0
+    ],
+    [
+      11,
+      1313233675,
+      3925868558
+    ],
+    [
+      12,
+      1313233676,
+      2147483647
+    ],
+    [
+      13,
+      1313233677,
+      67108870
+    ],
+    [
+      14,
+      1313233678,
+      0
+    ],
+    [
+      15,
+      1313233679,
+      59
+    ],
+    [
+      16,
+      1313233680,
+      2000123703
+    ],
+    [
+      17,
+      1313233681,
+      1610613203
+    ],
+    [
+      18,
+      1313233682,
+      1610613211
+    ],
+    [
+      19,
+      1313233683,
+      1610613203
+    ],
+    [
+      20,
+      1313233684,
+      424
+    ],
+    [
+      21,
+      1313233685,
+      1610613203
+    ],
+    [
+      22,
+      1313233686,
+      12910712
+    ],
+    [
+      23,
+      1313233687,
+      0
+    ],
+    [
+      24,
+      1313233688,
+      1430537777
+    ],
+    [
+      25,
+      1313233689,
+      12910712
+    ],
+    [
+      26,
+      1313233690,
+      12910714
+    ],
+    [
+      27,
+      1313233691,
+      1610613203
+    ],
+    [
+      28,
+      1313233692,
+      1
+    ],
+    [
+      29,
+      1313233693,
+      1
+    ],
+    [
+      30,
+      1313233694,
+      1610613207
+    ],
+    [
+      31,
+      1313233695,
+      1610613203
+    ],
+    [
+      32,
+      1313233696,
+      548
+    ],
+    [
+      33,
+      1313233697,
+      1610613203
+    ],
+    [
+      34,
+      1313233698,
+      12910712
+    ],
+    [
+      35,
+      1313233699,
+      3925868558
+    ],
+    [
+      36,
+      1313233700,
+      1145127473
+    ],
+    [
+      37,
+      1313233701,
+      17
+    ],
+    [
+      38,
+      1313233702,
+      0
+    ],
+    [
+      39,
+      1313233703,
+      0
+    ],
+    [
+      40,
+      1313233704,
+      0
+    ],
+    [
+      41,
+      1313233705,
+      571818528
+    ],
+    [
+      42,
+      1313233706,
+      0
+    ],
+    [
+      43,
+      1313233707,
+      49152
+    ],
+    [
+      44,
+      1313233708,
+      1610613203
+    ],
+    [
+      45,
+      1313233709,
+      12910712
+    ],
+    [
+      46,
+      1313233710,
+      0
+    ],
+    [
+      47,
+      1313233711,
+      3925868558
+    ],
+    [
+      48,
+      1313233712,
+      1397048113
+    ]
+  ],
+  "baseline_end": [
+    0,
+    49,
+    49,
+    1313233712,
+    1397048113,
+    2,
+    1056784,
+    0,
+    49,
+    48
+  ],
+  "SRAM_requests": [
+    [
+      0,
+      2768240644,
+      2768240644
+    ],
+    [
+      1,
+      2768307204,
+      2768307204
+    ],
+    [
+      2,
+      2768373506,
+      2768373506
+    ],
+    [
+      3,
+      2768437248,
+      2768437248
+    ]
+  ],
+  "synthetic_words_received": 8,
+  "invalid_requests_rejected": 2,
+  "request_register_readbacks": 4,
+  "all_ACK_readbacks": 63,
+  "own_ARM_bytes": 1608,
+  "own_data_records": 7,
+  "DMA_operations": [
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    256,
+    16,
+    100,
+    16
+  ],
+  "DMA_attempts": 15,
+  "DMA_stream_bytes": 1764,
+  "CRC_retries": 0,
+  "image_name": "notfunk-init-compare-host-3.218.mzip",
+  "image_bytes": 10368,
+  "image_sha256": "49e1cbedb1221e1a5e74df48ed9ff1db10d458a9fbfa3f90f721d8efd36002cc",
+  "native_flash_MD5": "45524bc5bb22e72ef06b0e4ab3fa6e67",
+  "own_ARM_sha256": "aa78ffafa91dfc356fad52f94f7243540eab10fdbcb1687fc8dfc17838c8503d",
+  "ARM_model_cases": 1805,
+  "compiled_PPC_ARM_model_cases": 130,
+  "model_PPC_steps": 93233080,
+  "high_byte_result_received": false,
+  "same_address_high_word_result_received": false,
+  "first_BSS_byte_result_received": false,
+  "PPC_BAR_writes": {
+    "DMA_loader": 45,
+    "baseline_ACK": 49,
+    "SRAM_requests": 4,
+    "SRAM_ACK": 13,
+    "probe_ACK": 1,
+    "total": 112
+  },
+  "PCI_master_before_return": 2,
+  "Transactions_Pending_before_return": 0,
+  "HID0_and_MAS_restored": true,
+  "TLB_writes": 0,
+  "private_provenance": [
+    {
+      "receipt": "ios-own-firmware-readback-3.221.json",
+      "receipt_sha256": "ffc4501d2a7b05695bba96063ecf60ba490eb33ec4cea4cf8d715d48100711f5",
+      "transcript_sha256": "902535dd1bd74ce0c626505acf7e4ee5f7ff54a79bd2f64ef1985c25f988e0d2"
+    },
+    {
+      "receipt": "ios-own-boot-test-3.222.json",
+      "receipt_sha256": "489cfa54272bfd2a7a3c775ad7e9cb89be96a43b643d15a8d4d3a71a4590431f",
+      "transcript_sha256": "ff0d1b9e15ea52e4f186b2af01daf266be160369f7f5f05cdc72bc26ccdf00d2"
+    },
+    {
+      "receipt": "ios-own-firmware-readback-3.223.json",
+      "receipt_sha256": "c4c3032ed2b29ff51aa0e9e086d3c84faaa5260b43b784fcaa350ed900f159c2",
+      "transcript_sha256": "bade43a29097820fc4232d9cf46aba7106b15e9dc134d6d09646797157abd638"
+    }
+  ],
+  "private_helpers_sha256_only": {
+    "read_width_3_221.py": "f78ddcc1c2b5b8ee9a7fc54931c134bfb497e78d1cd8c74e7e31b6d9a60fbafc",
+    "install_width_probe_3_222.py": "dbe3353d76ab259df35bd33454ed366a499fe8e9767209f6447a217a86761da8",
+    "read_width_3_223.py": "7878f73e5ba6ee9994b49d4b89e2a029e94b738472807aa1d88381429575bf8d"
+  },
+  "current_state": {
+    "original_Cisco_IOS_active": true,
+    "original_default_boot_path_unchanged": true,
+    "both_original_radio_interfaces_up": true,
+    "User_EXEC_restored": true,
+    "all_serial_ports_closed": true
+  },
+  "new_memory_or_peripheral_store_destinations": false,
+  "unknown_initialization_writes_replayed": false,
+  "RF_initialization_or_transmit_command_sent": false,
+  "real_RF_reception_proven": false,
+  "functional_Notfunk_radio_receiver": false,
+  "limits": [
+    "ok means measurement/recovery evidence validated; full probe success has a separate explicit boolean.",
+    "A persistent PRE and bounded lack of a normal result do not provide a bus trace,DFSR or causal fault classification.",
+    "Original stock local word-zero measurements are not direct LDRB observations in the own context.",
+    "No high-memory write,unknown MMIO write,MMU enable or RF command was added. Write-before-read/ECC hypotheses remain untested.",
+    "Models have synthetic high values and focused owned instruction handling,not independent CPU/hardware emulation."
+  ]
+}
