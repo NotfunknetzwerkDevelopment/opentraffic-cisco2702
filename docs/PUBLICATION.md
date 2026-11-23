@@ -1,14 +1,11 @@
-# GitHub-Veröffentlichung
+﻿# GitHub-VerÃ¶ffentlichung
 
-Ziel: [NotfunknetzwerkDevelopment/cisco2702-notfunk](https://github.com/NotfunknetzwerkDevelopment/cisco2702-notfunk).
-Git-Remote `origin`: `https://github.com/NotfunknetzwerkDevelopment/cisco2702-notfunk.git`.
-Gewünschte Sichtbarkeit: **privat**; die Remote-Einstellung wurde hier noch nicht unabhängig geprüft.
+Repository: https://github.com/NotfunknetzwerkDevelopment/cisco2702-notfunk
+Sichtbarkeit: **privat** (zum Zeitpunkt der ersten VerÃ¶ffentlichung geprÃ¼ft).
+Branch: main.
 
-Der Benutzer hat die Erstellung dieses Repositories bestätigt und die Zieladresse mitgeteilt. Es soll kein weiteres Repository angelegt werden.
+Der vorbereitete Dateischnappschuss wurde am 2026-11-23 15:39:32 +01:00 Ã¼ber den vorhandenen lokalen Git-Stand verÃ¶ffentlicht.
+BestÃ¤tigter Snapshot-Commit: a3062c90e2b28ab8dad7e240a5095e0e48b80a56.
 
-Der Entwicklungsstand ist lokal gespeichert und `origin` ist eingerichtet. Ein lesender Git-Zugriffsversuch konnte `github.com:443` aus dieser Sitzung nicht erreichen. Die GitHub-Werkzeuge stehen dieser Sitzung ebenfalls noch nicht zur Verfügung. Deshalb wurde hier weder der Remote-Inhalt gelesen noch ein Upload durchgeführt. Der Inhalt und der Standardbranch des Ziel-Repositories sind noch abzugleichen.
-
-Mit einer funktionierenden GitHub-Verbindung zuerst Sichtbarkeit, Standardbranch und vorhandene Dateien prüfen. Das bestehende Repository verwenden, neue Fortschritte abgleichen und vorhandene Änderungen erhalten. Vor dem Push `evidence/export-inventory.json` prüfen. Kein Force-Push und kein Überschreiben unerwarteter Remote-Änderungen. Erst nach bestätigtem Upload den tatsächlichen Commit und Status hier ergänzen.
-
-Lokaler Repositorypfad: `C:\Users\cler\Cisco2702-Backup\offline-analysis-20261116\cisco2702-notfunk-github`.
-Entwicklungsbestand: `C:\Users\cler\Cisco2702-Backup\offline-analysis-20261116`.
+Der ursprÃ¼ngliche lokale Git-Verlauf wurde fÃ¼r die VerÃ¶ffentlichung beibehalten.
+Historische Sicherungsbelege, PrÃ¼fsummen und das kuratierte Archiv wurden nicht verÃ¤ndert.
