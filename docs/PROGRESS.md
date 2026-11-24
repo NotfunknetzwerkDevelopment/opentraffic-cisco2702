@@ -77,6 +77,10 @@ Die [Standardfunktionen des Paketpools](RX-POOL-CALLBACKS.md) sind vom Tabellena
 
 Die [Rückgabe- und Freigabepfade](RX-RETURN-PATHS.md) sind mit 35 Originalankern eingegrenzt. 110 Assertions bestanden, davon 40 für die neue eigene ISEL-Ergänzung. 837 Original-Modellschritte prüfen Verzweigungen sowie getrennte Daten-/Paketfreigabeargumente; vor den eigentlichen Listen-, Freigabe- oder fremden Aufrufen wird gestoppt. Keine neue Hardwaremessung und kein neues Gesamtarchiv. Die vollständige Laufzeitkette und ein synchronisierter Live-Kopiervertrag bleiben offen.
 
+## Ergänzender Arbeitsbefund 3.276
+
+Der [Freigabeaufschub](RX-DEFERRED-RELEASE.md) ist mit 44 Originalankern eingegrenzt. 84 Assertions bei 702 Original-Modellschritten prüfen die Stackbereichsabfrage, verbundene Destruktorwege, Wiederaufrufargumente und generische Objektpoolzuweisung. Die Standardabfrage misst eine lokale Stackadresse, kein Interruptmaskenbit. Sperr-/Listen-/Freigabeoperationen bleiben unausgeführt. Kein neuer AP-Test oder Gesamtcheckpoint; die tatsächlichen Laufzeitbindungen bleiben offen.
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.
