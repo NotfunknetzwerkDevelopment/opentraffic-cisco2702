@@ -81,6 +81,10 @@ Die [Rückgabe- und Freigabepfade](RX-RETURN-PATHS.md) sind mit 35 Originalanker
 
 Der [Freigabeaufschub](RX-DEFERRED-RELEASE.md) ist mit 44 Originalankern eingegrenzt. 84 Assertions bei 702 Original-Modellschritten prüfen die Stackbereichsabfrage, verbundene Destruktorwege, Wiederaufrufargumente und generische Objektpoolzuweisung. Die Standardabfrage misst eine lokale Stackadresse, kein Interruptmaskenbit. Sperr-/Listen-/Freigabeoperationen bleiben unausgeführt. Kein neuer AP-Test oder Gesamtcheckpoint; die tatsächlichen Laufzeitbindungen bleiben offen.
 
+## Arbeitsstand 3.283: neues Image, fehlgeschlagener Bootversuch
+
+Ein neues eigenes 6.656-Byte-Diagnoseimage verlinkt beide C-Selbsttests. Neun vollständige Modellläufe bestehen mit 16.217 synthetischen CHECKs; die Vorbelegung aller 18 nichtflüchtigen Register bleibt erhalten. Der Hardwareversuch 3.280 scheiterte vor der Übertragung. Eine fehlerhafte Abbruchsequenz bei der Konfigurationsfrage löste dennoch einen Originalneustart aus. Das neue Image lief nicht auf dem AP. Die anschließende Original-Recovery ist noch nicht bestätigt; der Benutzer wurde um einen Stromneustart gebeten. [Details und unveränderte Belege](RX-COMBINED-IMAGE.md). Kein neuer Gesamtcheckpoint; weiterhin 59 bis 3.272.
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

@@ -1,4 +1,12 @@
-# Entwicklungsstand 3.272
+# Arbeitsstand 3.283: Diagnoseimage gebaut, Recovery offen
+
+Das neue eigene Image `notfunk-rx-combined-3.277.mzip` ist 6.656 Byte groß. Es kombiniert Snapshotparser und Ringbeschreibungsdecoder. Neun vollständige Modellläufe bestehen mit insgesamt 16.217 synthetischen C-CHECKs sowie den geprüften Fehlerpfaden. [Build und tatsächlicher Versuchsausgang](RX-COMBINED-IMAGE.md).
+
+**Der native Versuch ist nicht erfolgreich:** Vor einer Dateiübertragung kam eine Frage nach ungespeicherter Konfiguration. Die fehlerhafte Abbruchsequenz Ctrl-C plus CR führte trotzdem zu einem Originalneustart. Das neue Image wurde nicht übertragen oder gestartet. Der Erhalt vorheriger ungespeicherter Laufzeitänderungen ist nicht nachgewiesen. Danach ließ sich kein vollständiger Konsolenprompt mehr bestätigen. Eigene serielle Sitzungen sind geschlossen; ein Stromneustart wurde beim Benutzer angefragt. Original-BOOT, beide Funkinterfaces und User EXEC müssen erneut geprüft werden. Vorher keine weiteren Bootversuche.
+
+Aktuelles Inventar: 239 bytegenaue Snapshots. Das kleine Ergänzungspaket baut auf dem unveränderten Gesamtarchiv 3.272 auf; die Zahl der eingefrorenen Gesamtcheckpoints bleibt 59. Letzte bestätigte eigene native AP-Ausführung bleibt 3.255. Ein neuer unabhängiger Review ist offen. Es gibt weiterhin keinen funktionsfähigen RF-Empfänger.
+
+## Letzter eingefrorener Gesamtstand 3.272
 
 Ein neuer eigener C-Decoder liest und prüft die konkrete RX-Ringbeschreibung des normalen Cisco-8006-Startpfads. Die vorher offene Host-/ARM-Parameterzuordnung ist statisch belegt. Der Decoder ist unter Windows nativ und im PPC-Modell geprüft. In diesem Stand gab es keinen AP-Zugriff und keine neue Installation.
 

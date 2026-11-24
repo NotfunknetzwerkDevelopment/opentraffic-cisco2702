@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "archive": "OpenTraffic-RX-Diagnose-Ergaenzung-3.283.zip",
+  "archive_bytes": 94398,
+  "archive_sha256": "efc0cde1b516a6835e09963f5d4f812ccc87cafd657c5cefb01b22b4408d6a56",
+  "members": 30,
+  "manifest_sha256": "f44b6fea94aa1ec457ee6368ba7f33eb39b198aea6e4484db0516c82a8362b4a",
+  "base_archive": "OpenTraffic-RX-Ringbeschreibung-3.272.zip",
+  "base_archive_sha256": "0410ab56e5975054a2d022eb49d6531b7221f0e1c82e8c61edcc3b873e430ceb",
+  "last_frozen_checkpoint": "3.272",
+  "checkpoint_count": 59,
+  "native_execution_of_new_image_confirmed": false,
+  "original_recovery_after_attempt_confirmed": false
+}
