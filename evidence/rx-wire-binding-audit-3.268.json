@@ -1,0 +1,285 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T15:51:07.806023+00:00",
+  "hardware_access": false,
+  "original_host_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "original_radio_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "PPC_anchors": [
+    {
+      "FILE": "0x92b54c",
+      "word": "82b61054"
+    },
+    {
+      "FILE": "0x92c650",
+      "word": "38800003"
+    },
+    {
+      "FILE": "0x92c654",
+      "word": "38a0002c"
+    },
+    {
+      "FILE": "0x92c658",
+      "word": "38c00004"
+    },
+    {
+      "FILE": "0x92c65c",
+      "word": "7ec3b378"
+    },
+    {
+      "FILE": "0x92c660",
+      "word": "4bff2f0d"
+    },
+    {
+      "FILE": "0x91f5a8",
+      "word": "837f1054"
+    },
+    {
+      "FILE": "0x91f634",
+      "word": "9b5b0000"
+    },
+    {
+      "FILE": "0x91f678",
+      "word": "b17b0002"
+    },
+    {
+      "FILE": "0x92c884",
+      "word": "3929317c"
+    },
+    {
+      "FILE": "0x92c888",
+      "word": "3d692000"
+    },
+    {
+      "FILE": "0x92c88c",
+      "word": "91364be4"
+    },
+    {
+      "FILE": "0x92c8b8",
+      "word": "9015000c"
+    },
+    {
+      "FILE": "0x92c8c0",
+      "word": "3929357c"
+    },
+    {
+      "FILE": "0x92c8c4",
+      "word": "3d692000"
+    },
+    {
+      "FILE": "0x92c8c8",
+      "word": "91364bf0"
+    },
+    {
+      "FILE": "0x92c8ec",
+      "word": "38000001"
+    },
+    {
+      "FILE": "0x92c8f8",
+      "word": "b0150016"
+    },
+    {
+      "FILE": "0x92c8fc",
+      "word": "91750010"
+    },
+    {
+      "FILE": "0x92c910",
+      "word": "4bff4261"
+    }
+  ],
+  "ARM_anchors": [
+    {
+      "ARM": "0x29f0",
+      "word": "e5d52000"
+    },
+    {
+      "ARM": "0x29f8",
+      "word": "e5933008"
+    },
+    {
+      "ARM": "0x27100",
+      "word": "00001d44"
+    },
+    {
+      "ARM": "0x1d4c",
+      "word": "e30134ac"
+    },
+    {
+      "ARM": "0x1d50",
+      "word": "e3403001"
+    },
+    {
+      "ARM": "0x1d54",
+      "word": "e12fff33"
+    },
+    {
+      "ARM": "0x1d5c",
+      "word": "e30a3324"
+    },
+    {
+      "ARM": "0x1d60",
+      "word": "e3403001"
+    },
+    {
+      "ARM": "0x1d64",
+      "word": "e12fff33"
+    },
+    {
+      "ARM": "0x114ac",
+      "word": "e5902004"
+    },
+    {
+      "ARM": "0x114b0",
+      "word": "e3003cd4"
+    },
+    {
+      "ARM": "0x114b4",
+      "word": "e3403003"
+    },
+    {
+      "ARM": "0x1154c",
+      "word": "e12fff1e"
+    },
+    {
+      "ARM": "0x1a408",
+      "word": "e5952010"
+    },
+    {
+      "ARM": "0x1a40c",
+      "word": "e1d511b6"
+    },
+    {
+      "ARM": "0x1a418",
+      "word": "e5832064"
+    },
+    {
+      "ARM": "0x1a41c",
+      "word": "e583206c"
+    },
+    {
+      "ARM": "0x1a420",
+      "word": "e2422004"
+    },
+    {
+      "ARM": "0x1a424",
+      "word": "e0822101"
+    },
+    {
+      "ARM": "0x1a428",
+      "word": "e5832068"
+    }
+  ],
+  "request": {
+    "buffer": "B=[H+0x1054];r21 assignment at92b54c",
+    "opcode": 3,
+    "request_bytes": 44,
+    "reply_bytes": 4,
+    "free_ring_pointer_LE32_offset": 12,
+    "done_ring_pointer_LE32_offset": 16,
+    "slot_count_LE16_offset": 22,
+    "free_bus": "B+0x317c+0x20000000",
+    "done_bus": "B+0x357c+0x20000000",
+    "PPC_STH_immediate": 1,
+    "count_wire_hex": "0001",
+    "ARM_count": 256
+  },
+  "ARM_dispatch": "opcode3 ->1d44 ->114ac then1a324",
+  "ARM_ring": {
+    "state": "0x2e9cc",
+    "begin_offset": 100,
+    "last_inclusive_offset": 104,
+    "cursor_offset": 108,
+    "last_inclusive": "done_bus-4+4*256",
+    "PPC_end_exclusive": "done_bus+1024"
+  },
+  "static_parameter_correspondence_proven": true,
+  "runtime_ring_initialization_measured": false,
+  "leaf_114ac": {
+    "sha256": "b7899773fd0cd6218e8b1af5cbe2b26a090d146b9c7629d06595bae88959fe02",
+    "direct_global_stores": [
+      {
+        "ARM": "0x114b8",
+        "target": "0x30d34"
+      },
+      {
+        "ARM": "0x114bc",
+        "target": "0x30d38"
+      },
+      {
+        "ARM": "0x114c8",
+        "target": "0x30d3c"
+      },
+      {
+        "ARM": "0x114d4",
+        "target": "0x30d70"
+      },
+      {
+        "ARM": "0x114d8",
+        "target": "0x30d74"
+      },
+      {
+        "ARM": "0x114e4",
+        "target": "0x30d78"
+      },
+      {
+        "ARM": "0x114f0",
+        "target": "0x30d7c"
+      },
+      {
+        "ARM": "0x114f4",
+        "target": "0x30d80"
+      },
+      {
+        "ARM": "0x11500",
+        "target": "0x30d84"
+      },
+      {
+        "ARM": "0x11508",
+        "target": "0x30d64"
+      },
+      {
+        "ARM": "0x1150c",
+        "target": "0x30d68"
+      },
+      {
+        "ARM": "0x11518",
+        "target": "0x30d6c"
+      },
+      {
+        "ARM": "0x11520",
+        "target": "0x30d50"
+      },
+      {
+        "ARM": "0x11524",
+        "target": "0x30d54"
+      },
+      {
+        "ARM": "0x11530",
+        "target": "0x30d58"
+      },
+      {
+        "ARM": "0x11538",
+        "target": "0x30d90"
+      },
+      {
+        "ARM": "0x1153c",
+        "target": "0x30d94"
+      },
+      {
+        "ARM": "0x11548",
+        "target": "0x30d98"
+      }
+    ],
+    "input_pointer_r0_preserved": true,
+    "no_direct_request_store": true,
+    "disjoint_request_and_global_state_required": true
+  },
+  "model_sha256": "5628c13a20934b9d20ffb6c293ed808a4673a27adc03d127899e68f4730b0e04",
+  "unknown_MMIO_or_original_commands_executed": false,
+  "real_RF_reception_proven": false,
+  "limits": [
+    "Die Übereinstimmung beschreibt die beabsichtigte originale Startup-Anfrage;nicht die tatsächliche erfolgreiche Initialisierung oder eine neue native Messung.",
+    "Der Blattbefund setzt einen vom globalen Zustand getrennten Anfragepuffer voraus;weitere Initialisierer-Callees sind nicht vollständig als kohärent oder nebenwirkungsfrei belegt.",
+    "ARM verwendet ein inklusives letztes Slotende,PPC ein exklusives Ende;der eigene Decoder muss diese Grenze ausdrücklich umrechnen.",
+    "Befehl3 richtet weitere TX-/DMA-Strukturen ein;dies ist keine Freigabe zum Senden oder zur Aktivierung dieses Befehls."
+  ]
+}
