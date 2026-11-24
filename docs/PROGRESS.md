@@ -69,6 +69,10 @@ Alle 59 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die 
 
 Der [Paketcache und die RX-Adressbildung](RX-LIFETIME.md) sind mit 42 festen Originalankern sowie 69 Assertions bei 235 PPC-Modellschritten eingegrenzt. Die direkten Cacheblöcke zeigen LIFO, Kapazitäts- und Referenzgrenzen sowie den Halt vor einem noch unaufgelösten indirekten Aufruf. Keine neue Hardwaremessung. Dies ist ein ergänzender Arbeitsbefund; die obigen 59 eingefrorenen Checkpoints bleiben unverändert.
 
+## Ergänzender Arbeitsbefund 3.274
+
+Die [Standardfunktionen des Paketpools](RX-POOL-CALLBACKS.md) sind vom Tabellenargument über die ursprüngliche Kopierroutine bis zum indirekten Entnahmeaufruf gebunden. 95 Assertions bei 676 PPC-Modellschritten bestanden. Die Referenz erreicht nach dem Standardaufruf wieder 1; weitere Paketbytes bleiben im geprüften Blattrumpf erhalten. Keine neue Hardwaremessung und kein neues Gesamtarchiv. Die tatsächliche Live-Belegung und weitere Rückgabeaufrufe bleiben offen.
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.
