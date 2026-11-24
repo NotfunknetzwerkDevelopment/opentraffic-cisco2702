@@ -1,0 +1,390 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T20:17:00.995Z",
+  "milestone": "3.275-Arbeitsbefund",
+  "original_host_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "original_bytes_exported": false,
+  "anchors": [
+    {
+      "FILE": "0x300808",
+      "word": "81293d60"
+    },
+    {
+      "FILE": "0x300818",
+      "word": "8009a358"
+    },
+    {
+      "FILE": "0x300830",
+      "word": "7fcb489e"
+    },
+    {
+      "FILE": "0x30091c",
+      "word": "71402000"
+    },
+    {
+      "FILE": "0x300924",
+      "word": "813d0094"
+    },
+    {
+      "FILE": "0x30092c",
+      "word": "801d00e0"
+    },
+    {
+      "FILE": "0x300940",
+      "word": "83bd000c"
+    },
+    {
+      "FILE": "0x30094c",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x300958",
+      "word": "80093df0"
+    },
+    {
+      "FILE": "0x30096c",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x3009cc",
+      "word": "4984de79"
+    },
+    {
+      "FILE": "0x300a88",
+      "word": "48005dd9"
+    },
+    {
+      "FILE": "0x300a9c",
+      "word": "48005d35"
+    },
+    {
+      "FILE": "0x300ac0",
+      "word": "b3df001c"
+    },
+    {
+      "FILE": "0x300b20",
+      "word": "480a2011"
+    },
+    {
+      "FILE": "0x300b30",
+      "word": "480a2001"
+    },
+    {
+      "FILE": "0x2ff128",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x2ff12c",
+      "word": "48108559"
+    },
+    {
+      "FILE": "0x2ff14c",
+      "word": "74090004"
+    },
+    {
+      "FILE": "0x2ff140",
+      "word": "48096625"
+    },
+    {
+      "FILE": "0x2ff188",
+      "word": "801f0020"
+    },
+    {
+      "FILE": "0x2ff194",
+      "word": "807e0080"
+    },
+    {
+      "FILE": "0x2ff19c",
+      "word": "4810b1b5"
+    },
+    {
+      "FILE": "0x2ff1a0",
+      "word": "807f0020"
+    },
+    {
+      "FILE": "0x2ff1a4",
+      "word": "3863fffc"
+    },
+    {
+      "FILE": "0x2ff1a8",
+      "word": "49afc89d"
+    },
+    {
+      "FILE": "0x2ff1bc",
+      "word": "900904b8"
+    },
+    {
+      "FILE": "0x2ff1d4",
+      "word": "901e0110"
+    },
+    {
+      "FILE": "0x2ff1e8",
+      "word": "900904bc"
+    },
+    {
+      "FILE": "0x2ff200",
+      "word": "901e0114"
+    },
+    {
+      "FILE": "0x2ff204",
+      "word": "7fe3fb78"
+    },
+    {
+      "FILE": "0x2ff208",
+      "word": "49afc83d"
+    },
+    {
+      "FILE": "0x1dfba6c",
+      "word": "4a5848b1"
+    },
+    {
+      "FILE": "0x3803d8",
+      "word": "815fffd0"
+    },
+    {
+      "FILE": "0x3803dc",
+      "word": "3c00ab12"
+    }
+  ],
+  "file_initial_globals": [
+    {
+      "VA": 74661216,
+      "value": 18551352
+    },
+    {
+      "VA": 74661360,
+      "value": 0
+    },
+    {
+      "VA": 79559904,
+      "value": 90431968
+    },
+    {
+      "VA": 79559908,
+      "value": 90431968
+    }
+  ],
+  "synthetic_debug_switch_VA": 90415960,
+  "synthetic_debug_switch_value": 0,
+  "live_global_values_measured": false,
+  "blocks": {
+    "return_dispatch": {
+      "FILE_begin": 3147732,
+      "FILE_end_exclusive": 3148652,
+      "sha256": "b21b49b94897dff2e8e56cf7a8099beb500179b2e2d3cb1d43c72192acbb32bb"
+    },
+    "initial_noop": {
+      "FILE_begin": 1761848,
+      "FILE_end_exclusive": 1761852,
+      "sha256": "f332ea5b5437103cbb6f1508679da89eec9288ad775c96c439a17fccabe3de8e"
+    },
+    "timestamp": {
+      "FILE_begin": 28633156,
+      "FILE_end_exclusive": 28633228,
+      "sha256": "28ffdb9786205a0b19622ea3a09c66eb3fbbf60f6832cdbc0a96ba48a0dd3221"
+    },
+    "metadata_halfword": {
+      "FILE_begin": 3172304,
+      "FILE_end_exclusive": 3172332,
+      "sha256": "a344ba53bb42f7ef09b441b18c70edc1d3a59b95f9d33a3b59cfcd694e43678e"
+    },
+    "metadata_tags": {
+      "FILE_begin": 3172448,
+      "FILE_end_exclusive": 3172500,
+      "sha256": "622188c0aa383b679a9d6ce93c47292e5b4cd1ebb9e064aa2fc00351794f1b90"
+    },
+    "data_release_argument": {
+      "FILE_begin": 3142012,
+      "FILE_end_exclusive": 3142060,
+      "sha256": "2794864a81d539bd2f71fab69dfe516106623924d67c9b0422da20f5860a8345"
+    },
+    "allocation_accounting": {
+      "FILE_begin": 4236112,
+      "FILE_end_exclusive": 4236212,
+      "sha256": "32f018c19b15559189d482aaa90d2f853133254f687837a966875f814525be27"
+    },
+    "packet_unlink_argument": {
+      "FILE_begin": 3142060,
+      "FILE_end_exclusive": 3142156,
+      "sha256": "d55d9ccbd25a6e4f22859110f511539a397c69b498c4530f428d0f9333e13ed3"
+    }
+  },
+  "assertions": 110,
+  "ISEL_unit_assertions": 40,
+  "ISEL_unit_cases": 16,
+  "ISEL_unit_steps": 16,
+  "original_PPC_model_steps": 837,
+  "decision_cases": [
+    {
+      "flags": 0,
+      "count": 0,
+      "limit": 1,
+      "outcome": "pool_list",
+      "instruction_steps": 164,
+      "stopped_before_target_instruction": true,
+      "reference": 0,
+      "P20": 1694502912
+    },
+    {
+      "flags": 0,
+      "count": 1,
+      "limit": 1,
+      "outcome": "destroy_boundary",
+      "instruction_steps": 39,
+      "stopped_before_target_instruction": true,
+      "reference": 1,
+      "P20": 1694502912
+    },
+    {
+      "flags": 0,
+      "count": 2,
+      "limit": 1,
+      "outcome": "destroy_boundary",
+      "instruction_steps": 39,
+      "stopped_before_target_instruction": true,
+      "reference": 1,
+      "P20": 1694502912
+    },
+    {
+      "flags": 1,
+      "count": 2,
+      "limit": 1,
+      "outcome": "pool_list",
+      "instruction_steps": 165,
+      "stopped_before_target_instruction": true,
+      "reference": 0,
+      "P20": 1694502912
+    },
+    {
+      "flags": 8192,
+      "count": 0,
+      "limit": 10,
+      "outcome": "destroy_boundary",
+      "instruction_steps": 33,
+      "stopped_before_target_instruction": true,
+      "reference": 1,
+      "P20": 1694502912
+    },
+    {
+      "flags": 8193,
+      "count": 0,
+      "limit": 10,
+      "outcome": "destroy_boundary",
+      "instruction_steps": 33,
+      "stopped_before_target_instruction": true,
+      "reference": 1,
+      "P20": 1694502912
+    },
+    {
+      "flags": 0,
+      "count": 0,
+      "limit": 1,
+      "tagFlags": 50331648,
+      "outcome": "pool_list",
+      "instruction_steps": 179,
+      "stopped_before_target_instruction": true,
+      "reference": 0,
+      "P20": 1694502912
+    },
+    {
+      "flags": 0,
+      "count": 0,
+      "limit": 1,
+      "hook": 1744830464,
+      "outcome": "foreign_hook_boundary",
+      "instruction_steps": 40,
+      "stopped_before_target_instruction": true,
+      "reference": 1,
+      "P20": 1694502912
+    }
+  ],
+  "data_release_cases": [
+    {
+      "synthetic_accounting_branch": -1,
+      "packet_data_base": 0,
+      "free_argument": null,
+      "instruction_steps": 6,
+      "actual_free_executed": false
+    },
+    {
+      "synthetic_accounting_branch": 0,
+      "packet_data_base": 1694502912,
+      "free_argument": 1694502908,
+      "instruction_steps": 22,
+      "actual_free_executed": false
+    },
+    {
+      "synthetic_accounting_branch": 1,
+      "packet_data_base": 1694502912,
+      "free_argument": 1694502908,
+      "instruction_steps": 26,
+      "actual_free_executed": false
+    },
+    {
+      "synthetic_accounting_branch": 2,
+      "packet_data_base": 1694502912,
+      "free_argument": 1694502908,
+      "instruction_steps": 27,
+      "actual_free_executed": false
+    }
+  ],
+  "packet_unlink_cases": [
+    {
+      "previous": 0,
+      "next": 0,
+      "instruction_steps": 18,
+      "free_argument": 1610612736,
+      "actual_free_executed": false
+    },
+    {
+      "previous": 1610616832,
+      "next": 0,
+      "instruction_steps": 16,
+      "free_argument": 1610612736,
+      "actual_free_executed": false
+    },
+    {
+      "previous": 0,
+      "next": 1610620928,
+      "instruction_steps": 16,
+      "free_argument": 1610612736,
+      "actual_free_executed": false
+    },
+    {
+      "previous": 1610616832,
+      "next": 1610620928,
+      "instruction_steps": 14,
+      "free_argument": 1610612736,
+      "actual_free_executed": false
+    }
+  ],
+  "own_ISEL_extension_source_sha256": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54",
+  "integer_engine_sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+  "model_source_sha256": "ce1d0026bc8d8027c4cf6a2e6785bede91f1fc587ebf3c47cbacd57a421bf2a3",
+  "ISEL_reference": {
+    "publisher": "Freescale Semiconductor / NXP",
+    "document": "EREF 2.0, Rev0, 09/2011",
+    "PDF_page": 435,
+    "url": "https://community.nxp.com/pwmxy87654/attachments/pwmxy87654/mpc5xxx/3777/1/EREFRM.pdf"
+  },
+  "free_wrapper_FILE": 31439428,
+  "free_implementation_call_FILE": 3670812,
+  "allocator_free_executed": false,
+  "foreign_callback_executed": false,
+  "list_enqueue_executed": false,
+  "hardware_access": false,
+  "new_AP_execution": false,
+  "independent_review_completed": false,
+  "safe_live_copy_proven": false,
+  "limits": [
+    "Eigene sequenzielle Modellengine mit neuer ISEL-Ergaenzung; keine unabhaengige CPU-/IRQ-/Cache-/DMA-Emulation.",
+    "Rueckgaberoutine beginnt mit synthetischen Pool-/Paketdaten, Standard-Destruktorzeiger und Dateianfangswerten zweier Globalcallbacks; reale Laufzeitbelegung nicht gemessen.",
+    "Der Debugschalter ausserhalb der Dateidaten ist im Modell explizit0; das ist kein Original- oder Livewert.",
+    "Rueckgabe endet vor Listenaufruf, Destruktoreinstieg oder fremdem Callback; kein vollstaendiger Funktionsabschluss.",
+    "Datenfreigabe- und Unlinkbloecke sind separat nach den vorgelagerten IRQ-/Flags-/Hookpruefungen modelliert; ihre gemeinsame Erreichbarkeit im Livebetrieb ist nicht gemessen.",
+    "Die Freigabeargumente P+20-4 und P sind belegt; Speicherverwaltung, Freigabeerfolg und spaetere Wiederverwendung werden nicht ausgefuehrt oder simuliert.",
+    "Unveraenderte P+20/P+24 an den untersuchten Grenzen beweisen keine weitere Gueltigkeit des referenzierten Puffers.",
+    "Eine nichtnullige globale Callbackadresse wird als Grenze erreicht und nicht ausgefuehrt; ihr Effekt bleibt offen.",
+    "Zeit- und Allokationszaehler verwenden synthetische RAM-Zustaende; keine echten IOS-Zaehler oder Funkdaten."
+  ]
+}
