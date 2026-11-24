@@ -12,7 +12,7 @@ Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-
 
 ## GitHub und Nachvollziehbarkeit
 
-- Das vom Benutzer neu angegebene Repository ist `https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702`. `origin` verwendet diese Adresse. Die gewünschte Sichtbarkeit bleibt **privat**; die aktuelle Remote-Sichtbarkeit wurde in dieser Sitzung nicht neu bestätigt. Kein Duplikat erstellen.
+- Das vom Benutzer neu angegebene Repository ist `https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702`. `origin` verwendet diese Adresse. Die GitHub-Integration hat die Sichtbarkeit als **privat** und den Standardbranch als `main` bestätigt; vor künftigen Veröffentlichungen neu prüfen. Kein Duplikat erstellen.
 - Vor Veröffentlichungen Sichtbarkeit, Standardbranch und aktuellen Remote-Stand prüfen. Ein eingetragener lokaler Remote beweist keinen erfolgreichen Upload. Änderungen anderer erhalten; niemals Force-Push verwenden.
 - Jeden abgeschlossenen Meilenstein mit überprüfbaren Belegen und eigenem Commit dokumentieren. Modellprüfungen, statische Analysen, native Hardwaremessungen und offene Annahmen klar voneinander unterscheiden. Auch historische Fehler und eingefrorene Archive bewahren; neue Versionen hinzufügen, statt Belege zu überschreiben.
 - Snapshot-Bytes und Hashes erhalten. `.gitattributes` deaktiviert die automatische Textkonvertierung bewusst.
