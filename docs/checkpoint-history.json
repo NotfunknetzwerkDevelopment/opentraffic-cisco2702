@@ -398,6 +398,13 @@
       "summary": "Eigener lesender RX-Snapshotadapter;14.132C-Prüfungen nativ,Auswertungskorrektur offengelegt,Originalbetrieb vollständig nachgeprüft.",
       "manifest_sha256": "effbcddb1e3b63c48abffd4ed02c3d6dd72580bd24b4441d472267ade7acf99c",
       "verified_file_count": 49
+    },
+    {
+      "version": "3.265",
+      "created_utc": "2026-11-24T04:46:09.749894+00:00",
+      "summary": "RX-Publikation/Tracking statisch eingegrenzt;lesendes Original-IOS-Inventar und abstrakte Lebensdauergrenzen,kein neuer Firmwareboot.",
+      "manifest_sha256": "fdf516e8a071b8151e7f82489fabf3cd85c2c989c751f3685be3b32decd0446e",
+      "verified_file_count": 23
     }
   ]
 }

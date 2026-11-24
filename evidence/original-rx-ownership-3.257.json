@@ -1,0 +1,295 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T22:32:25.464592+00:00",
+  "hardware_access": false,
+  "original_PPC_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "original_RX_ABI_reference": "firmware-draft-3.246/original-rx-ring-ABI-3.246.json",
+  "anchors": [
+    {
+      "FILE": "0x9249b4",
+      "VA": "0x19279b4",
+      "word": "83a35be8"
+    },
+    {
+      "FILE": "0x9249b8",
+      "VA": "0x19279b8",
+      "word": "83834be4"
+    },
+    {
+      "FILE": "0x924a88",
+      "VA": "0x1927a88",
+      "word": "801d0000"
+    },
+    {
+      "FILE": "0x924a8c",
+      "VA": "0x1927a8c",
+      "word": "901e5be8"
+    },
+    {
+      "FILE": "0x924a90",
+      "VA": "0x1927a90",
+      "word": "93fd0004"
+    },
+    {
+      "FILE": "0x924a94",
+      "VA": "0x1927a94",
+      "word": "813e5bec"
+    },
+    {
+      "FILE": "0x924a98",
+      "VA": "0x1927a98",
+      "word": "39290001"
+    },
+    {
+      "FILE": "0x924a9c",
+      "VA": "0x1927a9c",
+      "word": "913e5bec"
+    },
+    {
+      "FILE": "0x924aa0",
+      "VA": "0x1927aa0",
+      "word": "913d000c"
+    },
+    {
+      "FILE": "0x9249e0",
+      "VA": "0x19279e0",
+      "word": "93bf0010"
+    },
+    {
+      "FILE": "0x9249e8",
+      "VA": "0x19279e8",
+      "word": "937f01a8"
+    },
+    {
+      "FILE": "0x924a04",
+      "VA": "0x1927a04",
+      "word": "900a0000"
+    },
+    {
+      "FILE": "0x924a1c",
+      "VA": "0x1927a1c",
+      "word": "913f0024"
+    },
+    {
+      "FILE": "0x924a20",
+      "VA": "0x1927a20",
+      "word": "913d0008"
+    },
+    {
+      "FILE": "0x924a28",
+      "VA": "0x1927a28",
+      "word": "93ebffdc"
+    },
+    {
+      "FILE": "0x924a2c",
+      "VA": "0x1927a2c",
+      "word": "93ebffe0"
+    },
+    {
+      "FILE": "0x924a30",
+      "VA": "0x1927a30",
+      "word": "7c0004ac"
+    },
+    {
+      "FILE": "0x924a34",
+      "VA": "0x1927a34",
+      "word": "4c00012c"
+    },
+    {
+      "FILE": "0x924a38",
+      "VA": "0x1927a38",
+      "word": "3d6b2000"
+    },
+    {
+      "FILE": "0x924a64",
+      "VA": "0x1927a64",
+      "word": "901c0000"
+    },
+    {
+      "FILE": "0x924aec",
+      "VA": "0x1927aec",
+      "word": "939e4be4"
+    },
+    {
+      "FILE": "0x929c7c",
+      "VA": "0x192cc7c",
+      "word": "91660000"
+    },
+    {
+      "FILE": "0x929c94",
+      "VA": "0x192cc94",
+      "word": "90bc4bf0"
+    },
+    {
+      "FILE": "0x929dd8",
+      "VA": "0x192cdd8",
+      "word": "917f0024"
+    },
+    {
+      "FILE": "0x92a208",
+      "VA": "0x192d208",
+      "word": "901effe0"
+    },
+    {
+      "FILE": "0x92a228",
+      "VA": "0x192d228",
+      "word": "917f01a8"
+    },
+    {
+      "FILE": "0x92a230",
+      "VA": "0x192d230",
+      "word": "901f0010"
+    },
+    {
+      "FILE": "0x92a238",
+      "VA": "0x192d238",
+      "word": "801d000c"
+    },
+    {
+      "FILE": "0x92a258",
+      "VA": "0x192d258",
+      "word": "901c5bf0"
+    },
+    {
+      "FILE": "0x92a264",
+      "VA": "0x192d264",
+      "word": "917d0004"
+    },
+    {
+      "FILE": "0x92a268",
+      "VA": "0x192d268",
+      "word": "801c5be8"
+    },
+    {
+      "FILE": "0x92a26c",
+      "VA": "0x192d26c",
+      "word": "901d0000"
+    },
+    {
+      "FILE": "0x92a270",
+      "VA": "0x192d270",
+      "word": "93bc5be8"
+    },
+    {
+      "FILE": "0x92a274",
+      "VA": "0x192d274",
+      "word": "4bffa715"
+    },
+    {
+      "FILE": "0x9299e0",
+      "VA": "0x192c9e0",
+      "word": "809f5bfc"
+    },
+    {
+      "FILE": "0x9299e4",
+      "VA": "0x192c9e4",
+      "word": "3c60042d"
+    },
+    {
+      "FILE": "0x9299e8",
+      "VA": "0x192c9e8",
+      "word": "80bf5bf8"
+    },
+    {
+      "FILE": "0x9299ec",
+      "VA": "0x192c9ec",
+      "word": "38634bf4"
+    },
+    {
+      "FILE": "0x9299f0",
+      "VA": "0x192c9f0",
+      "word": "80df5c00"
+    }
+  ],
+  "bounded_scans": [
+    {
+      "FILE_begin": "0x9249e0",
+      "FILE_end_exclusive": "0x924a78",
+      "sha256": "a46b93a8ed210b0bf085a3e6e0a4a7825b373d0b87d5911c20d94d6b1f85aa84",
+      "instruction_count": 38,
+      "explicit_barriers": [
+        {
+          "FILE": "0x924a30",
+          "kind": "sync"
+        },
+        {
+          "FILE": "0x924a34",
+          "kind": "isync"
+        }
+      ],
+      "cacheline_instruction_FILEs": [],
+      "transitive_callees_included": false
+    },
+    {
+      "FILE_begin": "0x924a88",
+      "FILE_end_exclusive": "0x924ab0",
+      "sha256": "494e0a34cf4f7c5e61384abf2d14c0c9398741c99a45f0bcba7dd8ed8331826b",
+      "instruction_count": 10,
+      "explicit_barriers": [],
+      "cacheline_instruction_FILEs": [],
+      "transitive_callees_included": false
+    },
+    {
+      "FILE_begin": "0x92a1f0",
+      "FILE_end_exclusive": "0x92a278",
+      "sha256": "f727b5267927e25019507142e1557c40962bba443a707b7da1cd9f5e0b56b413",
+      "instruction_count": 34,
+      "explicit_barriers": [],
+      "cacheline_instruction_FILEs": [],
+      "transitive_callees_included": false
+    }
+  ],
+  "symbols": {
+    "P": "IOS-Paketobjekt",
+    "T": "Host-Trackingeintrag,16Byte",
+    "D": "Pufferadresse",
+    "H": "[Consumerargument+1c]"
+  },
+  "host_tracking": {
+    "free_list_head": "H+0x5be8",
+    "producer_sequence": "H+0x5bec",
+    "last_consumed_sequence": "H+0x5bf0",
+    "entry_next": "T+0",
+    "entry_packet": "T+4",
+    "entry_buffer": "T+8",
+    "entry_sequence": "T+0xc",
+    "sequence_bits": 32
+  },
+  "publish_execution_order": [
+    "Freien Trackingeintrag T zunächst lesen;Paket P bei924A7C allokieren;T erst bei924A8C aus der Liste nehmen;T+4=P und T+C=fortlaufende Kennung setzen.",
+    "P+10=T und P+1A8=FACD1010 setzen;folgenden Free-Slot nullsetzen.",
+    "P+24=D,T+8=D,D-24=P und D-20=P setzen.",
+    "SYNC bei924A30;ISYNC bei924A34.",
+    "LE32(D+20000000) bei924A64 im aktuellen Free-Slot veröffentlichen;Producer-Cursor später bei924AEC sichern."
+  ],
+  "consume_execution_order": [
+    "Completion-Slot bei929C7C nullsetzen;Cursor bei929C94 fortschalten.",
+    "D-20=FEEDBAC2;P+1A8=0;P+10=FEEDBAC1 setzen.",
+    "T+C gegen(letzte konsumierte Kennung+1)modulo2^32 vergleichen;H+5BF0 aktualisieren.",
+    "T+4=0;T überT+0 wieder inH+5BE8 einhängen;bei92A274 direkt924988 zumNachfüllen aufrufen."
+  ],
+  "packet_data_pointer_is_phase_dependent": {
+    "producer": "P+0x24=D",
+    "later_consumer_preparation": "P+0x24=D+0x80"
+  },
+  "tracking_reuse_is_not_packet_buffer_reuse": true,
+  "order_comparison_expected": "(H+0x5bf0 value + 1) modulo 2^32",
+  "statistics_fields": {
+    "printed_name": "RX Ring Errors",
+    "format_FILE": "0x21bd454",
+    "Pak": "H+0x5bfc",
+    "Order": "H+0x5bf8",
+    "Max": "H+0x5c00"
+  },
+  "own_hardware_or_firmware_change": false,
+  "safe_live_capture_proven": false,
+  "limits": [
+    "Nur Instruktionsreihenfolge in begrenzten Hostpfaden;aufgerufene Hilfsfunktionen nicht vollständig transitiv untersucht.",
+    "Keine EIEIO-/Cacheline-Operation im gescannten direkten Pfad;daraus folgt nicht deren Abwesenheit im gesamten Treiber.",
+    "Keine direkte Doorbell-Veröffentlichung im untersuchten Publishblock belegt;Hilfsfunktionen und Firmware-Seite bleiben offen.",
+    "SYNC/ISYNC allein beweisen keine DMA-Kohärenz oder stabile passive Kopie.",
+    "T darf früh wiederverwendet werden;das beweist keine sofortige Wiederverwendung des alten Pakets P oder Puffers D.",
+    "T+C ist eine beobachtete Hostkennung,kein nachgewiesener hardwareseitiger Lease-/Generationsvertrag;32Bit-Wrap bleibt zu behandeln.",
+    "Zählerwerte und Schutzverweise beweisen keine echte RF-Datenquelle und keine eigene Empfangsfunktion."
+  ]
+}

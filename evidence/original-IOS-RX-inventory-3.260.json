@@ -1,0 +1,83 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T22:29:28.223850+00:00",
+  "hardware_access": true,
+  "mode": "Lesendes begrenztes Inventar unter unverändertem Original-IOS",
+  "complete_inventory_version": "3.263",
+  "native_own_firmware_boot_this_milestone": false,
+  "new_diagnostic_image_installed": false,
+  "inventory_commands": [
+    "show int d1 fwd-info | inc Ring|Buf",
+    "show controllers d1 | inc Ring|Buf"
+  ],
+  "complete_inventory_replies": 2,
+  "pager_pages": 0,
+  "shared_buffers_current": 512,
+  "RX_ring_errors": {
+    "Pak": 0,
+    "Order": 0,
+    "Max": 0
+  },
+  "statistics_original_reference": "firmware-draft-3.257/original-rx-ownership-3.257.json",
+  "sample_kind": "Original-IOS-Zähler;keine Ringpointer und keine Paket-/RF-Samples",
+  "prior_attempts_preserved": [
+    {
+      "version": "3.258",
+      "original_state_and_port_verified": true,
+      "complete_inventory_replies": 0,
+      "preserved_query_errors": [
+        "ValueError: Complete-query size/pager bound",
+        "ValueError: Complete-query size/pager bound"
+      ]
+    },
+    {
+      "version": "3.259",
+      "original_state_and_port_verified": true,
+      "complete_inventory_replies": 0,
+      "preserved_query_errors": [
+        "TimeoutError: RX inventory completion absent",
+        "TimeoutError: RX inventory completion absent"
+      ]
+    },
+    {
+      "version": "3.263",
+      "original_state_and_port_verified": true,
+      "complete_inventory_replies": 2,
+      "preserved_query_errors": []
+    }
+  ],
+  "private_provenance_hashes_only": [
+    {
+      "private_receipt": "ios-RX-inventory-3.258.json",
+      "receipt_sha256": "cfddc39210d6d7565304207c4a3a0ec0b76bcee6d5f9269cd93549a1c3771719",
+      "private_transcript_sha256": "2d18fda9d83398fd127b6812d3854423dc9956e7425d2c159ddfd5f5a599fd7c"
+    },
+    {
+      "private_receipt": "ios-RX-inventory-3.259.json",
+      "receipt_sha256": "6006aed63fba19cb55c1c56ce4fa0aa1c40a7454483372c884cfceb47fea3ec0",
+      "private_transcript_sha256": "93cb5a47d3af1efd271380d9edb05bcd9e056f4704c2ffa91e0a48d7971698e6"
+    },
+    {
+      "private_receipt": "ios-RX-inventory-3.263.json",
+      "receipt_sha256": "dd2efe0eb1de1f2049426ff9de8d5ee70882d27a05d7f77093eee9227e789d28",
+      "private_transcript_sha256": "c213abaafba7780fe2163d8f23056091b9b1815275544a98531220b5bf4bfbef"
+    }
+  ],
+  "current_state": {
+    "original_IOS_preserved": true,
+    "original_BOOT_unchanged": true,
+    "both_radio_interfaces_up_observed": true,
+    "User_EXEC_restored": true,
+    "COM15_closed": true
+  },
+  "own_live_RX_capture": false,
+  "RF_or_configuration_change": false,
+  "real_RF_reception_by_own_firmware_proven": false,
+  "limits": [
+    "512 gemeinsam verwaltete Puffer sind ein gedruckter IOS-Zähler;keine Gleichsetzung mit zweimal256RX-Slots oder tatsächlich bereitgestellten RX-Puffern.",
+    "Fehlerzähler0/0/0 beweisen weder aktive Empfangsringe noch abgeschlossene Pakete oder erfolgreiche RF-Daten.",
+    "Keine Paketdaten,keine MAC-/IP-Adressen und keine privaten Zugangshelfer im Export.",
+    "Die ersten Abfragen scheiterten an Pagergrenzen bzw. umgebrochenem Kommandoecho;ihre Fehlerbelege bleiben unverändert.",
+    "Die zwei kurzen vollständigen Abfragen ändern keine Radio-/Firmwarekonfiguration und benötigen keinen Neustart."
+  ]
+}

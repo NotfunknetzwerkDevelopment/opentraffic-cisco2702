@@ -9,8 +9,10 @@ Die Meilensteine **3.173, 3.190, 3.202, 3.204, 3.215, 3.225, 3.235, 3.245 und 3.
 
 Der erneute `fetch origin` an die neue Adresse scheiterte weiterhin vor der Anmeldung an `github.com:443`. Der aktuelle Remote-Stand und ein Upload aus dieser Sitzung sind deshalb nicht neu bestätigt. Die vom Benutzer zusammengeführten Änderungen und die neue README bleiben erhalten.
 
-Vor dem nächsten Push Sichtbarkeit, Standardbranch und aktuellen Remote-Stand prüfen; vorhandene Änderungen erhalten, kein Force-Push. Alle Snapshot-Prüfsummen aus `evidence/export-inventory-3.255.json` prüfen. Erst einen tatsächlich bestätigten Upload als veröffentlicht eintragen.
+Vor dem nächsten Push Sichtbarkeit, Standardbranch und aktuellen Remote-Stand prüfen; vorhandene Änderungen erhalten, kein Force-Push. Alle Snapshot-Prüfsummen aus `evidence/export-inventory-3.265.json` prüfen. Erst einen tatsächlich bestätigten Upload als veröffentlicht eintragen.
 
 Der zusätzliche direkte TCP-Test ergab `PingSucceeded: True`, aber `TcpTestSucceeded: False` fürgithub.com:443. Das bestätigt den Verbindungsfehler vor einer Git-Anmeldung; eine zusätzliche Berechtigungslücke ist dadurch nicht nachgewiesen.
 
 Der erneute lesende Remote-Test beim Stand 3.255 scheiterte ebenfalls vor der Anmeldung an github.com:443. Der neue Stand ist lokal gesichert; Sichtbarkeit, Remote-Stand und Upload konnten nicht neu bestätigt werden.
+
+Stand3.265 und die korrigierten Repositoryhinweise sind lokal ergänzt. Die Pluginverwaltung bestätigt GitHub als installiert und aktiviert;in dieser Sitzung sind jedoch keine GitHub-Lese-/Schreibwerkzeuge verfügbar. Der direkte Fetch scheitert weiterhin an Port443. Ein erneutes Installieren wurde nicht angefordert und kein Upload behauptet.

@@ -1,21 +1,21 @@
-# Entwicklungsstand 3.255
+# Entwicklungsstand 3.265
 
-Ein eigener lesender C-Adapter für das statisch belegte normale Cisco-RX-Transportlayout ist erstellt und mit synthetischen Snapshots geprüft. Der PPC-Parsertest hat auf dem AP 14.132 Prüfungen bestanden. Original-IOS, BOOT, beide Funkinterfaces, User EXEC und Portschluss sind danach vollständig geprüft.
+Der Hostpfad für RX-Pufferpublikation, Tracking und Rückgabe ist durch 39 weitere Originalanker eingegrenzt. Ein begrenztes lesendes Inventar unter Original-IOS ist vollständig erfasst. Der eigene Snapshotparser und das Diagnoseimage bleiben auf Stand 3.255; in diesem Meilenstein wurde kein eigenes Firmwareimage gebootet oder installiert.
 
-| Prüfung | Ergebnis |
+| Neue Prüfung | Ergebnis |
 | --- | --- |
-| Ursprüngliche Ringe / Originalanker | 2 × 256 LE32-Zeiger / 27 |
-| Normales Layout | Marker BE32+40, Länge LE16+60, Nutzdaten+80; Offsets hex |
-| Native C-Tests | Windows Exit0 / Kontroll17; AP 14.132 CHECKs |
-| PPC-Modell | 5 Fälle, 14.132 CHECKs im Hauptfall, 2.517.291 Schritte |
-| Ungerade Modellzugriffe | 0 nach expliziten Bytezugriffen |
-| Eigener Test | nur PPC/Privatspeicher/UART; kein ARM/DMA/Radio-Setup |
-| Image / native Flash-MD5 | 4864 Byte / `eaad5b934119c791e1b1729b8f578999` |
+| Originalanker / begrenzte Codeblöcke | 39 / 3 |
+| Barrieren vor LE32-Veröffentlichung | SYNC bei924A30, ISYNC bei924A34, Slotstore bei924A64; Dateioffsets hex |
+| Tracking / Hostkennung | 16 Byte / 32 Bit; frühe Trackingfreigabe ist keine bewiesene alte Pufferfreigabe |
+| Abstrakte Lebensdauerfälle | 5; keine CPU-/DMA-/RF-Emulation |
+| Num Shared Buffers Current | 512; nicht als RX-Slot-/Pufferzahl interpretiert |
+| RX Ring Errors: Pak / Order / Max | 0 / 0 / 0; kein Aktivitäts- oder RF-Beweis |
+| Originalzustand | BOOT und Flash-MD5 unverändert, beide Interfaces up, User EXEC und COM15 geschlossen |
 
-[Adapter und Grenzen](RX-SNAPSHOT.md) · [Nativer Beleg](../evidence/native-rx-snapshot-3.254.json) · [Vorherige Pufferübergabe](BUFFER-HANDOFF.md).
+[Pufferbesitz und Grenzen](RX-OWNERSHIP.md) · [Originalanker](../evidence/original-rx-ownership-3.257.json) · [Bereinigtes IOS-Inventar](../evidence/original-IOS-RX-inventory-3.260.json).
 
-Die Boot-Automatik252 verwarf den vorhandenen Ergebnisframe wegen LF/CR vor der Zeile. Audit254 korrigiert die Auswertung transparent; der Fehlerbeleg bleibt unverändert. Nach einem frühen fehlgeschlagenen Readback253 bestätigt Readback256 die vollständige Wiederherstellung. Es gab einen nativen Bootversuch des finalen Images.
+Der Producer allokiert P vor dem Entnehmen des Trackingobjekts T. Vor der Slotveröffentlichung setzt er Schutzverweise und SYNC/ISYNC. Beim Consume werden Schutzfelder vergiftet und T wird früh nachgefüllt. P+24 zeigt phasenabhängig auf D beziehungsweise D+80. Daraus ergibt sich noch keine sichere passive Live-Kopierstelle. Hilfsfunktionen und die Firmware-Seite sind nicht vollständig transitiv untersucht.
 
-Der Adapter arbeitet ausschließlich mit exklusiven unveränderlichen Kopien und berechnet begrenzte Ausschnitte. Gleiche Token sind kein ABA-Schutz. Die zwei Sondermarker werden abgewiesen. Kein Live-Ringtreiber, keine Slotfreigabe, kein Framegültigkeits- oder RF-Nachweis. Die frühere Zwei-Generationen-Übergabe bleibt separat erhalten.
+Die lesende Prüfung fand zwei kleine Textungenauigkeiten zur Allokationsreihenfolge und zum Ordervergleich plus1 modulo2³². Beide sind vor dem Einfrieren korrigiert. Die Modelle trennen tatsächliche Originalanker und hypothetische Lebensdauerfälle. Frühere Pager-/Kommandoecho-Fehler bleiben erhalten; der vollständige Inventarlauf263 verwendet kurze Befehle.
 
-Weiter fehlen belegte passive Datenerfassung, RX-DMA-Besitz und Publikationsordnung, Cache-Synchronisation, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt. Hoher Speicher und Registersemantik bleiben ungelöst. **Noch kein funktionsfähiger Notfunk-Empfänger.** Alle 56 vorherigen Checkpoints sind unverändert. [Vorheriger Stand](STATUS-3.245.md).
+Der letzte eigene native Firmwaretest bleibt 3.255: 14.132 C-Prüfungen mit synthetischen Snapshots. Neue Original-IOS-Zähler sind keine eigenen RF-Samples. Weiter fehlen geklärte Paket-/Pufferfreigabe, firmwareseitige Done-Publikation, Cache-/DMA-Synchronisation, hohe Speicherbereitschaft, Registersemantik, echte RF-Daten, 5,9 GHz / 10 MHz und physischer Sampletakt. **Noch kein funktionsfähiger OpenTraffic-Empfänger.** Alle 57 vorherigen Checkpoints sind unverändert. [Vorheriger Stand](STATUS-3.255.md).
