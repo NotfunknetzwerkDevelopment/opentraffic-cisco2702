@@ -18,3 +18,9 @@ Ein neuer eigener C-Decoder liest und prüft die konkrete RX-Ringbeschreibung de
 Wesentlich sind die Byteordnung der Slotzahl und die verschiedenen Ringenden: PPC speichert den Operanden1 als `00 01`, ARM liest daraus256; ARM verwendet ein inklusives letztes Slotende, PPC ein exklusives Ende. Der Decoder prüft Profil, Header, Bereiche, Ringrelation und Ausgabealias vor der Ausgabe. TX-Felder und tatsächliche Initialisierung werden nicht bestätigt.
 
 Der letzte eigene native AP-Test bleibt 3.255 mit 14.132 synthetischen C-Prüfungen, das letzte lesende Original-IOS-Inventar 3.265. Der neue Baustein löst noch keinen Live-Besitz und keine Cache-/DMA-Synchronisation. Hoher Speicher, Registersemantik, echte RF-Daten, 5,9 GHz / 10 MHz und physischer Sampletakt bleiben offen. **Noch kein funktionsfähiger OpenTraffic-Empfänger.** Alle 58 vorherigen Checkpoints sind unverändert. [Vorheriger Stand](STATUS-3.265.md).
+
+## Ergänzender Arbeitsbefund 3.273
+
+Die [Paketlebensdauer](RX-LIFETIME.md) ist weiter eingegrenzt: 42 Originalanker, 69 bestandene Assertions und 235 Schritte in fünf begrenzten PPC-Modellblöcken. Cacheentnahme und Rückgabe arbeiten im untersuchten Pfad in LIFO-Reihenfolge. Vor dem indirekten Entnahmeaufruf ist die Referenz im getesteten Rücklauf noch 0; die aufgerufene Funktion und ihre Wirkung sind offen. Ein veralteter Arrayzeiger allein belegt keinen Besitz. Die RX-Datenadresse wird aus `P+20` und zwei weiteren Größen neu gebildet.
+
+Keine neue AP-Ausführung, keine Ausführung indirekter Originalfunktionen und keine Kohärenzsimulation. Das ist ein eigener fokussierter Modelltest. Die tatsächliche Poolgleichheit, der Live-Kopiervertrag und ein neuer unabhängiger Review bleiben offen. Der letzte eingefrorene Gesamtstand bleibt 3.272 mit 59 Checkpoints; das ergänzte Inventar enthält 211 bytegenaue Snapshots.

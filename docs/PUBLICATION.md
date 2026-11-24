@@ -1,24 +1,30 @@
 # GitHub-Veröffentlichung
 
-Aktuelles Repository nach Benutzeranweisung: https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702
-Gewünschte Sichtbarkeit: **privat**. Branch: `main`. `origin` ist auf die neue Adresse umgestellt; die aktuelle Remote-Sichtbarkeit konnte in dieser Sitzung nicht neu bestätigt werden.
+Das Repository [NotfunknetzwerkDevelopment/opentraffic-cisco2702](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702) ist privat. Die GitHub-Integration hat Sichtbarkeit, Schreibrecht und Standardbranch `main` am 24. November 2026 erneut bestätigt. Die Entwicklung liegt im offenen [Entwurfs-PR #1](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702/pull/1), Branch `codex/rx-pufferbesitz-3.265`.
 
-Der bisherige Snapshot wurde laut lokalem Git-Pushprotokoll unter `a3062c90e2b28ab8dad7e240a5095e0e48b80a56` übertragen; die Veröffentlichungshinweise folgten unter `0228c4d892a281c40bb6b8495d89541c61f89487`.
+## Bestätigter Gesamtstand 3.272
 
-Die Meilensteine **3.173, 3.190, 3.202, 3.204, 3.215, 3.225, 3.235, 3.245 und 3.255** waren beim Abschluss von 3.255 nur lokal bestätigt. Inzwischen enthält der lokale Branch den Merge `4e31909375869525167d677968b3bd90668ca6d7` mit dem OpenTraffic-Projektnamen; auch der lokal gespeicherte Verweis `origin/main` zeigt darauf. Diese vorhandene Trackinginformation ersetzt keine neue Abfrage des GitHub-Servers.
+Der Upload ist vollständig bestätigt. [Maschinenlesbarer Uploadbeleg](../evidence/github-publication-3.272.json).
 
-Der erneute `fetch origin` an die neue Adresse scheiterte weiterhin vor der Anmeldung an `github.com:443`. Der aktuelle Remote-Stand und ein Upload aus dieser Sitzung sind deshalb nicht neu bestätigt. Die vom Benutzer zusammengeführten Änderungen und die neue README bleiben erhalten.
+| Prüfung | Bestätigter Wert |
+| --- | --- |
+| Servercommit | `97a20ccc1af666e31c6344a4e048f535da5c6136` |
+| Lokaler Commit | `286b052e8704fcb75a3c7be9a2f64b29350b55aa` |
+| Gemeinsamer vollständiger Dateibaum | `67762025c3ef8cf7cce302804b91c9d2fe7f2b84` |
+| Remote-Dateien gegen lokale Git-Blobs geprüft | 248 |
+| Bytegenaue Export-Snapshots in diesem Gesamtstand | 206 |
+| Eingefrorene Checkpoints | 59 |
+| Archiv | 9.750.780 Byte |
+| Archiv-SHA256 | `0410ab56e5975054a2d022eb49d6531b7221f0e1c82e8c61edcc3b873e430ceb` |
 
-Vor dem nächsten Push Sichtbarkeit, Standardbranch und aktuellen Remote-Stand prüfen; vorhandene Änderungen erhalten, kein Force-Push. Alle Snapshot-Prüfsummen aus `evidence/export-inventory-3.272.json` prüfen. Erst einen tatsächlich bestätigten Upload als veröffentlicht eintragen.
+Die unterschiedlichen Commit-IDs entstehen durch unterschiedliche Commitmetadaten bei der API-Veröffentlichung. Die Dateibäume sind exakt gleich. Der Entwurfsbranch wurde ohne Force-Push fortgeschrieben. Der PR wurde nicht zusammengeführt und der Serverbranch `main` dabei nicht verändert. Der vorhandene Benutzermerge `4e31909375869525167d677968b3bd90668ca6d7` und der OpenTraffic-Projektname bleiben erhalten.
 
-Der zusätzliche direkte TCP-Test ergab `PingSucceeded: True`, aber `TcpTestSucceeded: False` fürgithub.com:443. Das bestätigt den Verbindungsfehler vor einer Git-Anmeldung; eine zusätzliche Berechtigungslücke ist dadurch nicht nachgewiesen.
+Der vorherige Gesamtstand 3.265 wurde ebenfalls bestätigt: Servercommit `3f8be49d5134aeed910693fe97c80d301044cdfd`, Dateibaum `445fc7493cfabe9b2ab39bae0f9787f30a5991fc`, 229 geprüfte Remote-Dateien. Frühere Hinweise auf fehlenden Upload bezogen sich auf den damaligen Verbindungszustand.
 
-Der erneute lesende Remote-Test beim Stand 3.255 scheiterte ebenfalls vor der Anmeldung an github.com:443. Der neue Stand ist lokal gesichert; Sichtbarkeit, Remote-Stand und Upload konnten nicht neu bestätigt werden.
+## Ergänzung 3.273 und künftige Übertragungen
 
-Beim lokalen Abschluss von Stand3.265 bestätigte die Pluginverwaltung GitHub als installiert und aktiviert; zu diesem Zeitpunkt waren hier noch keine GitHub-Werkzeuge verfügbar. Der direkte Fetch scheiterte weiterhin an Port443.
+Der zusätzliche Paketcachebefund ist kein neues Gesamtarchiv. Das aktuelle Inventar `evidence/export-inventory-3.273.json` umfasst 211 bytegenaue Snapshots einschließlich eigener Modellquelle, Engine, Bericht und des Uploadbelegs 3.272. Die Bestätigung oben bezieht sich ausdrücklich auf den vollständig geprüften Gesamtstand 3.272. Den tatsächlichen Upload dieser Ergänzung dokumentieren PR-Head und ein separater lokaler API-Beleg nach dessen Prüfung.
 
-Nach dem Serverneustart sind die GitHub-Werkzeuge verfügbar. Die Integration hat das Repository nun als **privat**, den Standardbranch als `main` und dessen Serverstand als `4e31909375869525167d677968b3bd90668ca6d7` bestätigt. Der direkte Git-Fetch scheitert weiterhin; das ist von der funktionierenden API-Verbindung zu unterscheiden.
+Direktes Git-Fetch scheiterte zuletzt vor der Anmeldung an `github.com:443`; die GitHub-API funktioniert. Vor einer weiteren Übertragung Sichtbarkeit, Standardbranch und aktuellen Remote-Head neu prüfen. Vor dem Fortschreiben der Referenz müssen die API-Blobs und der vollständige Dateibaum mit den lokalen Git-Objekten übereinstimmen. Vorhandene Änderungen anderer erhalten; keinen Force-Push und kein Umschreiben der lokalen Historie verwenden.
 
-Für die überprüfbare API-Veröffentlichung ist der Branch `codex/rx-pufferbesitz-3.265` vorgesehen. Der Upload umfasst den kuratierten Stand einschließlich Archiv. Vor dem Anlegen der Referenz müssen der vom Server zurückgegebene Archiv-Blob-SHA und der gesamte Tree-SHA mit den lokalen Git-Objekten übereinstimmen. Der zugehörige Entwurfs-PR und ein separater lokaler Uploadbeleg halten die tatsächliche Bestätigung fest. Der bestehende Main-Verlauf wird dabei erhalten.
-
-Die vorherige API-Veröffentlichung von3.265 ist bestätigt:Entwurfs-PR1,Commit`3f8be49d5134aeed910693fe97c80d301044cdfd`,Tree`445fc7493cfabe9b2ab39bae0f9787f30a5991fc`;229Remote-Dateiblobs waren bytegleich. Für3.272 ist die Fortschreibung desselben Entwurfsbranchs vorgesehen. Vor jeder Referenzänderung Remote-Head und privateSicht prüfen;neuen Tree/Archivblob mit den lokalen Git-Objekten vergleichen. PR-Referenz und separater Uploadbeleg bestätigen den tatsächlichen neuen Stand.
+Private Konsolenprotokolle, serielle Zugangsmittel, Zugangsdaten und vollständige Original-Cisco-Firmware bleiben ausgeschlossen. Veröffentlichungsarbeiten benötigen keinen AP-Zugriff.
