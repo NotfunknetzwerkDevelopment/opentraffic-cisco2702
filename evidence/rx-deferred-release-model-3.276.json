@@ -1,0 +1,503 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T20:27:45.647Z",
+  "milestone": "3.276-Arbeitsbefund",
+  "original_host_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "original_bytes_exported": false,
+  "anchors": [
+    {
+      "FILE": "0x4075d8",
+      "word": "9421ffe8"
+    },
+    {
+      "FILE": "0x4075e8",
+      "word": "80090120"
+    },
+    {
+      "FILE": "0x4075ec",
+      "word": "39610008"
+    },
+    {
+      "FILE": "0x4075f4",
+      "word": "419c0018"
+    },
+    {
+      "FILE": "0x4075f8",
+      "word": "80090124"
+    },
+    {
+      "FILE": "0x4075fc",
+      "word": "7c005810"
+    },
+    {
+      "FILE": "0x407604",
+      "word": "7c000114"
+    },
+    {
+      "FILE": "0x407608",
+      "word": "68030001"
+    },
+    {
+      "FILE": "0x407694",
+      "word": "812909a0"
+    },
+    {
+      "FILE": "0x40769c",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x407b98",
+      "word": "7c7c1b78"
+    },
+    {
+      "FILE": "0x407bac",
+      "word": "38842fbc"
+    },
+    {
+      "FILE": "0x407bb8",
+      "word": "939d0120"
+    },
+    {
+      "FILE": "0x407bc0",
+      "word": "801d012c"
+    },
+    {
+      "FILE": "0x407bcc",
+      "word": "7c69189e"
+    },
+    {
+      "FILE": "0x407bd0",
+      "word": "7c6301d6"
+    },
+    {
+      "FILE": "0x407be4",
+      "word": "907d0124"
+    },
+    {
+      "FILE": "0x2ff12c",
+      "word": "48108559"
+    },
+    {
+      "FILE": "0x2ff134",
+      "word": "41be0014"
+    },
+    {
+      "FILE": "0x2ff140",
+      "word": "48096625"
+    },
+    {
+      "FILE": "0x2ff14c",
+      "word": "74090004"
+    },
+    {
+      "FILE": "0x2ff154",
+      "word": "64000008"
+    },
+    {
+      "FILE": "0x2ff158",
+      "word": "901f00a8"
+    },
+    {
+      "FILE": "0x2ff168",
+      "word": "913e00d4"
+    },
+    {
+      "FILE": "0x2ff178",
+      "word": "913e00bc"
+    },
+    {
+      "FILE": "0x2ff184",
+      "word": "913e0090"
+    },
+    {
+      "FILE": "0x2ff1a8",
+      "word": "49afc89d"
+    },
+    {
+      "FILE": "0x2ff208",
+      "word": "49afc83d"
+    },
+    {
+      "FILE": "0x39578c",
+      "word": "6c092152"
+    },
+    {
+      "FILE": "0x3957c0",
+      "word": "481a6521"
+    },
+    {
+      "FILE": "0x3957cc",
+      "word": "387f004c"
+    },
+    {
+      "FILE": "0x3957d0",
+      "word": "4800d361"
+    },
+    {
+      "FILE": "0x395c44",
+      "word": "801f000c"
+    },
+    {
+      "FILE": "0x395c4c",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x395c58",
+      "word": "3bdf004c"
+    },
+    {
+      "FILE": "0x395c60",
+      "word": "4800c645"
+    },
+    {
+      "FILE": "0x395c64",
+      "word": "7c641b79"
+    },
+    {
+      "FILE": "0x395c6c",
+      "word": "4082ffd8"
+    },
+    {
+      "FILE": "0x61b568",
+      "word": "801cf4d8"
+    },
+    {
+      "FILE": "0x61b588",
+      "word": "419e0050"
+    },
+    {
+      "FILE": "0x61b59c",
+      "word": "813cf4d8"
+    },
+    {
+      "FILE": "0x61b5a0",
+      "word": "913f016c"
+    },
+    {
+      "FILE": "0x91eb10",
+      "word": "7c7b1b78"
+    },
+    {
+      "FILE": "0x91ebd0",
+      "word": "937e1058"
+    }
+  ],
+  "range_registration_label": {
+    "VA": 69152700,
+    "text": "Interrupt Stack",
+    "sha256": "e31e01564cb60654c8d6e86f1dbb44601aae1cb81c6e22f9f046eb8e4babf431"
+  },
+  "file_initial_globals": [
+    {
+      "VA": 74713504,
+      "value": 21013976
+    },
+    {
+      "VA": 74661216,
+      "value": 18551352
+    },
+    {
+      "VA": 74713184,
+      "value": 0
+    },
+    {
+      "VA": 74713188,
+      "value": 0
+    },
+    {
+      "VA": 79560100,
+      "value": 6
+    }
+  ],
+  "blocks": {
+    "stack_predicate": {
+      "FILE_begin": 4224472,
+      "FILE_end_exclusive": 4224532,
+      "sha256": "f8a9cb212c7fb3b0c5b31097ba38e45778ee13cfa74d88b16490a6215e732bc0"
+    },
+    "predicate_wrapper": {
+      "FILE_begin": 4224644,
+      "FILE_end_exclusive": 4224688,
+      "sha256": "5a69f77c0bbe9607a5e9991d3fc59b8fd6302131a02ed24198de4df7708acdac"
+    },
+    "destructor": {
+      "FILE_begin": 3141888,
+      "FILE_end_exclusive": 3142196,
+      "sha256": "be3acf30d6f8816a6b48a18556a1497e7052ca9371fa9cb6d8f594043b560953"
+    },
+    "initial_noop": {
+      "FILE_begin": 1761848,
+      "FILE_end_exclusive": 1761852,
+      "sha256": "f332ea5b5437103cbb6f1508679da89eec9288ad775c96c439a17fccabe3de8e"
+    },
+    "accounting": {
+      "FILE_begin": 4236112,
+      "FILE_end_exclusive": 4236212,
+      "sha256": "32f018c19b15559189d482aaa90d2f853133254f687837a966875f814525be27"
+    },
+    "deferred_admission": {
+      "FILE_begin": 3757924,
+      "FILE_end_exclusive": 3758148,
+      "sha256": "0e146df8858a253ba39f6542bf2afd29c7c8b2834ef09b87060d8a3f52b5519d"
+    },
+    "worker_retry": {
+      "FILE_begin": 3759172,
+      "FILE_end_exclusive": 3759216,
+      "sha256": "f31315888f33f1c0ffe06a64b6023635ce39146082dde9386cfef7547f71a390"
+    },
+    "range_low_store": {
+      "FILE_begin": 4225976,
+      "FILE_end_exclusive": 4225980,
+      "sha256": "f6e300c902edeb069efe4b06e5c6e7c58f7cc6133b8ab30ac521e74a57272ba0"
+    },
+    "range_high_after_query": {
+      "FILE_begin": 4225984,
+      "FILE_end_exclusive": 4226036,
+      "sha256": "b9135c1e18eb4da98a7e0b12227548d2209c2d8037e0d39bce0c796c39e461dc"
+    },
+    "existing_pool_assignment": {
+      "FILE_begin": 6403412,
+      "FILE_end_exclusive": 6403544,
+      "sha256": "45b2ba396fe7918c0fb2f16ece0671f1a9c815a5672a562cedc3f0d8e1aad735"
+    }
+  },
+  "assertions": 84,
+  "original_PPC_model_steps": 702,
+  "range_cases": [
+    {
+      "name": "below",
+      "lower": 1644179444,
+      "upper": 1644179448,
+      "local_stack_marker": 1644179440,
+      "result": 0,
+      "instruction_steps": 10
+    },
+    {
+      "name": "lower_inclusive",
+      "lower": 1644179440,
+      "upper": 1644179444,
+      "local_stack_marker": 1644179440,
+      "result": 1,
+      "instruction_steps": 15
+    },
+    {
+      "name": "inside",
+      "lower": 1644179436,
+      "upper": 1644179444,
+      "local_stack_marker": 1644179440,
+      "result": 1,
+      "instruction_steps": 15
+    },
+    {
+      "name": "upper_exclusive",
+      "lower": 1644179436,
+      "upper": 1644179440,
+      "local_stack_marker": 1644179440,
+      "result": 0,
+      "instruction_steps": 15
+    },
+    {
+      "name": "above",
+      "lower": 1644179432,
+      "upper": 1644179436,
+      "local_stack_marker": 1644179440,
+      "result": 0,
+      "instruction_steps": 15
+    },
+    {
+      "name": "empty_initial",
+      "lower": 0,
+      "upper": 0,
+      "local_stack_marker": 1644179440,
+      "result": 0,
+      "instruction_steps": 15
+    },
+    {
+      "name": "inverted",
+      "lower": 1644179444,
+      "upper": 1644179436,
+      "local_stack_marker": 1644179440,
+      "result": 0,
+      "instruction_steps": 10
+    },
+    {
+      "name": "broad_unsigned",
+      "lower": 0,
+      "upper": 4294967295,
+      "local_stack_marker": 1644179440,
+      "result": 1,
+      "instruction_steps": 15
+    },
+    {
+      "name": "high_lower",
+      "lower": 2147483648,
+      "upper": 4294967295,
+      "local_stack_marker": 1644179440,
+      "result": 0,
+      "instruction_steps": 10
+    },
+    {
+      "name": "high_upper",
+      "lower": 0,
+      "upper": 2147483648,
+      "local_stack_marker": 1644179440,
+      "result": 1,
+      "instruction_steps": 15
+    }
+  ],
+  "wrapper_case": {
+    "local_stack_marker": 1644179432,
+    "result": 1,
+    "instruction_steps": 26
+  },
+  "range_initializer_fragments": [
+    {
+      "synthetic_query_result": 0,
+      "synthetic_stride": 4,
+      "lower": 1660944384,
+      "upper": 1660980384,
+      "fallback_count": 9000,
+      "instruction_steps": 14,
+      "full_initializer_executed": false
+    },
+    {
+      "synthetic_query_result": 2048,
+      "synthetic_stride": 4,
+      "lower": 1660944384,
+      "upper": 1660952576,
+      "fallback_count": null,
+      "instruction_steps": 14,
+      "full_initializer_executed": false
+    }
+  ],
+  "destructor_cases": [
+    {
+      "name": "interrupt_stack",
+      "inside": true,
+      "flags": 0,
+      "want": "deferred",
+      "outcome": "deferred",
+      "instruction_steps": 44,
+      "deferred_admission_steps": 16,
+      "stopped_before_lock_helper": true,
+      "reference": 1
+    },
+    {
+      "name": "range_precedes_packet_flag",
+      "inside": true,
+      "flags": 262144,
+      "want": "deferred",
+      "outcome": "deferred",
+      "instruction_steps": 44,
+      "deferred_admission_steps": 16,
+      "stopped_before_lock_helper": true,
+      "reference": 1
+    },
+    {
+      "name": "marked_packet",
+      "flags": 262144,
+      "want": "marked_return",
+      "outcome": "marked_return",
+      "instruction_steps": 53,
+      "final_flags": 786432
+    },
+    {
+      "name": "marked_packet_bit0",
+      "flags": 262145,
+      "want": "marked_return",
+      "outcome": "marked_return",
+      "instruction_steps": 53,
+      "final_flags": 786433
+    },
+    {
+      "name": "ordinary_data",
+      "flags": 0,
+      "want": "free_data",
+      "outcome": "free_data",
+      "instruction_steps": 72,
+      "free_argument": 1694502908,
+      "actual_free_executed": false
+    },
+    {
+      "name": "bit0_data",
+      "flags": 1,
+      "want": "free_data",
+      "outcome": "free_data",
+      "instruction_steps": 72,
+      "free_argument": 1694502908,
+      "actual_free_executed": false
+    },
+    {
+      "name": "ordinary_null_data",
+      "flags": 0,
+      "nullData": true,
+      "want": "free_packet",
+      "outcome": "free_packet",
+      "instruction_steps": 74,
+      "free_argument": 1610612736,
+      "actual_free_executed": false
+    },
+    {
+      "name": "changed_predicate",
+      "flags": 0,
+      "foreignPredicate": true,
+      "want": "foreign_predicate",
+      "outcome": "foreign_predicate",
+      "instruction_steps": 20,
+      "foreign_target_executed": false
+    }
+  ],
+  "deferred_queue_arguments": {
+    "list_offset": 76,
+    "enqueue_argument_steps": 4,
+    "dequeue_argument_steps": 3,
+    "critical_helper_return_synthetic": true
+  },
+  "worker_retry_cases": [
+    {
+      "synthetic_dequeue_result": 0,
+      "instruction_steps": 3,
+      "retries_destructor": false,
+      "queue_executed": false
+    },
+    {
+      "synthetic_dequeue_result": 1610612736,
+      "instruction_steps": 6,
+      "retries_destructor": true,
+      "queue_executed": false
+    }
+  ],
+  "generic_existing_pool_assignment": {
+    "object_pool_offset": 364,
+    "global_pool_VA": 90436824,
+    "synthetic_global_pool": 1627389952,
+    "assigned_pool": 1627389952,
+    "instruction_steps": 33,
+    "new_pool_construction_executed": false
+  },
+  "real_RX_object_pool_identity_measured": false,
+  "stack_predicate_reads_MSR": false,
+  "live_stack_range_or_callback_measured": false,
+  "own_model_source_sha256": "c015f3495a72a8becd93f616dcc93090aa880432744ddb7b76df10c8854410fe",
+  "integer_engine_sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+  "ISEL_extension_sha256": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54",
+  "actual_free_executed": false,
+  "lock_helper_executed": false,
+  "queue_operations_executed": false,
+  "foreign_callback_executed": false,
+  "hardware_access": false,
+  "new_AP_execution": false,
+  "independent_review_completed": false,
+  "safe_live_copy_proven": false,
+  "limits": [
+    "Dateianfangswerte und Bereichsname binden den Standardcode, keine aktuellen IRQ-/Stack-/Funktionszeigerwerte.",
+    "Das Praedikat prueft eine lokale Stackadresse im halboffenen unsigned32-Bereich; es misst kein MSR- oder generelles Interruptmaskenbit.",
+    "Bereichsinitialisierung ist aus zwei Fragmenten mit synthetischem Plattformabfrageergebnis und Multiplikator verbunden; keine komplette Registrierung.",
+    "Destruktorlaeufe verwenden synthetische Grenzen und Pool-/Paketdaten; Freigabegrenze wird vor deren erster Instruktion erreicht.",
+    "Aufschub bis zum Sperrhelfereinstieg ist verbunden. Enqueueargumente nach dessen Rueckkehr sind ein separater Abschnitt mit synthetischem Rueckgabewert.",
+    "Workerargumente vor und nach dem Dequeue sind getrennt; kein tatsaechliches Einreihen, Entnehmen, Scheduling oder Freigeben.",
+    "Die Objektzuweisung prueft den generischen Pfad mit bereits vorhandenem nichtnulligem globalem Pool; neue Poolallokation und konkreter RX-Startupzusammenhang bleiben offen.",
+    "Unveraenderte Paketzeiger oder aufgeschobene Freigabe sind keine Leseberechtigung und kein DMA-/Cache-Kohaerenzvertrag.",
+    "Eigene sequenzielle Ganzzahlengine, keine unabhaengige CPU-/IRQ-/Cache-/DMA-/RF-Emulation oder Hardwaremessung."
+  ]
+}
