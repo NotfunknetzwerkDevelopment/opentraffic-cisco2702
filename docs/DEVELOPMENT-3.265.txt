@@ -1,0 +1,73 @@
+Gesicherter RX-Pufferbesitzbefund ohne neuen eigenen Firmwareboot.
+
+OpenTraffic auf Cisco Aironet2702: Entwicklungsstand3.265
+
+39 numerische Originalanker erweitern das RX-Transportlayout um den
+Host-Besitzpfad. H=[Consumerargument+1c],T=16Byte-Trackingeintrag,
+P=IOS-Paketobjekt,D=Puffer. Alle Offsets nachfolgend hexadezimal.
+
+Host liest T aus H+5BE8,allokiert zunächst P und nimmt T danach aus
+der Liste. Er setzt T+4=P,T+C=fortlaufende
+32Bit-Kennung(H+5BEC),P+10=T,P+1A8=FACD1010. Der folgendeFree-Slot
+wird genullt;P+24=D,T+8=D,D-24=P,D-20=P. Vor der Veröffentlichung
+stehen SYNC bei924A30 und ISYNC bei924A34. Bei924A64 wird
+LE32(D+20000000) in den aktuellenFree-Slot geschrieben,später der
+Producer-Cursor gesichert. Begrenzte direkte Blöcke enthalten keine
+EIEIO-/Cacheline-Operation;Hilfsfunktionen sind nicht vollständig
+transitiv untersucht. Keine vollständige Originalfunktion exportiert.
+
+Consumer leert Done-Slot und verschiebt Cursor,vergiftet D-20 mit
+FEEDBAC2 und P+10 mitFEEDBAC1,setzt P+1A8 und T+4 auf0. Er prüft
+T+C gegen(letzte konsumierte Kennung(H+5BF0)+1)modulo2^32,
+hängt T in H+5BE8 ein und
+ruft bei92A274 unmittelbar Refill924988 auf. T kann früh wiederbenutzt
+werden. Das beweist ausdrücklich keine sofortige Wiederverwendung des
+alten PaketsP oder PuffersD. P+24 ist phasenabhängig:ProducerD,
+spätere ConsumeraufbereitungD+80. NurT oderP+24 ohnePhase zu verfolgen
+liefert deshalb keinen gesicherten Kopierbesitz.
+
+Fünf eigene abstrakte Lebensdauermodelle prüfen die Grenzen:
+Trackingwiederverwendung mit anderemP/D während altesP erhalten bleibt;
+hypothetischer vollständiger Consume-/Paketfreigabe-/Neubelegungszyklus
+zwischen zwei gleichenSlotlesungen mit gemischten Nutzdaten;
+erkennbarerTokenwechsel;stabileKopie unter einer rein modellierten
+exklusivenLease;arithmetischer32Bit-Wrap. KeinCPU-/DMA-/Originaltreiber-
+oderRF-Modell. Das tatsächliche Timing und D-Recycling sind nicht amAP
+nachgewiesen. Kein Fehler des bisherigen Snapshotparsers:er verlangt
+bereits exklusive unveränderliche Eingaben. Keine produktiveLease
+implementiert,keine Änderung am eigenen Firmwareimage aus3.255.
+
+Lesendes Original-IOS-Inventar:Num Shared Buffers Current512,
+RX Ring Errors Pak0/Order0/Max0. Druckfelder statisch zu
+H+5BFC/H+5BF8/H+5C00 und FormatFILE21BD454 gebunden. Die512 sind
+ein IOS-Zähler und werden nicht mit zweimal256RX-Slots oder tatsächlicher
+RX-Pufferbelegung gleichgesetzt. NullFehler beweisen keineRingaktivität,
+keine abgeschlossenenPakete und keinenRF-Empfang der eigenen Firmware.
+
+Private Abfrage258 scheiterte bei Inventarausgaben an Pagergrenzen.
+259 erfasste Ausgaben,aber langes umgebrochenesKommandoecho wurde nicht
+als vollständig erkannt. Beide Fehlerbelege bleiben unverändert.
+263 verwendet zwei kurze read-onlyKommandos mit expliziten Byte-/Zeit-/
+Pagergrenzen:show int d1 fwd-info | inc Ring|Buf und
+show controllers d1 | inc Ring|Buf. Beide Antworten vollständig,
+keinePagerseiten. Export nur die zwei numerischenInventarzeilen und
+Hashprovenienz,keineMACs/IPs/Pakete/privatenRohlogs oderZugangshelfer.
+
+JederLeselauf bestätigt unveränderteOriginal-BOOT-Zeile,bisherigeeigene
+Flash-MD5 eaad5b934119c791e1b1729b8f578999,beideOriginalinterfacesup,
+abschließendUserEXEC undCOM15geschlossen. Keine eigeneFirmware
+gebootet,kein neuesImage installiert,keinReset undkeineRF-/Konfigurations-
+änderung in diesem Meilenstein. Neuester eigenernativerFirmwarebeleg
+bleibt3.255 mit14.132C-Prüfungen,kein neuerBoot dafürbehauptet.
+
+Repositoryadresse nachBenutzeranweisung nun
+https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702.
+VorhandenerOpenTraffic-Merge4e31909 erhalten;lokalerDokumentationscommit
+e7ff619 aktualisiertAdresse undTrackinghinweis. NeuerFetch weiterhin
+vorAnmeldung anPort443 gescheitert;keinUploadbestätigt. NeueREADME-
+Projektbezeichnung unddeutscheSprache/Englishsummary bleiben erhalten.
+
+Alle57älterenCheckpoints bleiben unverändert. Offen: tatsächlicher
+Paket-/Pufferfreigabepfad,Firmware-Done-Publikation,Cache-/DMA-Synchronisation,
+hohe Speicherbereitschaft,Registersemantik,passiveRF-Anbindung,echteSamples,
+5,9GHz/10MHz undphysischerSampletakt. KeinfunktionsfähigerEmpfänger.
