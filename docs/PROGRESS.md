@@ -73,6 +73,10 @@ Der [Paketcache und die RX-Adressbildung](RX-LIFETIME.md) sind mit 42 festen Ori
 
 Die [Standardfunktionen des Paketpools](RX-POOL-CALLBACKS.md) sind vom Tabellenargument über die ursprüngliche Kopierroutine bis zum indirekten Entnahmeaufruf gebunden. 95 Assertions bei 676 PPC-Modellschritten bestanden. Die Referenz erreicht nach dem Standardaufruf wieder 1; weitere Paketbytes bleiben im geprüften Blattrumpf erhalten. Keine neue Hardwaremessung und kein neues Gesamtarchiv. Die tatsächliche Live-Belegung und weitere Rückgabeaufrufe bleiben offen.
 
+## Ergänzender Arbeitsbefund 3.275
+
+Die [Rückgabe- und Freigabepfade](RX-RETURN-PATHS.md) sind mit 35 Originalankern eingegrenzt. 110 Assertions bestanden, davon 40 für die neue eigene ISEL-Ergänzung. 837 Original-Modellschritte prüfen Verzweigungen sowie getrennte Daten-/Paketfreigabeargumente; vor den eigentlichen Listen-, Freigabe- oder fremden Aufrufen wird gestoppt. Keine neue Hardwaremessung und kein neues Gesamtarchiv. Die vollständige Laufzeitkette und ein synchronisierter Live-Kopiervertrag bleiben offen.
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

@@ -21,11 +21,13 @@ Die unterschiedlichen Commit-IDs entstehen durch unterschiedliche Commitmetadate
 
 Der vorherige Gesamtstand 3.265 wurde ebenfalls bestätigt: Servercommit `3f8be49d5134aeed910693fe97c80d301044cdfd`, Dateibaum `445fc7493cfabe9b2ab39bae0f9787f30a5991fc`, 229 geprüfte Remote-Dateien. Frühere Hinweise auf fehlenden Upload bezogen sich auf den damaligen Verbindungszustand.
 
-## Bestätigte Ergänzung 3.273 und künftige Übertragungen
+## Bestätigte Ergänzungen und künftige Übertragungen
 
 Die Ergänzung 3.273 ist ebenfalls bestätigt: Servercommit `580015a9c2d6635abeb6c3c0fb4e521a0b39ce59`, lokaler Commit `184ef0eabed222d73f1acc75c3b72f4772f0e633`, gemeinsamer Dateibaum `ecbd0a0de166a3b6a0519fd81f45a40cac756e57`. Alle 254 Remote-Dateiblobs stimmen mit dem lokalen Stand überein. [Bestätigungsbeleg 3.273](../evidence/github-publication-3.273.json). Der PR bleibt ein Entwurf; `main` wurde nicht verändert.
 
-Arbeitsbefund 3.274 ergänzt die Standardbelegung der Poolfunktionen. Das aktuelle Inventar `evidence/export-inventory-3.274.json` umfasst 215 bytegenaue Snapshots. Es gibt weiterhin kein neues Gesamtarchiv nach 3.272. Den tatsächlichen Upload dieser neuen Ergänzung dokumentieren PR-Head und ein separater lokaler API-Beleg nach dessen Prüfung.
+Die Ergänzung 3.274 ist bestätigt: Servercommit `6cb17d833b8e3168ff831264e47b4e31ab60a092`, lokaler Commit `f7ee8c9a65df69096826ad8b8a971ae3a2a71538`, gemeinsamer Dateibaum `d091407480cc82d566c1daea03364e97c7545743`. Alle 259 Remote-Dateiblobs sind bytegleich. [Bestätigungsbeleg 3.274](../evidence/github-publication-3.274.json). Weiterhin Entwurfs-PR und unveränderter Serverbranch `main`.
+
+Arbeitsbefund 3.275 ergänzt Rückgabe- und Freigabegrenzen sowie ein eigenes ISEL-Modul. Das aktuelle Inventar `evidence/export-inventory-3.275.json` umfasst 220 bytegenaue Snapshots. Es gibt weiterhin kein neues Gesamtarchiv nach 3.272. Den tatsächlichen Upload dieser neuen Ergänzung dokumentieren PR-Head und ein separater lokaler API-Beleg nach dessen Prüfung.
 
 Direktes Git-Fetch scheiterte zuletzt vor der Anmeldung an `github.com:443`; die GitHub-API funktioniert. Vor einer weiteren Übertragung Sichtbarkeit, Standardbranch und aktuellen Remote-Head neu prüfen. Vor dem Fortschreiben der Referenz müssen die API-Blobs und der vollständige Dateibaum mit den lokalen Git-Objekten übereinstimmen. Vorhandene Änderungen anderer erhalten; keinen Force-Push und kein Umschreiben der lokalen Historie verwenden.
 
