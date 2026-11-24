@@ -24,3 +24,9 @@ Der letzte eigene native AP-Test bleibt 3.255 mit 14.132 synthetischen C-Prüfun
 Die [Paketlebensdauer](RX-LIFETIME.md) ist weiter eingegrenzt: 42 Originalanker, 69 bestandene Assertions und 235 Schritte in fünf begrenzten PPC-Modellblöcken. Cacheentnahme und Rückgabe arbeiten im untersuchten Pfad in LIFO-Reihenfolge. Vor dem indirekten Entnahmeaufruf ist die Referenz im getesteten Rücklauf noch 0; die aufgerufene Funktion und ihre Wirkung sind offen. Ein veralteter Arrayzeiger allein belegt keinen Besitz. Die RX-Datenadresse wird aus `P+20` und zwei weiteren Größen neu gebildet.
 
 Keine neue AP-Ausführung, keine Ausführung indirekter Originalfunktionen und keine Kohärenzsimulation. Das ist ein eigener fokussierter Modelltest. Die tatsächliche Poolgleichheit, der Live-Kopiervertrag und ein neuer unabhängiger Review bleiben offen. Der letzte eingefrorene Gesamtstand bleibt 3.272 mit 59 Checkpoints; das ergänzte Inventar enthält 211 bytegenaue Snapshots.
+
+## Ergänzender Arbeitsbefund 3.274
+
+Die [Standardfunktionen des Paketpools](RX-POOL-CALLBACKS.md) sind statisch gebunden. Der Konstruktor kopiert neun Tabellenwörter nach `Pool+8`. Unter dieser Belegung führt die Cacheentnahme über `Pool+18` zur ursprünglichen 16-Bit-Referenzerhöhung. Vier Rückläufe zeigen im Modell `1 → 0 → 1`, ohne weitere Änderungen der Paketbytes durch diese Erhöhung. Der Zwischenzustand aus 3.273 ist damit für den Standardpfad erklärt.
+
+36 Instruktionsanker, neun Tabellenwörter und 95 Assertions bei 676 Modellschritten sind geprüft. Es werden getrennte Konstruktorfragmente mit synthetischem Allokationserfolg verwendet. Die Standardfunktion wird nur im Offline-Modell ausgeführt. Tatsächliche Live-Poolwerte, spätere Änderungen, die weitere Rückgabekette, IRQ-/Cache-/DMA-Wirkungen und ein sicherer Kopiervertrag bleiben offen. Kein AP-Zugriff. Aktuelles Inventar: 215 bytegenaue Snapshots; unverändert 59 eingefrorene Checkpoints bis 3.272.

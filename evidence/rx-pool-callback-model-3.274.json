@@ -1,0 +1,386 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T20:06:00.561Z",
+  "milestone": "3.274-Arbeitsbefund",
+  "evidence_kind": "Standardkonstruktorfragmente und begrenzte Originalcallbacks im eigenen PPC-Ganzzahlmodell",
+  "original_host_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "CODE_BIAS": 16789504,
+  "DATA_BIAS": 34699168,
+  "original_bytes_exported": false,
+  "anchors": [
+    {
+      "FILE": "0x2fee14",
+      "word": "3d200473"
+    },
+    {
+      "FILE": "0x2fee18",
+      "word": "39293d60"
+    },
+    {
+      "FILE": "0x2fee1c",
+      "word": "39290014"
+    },
+    {
+      "FILE": "0x2fee20",
+      "word": "48096bad"
+    },
+    {
+      "FILE": "0x3959e8",
+      "word": "7d394b78"
+    },
+    {
+      "FILE": "0x395a70",
+      "word": "7c7f1b78"
+    },
+    {
+      "FILE": "0x395ad0",
+      "word": "7f23cb78"
+    },
+    {
+      "FILE": "0x395ad4",
+      "word": "389f0008"
+    },
+    {
+      "FILE": "0x395ad8",
+      "word": "38a00024"
+    },
+    {
+      "FILE": "0x395adc",
+      "word": "48072605"
+    },
+    {
+      "FILE": "0x4080e0",
+      "word": "2c05001f"
+    },
+    {
+      "FILE": "0x408100",
+      "word": "84c30004"
+    },
+    {
+      "FILE": "0x408110",
+      "word": "94c40004"
+    },
+    {
+      "FILE": "0x408164",
+      "word": "8c030001"
+    },
+    {
+      "FILE": "0x40816c",
+      "word": "9c040001"
+    },
+    {
+      "FILE": "0x2fd268",
+      "word": "a123001c"
+    },
+    {
+      "FILE": "0x2fd270",
+      "word": "b123001c"
+    },
+    {
+      "FILE": "0x2fd280",
+      "word": "b123001c"
+    },
+    {
+      "FILE": "0x2fd288",
+      "word": "a863001c"
+    },
+    {
+      "FILE": "0x61e178",
+      "word": "801e0018"
+    },
+    {
+      "FILE": "0x61e184",
+      "word": "7feb502e"
+    },
+    {
+      "FILE": "0x61e18c",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x61d2ec",
+      "word": "839c0014"
+    },
+    {
+      "FILE": "0x61d2f0",
+      "word": "7fe4fb78"
+    },
+    {
+      "FILE": "0x61d2f8",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x3007e8",
+      "word": "7c7d1b78"
+    },
+    {
+      "FILE": "0x3007f4",
+      "word": "7c9f2378"
+    },
+    {
+      "FILE": "0x300810",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x300940",
+      "word": "83bd000c"
+    },
+    {
+      "FILE": "0x30094c",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x30096c",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x300ac0",
+      "word": "b3df001c"
+    },
+    {
+      "FILE": "0x300b20",
+      "word": "480a2011"
+    },
+    {
+      "FILE": "0x300b30",
+      "word": "480a2001"
+    },
+    {
+      "FILE": "0x300150",
+      "word": "7c7e1b78"
+    },
+    {
+      "FILE": "0x3006b8",
+      "word": "93df00b0"
+    }
+  ],
+  "default_table": {
+    "VA": 74661236,
+    "FILE": 39962068,
+    "bytes": 36,
+    "sha256": "94717476d3007ad829f525a2cf095e9954889a2f61b8a296e7655bad11ea9791",
+    "values": [
+      19935536,
+      19931392,
+      19930804,
+      19937236,
+      19923560,
+      19923576,
+      19935032,
+      19923592,
+      19929352
+    ]
+  },
+  "blocks": {
+    "caller_table_argument": {
+      "FILE_begin": 3141140,
+      "FILE_end_exclusive": 3141152,
+      "sha256": "939e0919e95f2c8217d431b155f87a1a738653e08b9cc4252991e05cec1f21b6"
+    },
+    "constructor_save_arguments": {
+      "FILE_begin": 3758540,
+      "FILE_end_exclusive": 3758616,
+      "sha256": "c0260c601c29561afd756da2110f93eed92017a3ac7b2e237b097f321a14ae99"
+    },
+    "constructor_copy_call": {
+      "FILE_begin": 3758800,
+      "FILE_end_exclusive": 3758816,
+      "sha256": "1afe7f2e16992d6c4b71a31a8a1ed6e7d9e3e92fec26ba4bfcf6c4efcfe4d652"
+    },
+    "aligned_copy_function": {
+      "FILE_begin": 4227296,
+      "FILE_end_exclusive": 4227448,
+      "sha256": "22ceae71d3f7a7ea5becbbe1c47b0e40d10e9e6a377886903d7efefa5ee2fabf"
+    },
+    "refcount_increment": {
+      "FILE_begin": 3134056,
+      "FILE_end_exclusive": 3134072,
+      "sha256": "8240110bebfa0e021f5245bfaf5d242d242dc7d84b1da2e59dded026cd59730d"
+    },
+    "refcount_decrement": {
+      "FILE_begin": 3134072,
+      "FILE_end_exclusive": 3134088,
+      "sha256": "39bba8e113cc66dd4f62d827459c1707c5d14056560f5a175cb9fb536a2cac1d"
+    },
+    "refcount_signed_read": {
+      "FILE_begin": 3134088,
+      "FILE_end_exclusive": 3134096,
+      "sha256": "924d669f3aa94957db9552e22e3fdf4f90e9ad56cec8fac0310d92865f554abc"
+    },
+    "cache_push": {
+      "FILE_begin": 6410852,
+      "FILE_end_exclusive": 6410928,
+      "sha256": "5c784495292f02edb010fc138afedd33e4dbdf0eea0a600adf558a1edb787beb"
+    },
+    "cache_pop_through_callback": {
+      "FILE_begin": 6414688,
+      "FILE_end_exclusive": 6414736,
+      "sha256": "cd6454d20f3dc635e801736f2dc89a0056a0a9744c5bde0e862d40bf658dd788"
+    }
+  },
+  "assertions": 95,
+  "instruction_steps": 676,
+  "constructor_trace": {
+    "source_steps": 3,
+    "entry_steps": 19,
+    "copy_steps": 54
+  },
+  "roundtrips": [
+    {
+      "initial_count": 0,
+      "reference_before_release": 1,
+      "reference_in_cache": 0,
+      "reference_after_default_callback": 1,
+      "push_steps": 19,
+      "pop_and_callback_steps": 16,
+      "constructor_steps": {
+        "source_steps": 3,
+        "entry_steps": 19,
+        "copy_steps": 54
+      },
+      "callback_executed_in_offline_model": true,
+      "other_packet_bytes_unchanged": true
+    },
+    {
+      "initial_count": 1,
+      "reference_before_release": 1,
+      "reference_in_cache": 0,
+      "reference_after_default_callback": 1,
+      "push_steps": 19,
+      "pop_and_callback_steps": 16,
+      "constructor_steps": {
+        "source_steps": 3,
+        "entry_steps": 19,
+        "copy_steps": 54
+      },
+      "callback_executed_in_offline_model": true,
+      "other_packet_bytes_unchanged": true
+    },
+    {
+      "initial_count": 127,
+      "reference_before_release": 1,
+      "reference_in_cache": 0,
+      "reference_after_default_callback": 1,
+      "push_steps": 19,
+      "pop_and_callback_steps": 16,
+      "constructor_steps": {
+        "source_steps": 3,
+        "entry_steps": 19,
+        "copy_steps": 54
+      },
+      "callback_executed_in_offline_model": true,
+      "other_packet_bytes_unchanged": true
+    },
+    {
+      "initial_count": 255,
+      "reference_before_release": 1,
+      "reference_in_cache": 0,
+      "reference_after_default_callback": 1,
+      "push_steps": 19,
+      "pop_and_callback_steps": 16,
+      "constructor_steps": {
+        "source_steps": 3,
+        "entry_steps": 19,
+        "copy_steps": 54
+      },
+      "callback_executed_in_offline_model": true,
+      "other_packet_bytes_unchanged": true
+    }
+  ],
+  "reference_arithmetic": [
+    {
+      "input_bits": 0,
+      "incremented_bits": 1,
+      "signed_read_result_u32": 1,
+      "restored_bits": 0,
+      "instruction_steps": 10
+    },
+    {
+      "input_bits": 1,
+      "incremented_bits": 2,
+      "signed_read_result_u32": 2,
+      "restored_bits": 1,
+      "instruction_steps": 10
+    },
+    {
+      "input_bits": 2,
+      "incremented_bits": 3,
+      "signed_read_result_u32": 3,
+      "restored_bits": 2,
+      "instruction_steps": 10
+    },
+    {
+      "input_bits": 32766,
+      "incremented_bits": 32767,
+      "signed_read_result_u32": 32767,
+      "restored_bits": 32766,
+      "instruction_steps": 10
+    },
+    {
+      "input_bits": 32767,
+      "incremented_bits": 32768,
+      "signed_read_result_u32": 4294934528,
+      "restored_bits": 32767,
+      "instruction_steps": 10
+    },
+    {
+      "input_bits": 32768,
+      "incremented_bits": 32769,
+      "signed_read_result_u32": 4294934529,
+      "restored_bits": 32768,
+      "instruction_steps": 10
+    },
+    {
+      "input_bits": 65534,
+      "incremented_bits": 65535,
+      "signed_read_result_u32": 4294967295,
+      "restored_bits": 65534,
+      "instruction_steps": 10
+    },
+    {
+      "input_bits": 65535,
+      "incremented_bits": 0,
+      "signed_read_result_u32": 0,
+      "restored_bits": 65535,
+      "instruction_steps": 10
+    }
+  ],
+  "modified_callback_negative_control": {
+    "detected": true,
+    "foreign_target_executed": false
+  },
+  "default_callback_FILE": {
+    "allocate": 3146032,
+    "return_packet": 3147732,
+    "increment_reference": 3134056,
+    "decrement_reference": 3134072,
+    "signed_reference_read": 3134088
+  },
+  "packet_owner_construction": {
+    "pool_register": "r30 copied from incoming r3 at300150",
+    "packet_register": "r31",
+    "owner_store_FILE": 3147448,
+    "owner_offset": 176,
+    "full_allocator_modeled": false
+  },
+  "default_increment_changes_packet_data_base": false,
+  "model_source_sha256": "6b70d88cd426feb8031ae41a990bea70a456da46f0c11f8f6c0d4aaf87507d56",
+  "integer_engine_sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+  "hardware_access": false,
+  "new_AP_execution": false,
+  "full_constructor_executed": false,
+  "real_RX_pool_callback_values_measured": false,
+  "all_live_pools_use_default_table_proven": false,
+  "return_callback_transitively_audited": false,
+  "independent_review_completed": false,
+  "safe_live_copy_proven": false,
+  "limits": [
+    "Nur der Standardkonstruktorpfad: getrennte Caller-/Entry-/Copyfragmente mit synthetischem Allokationserfolg; keine vollstaendige Initialisierung.",
+    "Das echte Copy-Unterprogramm wird im Modell fuer ausgerichtete36Bytes ausgefuehrt; andere Copygroessen sind nicht Gegenstand dieses Befunds.",
+    "Die Cachepaare beginnen nach den vorgelagerten Flags-/Pool-/Kapazitaetspruefungen mit Referenz1 und gueltigen synthetischen Cacheobjekten.",
+    "Pool+18 ist nach Standardcopy gebunden; spaetere Aenderungen, alternative Tabellen und tatsaechliche Live-Poolwerte sind nicht ausgeschlossen.",
+    "Pool+14 ist statisch auf3007d4 gebunden. Diese Routine enthaelt weitere indirekte Aufrufe; deren Verhalten ist nicht vollstaendig gebunden.",
+    "16Bit-Wrap und signiertes Lesen sind Instruktionssemantik; kein erlaubter Referenz-/Kopiervertrag und keine atomare Halteoperation.",
+    "P+B0 wird im untersuchten Konstruktor auf dessen Poolargument gesetzt; das beweist nicht jeden Fallbackpfad oder die Poolgleichheit im laufenden RX.",
+    "Eigene sequenzielle Modellengine ohne IRQ-/Cache-/DMA-/RF-Wirkungen; keinerlei Originalcallback auf Hardware aufgerufen."
+  ]
+}
