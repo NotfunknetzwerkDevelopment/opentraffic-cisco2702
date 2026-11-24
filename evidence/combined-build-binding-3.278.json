@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T20:35:12.301817+00:00",
+  "hardware_access": false,
+  "new_AP_image_installed": false,
+  "new_AP_execution": false,
+  "build_script_sha256": "f828d0e87157bad773c6acb84853d189dde1a6e1a93fb1584bec3e60c569da7c",
+  "shared_builder_sha256": "ac3170262dde5e9625a63c7313cdf76567f677fd5b345c90c1b137b258bc1a0a",
+  "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+  "previous_source_sha256": {
+    "firmware-draft-3.247/notfunk_rx_snapshot.c": "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+    "firmware-draft-3.247/test_rx_snapshot.c": "8086592933ab3829675c1fa31fd2632c7b0ad5d1fae91429bc6a52bcdecc1c85",
+    "firmware-draft-3.247/notfunk_rx_snapshot.h": "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03",
+    "firmware-draft-3.247/native_rx_entry.c": "5fba59d41cda634e1c75295906ed5206eabf8122201404ea92545480fec8849e",
+    "firmware-draft-3.269/native_layout_entry.c": "54dcd4ad0a4c2c6405bed6975d929ce25100a7432455f801e7026ff963e09d82",
+    "firmware-draft-3.269/notfunk_rx_layout.c": "23fd0bdbbeb0964f19fb50d328b1e90ad4c12668b95be4b6e51d6c087240d0e5",
+    "firmware-draft-3.269/test_rx_layout.c": "857bcf406cae9289d030177eb32a4ea9d650a70023e6b0b0308eec4ab556eddb",
+    "firmware-draft-3.269/notfunk_rx_layout.h": "b1185e2c1cfdf845311abf9362f98af64468e9adad5a07a7a8b971c77478af08"
+  },
+  "previous_object_sha256": {
+    "firmware-draft-3.247/notfunk_rx_snapshot.o": "a00ab92cbfcc2dfbcfea0342f7ced57192661bafcc12494f22632b58c552f640",
+    "firmware-draft-3.247/test_rx_snapshot.o": "404d0ef47080e75d325f326ad943fe148df6a18894b2c56141c5cb7e798974f4",
+    "firmware-draft-3.270/notfunk_rx_layout.o": "040e68dccad2d5b9623cc9fbdf356aec4b115e29309d5d918f8080ad9aa9a961",
+    "firmware-draft-3.270/test_rx_layout.o": "cbace6f61947a831b35115ff750698858fca3f1ec35be3fe61c3eef2f1b5ce57"
+  },
+  "native_Windows_reports_reused": true,
+  "previous_native_reports_sha256": {
+    "firmware-draft-3.249/rx-snapshot-build-and-native-C-3.249.json": "713c559d655bd6f67c52493f63108facbab25d81593a380b0a3f6647054a6138",
+    "firmware-draft-3.270/rx-layout-build-3.270.json": "f472d7c9aef22b4dc750535199ef03c155236d22b2af5dd30d94f694a4ca7115"
+  },
+  "image_sha256": "0252c3aa09df0062c35c23f9bf4f0675f4bc8af774fa8030c48bc68e3559b841",
+  "image_MD5": "078a4e6da80ba9fcdab7ff07891724b1",
+  "image_bytes": 6656,
+  "memory_extent": 81920,
+  "expected_snapshot_checks": 14132,
+  "expected_layout_checks": 2085,
+  "expected_combined_checks": 16217,
+  "limits": [
+    "Neues lokales Image, noch keine neue AP-Ausfuehrung.",
+    "Beide Tests verwenden ausschliesslich eigene synthetische unveraenderliche Daten.",
+    "Bekannter Bootstart und Konsolen-UART; kein RF-/PCI-/ARM-/DMA-Start."
+  ]
+}

@@ -29,7 +29,11 @@ Die Ergänzung 3.274 ist bestätigt: Servercommit `6cb17d833b8e3168ff831264e47b4
 
 Die Ergänzung 3.275 ist bestätigt: Servercommit `72192e4bdf5407bbb3cad5a4f42013de7ee9b3bc`, lokaler Commit `6a1aff79e483af57d2edee72b6d773e6ad197f4f`, gemeinsamer Dateibaum `d948b93354e9dd27613da8d1a7eb849d402dc793`. Alle 265 Remote-Dateiblobs stimmen mit dem lokalen Stand überein. [Bestätigungsbeleg 3.275](../evidence/github-publication-3.275.json).
 
-Arbeitsbefund 3.276 ergänzt Stackbereichsabfrage, Freigabeaufschub und generische Objektpoolzuweisung. Das aktuelle Inventar `evidence/export-inventory-3.276.json` umfasst 224 bytegenaue Snapshots. Es gibt weiterhin kein neues Gesamtarchiv nach 3.272. Den tatsächlichen Upload dieser neuen Ergänzung dokumentieren PR-Head und ein separater lokaler API-Beleg nach dessen Prüfung.
+Die Ergänzung 3.276 ist bestätigt: Servercommit `708b435c97ac185513dd4ab06f1d4177869b0a31`, lokaler Commit `487f0298494c66beae922961ba5436fe479baf20`, gemeinsamer Dateibaum `0f4919640e6edbaeed35c7a14c223b909f510a01`. Alle 270 Remote-Dateiblobs sind bytegleich. [Bestätigungsbeleg 3.276](../evidence/github-publication-3.276.json).
+
+Arbeitsstand 3.283 ergänzt den gebauten Imagekandidaten, Modell-/Buildbelege und den kuratierten fehlgeschlagenen Hardwareversuch. Das aktuelle Inventar `evidence/export-inventory-3.283.json` umfasst 239 bytegenaue Snapshots. Das Ergänzungsarchiv ist 94.398 Byte groß, enthält 30 Mitglieder und benötigt die unveränderte Basis 3.272. SHA256: `efc0cde1b516a6835e09963f5d4f812ccc87cafd657c5cefb01b22b4408d6a56`. Keine privaten Konsolenprotokolle oder Zugriffsskripte sind enthalten.
+
+Die Veröffentlichung eines Imagekandidaten bestätigt weder dessen native Ausführung noch die noch offene Original-Recovery. Es gibt keinen neuen Gesamtcheckpoint nach 3.272. Den tatsächlichen Upload dieser Ergänzung dokumentieren PR-Head und ein separater lokaler API-Beleg nach dessen Prüfung.
 
 Direktes Git-Fetch scheiterte zuletzt vor der Anmeldung an `github.com:443`; die GitHub-API funktioniert. Vor einer weiteren Übertragung Sichtbarkeit, Standardbranch und aktuellen Remote-Head neu prüfen. Vor dem Fortschreiben der Referenz müssen die API-Blobs und der vollständige Dateibaum mit den lokalen Git-Objekten übereinstimmen. Vorhandene Änderungen anderer erhalten; keinen Force-Push und kein Umschreiben der lokalen Historie verwenden.
 

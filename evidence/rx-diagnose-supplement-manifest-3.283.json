@@ -1,0 +1,156 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T20:52:24.402465+00:00",
+  "kind": "Ergaenzung, kein neuer Gesamtcheckpoint",
+  "base_archive": "OpenTraffic-RX-Ringbeschreibung-3.272.zip",
+  "base_archive_sha256": "0410ab56e5975054a2d022eb49d6531b7221f0e1c82e8c61edcc3b873e430ceb",
+  "files": [
+    {
+      "path": "firmware-draft-3.273/check_rx_pool_cache_3_273.mjs",
+      "bytes": 10287,
+      "sha256": "394a0d6ecc36718b0674a5a0198daf579a6614e0646fc091a627a6618a319ec9"
+    },
+    {
+      "path": "firmware-draft-3.273/ppc32_integer_model.mjs",
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    {
+      "path": "firmware-draft-3.273/rx-pool-cache-model-3.273.json",
+      "bytes": 8467,
+      "sha256": "26a09dc4b2566a08fffcf53a5173839d4f6c6ca73e89589f332909c867d409dd"
+    },
+    {
+      "path": "firmware-draft-3.274/check_rx_pool_callbacks_3_274.mjs",
+      "bytes": 10967,
+      "sha256": "6b70d88cd426feb8031ae41a990bea70a456da46f0c11f8f6c0d4aaf87507d56"
+    },
+    {
+      "path": "firmware-draft-3.274/ppc32_integer_model.mjs",
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    {
+      "path": "firmware-draft-3.274/rx-pool-callback-model-3.274.json",
+      "bytes": 10243,
+      "sha256": "3eeab839a73aa53d7ade6ad27d54998c9d3cd743b5943c2bc62495029d019838"
+    },
+    {
+      "path": "firmware-draft-3.275/check_rx_return_paths_3_275.mjs",
+      "bytes": 12511,
+      "sha256": "ce1d0026bc8d8027c4cf6a2e6785bede91f1fc587ebf3c47cbacd57a421bf2a3"
+    },
+    {
+      "path": "firmware-draft-3.275/ppc32_integer_model.mjs",
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    {
+      "path": "firmware-draft-3.275/ppc32_isel_3_275.mjs",
+      "bytes": 1044,
+      "sha256": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54"
+    },
+    {
+      "path": "firmware-draft-3.275/rx-return-path-model-3.275.json",
+      "bytes": 9969,
+      "sha256": "125e8d71e02818feed97e2dc4e2013223ff7815de04e916268a365be97a1ac17"
+    },
+    {
+      "path": "firmware-draft-3.276/check_rx_deferred_release_3_276.mjs",
+      "bytes": 14659,
+      "sha256": "c015f3495a72a8becd93f616dcc93090aa880432744ddb7b76df10c8854410fe"
+    },
+    {
+      "path": "firmware-draft-3.276/ppc32_integer_model.mjs",
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    {
+      "path": "firmware-draft-3.276/ppc32_isel_3_275.mjs",
+      "bytes": 1044,
+      "sha256": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54"
+    },
+    {
+      "path": "firmware-draft-3.276/rx-deferred-release-model-3.276.json",
+      "bytes": 12525,
+      "sha256": "355286b9dc855db4eca9276145edd70559f55a8e66d5b9680b830f0a2b5fa894"
+    },
+    {
+      "path": "firmware-draft-3.277/boot-build-3.277.json",
+      "bytes": 7594,
+      "sha256": "4736f0dfe8770e0ac65acb2ebdc22a14d11146ae7afdf51be641f5fb36111c42"
+    },
+    {
+      "path": "firmware-draft-3.277/notfunk-rx-combined-3.277.mzip",
+      "bytes": 6656,
+      "sha256": "0252c3aa09df0062c35c23f9bf4f0675f4bc8af774fa8030c48bc68e3559b841"
+    },
+    {
+      "path": "firmware-draft-3.277/notfunk_rx_combined.asm.o",
+      "bytes": 1256,
+      "sha256": "6a55dbb7e0efe978a8f57ea000b55651238ca181174df38594f1169b6ff9d34f"
+    },
+    {
+      "path": "firmware-draft-3.277/notfunk_rx_combined.c",
+      "bytes": 949,
+      "sha256": "5e6b413d9b68507c75870e346de71927c438fae73474a1e9c20fee8879994bf6"
+    },
+    {
+      "path": "firmware-draft-3.277/notfunk_rx_combined.c.o",
+      "bytes": 1924,
+      "sha256": "b7b61533b3c6a63c394b1d0e75e62f347eca4d481b56568aeb8c7f6ab5f09d64"
+    },
+    {
+      "path": "firmware-draft-3.277/notfunk_rx_combined.elf",
+      "bytes": 25756,
+      "sha256": "920ea189ea4eb9f0a9880f594280d426c6ef85da8e74ae8195e78695897ba8b2"
+    },
+    {
+      "path": "firmware-draft-3.277/notfunk_rx_combined.ld",
+      "bytes": 439,
+      "sha256": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea"
+    },
+    {
+      "path": "firmware-draft-3.277/notfunk_rx_combined.ppc-fixture",
+      "bytes": 12360,
+      "sha256": "e2137ab985d6f8330ba423a823e02a500887223609624691d322afee8e560db5"
+    },
+    {
+      "path": "firmware-draft-3.277/notfunk_rx_combined.S",
+      "bytes": 1721,
+      "sha256": "88441af6d7db8ce41c069dd489b4a95edf5e3b55a6328e013775a2be2519036d"
+    },
+    {
+      "path": "firmware-draft-3.278/check_rx_combined_3_278.mjs",
+      "bytes": 5461,
+      "sha256": "3ae96d067b85c19cb87ed6359b05fa6575b0fcb802c70d2446199a7716fe6a3e"
+    },
+    {
+      "path": "firmware-draft-3.278/combined-build-binding-3.278.json",
+      "bytes": 2778,
+      "sha256": "948c3b43c9aec19138dbcf48d0b2f2bdc6a914211b85f9e409cafa4260f9f085"
+    },
+    {
+      "path": "firmware-draft-3.278/rx-combined-image-model-3.278.json",
+      "bytes": 5792,
+      "sha256": "9689f25cc98e3af1221749ec0d8cb5f354cb403db0eebe5d0a820dee9f13bce0"
+    },
+    {
+      "path": "build_rx_combined_3_277.py",
+      "bytes": 5177,
+      "sha256": "f828d0e87157bad773c6acb84853d189dde1a6e1a93fb1584bec3e60c569da7c"
+    },
+    {
+      "path": "RX-Diagnoseimage-Arbeitsstand-3.283.md",
+      "bytes": 4757,
+      "sha256": "f30681a9d01ee22e6473f074a7325c8b126c7fa69163246175de37a90c92021f"
+    },
+    {
+      "path": "firmware-draft-3.283/combined-boot-attempt-3.283.json",
+      "bytes": 2768,
+      "sha256": "6b307c013033f2a5d2e9ee289c87a3be93875cea4fed531b91982f9d40213072"
+    }
+  ],
+  "private_logs_or_serial_helpers_included": false,
+  "complete_original_images_included": false
+}
