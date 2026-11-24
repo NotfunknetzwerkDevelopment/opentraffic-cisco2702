@@ -15,4 +15,8 @@ Der zusätzliche direkte TCP-Test ergab `PingSucceeded: True`, aber `TcpTestSucc
 
 Der erneute lesende Remote-Test beim Stand 3.255 scheiterte ebenfalls vor der Anmeldung an github.com:443. Der neue Stand ist lokal gesichert; Sichtbarkeit, Remote-Stand und Upload konnten nicht neu bestätigt werden.
 
-Stand3.265 und die korrigierten Repositoryhinweise sind lokal ergänzt. Die Pluginverwaltung bestätigt GitHub als installiert und aktiviert;in dieser Sitzung sind jedoch keine GitHub-Lese-/Schreibwerkzeuge verfügbar. Der direkte Fetch scheitert weiterhin an Port443. Ein erneutes Installieren wurde nicht angefordert und kein Upload behauptet.
+Beim lokalen Abschluss von Stand3.265 bestätigte die Pluginverwaltung GitHub als installiert und aktiviert; zu diesem Zeitpunkt waren hier noch keine GitHub-Werkzeuge verfügbar. Der direkte Fetch scheiterte weiterhin an Port443.
+
+Nach dem Serverneustart sind die GitHub-Werkzeuge verfügbar. Die Integration hat das Repository nun als **privat**, den Standardbranch als `main` und dessen Serverstand als `4e31909375869525167d677968b3bd90668ca6d7` bestätigt. Der direkte Git-Fetch scheitert weiterhin; das ist von der funktionierenden API-Verbindung zu unterscheiden.
+
+Für die überprüfbare API-Veröffentlichung ist der Branch `codex/rx-pufferbesitz-3.265` vorgesehen. Der Upload umfasst den kuratierten Stand einschließlich Archiv. Vor dem Anlegen der Referenz müssen der vom Server zurückgegebene Archiv-Blob-SHA und der gesamte Tree-SHA mit den lokalen Git-Objekten übereinstimmen. Der zugehörige Entwurfs-PR und ein separater lokaler Uploadbeleg halten die tatsächliche Bestätigung fest. Der bestehende Main-Verlauf wird dabei erhalten.
