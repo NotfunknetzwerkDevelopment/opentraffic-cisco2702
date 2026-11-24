@@ -1,21 +1,20 @@
-# Entwicklungsstand 3.265
+# Entwicklungsstand 3.272
 
-Der Hostpfad für RX-Pufferpublikation, Tracking und Rückgabe ist durch 39 weitere Originalanker eingegrenzt. Ein begrenztes lesendes Inventar unter Original-IOS ist vollständig erfasst. Der eigene Snapshotparser und das Diagnoseimage bleiben auf Stand 3.255; in diesem Meilenstein wurde kein eigenes Firmwareimage gebootet oder installiert.
+Ein neuer eigener C-Decoder liest und prüft die konkrete RX-Ringbeschreibung des normalen Cisco-8006-Startpfads. Die vorher offene Host-/ARM-Parameterzuordnung ist statisch belegt. Der Decoder ist unter Windows nativ und im PPC-Modell geprüft. In diesem Stand gab es keinen AP-Zugriff und keine neue Installation.
 
-| Neue Prüfung | Ergebnis |
+| Prüfung | Ergebnis |
 | --- | --- |
-| Originalanker / begrenzte Codeblöcke | 39 / 3 |
-| Barrieren vor LE32-Veröffentlichung | SYNC bei924A30, ISYNC bei924A34, Slotstore bei924A64; Dateioffsets hex |
-| Tracking / Hostkennung | 16 Byte / 32 Bit; frühe Trackingfreigabe ist keine bewiesene alte Pufferfreigabe |
-| Abstrakte Lebensdauerfälle | 5; keine CPU-/DMA-/RF-Emulation |
-| Num Shared Buffers Current | 512; nicht als RX-Slot-/Pufferzahl interpretiert |
-| RX Ring Errors: Pak / Order / Max | 0 / 0 / 0; kein Aktivitäts- oder RF-Beweis |
-| Originalzustand | BOOT und Flash-MD5 unverändert, beide Interfaces up, User EXEC und COM15 geschlossen |
+| Neue Ringbeschreibung | 44-Byte-Snapshot, 2 Ringe mit je 256 Slots und 1024 Byte |
+| Statische Host-/ARM-Anker | 20 / 20 |
+| Originaler PPC-Storeblock offline | 3 synthetische Fälle, 99 Instruktionsschritte |
+| Nativer Windows-C-Selbsttest | 2.085 CHECKs; Zählerbuild mit Exitcode2085 |
+| Kompilierter PPC-C-Modelllauf | 1 Lauf, 2.085 CHECKs, 120.098 Schritte |
+| Ungerade Modellzugriffe | 0 nach korrigierten Testbytewrites |
+| Neue Hardware-/RF-Aktion | keine; Decoder erzeugt oder sendet keine Anfrage |
+| Prüfumfang | eigene Quellen-/Artefaktprüfung; neuer unabhängiger Review noch nicht abgeschlossen |
 
-[Pufferbesitz und Grenzen](RX-OWNERSHIP.md) · [Originalanker](../evidence/original-rx-ownership-3.257.json) · [Bereinigtes IOS-Inventar](../evidence/original-IOS-RX-inventory-3.260.json).
+[Ringbeschreibung und Grenzen](RX-LAYOUT.md) · [Eigener C-Decoder](../src/rx/notfunk_rx_layout.c) · [Statische Bindung](../evidence/rx-wire-binding-audit-3.268.json).
 
-Der Producer allokiert P vor dem Entnehmen des Trackingobjekts T. Vor der Slotveröffentlichung setzt er Schutzverweise und SYNC/ISYNC. Beim Consume werden Schutzfelder vergiftet und T wird früh nachgefüllt. P+24 zeigt phasenabhängig auf D beziehungsweise D+80. Daraus ergibt sich noch keine sichere passive Live-Kopierstelle. Hilfsfunktionen und die Firmware-Seite sind nicht vollständig transitiv untersucht.
+Wesentlich sind die Byteordnung der Slotzahl und die verschiedenen Ringenden: PPC speichert den Operanden1 als `00 01`, ARM liest daraus256; ARM verwendet ein inklusives letztes Slotende, PPC ein exklusives Ende. Der Decoder prüft Profil, Header, Bereiche, Ringrelation und Ausgabealias vor der Ausgabe. TX-Felder und tatsächliche Initialisierung werden nicht bestätigt.
 
-Die lesende Prüfung fand zwei kleine Textungenauigkeiten zur Allokationsreihenfolge und zum Ordervergleich plus1 modulo2³². Beide sind vor dem Einfrieren korrigiert. Die Modelle trennen tatsächliche Originalanker und hypothetische Lebensdauerfälle. Frühere Pager-/Kommandoecho-Fehler bleiben erhalten; der vollständige Inventarlauf263 verwendet kurze Befehle.
-
-Der letzte eigene native Firmwaretest bleibt 3.255: 14.132 C-Prüfungen mit synthetischen Snapshots. Neue Original-IOS-Zähler sind keine eigenen RF-Samples. Weiter fehlen geklärte Paket-/Pufferfreigabe, firmwareseitige Done-Publikation, Cache-/DMA-Synchronisation, hohe Speicherbereitschaft, Registersemantik, echte RF-Daten, 5,9 GHz / 10 MHz und physischer Sampletakt. **Noch kein funktionsfähiger OpenTraffic-Empfänger.** Alle 57 vorherigen Checkpoints sind unverändert. [Vorheriger Stand](STATUS-3.255.md).
+Der letzte eigene native AP-Test bleibt 3.255 mit 14.132 synthetischen C-Prüfungen, das letzte lesende Original-IOS-Inventar 3.265. Der neue Baustein löst noch keinen Live-Besitz und keine Cache-/DMA-Synchronisation. Hoher Speicher, Registersemantik, echte RF-Daten, 5,9 GHz / 10 MHz und physischer Sampletakt bleiben offen. **Noch kein funktionsfähiger OpenTraffic-Empfänger.** Alle 58 vorherigen Checkpoints sind unverändert. [Vorheriger Stand](STATUS-3.265.md).

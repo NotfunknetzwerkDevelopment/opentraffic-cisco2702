@@ -1,0 +1,241 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T05:45:05.342791+00:00",
+  "hardware_access": false,
+  "stage": "Arbeitsbefund nach eingefrorenem Stand3.265;noch kein neuer Hardwarecheckpoint",
+  "original_radio_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "original_ARM_anchors": [
+    {
+      "ARM": "0x19300",
+      "word": "e3a03000"
+    },
+    {
+      "ARM": "0x19304",
+      "word": "e34e3cec"
+    },
+    {
+      "ARM": "0x19308",
+      "word": "e5813040"
+    },
+    {
+      "ARM": "0x19ff8",
+      "word": "e5941030"
+    },
+    {
+      "ARM": "0x19ffc",
+      "word": "e30e3cec"
+    },
+    {
+      "ARM": "0x1a000",
+      "word": "e7df3813"
+    },
+    {
+      "ARM": "0x1a004",
+      "word": "e5813040"
+    },
+    {
+      "ARM": "0x29e8",
+      "word": "e30730ec"
+    },
+    {
+      "ARM": "0x29ec",
+      "word": "e3403002"
+    },
+    {
+      "ARM": "0x29f0",
+      "word": "e5d52000"
+    },
+    {
+      "ARM": "0x29f4",
+      "word": "e0833102"
+    },
+    {
+      "ARM": "0x29f8",
+      "word": "e5933008"
+    },
+    {
+      "ARM": "0x2a00",
+      "word": "e12fff33"
+    },
+    {
+      "ARM": "0x27100",
+      "word": "00001d44"
+    },
+    {
+      "ARM": "0x1d5c",
+      "word": "e30a3324"
+    },
+    {
+      "ARM": "0x1d60",
+      "word": "e3403001"
+    },
+    {
+      "ARM": "0x1d64",
+      "word": "e12fff33"
+    },
+    {
+      "ARM": "0x1a408",
+      "word": "e5952010"
+    },
+    {
+      "ARM": "0x1a40c",
+      "word": "e1d511b6"
+    },
+    {
+      "ARM": "0x1a418",
+      "word": "e5832064"
+    },
+    {
+      "ARM": "0x1a41c",
+      "word": "e583206c"
+    },
+    {
+      "ARM": "0x1a420",
+      "word": "e2422004"
+    },
+    {
+      "ARM": "0x1a424",
+      "word": "e0822101"
+    },
+    {
+      "ARM": "0x1a428",
+      "word": "e5832068"
+    },
+    {
+      "ARM": "0x19128",
+      "word": "e593006c"
+    },
+    {
+      "ARM": "0x1912c",
+      "word": "e2802004"
+    },
+    {
+      "ARM": "0x19130",
+      "word": "e583206c"
+    },
+    {
+      "ARM": "0x19134",
+      "word": "e5933068"
+    },
+    {
+      "ARM": "0x19144",
+      "word": "85932064"
+    },
+    {
+      "ARM": "0x19148",
+      "word": "8583206c"
+    },
+    {
+      "ARM": "0x19220",
+      "word": "e5904008"
+    },
+    {
+      "ARM": "0x19224",
+      "word": "ebffffbd"
+    },
+    {
+      "ARM": "0x19228",
+      "word": "e5840008"
+    },
+    {
+      "ARM": "0x19230",
+      "word": "e584300c"
+    },
+    {
+      "ARM": "0x19238",
+      "word": "ebfffe5e"
+    },
+    {
+      "ARM": "0x18bb8",
+      "word": "f57ff04f"
+    },
+    {
+      "ARM": "0x18bd8",
+      "word": "e1c030b2"
+    },
+    {
+      "ARM": "0x18bf8",
+      "word": "e5830834"
+    },
+    {
+      "ARM": "0x18c04",
+      "word": "e5832844"
+    }
+  ],
+  "own_assembler_oracle": {
+    "command": [
+      "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\tools-local-2.24\\zig-windows-x86_64-0.13.0\\zig.exe",
+      "cc",
+      "-target",
+      "arm-freestanding-eabi",
+      "-mcpu=cortex_a9",
+      "-marm",
+      "-c",
+      "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.266\\marker_oracle.S",
+      "-o",
+      "C:\\Users\\cler\\Cisco2702-Backup\\offline-analysis-20261116\\firmware-draft-3.266\\marker_oracle.o"
+    ],
+    "exit_code": 0,
+    "source_sha256": "7e1bde3b330fa060a9ccbfcfb2b185cdeb8eee75005ac92ed855880bc27cf695",
+    "object_sha256": "a0b3a562fb1ad8e13b6d96ebe69d1a6ea60fa66f964b34a73da75872f8487f73",
+    "text_hex": "ec3c0ee31338dfe71eff2fe1",
+    "native_execution": false,
+    "reference": "https://raw.githubusercontent.com/llvm/llvm-project/llvmorg-18.1.8/llvm/lib/Target/ARM/ARMInstrInfo.td"
+  },
+  "marker_correspondence": [
+    {
+      "ARM_store": "0x19308",
+      "ARM_LE32_value": 3974889472,
+      "PPC_BE32_view": 60652
+    },
+    {
+      "ARM_store": "0x1a004",
+      "ARM_LE32_value": 3974950124,
+      "PPC_BE32_view": 3974950124
+    }
+  ],
+  "command_dispatch": {
+    "opcode_source": "unsigned byte[request+0]",
+    "table_base": "0x270ec",
+    "handler_offset": "8+4*opcode",
+    "opcode3_handler": "0x1d44",
+    "handler_calls": "0x114ac then0x1a324",
+    "public_Marvell_v7_ABI_assumed": false
+  },
+  "ARM_ring_state": {
+    "base": "0x2e9cc",
+    "begin_field": "state+0x64",
+    "last_slot_inclusive_field": "state+0x68",
+    "cursor_field": "state+0x6c",
+    "input_pointer": "LE32[1a324 argument+0x10]",
+    "input_count": "LE16[1a324 argument+0x16]",
+    "last_slot_formula": "begin-4+4*count",
+    "cursor_step_bytes": 4,
+    "wrap_condition": "next>last_slot_inclusive",
+    "host_done_ring_identity_fully_bound": false
+  },
+  "descriptor_submission_candidate": {
+    "callback": "0x1921c",
+    "ring_cursor_helper": "0x19120",
+    "submission_helper": "0x18bb8",
+    "callback_stores": "descriptor+8=next ring slot;descriptor+C=0",
+    "barrier": "DSB SY at18bb8 before later control-halfword initialization at18bd8",
+    "direct_store_addresses": [
+      "0x8000e834",
+      "0x8000e844"
+    ],
+    "register_semantics_fully_proven": false,
+    "stores_replayed": false
+  },
+  "RF_initialization_or_transmit_command_sent": false,
+  "own_firmware_changed": false,
+  "real_RF_reception_proven": false,
+  "limits": [
+    "Eigener Assembler bestätigt BFI-Kodierung,kein ARM-Code wurde auf Hardware ausgeführt.",
+    "Gemeinsame Marker/Feldstrukturen verbinden Kandidaten;PPC-B+357c und ARM-Eingabepointer sind noch nicht durch die konkrete Hostanforderung vollständig verbunden.",
+    "Ringende ist ARM-seitig inklusive;PPC-Ringende aus3.246 ist exklusiv. Anzahl0 und ungültige Eingaben werden hier nicht als unterstützt behauptet.",
+    "DSB steht am Helfereinstieg vor späteren Kontrollstores;keine vollständige Cache-/DMA-Freigabegarantie daraus ableiten.",
+    "Befehlsnummer3 ist aus Cisco-Originaldispatch abgeleitet,kein öffentlicher v7-Befehl und keine Erlaubnis zum Aufruf;vor1a324 liegt114ac,dessen Eingabemutationen noch nicht transitiv geprüft sind.",
+    "Registerbedeutung,Minimalinitialisierung und sicherer empfangender Eigenbetrieb sind weiter offen;keine unbekannten Originalwrites nachspielen."
+  ]
+}

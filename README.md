@@ -3,22 +3,22 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktueller Stand: 3.265
+## Aktueller Stand: 3.272
 
-- RX-Publikation und Rückgabe mit 39 weiteren Originalankern eingegrenzt; SYNC/ISYNC vor der Slotveröffentlichung belegt.
-- Frühe Trackingwiederverwendung von tatsächlicher Paket-/Pufferfreigabe getrennt; der Paketdatenzeiger ist phasenabhängig.
-- Lesendes Original-IOS-Inventar erfasst: 512 gemeinsam verwaltete Puffer, RX-Ring-Fehlerzähler0/0/0. Diese Werte beweisen keinen eigenen RF-Empfang.
-- Fünf abstrakte Lebensdauerfälle geprüft. Der eigene native Parsertest bleibt unverändert auf 3.255 mit 14.132 Prüfungen; kein neuer eigener Firmwareboot.
+- Eigenen C-Decoder für die konkrete RX-Ringbeschreibung ergänzt: Adressen, 256 Slots, Bereiche und inklusive/exklusive Ringenden werden geprüft.
+- Die Verbindung zwischen ursprünglicher Host-Anfrage und ARM-Lesefeldern mit 20 PPC- und 20 ARM-Ankern statisch belegt.
+- 2.085 CHECKs nativ unter Windows und im kompilierten PPC-Modell bestanden; null ungerade Modellzugriffe.
+- Kein neues AP-Image gestartet. Der neue Decoder liefert numerische Beschreibungen; echter Funkempfang bleibt offen.
 
-[Aktueller Stand](docs/STATUS.md) · [RX-Pufferbesitz](docs/RX-OWNERSHIP.md) · [RX-Snapshotadapter](docs/RX-SNAPSHOT.md) · [Fortschritt](docs/PROGRESS.md) · [Uploadstatus](docs/PUBLICATION.md)
+[Aktueller Stand](docs/STATUS.md) · [RX-Ringbeschreibung](docs/RX-LAYOUT.md) · [Pufferbesitz](docs/RX-OWNERSHIP.md) · [Fortschritt](docs/PROGRESS.md) · [Uploadstatus](docs/PUBLICATION.md)
 
-`src/` enthält eigene Programme, `firmware/` Diagnoseimages, `evidence/` numerische Belege und `archive/` kuratierte Entwicklungsstände mit Buildwerkzeugen und Modellabhängigkeiten. Zum Nachbauen das jeweilige Archiv und seine Pfade verwenden; Compiler und Hardwarezugang sind separat erforderlich. `src/rx/native_rx_entry.c` ist ausschließlich der Windows-Testentry.
+`src/` enthält eigene Programme, `firmware/` Diagnoseimages, `evidence/` numerische Belege und `archive/` kuratierte Entwicklungsstände mit Buildwerkzeugen und Modellabhängigkeiten. Zum Nachbauen das jeweilige Archiv und seine Pfade verwenden; Compiler und Hardwarezugang sind separat erforderlich. Die Dateien `native_*_entry.c` sind ausschließlich Windows-Testentries.
 
-Aktuelles Inventar: `evidence/export-inventory-3.265.json`. Ältere Snapshots bleiben unverändert. Private Konsolenprotokolle, Zugangsdaten, serielle Zugangshelfer und vollständige Original-Cisco-Abbilder sind ausgeschlossen.
+Aktuelles Inventar: `evidence/export-inventory-3.272.json`. Ältere Snapshots bleiben unverändert. Private Konsolenprotokolle, Zugangsdaten, serielle Zugangshelfer und vollständige Original-Cisco-Abbilder sind ausgeschlossen.
 
 ## Weiterarbeit
 
-Den tatsächlichen Paketfreigabepfad und die firmwareseitige Done-Publikation verfolgen. Vor einer passiven Live-Kopie müssen Pufferbesitz und Cache-/DMA-Synchronisation belegt sein. Hoher Speicher, echte Samples, 5,9 GHz / 10 MHz und physischer Sampletakt bleiben offen.
+Die numerische Ringbeschreibung an eine begründet synchronisierte Pufferverwaltung anbinden. Paketlebensdauer, Cache-/DMA-Kohärenz, hohe Speicherbereitschaft, Registersemantik und echte RF-Daten bleiben zu klären.
 
 ## Dokumentationssprache
 
@@ -26,6 +26,6 @@ Die aktuelle Projektdokumentation und neue Commit-Nachrichten werden auf Deutsch
 
 ## English summary
 
-**OpenTraffic on Cisco Aironet 2702** is a private experimental receive-only project for the Cisco AIR-CAP2702I-E-K9. Milestone **3.265** adds 39 pinned host-side RX ownership anchors and bounded stock-IOS counters. It distinguishes early tracking reuse from actual packet-buffer release. Five abstract lifetime cases illustrate remaining capture constraints. No new custom image was booted; the last native synthetic C self-test remains milestone 3.255 with 14,132 checks. Stock operation remained intact.
+**OpenTraffic on Cisco Aironet 2702** is a private experimental receive-only project for the Cisco AIR-CAP2702I-E-K9. Milestone **3.272** adds a bounds-checked C reader for the original RX ring description. Static host/ARM anchors bind the pointer fields and 256-slot count. Its 2,085-check C self-test passes natively on Windows and in the focused PPC model. No new custom image was booted on the AP. A new independent review remains outstanding.
 
-**This is not a working radio receiver.** Packet-buffer lifetime, firmware publication, DMA/cache synchronization, high-memory readiness, RF reception, 5.9 GHz / 10 MHz and physical sampling remain unresolved. The primary documentation is in German; historical evidence is preserved.
+**This is not a working radio receiver.** Live ownership, cache/DMA synchronization, high-memory readiness, RF reception, 5.9 GHz / 10 MHz and physical sampling remain unresolved. German is the primary documentation language; historical evidence is preserved.
