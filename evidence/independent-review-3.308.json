@@ -1,0 +1,88 @@
+{
+  "work_milestone": "3.308",
+  "created_utc": "2026-11-25T20:31:42.870Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Neuer eigener ELF-Aufrufweg und gezielte Snapshot-Vertragsfälle, Basiserhaltung und aktuelle Dokumentation. Keine vollständige historische Firmwareprüfung.",
+  "hardware_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_snapshot_contract_3_308.mjs": "8c8720ab45bed14d28b68e5f55a540cc3d14cd33dcf234fc51bcd692d0d246ee",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/verify_preservation_3_308.mjs": "0a5cd34fec5f83492fbb9e5c96261dab1a1271c3305569a5bb221c5201a5345d",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/rx/notfunk_rx_snapshot.c": "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+    "src/rx/notfunk_rx_snapshot.h": "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03",
+    "AGENTS.md": "4b66b472b77d9f5bc02ac565ac1aa869134478fdc4a12617e2eece1e3ad09166",
+    "README.md": "582766ee5c21b5617d84f3f9c7af6e1bf768f141de723ca33cfd98fd842133b6",
+    "docs/STATUS.md": "82a3ad851801cb9e02f6de4f23437771acaf7ee090927ff77333c96d007095a4",
+    "docs/PROGRESS.md": "16dcb43ebe81d9db259447d96679f82f5150d679065196e83a41b4a59dfb9c5f",
+    "docs/SNAPSHOT-CONTRACT.md": "00850eb42bb4767eab1c455fddc8fb48c71f7b9c27a64bbe077600ba28fd4227"
+  },
+  "reports": {
+    "evidence/snapshot-contract-3.308.json": "f2a0e4b6cd9b337b9c0cf9233869daec51534dcc3ba2a2ec293b422ee1cc703c"
+  },
+  "independent_read_only_repeat": {
+    "positive_cases": 10,
+    "metadata_negative_cases": 15,
+    "alias_cases": 3,
+    "assertions": 139,
+    "PPC_model_calls": 66,
+    "PPC_instruction_steps": 11477
+  },
+  "additional_QA_cases": {
+    "cases": 3,
+    "C_model_calls": 6,
+    "instruction_steps": 1365,
+    "scope": "Leerer Payload/NULL-Ziel, maximale Kapazität mit16Byte Ziel und größerer zweiter Snapshot mit passender Metadatenview; getrennt von Hauptzählern."
+  },
+  "PPC_specialist": {
+    "agent": "/root/ppc_ios",
+    "read_only_repeat_passed": true,
+    "additional_report_checks": 63,
+    "scope": "Eigene ELF-Pins und Symbole, Strukturgrößen, ungerade RO-Daten, GPR-/CR-/SP-Erhalt und A/B-Quellwahl."
+  },
+  "lifetime_review": {
+    "agent": "/root/rx_lifetime",
+    "read_only_repeat_passed": true,
+    "scope": "Metadaten statt Identität/Generation, nur nachträgliche Quellenmutation, Präfix versus Vollständigkeit, erhaltene Fehlerausgaben."
+  },
+  "RF_boundary_review": {
+    "agent": "/root/marvell_rf",
+    "read_only_repeat_passed": true,
+    "scope": "Keine Statusherkunft, DMA-/ABA-Zeitfolge, Livekopierfreigabe, MPDU-/IQ-Identität oder RF-Funktion aus Layout-OK ableiten."
+  },
+  "integration_review": {
+    "agent": "/root/its_opentraffic",
+    "scope": "Vollständige Kopie und explizite MPDU-/FCS-Deklaration vor neuer synthetischer ITS-/GN-Testkomposition erforderlich."
+  },
+  "independent_preservation": {
+    "base_3_300": 256,
+    "work_3_301_current_immutable": 22,
+    "work_3_302_current_immutable": 27,
+    "work_3_303_current_immutable": 15,
+    "work_3_304_current_immutable": 14,
+    "work_3_305_current_immutable": 13,
+    "work_3_306_current_immutable": 11,
+    "work_3_307_current_immutable": 9,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "findings": [
+    {
+      "finding": "Alias-Ziel/Zählerregion vollständig auf deklarierte Zielkapazität mappen oder Exact-Extent-Aussage enger formulieren.",
+      "resolved": true
+    },
+    {
+      "finding": "Vollständigkeit ausdrücklich an erfolgreiche Rückgabe UND kopierte Länge binden; Fehler erhalten alte Zählerwerte.",
+      "resolved": true
+    }
+  ],
+  "open_concrete_findings": [],
+  "correction_evidence": "evidence/test-correction-3.308.json",
+  "limits": [
+    "Nur zwei eigene unveränderliche Kopien und eigene bestehende C-Artefakte im begrenzten PPC-Modell.",
+    "Keine konkurrierende Mutation, ABA, Hardware, native Ausführung oder erneuten historischen Selbsttests.",
+    "View/OK liefern keinen Generationstoken, Livebesitz, Cisco-MPDU-Vertrag oder RF-Nachweis."
+  ]
+}

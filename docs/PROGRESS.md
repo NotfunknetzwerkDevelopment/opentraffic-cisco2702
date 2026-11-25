@@ -140,6 +140,12 @@ Hohe Originalfelder binden 256 Requestslots zu 28 Byte und 256 Statusslots zu 4 
 
 Der Statusdecoder ist nur statisch interpretiert: neun Bits für die Requestauswahl und Queuebits 9..11. Index 256/511 liegen numerisch außerhalb der gebundenen Requestspanne; ungültige Livewerte oder Originalfehler folgen daraus nicht. 60 eigene Statuszeilen sind keine gemessenen oder emulierten Completions. Hohe Speicherbereitschaft, MMIO-Wirkung, echter Abschluss und RF bleiben offen. Alle bisherigen Artefakte/60 Gesamtcheckpoints erhalten; keine C- oder Hardwareausführung/Push. [Nachbau und Belege](ARM-STATUS-ORIGIN.md).
 
+## Offline-Arbeitsstand 3.308: Snapshot-Vertrag
+
+28 neue API-Vertragsfälle führen das bestehende eigene Snapshot-ELF im unveränderten PPC-Modell aus: 139 Assertions, 66 C-Aufrufe, 11.477 Schritte. Gleiche sieben Viewfelder binden keine bestimmte Kopie; View aus A und Snapshot B liefern zulässig die B-Nutzbytes. Kapazitätsgrenzen, einzelne Metadatenänderungen und Aliase sind mit erhaltenen Fehlerausgaben geprüft. Die tatsächlich verwendete Quelle wird erst nach dem beendeten Copy verändert; Zielbytes bleiben unabhängig.
+
+Kein Produktionscode oder Firmware verändert, kein nativer Test oder Hardware-/Pushzugriff. View/OK liefern keine Generation, vollständige Kopie oder Live-Lease. Alle alten Belege und 60 Gesamtcheckpoints erhalten. [Nachbau und Belege](SNAPSHOT-CONTRACT.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

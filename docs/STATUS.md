@@ -1,4 +1,10 @@
-# Aktueller Offline-Arbeitsstand 3.307
+# Aktueller Offline-Arbeitsstand 3.308
+
+Die unveränderten C-Funktionen parse/copy_prefix sind in 28 neuen Vertragsfällen im PPC-Modell aufgerufen: 139 Assertions, 66 Aufrufe, 11.477 Schritte. Zwei getrennte unveränderliche Snapshots liefern gleiche Views und verschiedene Nutzbytes; View aus A erlaubt die Kopie aus B. Kapazität 0/1/15/16/17 bei 16 Nutzbytes zeigt: OK ist nicht automatisch vollständig. Fehler-/Aliasfälle erhalten ihre Ausgaben. [Details und Nachbau](SNAPSHOT-CONTRACT.md).
+
+Keine Generation, Kopieidentität, sichere Live-Kopiergrenze oder RF-Herkunft bewiesen. Quellen ändern sich erst nach beendeten Aufrufen. Eigene C-Quellen und Engines unverändert; neue gezielte C-Modelltests, keine neue native Ausführung oder Wiederholung der bisherigen Selbsttests. Alle historischen Artefakte und 60 Gesamtcheckpoints erhalten, kein Hardwarezugriff oder Push. Letzter nativer AP-Test 3.298, vollständige Original-Recovery 3.299b.
+
+# Offline-Arbeitsstand 3.307
 
 Queue-4-Request- und Statusspannen sind im hohen Originalcode an je 256 Slots gebunden, einschließlich tatsächlicher Strides und inklusiver Enden. Getrennte synthetische Initialisierungsfragmente, Cursor-/Gatezeiger und Wraps bestehen mit 159 Assertions/288 Original-Modellschritten. Der Statuspräfix hält vor dem Read bei 8000A600. [Details und Nachbau](ARM-STATUS-ORIGIN.md).
 
