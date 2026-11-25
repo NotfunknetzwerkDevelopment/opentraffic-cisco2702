@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.302
+# Aktueller Offline-Arbeitsstand 3.303
+
+Neue begrenzte Originalanalyse statt weiterer Decodererweiterung: 294 PPC-Pfadfälle verbinden `8EE048→61D37C` mit den unbetretenen Grenzen `61D114`, `301FD8` und `530800`. 165 Kontrollen prüfen ausschließlich skalare MSR-Werttransfers. 3.585 Assertions und 10.735 ursprüngliche Modellschritte bestehen; kein tatsächliches Referenzdekrement oder Freigabecallee ausgeführt.
+
+Der neue ARM-Recordaudit bestätigt 8.653 CRCs, 65 Instruktionsanker und die statische Reihenfolge von Done-Slotreservierung und späterem Deskriptorstore. Ein vorgerückter Cursor beweist keine abgeschlossene Publikation. Quelle/Länge des zweiten Deskriptors, Hardwarekopie und PPC-Sichtbarkeit bleiben offen. [Details und Nachbau](RX-RELEASE-ENTRY.md).
+
+256 Exportdateien aus 3.300 und die unveränderten 3.301-/3.302-Artefakte sind frisch gehasht; alte Statusversionen bleiben in ihren Commits erhalten. 60 Gesamtcheckpoints unverändert. C-Parser nicht geändert, ihre 3.302-Tests nicht erneut ausgeführt. Kein Hardwarezugriff oder Push. Letzter eigener nativer AP-Test 3.298, vollständige Original-Recovery 3.299b. Die folgenden Abschnitte erhalten ihre historischen Aussagen.
+
+# Offline-Arbeitsstand 3.302
 
 Der neue GN-/BTP-Baustein prüft ausschließlich vollständige ungesicherte GNv1-SHB-Kopien mit BTP-A/B. Die kombinierte MPDU-Kette klassifiziert jeden Eingang frisch. Sicherheitsumschläge werden schon nach dem Basic-Header abgewiesen. Positionen, DCC, Signaturen, tatsächliches Alter sowie CAM/DENM werden nicht validiert.
 

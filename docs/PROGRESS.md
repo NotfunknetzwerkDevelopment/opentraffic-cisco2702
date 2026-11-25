@@ -110,6 +110,12 @@ Ein neuer eigener Decoder ergänzt das enge GNv1-SHB-Profil mit BTP-A/B sowie ei
 
 Fünf spezialisierte Unteragenten prüften lesend. Ein neuer statischer Quellaudit trennt nominelle Samplefrequenz und CRC weiterhin von physischer Herkunft und Taktkalibrierung. 256 Exportdateien aus 3.300 und 22 Artefakte aus 3.301 bleiben bytegleich; die vier aktuellen Statusdokumente sind in ihrem alten Commit erhalten. Kein neuer Gesamtcheckpoint, Hardwarezugriff oder Push. [Details, Nachbau und Grenzen](OFFLINE-GN-SHB.md).
 
+## Offline-Arbeitsstand 3.303: ursprüngliche RX-Rückgabe und Done-Reservierung
+
+Ein neuer begrenzter PPC-Lauf beginnt nach der nur angenommenen Rückkehr des Verarbeitungsaufrufs und verbindet den Rückgabeeinstieg mit benannten Hilfsgrenzen. 294 Pfadfälle und 165 Kontrollen der separaten skalaren MSR-Ergänzung bestehen mit 3.585 Assertions. Referenz 1/2 führen unter den expliziten synthetischen Bedingungen zu unterschiedlichen Folgegrenzen; ein vollständiger Referenzdekrement-/Freigabepfad wird nicht behauptet.
+
+Der ARM-Audit bindet 65 Anker und vier Bereiche an den ursprünglichen Recordstream. 8.653 CRCs und 97 Assertions bestehen. Done-Cursorerhöhung ist statisch eine Reservierung vor dem späteren Deskriptorstore; Quelle/Länge des zweiten Deskriptors und tatsächliche Publikation bleiben offen. Alte Artefakte erhalten, keine C-Änderung oder erneute C-Testbehauptung, kein Hardwarezugriff oder Push. [Belege und Grenzen](RX-RELEASE-ENTRY.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

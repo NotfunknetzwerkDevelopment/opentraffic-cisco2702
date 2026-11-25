@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.302
+## Aktuelle Offline-Weiterentwicklung: 3.303
 
-Der eigene Offline-Paketpfad prüft MPDU/SNAP/FCS und jetzt ein enges ungesichertes GeoNetworking-SHB-Profil mit BTP-A/B. **19.483 synthetische C-CHECKs bestehen unter Windows und im PPC-Modell**, ergänzt um 168 bisherige und 843 neue begrenzte Eingaben. Sicherheitsumschläge werden ausdrücklich abgewiesen. Fünf spezialisierte Unteragenten prüften ausschließlich lesend; die alten Quellen und Belege bleiben erhalten.
+Die neue Originalanalyse verbindet den PPC-Rückgabeeinstieg mit benannten Folgegrenzen: 294 Pfadfälle und 165 skalare MSR-Kontrollen bestehen mit 3.585 Assertions. Der ARM-Audit bestätigt 8.653 Record-CRCs und 65 Instruktionsanker. **Ein vorgerückter Done-Cursor beweist noch keine abgeschlossene Publikation.** Alle Prüfungen sind offline; aufgerufene Freigabefunktionen, ARM/DMA und Hardware werden nicht ausgeführt.
 
-[Nachbau, unabhängiger Review und Grenzen](docs/OFFLINE-GN-SHB.md) · [MPDU-Baustein 3.301](docs/OFFLINE-ITS-G5.md) · [RF-Nachweismatrix](docs/RF-EVIDENCE.md). Kein AP-Zugriff, kein neues Firmwareimage, kein Push. Cisco-Payloadidentität, Signaturen, CAM/DENM und echter Empfang bleiben offen. Die Offline-Arbeitsstände ergänzen die unveränderten 60 Gesamtcheckpoints bis 3.300.
+[Nachbau, unabhängiger Review und Grenzen](docs/RX-RELEASE-ENTRY.md) · [GN/BTP-Baustein 3.302](docs/OFFLINE-GN-SHB.md) · [RF-Nachweismatrix](docs/RF-EVIDENCE.md). Die unveränderten C-Parser behielten in 3.302 ihre 19.483 synthetischen C-CHECKs je Windows-/PPC-Ausführung. Kein AP-Zugriff, neues Firmwareimage oder Push. Live-Besitz und echter Empfang bleiben offen; 60 Gesamtcheckpoints bis 3.300 bleiben erhalten.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 
@@ -53,5 +53,7 @@ The separate reload-cancellation guard passes 1,817 offline cases and a real neg
 Offline work **3.301** adds an explicitly profiled MPDU/LLC-SNAP classifier and a repository-native test runner: 17,236 synthetic C checks on Windows and in the bounded PPC model, plus 168 guarded input cases. No AP access or push. The new code has a separate independent review; this does not establish a live Cisco frame ABI or validate GeoNetworking packets.
 
 Offline work **3.302** adds a narrow unsecured GN-SHB/BTP-A/B decoder: 19,483 C checks per execution platform, plus 843 new guarded cases. Secured envelopes are rejected. Positions, freshness, signatures and CAM/DENM remain unvalidated.
+
+Offline work **3.303** studies original PPC release boundaries and ARM Done-slot reservation: 294 path cases, 165 scalar MSR controls and 8,653 record CRCs. A cursor advance does not prove completed publication. No original release callee, ARM/DMA or hardware was executed.
 
 **This is not a working radio receiver.** Live ownership, cache/DMA synchronization, high-memory readiness, RF reception, 5.9 GHz / 10 MHz and physical sampling remain unresolved. German is the primary documentation language; historical evidence is preserved.
