@@ -104,6 +104,12 @@ Fünf spezialisierte Unteragenten prüften Firmware/PPC, RF-Zielgrenzen, Pufferl
 
 Alle 256 bisherigen Exportdateien sind bytegleich. Veraltete Zählerfelder im Originalinventar werden separat korrigiert: 59 Vorgänger plus3.300 ergeben60 vollständige Checkpoints. 3.301 ist ein ergänzender Offline-Arbeitsstand mit eigenem Commit. Neuer unabhängiger Review nur für den benannten Umfang; keine Hardwareaktion oder Veröffentlichung. [Implementierung, Tests und Grenzen](OFFLINE-ITS-G5.md).
 
+## Offline-Arbeitsstand 3.302: ungesichertes GN-SHB und BTP
+
+Ein neuer eigener Decoder ergänzt das enge GNv1-SHB-Profil mit BTP-A/B sowie eine bei jedem Aufruf frisch klassifizierte MPDU-Kette. 2.247 neue und 19.483 gesamte synthetische C-CHECKs je Windows-/PPC-Ausführung bestehen; 843 neue exakt begrenzte Modellfälle ergänzen die 168 bisherigen. Der erste PPC-Linkversuch scheiterte an einer impliziten memcpy-Abhängigkeit der 96-Byte-Ausgabe; feste Stores lösen diese ohne libc. Der Fehlversuch bleibt separat erhalten.
+
+Fünf spezialisierte Unteragenten prüften lesend. Ein neuer statischer Quellaudit trennt nominelle Samplefrequenz und CRC weiterhin von physischer Herkunft und Taktkalibrierung. 256 Exportdateien aus 3.300 und 22 Artefakte aus 3.301 bleiben bytegleich; die vier aktuellen Statusdokumente sind in ihrem alten Commit erhalten. Kein neuer Gesamtcheckpoint, Hardwarezugriff oder Push. [Details, Nachbau und Grenzen](OFFLINE-GN-SHB.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

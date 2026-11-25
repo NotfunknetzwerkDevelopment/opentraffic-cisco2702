@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.301
+# Aktueller Offline-Arbeitsstand 3.302
+
+Der neue GN-/BTP-Baustein prüft ausschließlich vollständige ungesicherte GNv1-SHB-Kopien mit BTP-A/B. Die kombinierte MPDU-Kette klassifiziert jeden Eingang frisch. Sicherheitsumschläge werden schon nach dem Basic-Header abgewiesen. Positionen, DCC, Signaturen, tatsächliches Alter sowie CAM/DENM werden nicht validiert.
+
+**19.483 C-CHECKs je Ausführungsart** bestehen unter Windows und im eigenen PPC-Modell, einschließlich 2.247 neuer Prüfungen. Hinzu kommen 168 bestehende und 843 neue Modellgrenzfälle; bei den neuen Fällen sind Ein- und Ausgabe exakt gemappt. Null ungerade Modellzugriffe. [Nachbau und Belege](OFFLINE-GN-SHB.md).
+
+Alle 256 Exportdateien aus 3.300 sowie 22 unveränderte Artefakte aus 3.301 sind frisch gehasht. Vier fortgeschriebene Statusdokumente bleiben bytegenau im Commit 3.301 erhalten. Weiterhin 60 vollständige Checkpoints, kein neues Gesamtarchiv. Kein Hardwarezugriff oder Push. Letzter eigener nativer AP-Test 3.298, vollständige Original-Recovery 3.299b. Die folgenden Abschnitte erhalten ihre historischen Aussagen.
+
+# Offline-Arbeitsstand 3.301
 
 Neuer eigener MPDU-/LLC-SNAP-Classifier für ausdrücklich deklarierte exklusive Kopien. 14.132 bisherige Snapshot-, 2.085 Layout- und 1.019 neue C-CHECKs bestehen unter Windows sowie im eigenen PPC-Modell: **17.236 je Ausführungsart**. Zusätzlich bestehen 168 exakt begrenzte Eingabefälle; null ungerade Modellzugriffe. Register r2/r13..r31, SP und CR2..4 bleiben bei den C-Modellaufrufen erhalten.
 
