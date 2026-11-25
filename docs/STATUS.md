@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.303
+# Aktueller Offline-Arbeitsstand 3.304
+
+Quelle und Länge des echten zweiten ARM-Deskriptors sind im hohen Originalcode gebunden: `[Obj+8]=B`, `[B+4]=Obj+2C`, LE16[B+0]=4. 266 Konstruktorfragmente und 64 Quellen-/Modusfälle bestehen mit insgesamt 3.640 Assertions einschließlich 671 Teilmodellkontrollen. Ein getrennter PPC-Guard besteht mit 16 Fällen/64 Assertions. [Details und Nachbau](ARM-DONE-DESCRIPTOR.md).
+
+Nachaufrufzustände hinter `3270` und Callbackeinstiege bleiben synthetisch. Ein gebundener ursprünglicher Store schreibt den Moduswert 1. Unter dieser Belegung entsteht vor `CB1C` der Sondermarker `0000ECEC`; der Nullmodus ist ein separater Vergleich. Keine unbekannte Hilfsfunktion, DMA-Kopie oder ursprünglicher MMIO-Store wurde ausgeführt. Hohe Originalbytes beweisen keine Bereitschaft des hohen Speichers im eigenen Minimalstart.
+
+Alle alten Artefakte und historischen Statusversionen erhalten, weiterhin 60 Gesamtcheckpoints. C-Parser unverändert und nicht neu getestet. Kein Hardwarezugriff oder Push. Letzter eigener nativer AP-Test 3.298, vollständige Original-Recovery 3.299b. Die folgenden Abschnitte bewahren ihre historischen Aussagen.
+
+# Offline-Arbeitsstand 3.303
 
 Neue begrenzte Originalanalyse statt weiterer Decodererweiterung: 294 PPC-Pfadfälle verbinden `8EE048→61D37C` mit den unbetretenen Grenzen `61D114`, `301FD8` und `530800`. 165 Kontrollen prüfen ausschließlich skalare MSR-Werttransfers. 3.585 Assertions und 10.735 ursprüngliche Modellschritte bestehen; kein tatsächliches Referenzdekrement oder Freigabecallee ausgeführt.
 

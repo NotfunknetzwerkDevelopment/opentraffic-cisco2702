@@ -116,6 +116,12 @@ Ein neuer begrenzter PPC-Lauf beginnt nach der nur angenommenen Rückkehr des Ve
 
 Der ARM-Audit bindet 65 Anker und vier Bereiche an den ursprünglichen Recordstream. 8.653 CRCs und 97 Assertions bestehen. Done-Cursorerhöhung ist statisch eine Reservierung vor dem späteren Deskriptorstore; Quelle/Länge des zweiten Deskriptors und tatsächliche Publikation bleiben offen. Alte Artefakte erhalten, keine C-Änderung oder erneute C-Testbehauptung, kein Hardwarezugriff oder Push. [Belege und Grenzen](RX-RELEASE-ENTRY.md).
 
+## Offline-Arbeitsstand 3.304: zweiter ARM-Deskriptor
+
+Die echte Obj+8-Konstruktion wurde im hohen Originalcode gefunden und getrennt vom eingebetteten Deskriptorweg gebunden. Quelle Obj+2C, Länge 4 und Callback/Argument sind statisch und in synthetischen Nachaufrufzuständen geprüft. 266 Konstruktorfragmente, 64 Quellen-/Modusfälle und eigene A32-Kontrollen bestehen mit 3.640 Assertions; ein getrennter Hostguard ergänzt 16 Fälle/64 Assertions. Die QA korrigierte eine zu weit erlaubte Writeback-Form im neuen Teilmodell.
+
+Wichtig ist die Modusschranke: Ein Store im selben Initialisierer schreibt den Moduswert 1; unter dieser Belegung entsteht `0000ECEC` und der Modelllauf hält vor `CB1C`. Der zuvor untersuchte Nullmodus ist kein automatisch anschließender Ablauf. Transferabschluss, Sichtbarkeit, Lebensdauer und hohe Speicherbereitschaft bleiben offen. Keine C-Änderung oder Hardwareaktion, alte Belege und 60 Gesamtcheckpoints erhalten. [Prüfungen und Grenzen](ARM-DONE-DESCRIPTOR.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.
