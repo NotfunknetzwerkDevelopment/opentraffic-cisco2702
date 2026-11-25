@@ -146,6 +146,12 @@ Der Statusdecoder ist nur statisch interpretiert: neun Bits für die Requestausw
 
 Kein Produktionscode oder Firmware verändert, kein nativer Test oder Hardware-/Pushzugriff. View/OK liefern keine Generation, vollständige Kopie oder Live-Lease. Alle alten Belege und 60 Gesamtcheckpoints erhalten. [Nachbau und Belege](SNAPSHOT-CONTRACT.md).
 
+## Offline-Arbeitsstand 3.309: vollständige Kopie bis GN/BTP
+
+Die unveränderten eigenen C-Artefakte sind als Testkomposition verbunden: Parse OK, volle Kapazität, Copy OK und vollständige Länge, tatsächliche Zielbytes in neuem Modellraum frisch dekodieren. Acht Positivkombinationen und 17 negative Abbrüche bestehen: 169 Assertions/49 C-Modellaufrufe/44.601 Schritte. Die unabhängige Spur bestätigt alle 13 vollständigen Byteübergaben; relative GN-/MPDU-/Snapshotoffsets und Appbytes passen. Erfolgreicher Teilpräfix und Aliasfehler mit altem vollem Zähler öffnen das Decodegate nicht.
+
+Keine Produktions-C-/Engineänderung oder neuer Liveadapter. MPDU/FCS stammen aus expliziter synthetischer Deklaration; ohne FCS bleibt fcs_verified=0. Keine Lease, Cisco-MPDU-Identität, Cache/DMA oder RF bewiesen. Alle alten Belege/60 Gesamtcheckpoints erhalten, keine native Ausführung, Hardware oder Push. [Nachbau und Belege](OFFLINE-SNAPSHOT-GN.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

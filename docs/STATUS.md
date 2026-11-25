@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.308
+# Aktueller Offline-Arbeitsstand 3.309
+
+Die vorhandenen eigenen Snapshot-/ITS-/GN-Funktionen sind als synthetische Testkomposition verbunden. Acht Data/QoS×FCS×BTP-A/B-Fälle liefern die erwarteten Anwendungsbytes nach vollständiger Kopie; 17 negative Fälle prüfen Deklaration, Parse, Kapazität, Copy und Decode. 169 Assertions, 49 C-Modellaufrufe, 44.601 PPC-Schritte. Unabhängige Spur: 21 Parse-/15 Copy-/13 Decode-Einstiege, jeder GN-Eingang entspricht den tatsächlichen vollständigen Kopierbytes. [Details und Nachbau](OFFLINE-SNAPSHOT-GN.md).
+
+MPDU-Art/FCS sind ausdrückliche Fixtureverträge; keine Cisco-/RF-Identität daraus abgeleitet. Parse+Copy teilen unveränderliche Snapshotbytes, GN erhält eine neue RO-Kopie in eigenem Modellraum. Erfolgreicher Teilpräfix und Copyfehler mit altem scheinbar vollständigem Zähler rufen GN nicht auf. Kein Produktadapter oder neue Lease; C-Quellen/Engines unverändert, keine native Ausführung oder historischen Selbsttests neu ausgeführt.
+
+Alle alten Artefakte und 60 Gesamtcheckpoints erhalten, kein Hardwarezugriff oder Push. Letzter nativer AP-Test 3.298, vollständige Original-Recovery 3.299b. Die folgenden Abschnitte bewahren ihre historischen Aussagen.
+
+# Offline-Arbeitsstand 3.308
 
 Die unveränderten C-Funktionen parse/copy_prefix sind in 28 neuen Vertragsfällen im PPC-Modell aufgerufen: 139 Assertions, 66 Aufrufe, 11.477 Schritte. Zwei getrennte unveränderliche Snapshots liefern gleiche Views und verschiedene Nutzbytes; View aus A erlaubt die Kopie aus B. Kapazität 0/1/15/16/17 bei 16 Nutzbytes zeigt: OK ist nicht automatisch vollständig. Fehler-/Aliasfälle erhalten ihre Ausgaben. [Details und Nachbau](SNAPSHOT-CONTRACT.md).
 
