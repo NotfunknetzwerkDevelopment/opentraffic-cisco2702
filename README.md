@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.310
+## Aktuelle Offline-Weiterentwicklung: 3.311
 
-Die neue eigene C-Schnittstelle `nf_snapshot_shb_decode` bündelt frischen Snapshotparse, vollständige Scratchkopie und frischen ITS-/GN-Decode. **Ergebnisbytes werden erst bei Gesamterfolg geschrieben; Scratch darf nach einem späteren Decodefehler bereits verändert sein.** MPDU-/FCS-Format bleiben ausdrückliche Aufruferdeklarationen, keine Cisco- oder RF-Zuordnung.
+Ein eigener OTSH-Dateidecoder führt die unveränderte C-Schnittstelle aus 3.310 im PPC-Modell aus: begrenztes lokales Dateilesen, explizites MPDU-/FCS-Format, vollständige Kopie und frischer GN-/BTP-Decode. JSON entsteht erst nach Gesamterfolg; der Appdigest bindet die tatsächlich kopierten Bytes. Quellenlabels bleiben ungeprüfte Deklarationen.
 
-[API, Nachbau und Grenzen](docs/OFFLINE-SNAPSHOT-API.md) · [Testkomposition 3.309](docs/OFFLINE-SNAPSHOT-GN.md) · [Snapshot-Vertrag 3.308](docs/SNAPSHOT-CONTRACT.md). 447 neue C-CHECKs bestehen unter Windows und im PPC-Modell, zusätzlich 79 Guardfälle/280 Assertions. Bestehende Bausteine, Engines und Diagnoseimages bleiben unverändert. Sichere Live-Kopie, DMA und RF bleiben offen. Kein Hardwarezugriff, AP-Imagebau oder Push; 60 Gesamtcheckpoints erhalten.
+[Dateiformat, CLI und Tests](docs/OFFLINE-REPLAY.md) · [C-API 3.310](docs/OFFLINE-SNAPSHOT-API.md) · [Snapshot-Vertrag](docs/SNAPSHOT-CONTRACT.md). 19 positive Modellaufrufe und getrennte Record-/C-/Artefakt-/Budget-/Datei-/CLI-Prüfungen bestehen mit 244 Assertions. Fünf lesende Reviews, zwei korrigierte Vorfassungsfehler. Bestehende C-Bausteine, Engines und Diagnoseimages bleiben unverändert. Sichere Live-Kopie, DMA und RF bleiben offen. Kein Hardwarezugriff, AP-Imagebau oder Push; 60 Gesamtcheckpoints erhalten.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

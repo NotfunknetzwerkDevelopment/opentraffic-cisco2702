@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.310
+# Aktueller Offline-Arbeitsstand 3.311
+
+Eigener OTSH-v1-Dateidecoder mit 48-Byte-LE-Header und exakt einem begrenzten Snapshot. CPU-/Tokenwerte bleiben Metadaten; feste Modellpointer und getrennte RO-Eingaben/frische RW-Ausgaben werden selbst erzeugt. Die unveränderte Offline-C-API 3.310 läuft ausschließlich im PPC-Modell. Ein privater verifizierter Artefakthandle bindet das bekannte ELF. Erst C-Erfolg erlaubt JSON und Appdigest aus tatsächlichen Scratchbytes. [Format und Nachbau](OFFLINE-REPLAY.md).
+
+19 Erfolge, 12 C-, 21 Record-, 3 Artefakt-, 3 Budget-, 15 Datei-/Pfadabweisungen und 9 separate CLI-Fälle bestehen: 244 Assertions. 3.007.896 Schritte betreffen nur die 19 direkten Erfolge. Maximal 65.536 Snapshotbytes/10 Millionen Schritte pro Record; Ressourcenlimits, keine RF-MTU. Fünf lesende Spezialreviews; zwei Vorfassungsfehler an Pfad- und ELF-Importgrenze korrigiert und separat dokumentiert.
+
+OTSH ist eine eigene Testdatei, keine bestätigte Cisco- oder Capture-ABI. Quellenlabels, FCS und Digests liefern keinen Herkunfts-/Frische-/Leasebeweis. C-Quellen/Engines/Diagnoseimages und 60 Gesamtcheckpoints erhalten; keine native Ausführung oder alten C-Selbsttests wiederholt. Keine Hardware, Firmwareübertragung, AP-Neustart oder Push. Letzter nativer AP-Test 3.298, vollständige Original-Recovery 3.299b. Die folgenden Abschnitte bewahren ihre historischen Aussagen.
+
+# Offline-Arbeitsstand 3.310
 
 Neue eigene Offline-C-API `nf_snapshot_shb_decode`: explizite MPDU-/FCS-Deklaration, frischer Snapshotparse, volle Kopie, frischer ITS/GN-Decode, Ergebnisausgabe erst nach Gesamterfolg. Scratch-/Ergebnisaliase werden vor dem ersten Schreibzugriff gegen alle Eingaben und einander geprüft, einschließlich unbenutzter Scratchkapazität. [API und Nachbau](OFFLINE-SNAPSHOT-API.md).
 

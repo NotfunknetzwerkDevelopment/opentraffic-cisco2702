@@ -158,6 +158,12 @@ Keine Produktions-C-/Engineänderung oder neuer Liveadapter. MPDU/FCS stammen au
 
 447 neue C-CHECKs Windows/PPC und 79 Guards mit 280 Assertions bestehen, null ungerade Zugriffe. Tail-only-Aliase, angrenzende Nichtaliase und nichtnullige Snapshot-Bufferoffsets sind geprüft. Die erste eigene Wire-Fixture erzeugte einen im Modell unbekannten Store; Byte-Stores korrigieren die Tests, der Fehlbeleg bleibt erhalten. Keine Änderung alter Bausteine/Engines/Diagnoseimages, keine AP-/Hardwareausführung oder Push. Alle 60 Gesamtcheckpoints erhalten. [Nachbau und Belege](OFFLINE-SNAPSHOT-API.md).
 
+## Offline-Arbeitsstand 3.311: begrenzter eigener Record-Replay
+
+Ein eigenes pointerfreies OTSH-v1-Dateiformat führt über explizite MPDU-/FCS-Deklarationen zur unveränderten Offline-C-API 3.310. Lokale Dateilektüre und Modelllaufzeit sind begrenzt, Ergebnisbereiche pro Aufruf frisch; nur C-Erfolg veröffentlicht JSON und den Appdigest aus tatsächlichem Scratch. Quellenlabel und CRC bleiben ohne Herkunfts- oder Frischebeweis.
+
+19 positive Modellaufrufe und getrennte C-/Record-/Artefakt-/Budget-/Datei-/CLI-Fälle bestehen mit 244 Assertions. Die 19 Erfolge benötigen zusammen 3.007.896 Schritte. Fünf ausschließlich lesende Reviews fanden zwei korrigierte Vorfassungsfehler: mehrdeutige Windows-Pfade und eine ungebundene ELF-Importgrenze. Privater Artefakthandle und neue Regressionen schließen die Lücken. Alte C-Quellen/Engines/Belege und 60 Gesamtcheckpoints erhalten; keine native C-Wiederholung, Hardware, Firmwareübertragung oder Push. [Format, Nachbau und Belege](OFFLINE-REPLAY.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.
