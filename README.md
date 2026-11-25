@@ -3,15 +3,14 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktueller Arbeitsstand: 3.292
+## Aktueller gesicherter Stand: 3.300
 
-**Originalbetrieb wieder bestätigt:** Nach dem Stromneustart wurden in 3.289 der Original-BOOT, beide Funkinterfaces up, User EXEC und der geschlossene serielle Port frisch geprüft. Das neue Image wurde weiterhin nicht übertragen oder gestartet. [Recovery-Nachweis und Abbruchwächter](docs/ORIGINAL-RECOVERY.md).
+**Das neue eigene Diagnoseimage ist auf dem AP ausgeführt und geprüft.** Beide C-Selbsttests bestehen gemeinsam mit 16.217 CHECKs. Anschließend wurde der Originalbetrieb vollständig nachgewiesen.
 
-- Neues eigenes Diagnoseimage 3.277 gebaut: 6.656 Byte, beide C-Selbsttests gemeinsam verlinkt.
-- Neun vollständige Modellläufe bestanden, darunter 16.217 synthetische CHECKs sowie Einstiegsschutz und UART-Fehlerpfade.
-- Native Ausführung des neuen Images fehlt. Der Versuch scheiterte vor der Übertragung; eine fehlerhafte Abbruchsequenz löste trotzdem einen Originalneustart aus.
-- Neuer geräteloser Abbruchwächter: Speicher- und Reloadfrage getrennt; 1.817 Offline-Fälle mit 12.506 Assertions bestanden. Anbindung an einen neuen Installer und nativer Abbruchtest stehen aus; Installer 3.280 bleibt stillgelegt.
-- [Kandidat, Build, Versuchsausgang und Grenzen](docs/RX-COMBINED-IMAGE.md). Der letzte eingefrorene Gesamtcheckpoint bleibt 3.272 mit 59 Checkpoints.
+- 6.656-Byte-Image übertragen, 14.132 Snapshot- und 2.085 Ringlayoutprüfungen nativ bestanden, Rückkehr zum Bootmonitor bestätigt.
+- Sechs frische Original-IOS-Abfragen bestätigen beide Image-Prüfsummen, Original-BOOT, unveränderte 0-Byte-Bootkonfiguration und beide Funkinterfaces up. User EXEC und Portschluss geprüft.
+- Getrennter Reload-Abbruch zunächst in 1.817 Offline-Fällen / 12.506 Assertions und danach am echten IOS-Dialog erfolgreich geprüft. Der fehlerhafte Installer 3.280 bleibt stillgelegt.
+- [Nativer Kombinationstest und Grenzen](docs/NATIVE-COMBINED.md). Vollständiges Archiv 3.300, 60 gesicherte Gesamtcheckpoints. Synthetische C-Eingaben, noch kein echter Funkempfang.
 
 ## Eingefrorener Gesamtstand 3.272 und weitere Analysen
 
@@ -29,11 +28,11 @@ Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 al
 
 `src/` enthält eigene Programme, `firmware/` Diagnoseimages, `evidence/` numerische Belege und `archive/` kuratierte Entwicklungsstände mit Buildwerkzeugen und Modellabhängigkeiten. Zum Nachbauen das jeweilige Archiv und seine Pfade verwenden; Compiler und Hardwarezugang sind separat erforderlich. Die Dateien `native_*_entry.c` sind ausschließlich Windows-Testentries.
 
-Aktuelles Inventar: `evidence/export-inventory-3.292.json` mit 245 bytegenauen Snapshots. Ältere Snapshots bleiben unverändert. Private Konsolenprotokolle, Zugangsdaten, serielle Zugangshelfer und vollständige Original-Cisco-Abbilder sind ausgeschlossen.
+Aktuelles Inventar: `evidence/export-inventory-3.300.json` mit 256 bytegenauen Snapshots. Ältere Snapshots bleiben unverändert. Private Konsolenprotokolle, Zugangsdaten, serielle Zugangshelfer und vollständige Original-Cisco-Abbilder sind ausgeschlossen.
 
 ## Weiterarbeit
 
-Der Originalbetrieb ist wieder bestätigt. Als Nächstes sind die Anbindung des getrennten Dialogwächters, frische Antwortzuordnung und der reale Abbruchnachweis zu prüfen, bevor das neue Diagnoseimage übertragen wird. Paketlebensdauer, Cache-/DMA-Kohärenz, hohe Speicherbereitschaft, Registersemantik und echte RF-Daten bleiben zu klären.
+Die nativ geprüften Parserbausteine an begründeten Live-Pufferbesitz anbinden. Passive Kopiergrenzen, Cache-/DMA-Kohärenz, hohe Speicherbereitschaft, Registersemantik und echte RF-Daten weiter klären. Aus dem synthetischen Selbsttest keine Freigabe für Radio-Startbefehle oder unbekannte Registerzugriffe ableiten.
 
 ## Dokumentationssprache
 
@@ -41,12 +40,8 @@ Die aktuelle Projektdokumentation und neue Commit-Nachrichten werden auf Deutsch
 
 ## English summary
 
-**OpenTraffic on Cisco Aironet 2702** is a private experimental receive-only project for the Cisco AIR-CAP2702I-E-K9. Milestone **3.272** adds a bounds-checked C reader for the original RX ring description. Static host/ARM anchors bind the pointer fields and 256-slot count. Its 2,085-check C self-test passes natively on Windows and in the focused PPC model. No new custom image was booted on the AP. A new independent review remains outstanding.
+**OpenTraffic on Cisco Aironet 2702** is a private experimental receive-only project for the Cisco AIR-CAP2702I-E-K9. Milestone **3.300** boots the own combined C diagnostic image on the AP and passes 16,217 synthetic checks: 14,132 snapshot-parser and 2,085 ring-layout checks. The code returns to the boot monitor. Six fresh stock-IOS queries verify both image digests, the original boot path, both radio interfaces up, User EXEC and a closed serial port.
 
-Working notes **3.273–3.276** bind the default pool callbacks, release boundaries and stack-based deferral. The latest model adds 84 assertions and links the destructor entry to named boundaries under synthetic conditions. The stack predicate checks an address range rather than an interrupt-mask bit. Actual free, lock and queue operations remain outside execution. Live pool values and a synchronized copy contract remain unverified. The last frozen checkpoint is still 3.272.
-
-Working state **3.283** includes a new 6,656-byte combined C diagnostic image and nine passing full-image model runs. Its 16,217 checks are synthetic. The hardware attempt stopped before transfer; a defective cancellation sequence nevertheless triggered a stock reboot. Stock operation has not yet been reconfirmed. No native execution of the new image is claimed.
-
-Working state **3.292** reconfirms stock operation after a user power cycle: original boot path, both radio interfaces up, User EXEC and closed serial port. A separate cancellation guard passes 1,817 offline cases and 12,506 assertions; installer integration and native cancellation validation remain pending. The new image has still not been transferred or executed on the AP. The effect on unsaved changes from before attempt 3.280 remains unverified.
+The separate reload-cancellation guard passes 1,817 offline cases and a real negative IOS dialogue. The retired faulty installer remains unchanged. All 59 earlier checkpoints are preserved; 3.300 is checkpoint 60. A new independent review remains outstanding.
 
 **This is not a working radio receiver.** Live ownership, cache/DMA synchronization, high-memory readiness, RF reception, 5.9 GHz / 10 MHz and physical sampling remain unresolved. German is the primary documentation language; historical evidence is preserved.

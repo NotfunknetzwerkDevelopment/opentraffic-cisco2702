@@ -1,16 +1,16 @@
-# Arbeitsstand 3.292: Originalbetrieb bestätigt, Abbruchwächter offline geprüft
+# Gesicherter Stand 3.300: kombinierter C-Selbsttest nativ bestanden
 
-**Frischer Recovery-Nachweis 3.289:** Nach dem bestätigten Stromneustart sind Original-BOOT, beide Funkinterfaces up, User EXEC und geschlossener Port erneut geprüft. Das bisherige eigene Image 3.248 ist MD5-gleich. Der neue Nachweis klärt nicht den Erhalt ungespeicherter Änderungen vor Versuch 3.280. [Kuratierte Ergebnisse und Grenzen](ORIGINAL-RECOVERY.md).
+Das eigene Diagnoseimage 3.277 wurde in Versuch 3.298 übertragen und auf dem AP ausgeführt. Beide Selbsttests bestehen gemeinsam: **14.132 Snapshot- plus 2.085 Layout-CHECKs = 16.217**. Der eigene Code kehrte zum Bootmonitor zurück. [Nativer Beleg und Reichweite](NATIVE-COMBINED.md).
 
-Ein separater eigener Dialogwächter beantwortet Speicher- und Reloadfrage getrennt. 1.817 hardwarefreie Fälle und 12.506 Assertions bestanden, einschließlich fragmentierter Eingaben, fremder Prompts, Fragenreihenfolge und Timeout ohne Ausgabe. Er hat keinen Gerätezugriff und ist noch nicht an einen neuen Installer angebunden oder nativ geprüft. Der fehlgeschlagene Installer 3.280 bleibt stillgelegt.
+**Originalbetrieb vollständig bestätigt:** Die separate Nachprüfung 3.299b schloss sechs Abfragen ab. Altes und neues Image sind MD5-gleich, Original-BOOT und Bootmonitorzugang korrekt, beide Funkinterfaces up. Die Boot-Konfigurationsdatei bleibt 0 Byte. User EXEC und geschlossener Port sind bestätigt. Der erste Vorlauf 3.299 kam vor CAPWAP-Bereitschaft; er bleibt unverändert erhalten.
 
-Das neue eigene Image `notfunk-rx-combined-3.277.mzip` ist 6.656 Byte groß. Es kombiniert Snapshotparser und Ringbeschreibungsdecoder. Neun vollständige Modellläufe bestehen mit insgesamt 16.217 synthetischen C-CHECKs sowie den geprüften Fehlerpfaden. [Build und tatsächlicher Versuchsausgang](RX-COMBINED-IMAGE.md).
+Der neue Abbruchwächter ist nach 1.817 Offline-Fällen und 12.506 Assertions zusätzlich am echten IOS-Dialog geprüft: Speicherfrage und Bestätigungsfrage getrennt abgelehnt, kein Neustart, Originalzustand danach nachgewiesen. Für den später autorisierten Diagnoseboot wurden die Laufzeitkonfiguration privat gesichert, die Speicherfrage verneint und erst die getrennte Reloadfrage bewusst bestätigt. Kein Konfigurationsspeicherbefehl, keine Original-BOOT-Änderung. Der alte Installer 3.280 bleibt stillgelegt; die Wirkung jenes alten Versuchs auf damals ungespeicherte Änderungen bleibt unbekannt.
 
-**Der native Versuch 3.280 war nicht erfolgreich:** Vor einer Dateiübertragung kam eine Frage nach ungespeicherter Konfiguration. Die fehlerhafte Abbruchsequenz Ctrl-C plus CR führte trotzdem zu einem Originalneustart. Das neue Image wurde nicht übertragen oder gestartet. Der Erhalt vorheriger ungespeicherter Laufzeitänderungen ist nicht nachgewiesen. Danach ließ sich zunächst kein vollständiger Konsolenprompt mehr bestätigen; die oben dokumentierte Prüfung 3.289 bestätigt den jetzigen Originalbetrieb. Vor einem weiteren Transfer sind Anbindung und nativer Abbruchnachweis erforderlich.
+Aktuelles Inventar: **256 bytegenaue Snapshots, 60 Gesamtcheckpoints bis 3.300**. Neues vollständiges Archiv: 9.974.130 Byte und 2.265 Mitglieder. Alle 59 früheren Checkpoints sind unverändert geprüft. Letzte eigene native AP-Ausführung: 3.298; vollständige Original-Recovery: 3.299b. Neuer unabhängiger Review offen.
 
-Aktuelles Inventar: 245 bytegenaue Snapshots. Das kleine Ergänzungspaket 3.283 baut auf dem unveränderten Gesamtarchiv 3.272 auf; die Zahl der eingefrorenen Gesamtcheckpoints bleibt 59. Für 3.292 wurde kein neues Gesamtarchiv erstellt. Letzte bestätigte eigene native AP-Ausführung bleibt 3.255. Ein neuer unabhängiger Review ist offen. Es gibt weiterhin keinen funktionsfähigen RF-Empfänger.
+Die C-Eingaben sind synthetisch. Kein PCI-/ARM-/DMA-/RF-Start und kein funktionsfähiger 5,9-GHz-/10-MHz-Empfänger. Die folgenden Abschnitte halten die Aussagen ihrer früheren Arbeitsstände fest; der aktuelle Zustand steht oben.
 
-## Letzter eingefrorener Gesamtstand 3.272
+## Historischer eingefrorener Gesamtstand 3.272
 
 Ein neuer eigener C-Decoder liest und prüft die konkrete RX-Ringbeschreibung des normalen Cisco-8006-Startpfads. Die vorher offene Host-/ARM-Parameterzuordnung ist statisch belegt. Der Decoder ist unter Windows nativ und im PPC-Modell geprüft. In diesem Stand gab es keinen AP-Zugriff und keine neue Installation.
 

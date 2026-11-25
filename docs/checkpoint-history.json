@@ -412,6 +412,13 @@
       "summary": "Eigener C-Decoder für gebundene RX-Ringparameter;Windows/PPC-Modell geprüft,keine neue AP-Ausführung.",
       "manifest_sha256": "034d570b334429e63c4330b12150ae19678ffee1384a75dd96c9d03691638326",
       "verified_file_count": 45
+    },
+    {
+      "version": "3.300",
+      "created_utc": "2026-11-25T05:18:17.672729+00:00",
+      "summary": "Kombiniertes eigenes C-Diagnoseimage nativ mit16217CHECKs bestanden;vollständige Original-Recovery3.299b,kein RF-Empfänger.",
+      "manifest_sha256": "8ea6babd6ae363682545441d1fd09c3399576d2c62dce6e902a4dc9da431c3b9",
+      "verified_file_count": 48
     }
   ]
 }
