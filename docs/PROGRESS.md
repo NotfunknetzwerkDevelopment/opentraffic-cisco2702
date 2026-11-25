@@ -152,6 +152,12 @@ Die unveränderten eigenen C-Artefakte sind als Testkomposition verbunden: Parse
 
 Keine Produktions-C-/Engineänderung oder neuer Liveadapter. MPDU/FCS stammen aus expliziter synthetischer Deklaration; ohne FCS bleibt fcs_verified=0. Keine Lease, Cisco-MPDU-Identität, Cache/DMA oder RF bewiesen. Alle alten Belege/60 Gesamtcheckpoints erhalten, keine native Ausführung, Hardware oder Push. [Nachbau und Belege](OFFLINE-SNAPSHOT-GN.md).
 
+## Offline-Arbeitsstand 3.310: eigene Offline-C-Schnittstelle
+
+`nf_snapshot_shb_decode` bündelt die bewährten Bausteine ohne gespeicherte View: expliziter MPDU/FCS-Vertrag, frischer Parse, volle Scratchkopie und frischer Decode. Request, Snapshot, Tokens, Scratch und Ergebnis werden vor Writes auf unerlaubte Aliase geprüft; nur Gesamterfolg schreibt die 32 Ergebniswörter. Späte Fehler dürfen Scratch verändern, erhalten aber sämtliche Ergebnisbytes. Der alte Block ist dann keine neue Scratchgeneration.
+
+447 neue C-CHECKs Windows/PPC und 79 Guards mit 280 Assertions bestehen, null ungerade Zugriffe. Tail-only-Aliase, angrenzende Nichtaliase und nichtnullige Snapshot-Bufferoffsets sind geprüft. Die erste eigene Wire-Fixture erzeugte einen im Modell unbekannten Store; Byte-Stores korrigieren die Tests, der Fehlbeleg bleibt erhalten. Keine Änderung alter Bausteine/Engines/Diagnoseimages, keine AP-/Hardwareausführung oder Push. Alle 60 Gesamtcheckpoints erhalten. [Nachbau und Belege](OFFLINE-SNAPSHOT-API.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

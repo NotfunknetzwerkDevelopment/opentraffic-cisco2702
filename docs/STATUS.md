@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.309
+# Aktueller Offline-Arbeitsstand 3.310
+
+Neue eigene Offline-C-API `nf_snapshot_shb_decode`: explizite MPDU-/FCS-Deklaration, frischer Snapshotparse, volle Kopie, frischer ITS/GN-Decode, Ergebnisausgabe erst nach Gesamterfolg. Scratch-/Ergebnisaliase werden vor dem ersten Schreibzugriff gegen alle Eingaben und einander geprüft, einschließlich unbenutzter Scratchkapazität. [API und Nachbau](OFFLINE-SNAPSHOT-API.md).
+
+447 neue C-CHECKs bestehen unter Windows x64 und im unveränderten PPC-Modell; 693.495 Selbsttestschritte. 79 weitere Guards mit 280 Assertions/99.544 Schritten prüfen RO-Eingaben, exakte Normalgrenzen, partielle und Tailaliase. Null ungerade Zugriffe, kein ungebundenes libc-Symbol. Requestgröße PPC32/Windows64: 32/56 Byte, Ergebnis 128 Byte.
+
+Jeder Fehler erhält das Ergebnisobjekt; Scratch darf nach späterem Decodefehler bereits verändert sein. Das alte Ergebnis beschreibt dann keine neue Scratchgeneration. Keine Lease, Cisco-MPDU-Identität oder RF-Funktion. Neue C-Dateien und Tests, alte Bausteine/Engines/Diagnoseimages unverändert; kein AP-Image oder Hardwarezugriff/Push. Alle 60 Gesamtcheckpoints erhalten. Letzter nativer AP-Test 3.298, vollständige Original-Recovery 3.299b. Die folgenden Abschnitte bewahren ihre historischen Aussagen.
+
+# Offline-Arbeitsstand 3.309
 
 Die vorhandenen eigenen Snapshot-/ITS-/GN-Funktionen sind als synthetische Testkomposition verbunden. Acht Data/QoS×FCS×BTP-A/B-Fälle liefern die erwarteten Anwendungsbytes nach vollständiger Kopie; 17 negative Fälle prüfen Deklaration, Parse, Kapazität, Copy und Decode. 169 Assertions, 49 C-Modellaufrufe, 44.601 PPC-Schritte. Unabhängige Spur: 21 Parse-/15 Copy-/13 Decode-Einstiege, jeder GN-Eingang entspricht den tatsächlichen vollständigen Kopierbytes. [Details und Nachbau](OFFLINE-SNAPSHOT-GN.md).
 
