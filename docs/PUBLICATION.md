@@ -1,6 +1,6 @@
 # GitHub-Veröffentlichung
 
-Das Repository [NotfunknetzwerkDevelopment/opentraffic-cisco2702](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702) ist privat. Die GitHub-Integration hat Sichtbarkeit, Schreibrecht und Standardbranch `main` am 24. November 2026 erneut bestätigt. Die Entwicklung liegt im offenen [Entwurfs-PR #1](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702/pull/1), Branch `codex/rx-pufferbesitz-3.265`.
+Das Repository [NotfunknetzwerkDevelopment/opentraffic-cisco2702](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702) ist privat. Die GitHub-Integration hat Sichtbarkeit, Schreibrecht und Standardbranch `main` am 25. November 2026 erneut bestätigt. Die Entwicklung liegt im offenen [Entwurfs-PR #1](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702/pull/1), Branch `codex/rx-pufferbesitz-3.265`.
 
 ## Bestätigter Gesamtstand 3.272
 
@@ -33,7 +33,9 @@ Die Ergänzung 3.276 ist bestätigt: Servercommit `708b435c97ac185513dd4ab06f1d4
 
 Arbeitsstand 3.283 ergänzt den gebauten Imagekandidaten, Modell-/Buildbelege und den kuratierten fehlgeschlagenen Hardwareversuch. Das aktuelle Inventar `evidence/export-inventory-3.283.json` umfasst 239 bytegenaue Snapshots. Das Ergänzungsarchiv ist 94.398 Byte groß, enthält 30 Mitglieder und benötigt die unveränderte Basis 3.272. SHA256: `efc0cde1b516a6835e09963f5d4f812ccc87cafd657c5cefb01b22b4408d6a56`. Keine privaten Konsolenprotokolle oder Zugriffsskripte sind enthalten.
 
-Die Veröffentlichung eines Imagekandidaten bestätigt weder dessen native Ausführung noch die noch offene Original-Recovery. Es gibt keinen neuen Gesamtcheckpoint nach 3.272. Den tatsächlichen Upload dieser Ergänzung dokumentieren PR-Head und ein separater lokaler API-Beleg nach dessen Prüfung.
+Die Ergänzung 3.283 ist bestätigt: Servercommit `5cb4cfcb76d731f8710f9595cba39419fde1af7e`, lokaler Commit `6874b387e7cc4ee6737efce0e5b5632d9ad16a30`, gemeinsamer Dateibaum `d4612e70bd5a542ca9cf09519c118d9c08d383af`. Alle 286 Remote-Dateiblobs sind bytegleich. [Bestätigungsbeleg 3.283](../evidence/github-publication-3.283.json). Dieser zeitgebundene Uploadbeleg dokumentiert den damals noch offenen Hardwarezustand.
+
+Arbeitsstand 3.292 ergänzt den späteren frischen Recovery-Nachweis 3.289 sowie den gerätelosen Reload-Abbruchwächter und seine Regressionen. Originalbetrieb jetzt bestätigt; neues Diagnoseimage weiterhin nicht übertragen oder nativ ausgeführt. Das aktuelle Inventar `evidence/export-inventory-3.292.json` umfasst 245 bytegenaue Snapshots. Private Konsolenbelege und Zugangshelfer bleiben ausgeschlossen. Kein neues Gesamtarchiv oder neuer Gesamtcheckpoint nach 3.272. Den tatsächlichen Upload dieser Ergänzung dokumentieren PR-Head und ein separater lokaler API-Beleg nach dessen Prüfung.
 
 Direktes Git-Fetch scheiterte zuletzt vor der Anmeldung an `github.com:443`; die GitHub-API funktioniert. Vor einer weiteren Übertragung Sichtbarkeit, Standardbranch und aktuellen Remote-Head neu prüfen. Vor dem Fortschreiben der Referenz müssen die API-Blobs und der vollständige Dateibaum mit den lokalen Git-Objekten übereinstimmen. Vorhandene Änderungen anderer erhalten; keinen Force-Push und kein Umschreiben der lokalen Historie verwenden.
 
