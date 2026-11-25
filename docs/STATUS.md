@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.305
+# Aktueller Offline-Arbeitsstand 3.306
+
+Der ursprüngliche PPC-Pfad ab `301FD8` führt unter synthetischen Callback-/Globalbedingungen den Referenzstore aus, darunter `2→1`. Der Stackleser, der Standard-BLR-Callback, der schnelle Niveauzweig und der einfache Globalleser werden tatsächlich bis zur Rückkehr modelliert; keine Helferrückkehr vorgegeben. Nichtnullpfade enden vor MMIO, fremden Calls oder Diagnoseabschnitten. 336 Haupt-, 9 Grenz-, 72 Niveau- und 6 isolierte Retainfälle bestehen: 3.301 Assertions, 22.929 Original-Modellschritte, 97 Dekremente. [Details und Nachbau](RX-REFERENCE-BODY.md).
+
+Referenzen 0/8000/FFFF gelangen unter den getesteten Vorderpfadbedingungen nicht zum Dekrement. Das isolierte Inkrementblatt zeigt lediglich Modulo-16-Bit-Rechnung. Kein atomarer Halteerwerb, vollständiger nichtnulliger Freigaberücklauf, tatsächliche Sperrwirkung oder unveränderlicher Backing-Puffer bewiesen. Abwesende Datei-Globals sind ausdrücklich keine Nullwerte.
+
+Alle früheren Artefakte und historischen Statusbytes erhalten, weiterhin 60 Gesamtcheckpoints. C-Parser und Engines unverändert, keine erneuten C-Tests. Kein Hardwarezugriff oder Push. Letzte eigene native AP-Ausführung 3.298, vollständige Original-Recovery 3.299b. Die folgenden Abschnitte bewahren ihre historischen Aussagen.
+
+# Offline-Arbeitsstand 3.305
 
 Typ-3-Request → Obj → Callback aus Obj+24 ist bis `1921C` und zur unbetretenen Submitgrenze im begrenzten ARM-Modell verbunden. Completionstatus und aktiver Request sind neue synthetische Eingänge; keine aus der Requestvorbereitung abgeleitete Hardwarecompletion. 120 Modus-/Format-, 54 Request- und 24 Completionfälle bestehen mit 1.198 Datenflussassertions plus 975 Teilmodellassertions, zusammen 2.173. 6.660 Original-Modellschritte. [Details und Nachbau](ARM-COMPLETION.md).
 

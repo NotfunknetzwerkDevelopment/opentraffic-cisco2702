@@ -128,6 +128,12 @@ Der Typ-3-Request bindet Obj und dessen registrierten Callback. Ein neuer synthe
 
 Die Formatgrenze ist präzisiert: alle Nichtnullmodi setzen den Sondermarker; Modus 0 erhält vorherige Marker. Numerische Frame- und A-Längen können auseinanderfallen. Synthetische Aliasfälle zeigen offene Quellenlebensdauer. Der Teststatus wurde auf Hinweis des Reviews passend zu Queue 4 und Index kodiert; dessen echte Herkunft bleibt offen. Keine unbekannten Callees, DSB, MMIO-Stores oder Transfers ausgeführt. Alte Artefakte und 60 Gesamtcheckpoints erhalten, kein C-Test oder Hardwarezugriff/Push. [Nachbau und Belege](ARM-COMPLETION.md).
 
+## Offline-Arbeitsstand 3.306: verbundener Referenzstore
+
+Die vorher offenen kurzen PPC-Helfer sind enger gebunden: Stack-Rückverweis, globaler Standard-BLR-Callback, signierter Niveauvergleich und einfacher Globalleser. Unter expliziten RAM-Vorgaben erreicht der ursprüngliche Pfad das Dekrement und anschließend eine MMIO-/Hookgrenze, ohne angenommene Helferrückkehr. 336 Haupt-, 9 Grenz-, 72 Helfer- und 6 isolierte Retainfälle bestehen mit 3.301 Assertions/22.929 Schritten; 97 Fälle führen den Store aus. Die Null-/negativen Referenzkontrollen nehmen andere Grenzen. Dateianfangswerte und fehlende Dateibytes bleiben von Livewerten getrennt.
+
+Keine sichere Haltereferenz, atomare RMW-Wirkung, unveränderlicher Backing-Puffer oder vollständige Freigabe bewiesen. Alte Artefakte und 60 Gesamtcheckpoints erhalten, Engines/C-Parser unverändert, keine Hardwareaktion oder Push. [Nachbau und Belege](RX-REFERENCE-BODY.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

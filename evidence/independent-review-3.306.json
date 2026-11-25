@@ -1,0 +1,83 @@
+{
+  "work_milestone": "3.306",
+  "created_utc": "2026-11-25T19:27:52.818Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Neue verbundene PPC-Referenzanalyse, Dateianfangsbindung, MSR-Storebeobachtung, Erhaltung und aktuelle Dokumentation. Keine Vollprüfung der historischen Firmware.",
+  "hardware_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_ppc_release_body_3_306.mjs": "741fe211d83b2207f447665d66871d551e5daa9e63cc5e6dc45dece37bcd85fd",
+    "src/analysis/verify_preservation_3_306.mjs": "7c6209bfa2d1d50384adb6d0a4284f8a0c4b6b8e2951db54f0efd540d378c659",
+    "src/analysis/ppc32_scalar_msr_3_303.mjs": "f50e3019140f644fc843c66ae440c5cbac33183a9691dbcfed60fe03b45af660",
+    "src/analysis/ppc32_isel_3_275.mjs": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "AGENTS.md": "a20e50f33343c4ea974c04c1a8f7f837dcdc5fcdcc91618614b420bdf6b3eb59",
+    "README.md": "a627e49181ed1f96d9bb0fb8e7e86057b94014c0e3744d59dfa49b008771f54c",
+    "docs/STATUS.md": "f2690480cc63314430d13d4f3dd9b00240cd6847e54b41ef5cb65b3b4f8f59bd",
+    "docs/PROGRESS.md": "e15fecaedefd5354167168093ebccc97bddb0f9ef25b208fc35a63d495380a44",
+    "docs/RX-REFERENCE-BODY.md": "f2c29f2901144b8985d4ada95bef015af35c7f189ecca07df734104dfcc6c723"
+  },
+  "reports": {
+    "evidence/PPC-release-body-model-3.306.json": "8160347e400b460daa969714f17c4eba93fed52d16fbb3916a16004b70cddd65"
+  },
+  "independent_read_only_repeat": {
+    "release_cases": 336,
+    "boundary_cases": 9,
+    "signed_level_cases": 72,
+    "isolated_retain_cases": 6,
+    "assertions": 3301,
+    "original_instruction_steps": 22929,
+    "reference_decrements": 97
+  },
+  "independent_store_observation": {
+    "original_STH_FILE": "302D90",
+    "stores": 97,
+    "scalar_mask_8000_set": 49,
+    "scalar_mask_8000_clear": 48,
+    "hardware_IRQ_measurement": false
+  },
+  "separate_PPC_specialist": {
+    "agent": "/root/ppc_ios",
+    "read_only_repeat_passed": true,
+    "additional_independent_signed_level_cases": 72,
+    "scope": "Tatsächliche kurze Helferrückläufe, signierter Vergleich, numerischer Mindestwert4 und unbetretene MMIO-/Callbackgrenzen."
+  },
+  "lifetime_review": {
+    "agent": "/root/rx_lifetime",
+    "read_only_repeat_passed": true,
+    "scope": "LHA-Vorderprüfung, LHZ/Minus1/STH, fremder Hook nach Store, isolierter Retain-Umlauf und fehlende Live-Lease."
+  },
+  "integration_review": {
+    "agent": "/root/its_opentraffic",
+    "scope": "Vorhandene Parser verlangen bereits exklusive unveränderliche Kopien. Referenzänderung beweist weder Backing-Schutz noch Schreibfreiheit oder Publikationssichtbarkeit."
+  },
+  "parallel_ARM_research": {
+    "agent": "/root/marvell_rf",
+    "scope": "Queue-/Statusherkunft für folgenden Offline-Beleg; nicht Teil der hier behaupteten PPC-Ausführung."
+  },
+  "independent_preservation": {
+    "base_3_300": 256,
+    "work_3_301_current_immutable": 22,
+    "work_3_302_current_immutable": 27,
+    "work_3_303_current_immutable": 15,
+    "work_3_304_current_immutable": 14,
+    "work_3_305_current_immutable": 13,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "findings": [
+    {
+      "finding": "MSR direkt am tatsächlichen Referenzstore getrennt von späterem Stopp beobachten.",
+      "resolved": true
+    }
+  ],
+  "open_concrete_findings": [],
+  "correction_evidence": "evidence/model-corrections-3.306.json",
+  "limits": [
+    "Nur explizite synthetische Callback-/Pool-/Globalwerte; Abbildwerte sind keine Livebelegungen.",
+    "Nichtnullige Pfade enden vor fremden Calls, Diagnoseblöcken oder MMIO; keine vollständige Freigabe.",
+    "MSR nur skalar, Barrieren sequenziell, keine IRQ-/Cache-/DMA-Semantik.",
+    "Isoliertes Retainblatt ist kein atomarer Halteerwerb; keine Quellenlebensdauer, Lease oder RF bewiesen."
+  ]
+}
