@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.306
+# Aktueller Offline-Arbeitsstand 3.307
+
+Queue-4-Request- und Statusspannen sind im hohen Originalcode an je 256 Slots gebunden, einschließlich tatsächlicher Strides und inklusiver Enden. Getrennte synthetische Initialisierungsfragmente, Cursor-/Gatezeiger und Wraps bestehen mit 159 Assertions/288 Original-Modellschritten. Der Statuspräfix hält vor dem Read bei 8000A600. [Details und Nachbau](ARM-STATUS-ORIGIN.md).
+
+Der Decoder wird nur statisch gebunden: neun Bits für die Requestauswahl, Queuebits 9..11, kein zusätzlicher Index<256-Vergleich im untersuchten Block. 60 Berichtzeilen sind eigene statische Rechnungen, keine Completions. Keine ungültigen Livewerte oder Originalfehler bewiesen. Frühere 511-Kontrollen bleiben ausdrücklich numerisch. Kein Allocator/MMIO/Postindexstore/Decoder ausgeführt; hohe Speicherbereitschaft, Statusherkunft und Quellenlebensdauer offen.
+
+Alle bisherigen Artefakte und historischen Statusbytes erhalten, 60 Gesamtcheckpoints unverändert. Engines/C-Parser nicht verändert, keine neuen C-Tests. Kein Hardwarezugriff oder Push. Letzte native AP-Ausführung 3.298, vollständige Original-Recovery 3.299b. Die folgenden Abschnitte bewahren ihre historischen Aussagen.
+
+# Offline-Arbeitsstand 3.306
 
 Der ursprüngliche PPC-Pfad ab `301FD8` führt unter synthetischen Callback-/Globalbedingungen den Referenzstore aus, darunter `2→1`. Der Stackleser, der Standard-BLR-Callback, der schnelle Niveauzweig und der einfache Globalleser werden tatsächlich bis zur Rückkehr modelliert; keine Helferrückkehr vorgegeben. Nichtnullpfade enden vor MMIO, fremden Calls oder Diagnoseabschnitten. 336 Haupt-, 9 Grenz-, 72 Niveau- und 6 isolierte Retainfälle bestehen: 3.301 Assertions, 22.929 Original-Modellschritte, 97 Dekremente. [Details und Nachbau](RX-REFERENCE-BODY.md).
 

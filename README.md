@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.306
+## Aktuelle Offline-Weiterentwicklung: 3.307
 
-Der ursprüngliche PPC-Referenzpfad erreicht unter ausdrücklich synthetischen Bedingungen den tatsächlichen Store `2→1`, ohne angenommene Helferrückkehr. Der Lauf führt den Standard-BLR-Callback und die kurzen RAM-Helfer aus und hält vor der folgenden MMIO-/Hookgrenze. **Ein Dekrement beweist weiterhin keine sichere Live-Kopie oder Quellenlebensdauer.**
+Die hohen ursprünglichen Queue-4-Felder ergeben 256 Request- und 256 Statusslots. Der getrennte statische Decoderbeleg entnimmt neun Indexbits; **damit sind weder alle 512 Werte gültige Liveindizes noch ein Originalfehler bewiesen**. Statusherkunft und Hardwareabschluss bleiben offen.
 
-[Nachbau, unabhängiger Review und Grenzen](docs/RX-REFERENCE-BODY.md) · [ARM-Completion 3.305](docs/ARM-COMPLETION.md) · [GN/BTP-Baustein 3.302](docs/OFFLINE-GN-SHB.md). 3.301 Assertions und 22.929 Original-Modellschritte bestehen; 97 Fälle führen das Dekrement aus. Tatsächlicher Transfer, Livebesitz und RF bleiben unbewiesen. Kein Hardwarezugriff, neues AP-Image oder Push; 60 Gesamtcheckpoints unverändert.
+[Nachbau, unabhängiger Review und Grenzen](docs/ARM-STATUS-ORIGIN.md) · [PPC-Referenzpfad 3.306](docs/RX-REFERENCE-BODY.md) · [GN/BTP-Baustein 3.302](docs/OFFLINE-GN-SHB.md). 159 Assertions und 288 Original-Modellschritte binden Initialisierungsfragmente und Wrapgrenzen. Keine Allocator-/MMIO-/Statusdecoder-Ausführung; Engines und C-Parser unverändert. Tatsächlicher Transfer, Livebesitz und RF bleiben unbewiesen. Kein Hardwarezugriff, neues AP-Image oder Push; 60 Gesamtcheckpoints unverändert.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

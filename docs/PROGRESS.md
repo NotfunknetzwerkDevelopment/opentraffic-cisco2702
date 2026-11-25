@@ -134,6 +134,12 @@ Die vorher offenen kurzen PPC-Helfer sind enger gebunden: Stack-Rückverweis, gl
 
 Keine sichere Haltereferenz, atomare RMW-Wirkung, unveränderlicher Backing-Puffer oder vollständige Freigabe bewiesen. Alte Artefakte und 60 Gesamtcheckpoints erhalten, Engines/C-Parser unverändert, keine Hardwareaktion oder Push. [Nachbau und Belege](RX-REFERENCE-BODY.md).
 
+## Offline-Arbeitsstand 3.307: Queue-4-Kapazität und Statusgrenze
+
+Hohe Originalfelder binden 256 Requestslots zu 28 Byte und 256 Statusslots zu 4 Byte, mit inklusiven letzten Slots. Vier getrennte synthetische Feldkonstruktionen, zwei Allocatorpräfixe, vier Präfixe bis vor MMIO und 32 Wrapfälle bestehen: 159 Assertions/288 Original-Modellschritte. Die Queuekontexte beginnen mit A5; R/L-Rückgaben und Postindexzustände bleiben vorgegeben. Die alte A32-Engine bleibt bytegleich.
+
+Der Statusdecoder ist nur statisch interpretiert: neun Bits für die Requestauswahl und Queuebits 9..11. Index 256/511 liegen numerisch außerhalb der gebundenen Requestspanne; ungültige Livewerte oder Originalfehler folgen daraus nicht. 60 eigene Statuszeilen sind keine gemessenen oder emulierten Completions. Hohe Speicherbereitschaft, MMIO-Wirkung, echter Abschluss und RF bleiben offen. Alle bisherigen Artefakte/60 Gesamtcheckpoints erhalten; keine C- oder Hardwareausführung/Push. [Nachbau und Belege](ARM-STATUS-ORIGIN.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.
