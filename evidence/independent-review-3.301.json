@@ -1,0 +1,124 @@
+{
+    "work_milestone":  "3.301",
+    "created_utc":  "2026-11-25T15:08:55.3228837Z",
+    "independent_review_completed":  true,
+    "reviewer":  "/root/independent_qa",
+    "reviewer_file_writes":  false,
+    "hardware_access":  false,
+    "scope":  "Neue ITS-Quellen, eigener Offline-Runner, Basiserhaltung und aktuelle Dokumentation; keine Vollpruefung aller historischen Firmwarepfade.",
+    "report":  "evidence/offline-tests-3.301.json",
+    "report_sha256":  "d4326d1c224a222c51d1c500726363fb7b0a6514fbfb15a52477609a6c3c2955",
+    "reviewed_files_sha256":  {
+                                  "src/rx/notfunk_rx_snapshot.c":  "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+                                  "src/rx/test_rx_snapshot.c":  "8086592933ab3829675c1fa31fd2632c7b0ad5d1fae91429bc6a52bcdecc1c85",
+                                  "src/rx/notfunk_rx_layout.c":  "23fd0bdbbeb0964f19fb50d328b1e90ad4c12668b95be4b6e51d6c087240d0e5",
+                                  "src/rx/test_rx_layout.c":  "857bcf406cae9289d030177eb32a4ea9d650a70023e6b0b0308eec4ab556eddb",
+                                  "src/its/notfunk_its_g5.c":  "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+                                  "src/its/test_its_g5.c":  "95480ec089bd6f1e88e5eadfd09810423c7657279c2e445d561851ec4cfbf343",
+                                  "src/rx/notfunk_rx_snapshot.h":  "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03",
+                                  "src/rx/notfunk_rx_layout.h":  "b1185e2c1cfdf845311abf9362f98af64468e9adad5a07a7a8b971c77478af08",
+                                  "src/its/notfunk_its_g5.h":  "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+                                  "src/analysis/native_offline_entry.c":  "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+                                  "src/analysis/ppc32_integer_model.mjs":  "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+                                  "src/analysis/verify_preservation_3_301.mjs":  "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf",
+                                  "src/analysis/run_offline_3_301.mjs":  "e848119279f462476762dec2004a031b217feee668355ee92fae6c9bfdb219e3",
+                                  "README.md":  "246c845def03494f3dc8e6e5d3e57115c16dd5ef43e034e89dc57a0faa651d42",
+                                  "AGENTS.md":  "125407d62afea5e8987349cba17c2a80dc353576a29dea0815ea626d8f7338cc",
+                                  ".gitignore":  "51ee5ffb09a4f2d0abe1066b2f130c08ba23dbfc0d621e8da0024c5c0a998c6a",
+                                  "docs/STATUS.md":  "7a1dfb4adc81ffbae1d31f09f38e40d07c6764230f6f46c1036bd5f0d82b828c",
+                                  "docs/PROGRESS.md":  "5336cf111593ade7ff79256b51b1a66295660ec943b165abe823d1b58d29cf88",
+                                  "docs/OFFLINE-ITS-G5.md":  "9c5b12eb924360357612bf0933cc8733900861c1623d0b35a99d6e0abda60a3f",
+                                  "docs/RF-EVIDENCE.md":  "6e23425caa47d2347c5b6f9dfd9b5c7a368196fa095169b12d6b3d56915aabbf"
+                              },
+    "source_hashes_independently_matched":  13,
+    "EXE_hashes_independently_matched":  3,
+    "ELF_hashes_independently_matched":  3,
+    "independent_native_repeats":  [
+                                       {
+                                           "suite":  "snapshot",
+                                           "normal_exit":  0,
+                                           "count_exit":  14132
+                                       },
+                                       {
+                                           "suite":  "layout",
+                                           "normal_exit":  0,
+                                           "count_exit":  2085
+                                       },
+                                       {
+                                           "suite":  "its-g5",
+                                           "normal_exit":  0,
+                                           "count_exit":  1019
+                                       },
+                                       {
+                                           "suite":  "exit-control",
+                                           "normal_exit":  17
+                                       }
+                                   ],
+    "golden_FCS_independently_recomputed":  "1081f531",
+    "old_snapshot_hashes_independently_recomputed":  256,
+    "old_snapshot_mismatches":  0,
+    "PPC_model_repeated_by_independent_QA":  false,
+    "PPC_guard_cases_reviewed_in_code_and_main_report":  168,
+    "findings":  [
+                     {
+                         "finding":  "Inventar3.300 hat veraltete Zaehler59/3.272.",
+                         "resolution":  "Separat60/3.300 ausgewiesen, Original bytegleich erhalten.",
+                         "status":  "dokumentiert"
+                     },
+                     {
+                         "finding":  "Erste Test-Fixture las uninitialisierte storage-Bytes beim Hashen.",
+                         "resolution":  "storage vor Verwendung vollstaendig initialisiert.",
+                         "status":  "behoben"
+                     },
+                     {
+                         "finding":  "Compiler erzeugte ungerade Teststores.",
+                         "resolution":  "Volatile Bytewrites; korrigierter Hauptlauf mit null ungeraden Modellzugriffen.",
+                         "status":  "behoben"
+                     },
+                     {
+                         "finding":  "ITS-CHECK-Zahl war im ersten Runner offen.",
+                         "resolution":  "Erwarteten Stand1019 fest gebunden.",
+                         "status":  "behoben"
+                     },
+                     {
+                         "finding":  "Fehlgeschlagenen Modelllauf nicht rueckwirkend als bestanden beschreiben.",
+                         "resolution":  "Dokumentation auf verworfenen Modelllauf und beobachtete Windows-Ergebnisse praezisiert.",
+                         "status":  "behoben"
+                     }
+                 ],
+    "unresolved_concrete_code_findings":  [
+
+                                          ],
+    "specialist_reviews":  [
+                               {
+                                   "agent":  "/root/ppc_ios",
+                                   "scope":  "PPC, Endianness, ABI-Sentinels, urspruengliche Buildpfade",
+                                   "mode":  "lesend"
+                               },
+                               {
+                                   "agent":  "/root/marvell_rf",
+                                   "scope":  "RF-Nachweismatrix, Originalbelege, commitgebundene Primaerquellen",
+                                   "mode":  "lesend"
+                               },
+                               {
+                                   "agent":  "/root/rx_lifetime",
+                                   "scope":  "Pufferbesitz, Praefixkuerzung, DMA-/Cachegrenzen",
+                                   "mode":  "lesend"
+                               },
+                               {
+                                   "agent":  "/root/its_opentraffic",
+                                   "scope":  "Protokollquellen, explizites MPDU-Profil, Abschlussreview",
+                                   "mode":  "lesend"
+                               },
+                               {
+                                   "agent":  "/root/independent_qa",
+                                   "scope":  "Unabhaengige Code-/Dokumentationspruefung, Hashabgleich und Windows-Wiederholung",
+                                   "mode":  "lesend"
+                               }
+                           ],
+    "limits":  [
+                   "Pruefung ohne konkreten Befund beweist weder RF-Funktion noch Live-Besitz.",
+                   "GN/Sicherheit/BTP/CAM/DENM nicht validiert.",
+                   "PPC32 ist ein eigenes begrenztes Modell; kein unabhaengiger CPU-/DMA-Nachweis."
+               ]
+}

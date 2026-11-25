@@ -1,3 +1,11 @@
+# Aktueller Offline-Arbeitsstand 3.301
+
+Neuer eigener MPDU-/LLC-SNAP-Classifier für ausdrücklich deklarierte exklusive Kopien. 14.132 bisherige Snapshot-, 2.085 Layout- und 1.019 neue C-CHECKs bestehen unter Windows sowie im eigenen PPC-Modell: **17.236 je Ausführungsart**. Zusätzlich bestehen 168 exakt begrenzte Eingabefälle; null ungerade Modellzugriffe. Register r2/r13..r31, SP und CR2..4 bleiben bei den C-Modellaufrufen erhalten.
+
+Der unabhängige Review prüft den neuen Offline-Baustein und Testweg; er ist keine Prüfung aller historischen Firmwarepfade. Sämtliche 256 bisherigen Exportdateien sind erneut längen-/SHA256-geprüft. Die veralteten Inventarzähler 3.300 werden separat erklärt: weiterhin 60 vollständige Checkpoints bis 3.300, kein neues Gesamtarchiv. [Nachbau und Belege](OFFLINE-ITS-G5.md), [RF-Grenzen](RF-EVIDENCE.md).
+
+Kein Hardwarezugriff, kein neues AP-Image, kein Neustart und kein Push. Letzte eigene native AP-Ausführung bleibt 3.298, vollständige Original-Recovery bleibt 3.299b. Cisco-Payloadidentität, Live-Besitz, Cache/DMA, echter Empfang, 5900 MHz/10 MHz und physischer Sampletakt bleiben offen. EtherType8947 ist keine GN/BTP/CAM/DENM-Validierung. Die folgenden Abschnitte bewahren ihre historischen Aussagen.
+
 # Gesicherter Stand 3.300: kombinierter C-Selbsttest nativ bestanden
 
 Das eigene Diagnoseimage 3.277 wurde in Versuch 3.298 übertragen und auf dem AP ausgeführt. Beide Selbsttests bestehen gemeinsam: **14.132 Snapshot- plus 2.085 Layout-CHECKs = 16.217**. Der eigene Code kehrte zum Bootmonitor zurück. [Nativer Beleg und Reichweite](NATIVE-COMBINED.md).

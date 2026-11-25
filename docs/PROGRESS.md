@@ -98,6 +98,12 @@ Das eigene 6.656-Byte-Image wurde in 52 XMODEM-Blöcken übertragen und nativ au
 
 Alle 59 früheren Checkpoints bleiben erhalten. Neues vollständiges Archiv: 9.974.130 Byte / 2.265 Mitglieder; 256 bytegenaue Export-Snapshots. Letzte eigene native Prüfung3.298, Original-Recovery3.299b. Synthetische Testdaten, kein RF-Empfang und kein abgeschlossener neuer unabhängiger Review.
 
+## Offline-Arbeitsstand 3.301: explizite MPDU-Klassifikation
+
+Fünf spezialisierte Unteragenten prüften Firmware/PPC, RF-Zielgrenzen, Pufferlebensdauer, ITS-Verarbeitung und Qualität ausschließlich lesend. Der Hauptagent ergänzte einen engen eigenen MPDU-/LLC-SNAP-/FCS-Classifier sowie einen aus der Repositorywurzel ausführbaren Windows-/PPC-Testweg. 17.236 synthetische C-CHECKs je Ausführungsart und 168 zusätzlich begrenzte Eingabefälle bestehen. Die erste Fixture-Fassung erzeugte zusammengefasste ungerade Teststores; der getrennte Korrekturbeleg bewahrt den Befund, die korrigierte Fassung hat null ungerade Modellzugriffe.
+
+Alle 256 bisherigen Exportdateien sind bytegleich. Veraltete Zählerfelder im Originalinventar werden separat korrigiert: 59 Vorgänger plus3.300 ergeben60 vollständige Checkpoints. 3.301 ist ein ergänzender Offline-Arbeitsstand mit eigenem Commit. Neuer unabhängiger Review nur für den benannten Umfang; keine Hardwareaktion oder Veröffentlichung. [Implementierung, Tests und Grenzen](OFFLINE-ITS-G5.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

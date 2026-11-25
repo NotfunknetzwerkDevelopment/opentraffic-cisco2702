@@ -3,7 +3,13 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktueller gesicherter Stand: 3.300
+## Aktuelle Offline-Weiterentwicklung: 3.301
+
+Ein neuer eigener MPDU-/LLC-SNAP-Classifier prüft ausdrücklich deklarierte Framekopien einschließlich optionaler FCS und erkennt die GeoNetworking-Kennung. **17.236 synthetische C-CHECKs bestehen unter Windows und im PPC-Modell**, ergänzt um 168 exakt begrenzte Eingaben. Der neue Testweg läuft direkt aus der Repositorywurzel. Fünf spezialisierte Unteragenten prüften ausschließlich lesend; alle 256 bisherigen Exportdateien sind bytegleich erhalten.
+
+[Nachbau, unabhängiger Review und Grenzen](docs/OFFLINE-ITS-G5.md) · [RF-Nachweismatrix](docs/RF-EVIDENCE.md). Kein AP-Zugriff, kein neues Firmwareimage, kein Push. Cisco-Payloadidentität, GN/BTP/CAM/DENM und echter Empfang bleiben offen. Arbeitsstand 3.301 ergänzt die unveränderten 60 Gesamtcheckpoints bis 3.300.
+
+## Letzter gesicherter Hardwarestand: 3.300
 
 **Das neue eigene Diagnoseimage ist auf dem AP ausgeführt und geprüft.** Beide C-Selbsttests bestehen gemeinsam mit 16.217 CHECKs. Anschließend wurde der Originalbetrieb vollständig nachgewiesen.
 
@@ -42,6 +48,8 @@ Die aktuelle Projektdokumentation und neue Commit-Nachrichten werden auf Deutsch
 
 **OpenTraffic on Cisco Aironet 2702** is a private experimental receive-only project for the Cisco AIR-CAP2702I-E-K9. Milestone **3.300** boots the own combined C diagnostic image on the AP and passes 16,217 synthetic checks: 14,132 snapshot-parser and 2,085 ring-layout checks. The code returns to the boot monitor. Six fresh stock-IOS queries verify both image digests, the original boot path, both radio interfaces up, User EXEC and a closed serial port.
 
-The separate reload-cancellation guard passes 1,817 offline cases and a real negative IOS dialogue. The retired faulty installer remains unchanged. All 59 earlier checkpoints are preserved; 3.300 is checkpoint 60. A new independent review remains outstanding.
+The separate reload-cancellation guard passes 1,817 offline cases and a real negative IOS dialogue. The retired faulty installer remains unchanged. All 59 earlier checkpoints are preserved; 3.300 is checkpoint 60. The independent review of the complete historical firmware remains outstanding.
+
+Offline work **3.301** adds an explicitly profiled MPDU/LLC-SNAP classifier and a repository-native test runner: 17,236 synthetic C checks on Windows and in the bounded PPC model, plus 168 guarded input cases. No AP access or push. The new code has a separate independent review; this does not establish a live Cisco frame ABI or validate GeoNetworking packets.
 
 **This is not a working radio receiver.** Live ownership, cache/DMA synchronization, high-memory readiness, RF reception, 5.9 GHz / 10 MHz and physical sampling remain unresolved. German is the primary documentation language; historical evidence is preserved.

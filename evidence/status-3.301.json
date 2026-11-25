@@ -1,0 +1,32 @@
+{
+    "ok":  true,
+    "work_milestone":  "3.301",
+    "last_frozen_checkpoint":  "3.300",
+    "frozen_checkpoint_count":  60,
+    "new_full_checkpoint":  false,
+    "hardware_access":  false,
+    "COM15_access":  false,
+    "firmware_transfer":  false,
+    "AP_restart":  false,
+    "git_push":  false,
+    "last_native_AP_test":  "3.298",
+    "last_full_original_recovery":  "3.299b",
+    "total_synthetic_C_checks_per_execution":  17236,
+    "native_execution_platform":  "Windows x86_64",
+    "PPC_execution":  "Eigenes Offline-Ganzzahlmodell",
+    "additional_PPC_guarded_input_cases":  168,
+    "misaligned_model_accesses":  0,
+    "prior_export_files_preserved":  256,
+    "independent_review_completed_for_named_scope":  true,
+    "functional_OpenTraffic_receiver":  false,
+    "real_RF_reception_proven":  false,
+    "Cisco_payload_MPDU_identity_proven":  false,
+    "GN_BTP_CAM_DENM_validated":  false,
+    "RF_5900_MHz_proven":  false,
+    "channel_10_MHz_proven":  false,
+    "physical_sample_clock_proven":  false,
+    "next_work":  [
+                      "GN-Header und Sicherheitsumschlaege aus expliziten Kopien getrennt pruefen.",
+                      "Originale Done-Publikation, P/D-Lebensdauer und Cache-/DMA-Vertrag weiter offline verfolgen."
+                  ]
+}
