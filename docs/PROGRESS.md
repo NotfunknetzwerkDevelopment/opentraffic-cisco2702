@@ -122,6 +122,12 @@ Die echte Obj+8-Konstruktion wurde im hohen Originalcode gefunden und getrennt v
 
 Wichtig ist die Modusschranke: Ein Store im selben Initialisierer schreibt den Moduswert 1; unter dieser Belegung entsteht `0000ECEC` und der Modelllauf hält vor `CB1C`. Der zuvor untersuchte Nullmodus ist kein automatisch anschließender Ablauf. Transferabschluss, Sichtbarkeit, Lebensdauer und hohe Speicherbereitschaft bleiben offen. Keine C-Änderung oder Hardwareaktion, alte Belege und 60 Gesamtcheckpoints erhalten. [Prüfungen und Grenzen](ARM-DONE-DESCRIPTOR.md).
 
+## Offline-Arbeitsstand 3.305: Request und Completiongrenzen
+
+Der Typ-3-Request bindet Obj und dessen registrierten Callback. Ein neuer synthetischer Completionzustand erreicht darüber 1921C und die bekannte Grenze vor Submit. 120 Modus-/Format-, 54 Request- und 24 Completionfälle bestehen, dazu Helfer-/Ringalias- und MMIO-Grenzkontrollen. 1.198 Datenflussassertions plus 975 Teilmodellassertions, insgesamt 2.173; 6.660 Original-Modellschritte. Die unveränderte A32-Engine wird ausschließlich durch eine neue RSB-Unterklasse ergänzt. Unabhängige Reviews prüfen die getrennten Abschnitte.
+
+Die Formatgrenze ist präzisiert: alle Nichtnullmodi setzen den Sondermarker; Modus 0 erhält vorherige Marker. Numerische Frame- und A-Längen können auseinanderfallen. Synthetische Aliasfälle zeigen offene Quellenlebensdauer. Der Teststatus wurde auf Hinweis des Reviews passend zu Queue 4 und Index kodiert; dessen echte Herkunft bleibt offen. Keine unbekannten Callees, DSB, MMIO-Stores oder Transfers ausgeführt. Alte Artefakte und 60 Gesamtcheckpoints erhalten, kein C-Test oder Hardwarezugriff/Push. [Nachbau und Belege](ARM-COMPLETION.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

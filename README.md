@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.304
+## Aktuelle Offline-Weiterentwicklung: 3.305
 
-Die hohe ursprüngliche Konstruktion des zweiten Done-Deskriptors ist gebunden: vier Byte Länge, Quelle bei `Obj+2C`. 266 Konstruktorfragmente und 64 Quellen-/Modusfälle bestehen im begrenzten ARM-Modell. **Modus 1 erzeugt den vom Normalparser abgewiesenen Sondermarker `0000ECEC`.** Quelle und Länge beweisen weiterhin keinen ausgeführten Transfer oder Live-Pufferbesitz.
+Der Requesteintrag verbindet Typ 3 und Obj mit dem Callback aus `Obj+24`. Unter ausdrücklich injizierten Completiondaten erreicht das begrenzte ARM-Modell `1921C` und bereitet den Vierbyte-Deskriptor vor. **Jeder Nichtnullmodus setzt den Sondermarker; Modus 0 erhält vorhandene Markerbytes.** Kein Modus oder Callback allein beweist ein normales Paketformat.
 
-[Nachbau, unabhängiger Review und Grenzen](docs/ARM-DONE-DESCRIPTOR.md) · [RX-Rückgabe 3.303](docs/RX-RELEASE-ENTRY.md) · [GN/BTP-Baustein 3.302](docs/OFFLINE-GN-SHB.md). 3.640 ARM-Assertions einschließlich Teilmodellkontrollen und ein getrennter PPC-Guard mit 64 Assertions bestehen. Hohe Speicherzugänglichkeit, MMIO-/DMA-Wirkung und echte RF-Daten bleiben offen. Kein Hardwarezugriff, neues AP-Image oder Push; 60 Gesamtcheckpoints unverändert.
+[Nachbau, unabhängiger Review und Grenzen](docs/ARM-COMPLETION.md) · [Deskriptorkonstruktion 3.304](docs/ARM-DONE-DESCRIPTOR.md) · [GN/BTP-Baustein 3.302](docs/OFFLINE-GN-SHB.md). 2.173 Assertions einschließlich Teilmodellkontrollen und 6.660 Original-Modellschritte bestehen. Synthetische Aliasfälle zeigen offene Quellenlebensdauer; tatsächlicher Transfer, Livebesitz und RF bleiben unbewiesen. Kein Hardwarezugriff, neues AP-Image oder Push; 60 Gesamtcheckpoints unverändert.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 
@@ -57,5 +57,7 @@ Offline work **3.302** adds a narrow unsecured GN-SHB/BTP-A/B decoder: 19,483 C 
 Offline work **3.303** studies original PPC release boundaries and ARM Done-slot reservation: 294 path cases, 165 scalar MSR controls and 8,653 record CRCs. A cursor advance does not prove completed publication. No original release callee, ARM/DMA or hardware was executed.
 
 Offline work **3.304** binds the second descriptor to a four-byte source at `Obj+2C`. Bounded ARM models and a separate PPC range check pass; mode 1 follows a special-marker path rejected by the normal parser. DMA completion, live ownership and high-memory readiness remain unproven.
+
+Offline work **3.305** links a type-3 request to the registered callback under separately injected completion inputs. All nonzero modes set the special marker; zero mode preserves existing marker bytes. 2,173 assertions pass. Synthetic alias cases show why source lifetime remains unresolved; no DMA or hardware completion is claimed.
 
 **This is not a working radio receiver.** Live ownership, cache/DMA synchronization, high-memory readiness, RF reception, 5.9 GHz / 10 MHz and physical sampling remain unresolved. German is the primary documentation language; historical evidence is preserved.

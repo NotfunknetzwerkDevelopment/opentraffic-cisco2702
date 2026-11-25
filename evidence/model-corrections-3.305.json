@@ -1,0 +1,33 @@
+{
+  "work_milestone": "3.305",
+  "created_utc": "2026-11-25T18:21:44.643Z",
+  "hardware_access": false,
+  "scope": "Eigene Offline-Testeingänge und Belegpräzisierungen während 3.305. Keine historischen Firmware- oder Hardwaremessungen geändert.",
+  "corrections": [
+    {
+      "finding": "Der erste Entwurf ließ Cursor==exklusives Ringende im engen Mapping bis zum Store laufen.",
+      "observed_own_model_error": "Unmapped/forbidden w4 at 0x46000040 bei ARM 1a0cc",
+      "interpretation": "Der Originalblock speichert vor seinem Wrapvergleich. Das Mapping verweigert den Zugriff; ein Originalbereichstest ist nicht vorhanden.",
+      "correction": "Explizite negative Kontrolle vor Store 1A0CC; der gesonderte Storeversuch muss am Modellmapping scheitern. Kein zusätzliches RAM und keine Originalvalidierung angenommen.",
+      "failed_attempt_completed_report_written": false,
+      "original_files_changed": false,
+      "resolved": true
+    },
+    {
+      "finding": "Das zunächst injizierte Statuswort enthielt nur Kontroll-/Fehlerbits, während Index und Queue getrennt in Registern vorgegeben waren.",
+      "reviewer": "/root/marvell_rf",
+      "interpretation": "Der ausdrücklich erst D0D0 beginnende Tailtest blieb gültig. Die unbenutzten Decoderbits waren jedoch nicht mit dem separat injizierten Index/Queuewert kohärent.",
+      "correction": "Alle 24 Statuswörter enthalten nun Queue 4 in Bits 9..11 und ihren Index in Bits 0..8; zusätzliche Konsistenzassertions und statische Decoderanker. Keine Ausführung des übersprungenen Decoders.",
+      "resolved": true
+    },
+    {
+      "finding": "Der zuerst dokumentierte Nachbardispatcher 9000A020 war im neuen Report noch nicht als eigener Bereich gebunden.",
+      "reviewer": "/root/independent_qa",
+      "correction": "D478..D4A8 und D4F8..D508 sind nun mit festen Bereichshashes gebunden. Dokumentation nennt Ladeoperation und Store 0, ohne Register-Löschsemantik anzunehmen.",
+      "resolved": true
+    }
+  ],
+  "final_report_sha256": "ce6680f5c70acdd7445facd0f4a4b260283adde738e5172c615bb0611462b144",
+  "baseline_preserved": true,
+  "limits": "Die Korrekturen erweitern keinen Nachweis auf tatsächliche Completion, Quellenlebensdauer, DMA oder RF."
+}

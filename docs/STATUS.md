@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.304
+# Aktueller Offline-Arbeitsstand 3.305
+
+Typ-3-Request → Obj → Callback aus Obj+24 ist bis `1921C` und zur unbetretenen Submitgrenze im begrenzten ARM-Modell verbunden. Completionstatus und aktiver Request sind neue synthetische Eingänge; keine aus der Requestvorbereitung abgeleitete Hardwarecompletion. 120 Modus-/Format-, 54 Request- und 24 Completionfälle bestehen mit 1.198 Datenflussassertions plus 975 Teilmodellassertions, zusammen 2.173. 6.660 Original-Modellschritte. [Details und Nachbau](ARM-COMPLETION.md).
+
+Jeder Nichtnullmodus setzt `0000ECEC` aus PPC-Sicht. Der Nullmodus erhält vorhandene Sondermarker; der gemeinsame Callback ist kein Normalformatnachweis. Getrennte Aliasfälle zeigen, dass Helfer-/Ringstores das Quellwort verändern können. Der B-Dispatch ist nur hinter explizit synthetischen Kontexten gebunden. Kein MMIO-Store, unbekannter Helfer, DSB oder Transfer ausgeführt.
+
+Alle früheren Artefakte und historischen Statusversionen erhalten, unverändert 60 Gesamtcheckpoints. C-Parser und ihre Tests unverändert, keine erneute C-Ausführung. Kein Hardwarezugriff oder Push. Letzter eigener nativer AP-Test 3.298, vollständige Original-Recovery 3.299b. Die folgenden Abschnitte bewahren ihre historischen Aussagen.
+
+# Offline-Arbeitsstand 3.304
 
 Quelle und Länge des echten zweiten ARM-Deskriptors sind im hohen Originalcode gebunden: `[Obj+8]=B`, `[B+4]=Obj+2C`, LE16[B+0]=4. 266 Konstruktorfragmente und 64 Quellen-/Modusfälle bestehen mit insgesamt 3.640 Assertions einschließlich 671 Teilmodellkontrollen. Ein getrennter PPC-Guard besteht mit 16 Fällen/64 Assertions. [Details und Nachbau](ARM-DONE-DESCRIPTOR.md).
 
