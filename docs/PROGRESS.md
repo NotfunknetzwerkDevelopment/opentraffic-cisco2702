@@ -1,6 +1,6 @@
 # Gesicherter Entwicklungsfortschritt
 
-Alle 59 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die früheren Entwicklungsartefakte; `checkpoint-history.json` hält Zeitpunkte und Manifestprüfsummen fest.
+Alle 60 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die früheren Entwicklungsartefakte; `checkpoint-history.json` hält Zeitpunkte und Manifestprüfsummen fest.
 
 | Stand | Gesicherter Meilenstein |
 | --- | --- |
@@ -63,6 +63,7 @@ Alle 59 gesicherten Checkpoints sind unten aufgeführt. Das Archiv enthält die 
 | 3.255 | Cisco-RX-Transportlayout statisch belegt;eigener Snapshotparser mit14.132C-Prüfungen nativ,Originalbetrieb vollständig nachgeprüft. |
 | 3.265 | RX-Publikation und Tracking mit39Originalankern eingegrenzt;lesendes IOS-Inventar512/0/0/0,Firmwareimage unverändert. |
 |3.272|Eigener C-Decoder der statisch gebundenen RX-Ringbeschreibung;2085CHECKs unter Windows/PPC-Modell,keine neue AP-Ausführung.|
+|3.300|Eigenes kombiniertes C-Diagnoseimage nativ:16217CHECKs,echter getrennter Reload-Abbruch und vollständige Original-Recovery3.299b;kein RF-Empfänger.|
 
 
 ## Ergänzender Arbeitsbefund 3.273
@@ -90,6 +91,12 @@ Ein neues eigenes 6.656-Byte-Diagnoseimage verlinkt beide C-Selbsttests. Neun vo
 Nach dem bestätigten Stromneustart ist der Originalbetrieb mit der frischen Prüfung 3.289 belegt: Original-BOOT, beide Funkinterfaces up, bisheriges Image MD5-gleich, User EXEC und geschlossener Port. Frühere fehlgeschlagene Anmelde-/Leseabfragen bleiben erhalten; der neue Beleg beweist keinen Erhalt ungespeicherter Änderungen vor 3.280.
 
 Ein neuer geräteloser Dialogwächter behandelt Speicher- und Neustartfrage getrennt, sendet ausschließlich negative Antworten und meldet Abbruch erst nach exaktem EXEC-Prompt und separat gemessener Leitungsruhe. 1.817 Offline-Fälle mit 12.506 Assertions bestanden. Keine neue native Prüfung oder Installeranbindung; der fehlerhafte Installer bleibt stillgelegt. [Nachweise und Grenzen](ORIGINAL-RECOVERY.md). 245 bytegenaue Snapshots, weiterhin 59 eingefrorene Gesamtcheckpoints bis 3.272. Neues Diagnoseimage nicht übertragen oder gestartet.
+
+## Gesamtcheckpoint 3.300: kombinierter C-Selbsttest auf dem AP
+
+Das eigene 6.656-Byte-Image wurde in 52 XMODEM-Blöcken übertragen und nativ ausgeführt. 14.132 Snapshot- und 2.085 Layout-CHECKs bestanden gemeinsam, Rückkehr zum Bootmonitor bestätigt. Der separate Abbruchwächter ist zusätzlich am echten IOS-Dialog geprüft. Danach bestätigen sechs vollständige Leseabfragen beide Image-MD5s, Original-BOOT, beide Funkinterfaces up, User EXEC und Portschluss. [Nachweise, Korrekturen und Grenzen](NATIVE-COMBINED.md).
+
+Alle 59 früheren Checkpoints bleiben erhalten. Neues vollständiges Archiv: 9.974.130 Byte / 2.265 Mitglieder; 256 bytegenaue Export-Snapshots. Letzte eigene native Prüfung3.298, Original-Recovery3.299b. Synthetische Testdaten, kein RF-Empfang und kein abgeschlossener neuer unabhängiger Review.
 
 ## Fortschritte künftig festhalten
 

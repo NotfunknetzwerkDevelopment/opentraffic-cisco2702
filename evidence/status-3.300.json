@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "milestone": "3.300",
+  "hardware_access": true,
+  "new_own_native_C_execution": true,
+  "native_C_checks": 16217,
+  "own_diagnostic_image_installed": "notfunk-rx-combined-3.277.mzip",
+  "original_operation_fully_reconfirmed": true,
+  "last_native_test": "3.298",
+  "full_original_readback": "3.299b",
+  "independent_review_completed": false,
+  "functional_Notfunk_radio_receiver": false,
+  "real_RF_reception_proven": false,
+  "next_work": [
+    "Begründeten Live-Pufferbesitz und passive Kopiergrenzen weiter klären.",
+    "Cache-/DMA-Kohärenz, hohe Speicherbereitschaft und echte RF-Daten bleiben offen.",
+    "Keine unbekannten MMIO-Stores oder Radio-Startbefehle aus den synthetischen Tests ableiten."
+  ]
+}
