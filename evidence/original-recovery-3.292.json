@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-25T04:59:41.086981+00:00",
+  "recovery_readback_utc": "2026-11-25T04:54:04.129600+00:00",
+  "hardware_access": true,
+  "physical_power_cycle_confirmed_by_user": true,
+  "original_default_boot_path": "flash:/ap3g2-k9w8-mx.153-3.JK8b/ap3g2-k9w8-mx.153-3.JK8b",
+  "original_default_boot_path_verified": true,
+  "boot_monitor_break_enabled": true,
+  "manual_boot": false,
+  "previous_own_image_MD5": "eaad5b934119c791e1b1729b8f578999",
+  "radio_interface_inventory": [
+    {
+      "index": 0,
+      "status": "up, line protocol is up"
+    },
+    {
+      "index": 1,
+      "status": "up, line protocol is up"
+    }
+  ],
+  "read_only_queries_completed": 4,
+  "user_EXEC_restored": true,
+  "own_serial_port_closed": true,
+  "new_image_transferred": false,
+  "new_image_native_execution": false,
+  "last_confirmed_own_native_test": "3.255",
+  "configuration_or_RF_change": false,
+  "debug_gate_change": false,
+  "original_operation_after_power_cycle_verified": true,
+  "preservation_of_pre_3_280_unsaved_changes_verified": false,
+  "unique_cause_of_earlier_missing_prompts_proven": false,
+  "input_buffer_preserved_in_successful_session": true,
+  "failed_installer_3_280_retired": true,
+  "new_cancel_guard_native_test_completed": false,
+  "raw_logs_or_private_access_helpers_exported": false,
+  "private_source_evidence": [
+    {
+      "file": "ios-original-recovery-3.284.json",
+      "sha256": "270e827e2949eb20fb55287c9a7e296bd46d81c81bee805fc93fe92608fe6e16"
+    },
+    {
+      "file": "ios-original-recovery-3.285.json",
+      "sha256": "0ebcf75eb8ee698460a4d5b7611b6f658ab8e7ac789ad537327999a3695faca5"
+    },
+    {
+      "file": "ios-console-observation-3.286.json",
+      "sha256": "4e55fd70ce9cc6a9ee961f2eedb6c89da829d234d73072747651448c7f52cd66"
+    },
+    {
+      "file": "ios-original-recovery-3.287.json",
+      "sha256": "1f537e14019bffa4f09df07551af5b111c084abf869c0988fd30f242578b1c51"
+    },
+    {
+      "file": "ios-original-recovery-3.288.json",
+      "sha256": "92c2c5ae948a1db8c81d7402beae9fd42122bc184ff94848bf3893fb0e099653"
+    },
+    {
+      "file": "ios-original-recovery-3.289.json",
+      "sha256": "16019bf06a16365cd18bc243adab712c53e7a2db00f0428728c5375ac763911a"
+    },
+    {
+      "file": "read_original_recovery_3_289.py",
+      "sha256": "8bac31c9dc0e0a76529ea2021f8ba629dac80af8a08d2fb0434f582d532c056c"
+    }
+  ],
+  "successful_private_raw_log_sha256": "e0295477a2ca509564f17de028b9cafbebb5631fc7a2d0fdfa52fd67d15129b5"
+}

@@ -85,6 +85,12 @@ Der [Freigabeaufschub](RX-DEFERRED-RELEASE.md) ist mit 44 Originalankern eingegr
 
 Ein neues eigenes 6.656-Byte-Diagnoseimage verlinkt beide C-Selbsttests. Neun vollständige Modellläufe bestehen mit 16.217 synthetischen CHECKs; die Vorbelegung aller 18 nichtflüchtigen Register bleibt erhalten. Der Hardwareversuch 3.280 scheiterte vor der Übertragung. Eine fehlerhafte Abbruchsequenz bei der Konfigurationsfrage löste dennoch einen Originalneustart aus. Das neue Image lief nicht auf dem AP. Die anschließende Original-Recovery ist noch nicht bestätigt; der Benutzer wurde um einen Stromneustart gebeten. [Details und unveränderte Belege](RX-COMBINED-IMAGE.md). Kein neuer Gesamtcheckpoint; weiterhin 59 bis 3.272.
 
+## Arbeitsstand 3.292: Original-Recovery und getrennter Abbruchwächter
+
+Nach dem bestätigten Stromneustart ist der Originalbetrieb mit der frischen Prüfung 3.289 belegt: Original-BOOT, beide Funkinterfaces up, bisheriges Image MD5-gleich, User EXEC und geschlossener Port. Frühere fehlgeschlagene Anmelde-/Leseabfragen bleiben erhalten; der neue Beleg beweist keinen Erhalt ungespeicherter Änderungen vor 3.280.
+
+Ein neuer geräteloser Dialogwächter behandelt Speicher- und Neustartfrage getrennt, sendet ausschließlich negative Antworten und meldet Abbruch erst nach exaktem EXEC-Prompt und separat gemessener Leitungsruhe. 1.817 Offline-Fälle mit 12.506 Assertions bestanden. Keine neue native Prüfung oder Installeranbindung; der fehlerhafte Installer bleibt stillgelegt. [Nachweise und Grenzen](ORIGINAL-RECOVERY.md). 245 bytegenaue Snapshots, weiterhin 59 eingefrorene Gesamtcheckpoints bis 3.272. Neues Diagnoseimage nicht übertragen oder gestartet.
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

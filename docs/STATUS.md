@@ -1,10 +1,14 @@
-# Arbeitsstand 3.283: Diagnoseimage gebaut, Recovery offen
+# Arbeitsstand 3.292: Originalbetrieb bestätigt, Abbruchwächter offline geprüft
+
+**Frischer Recovery-Nachweis 3.289:** Nach dem bestätigten Stromneustart sind Original-BOOT, beide Funkinterfaces up, User EXEC und geschlossener Port erneut geprüft. Das bisherige eigene Image 3.248 ist MD5-gleich. Der neue Nachweis klärt nicht den Erhalt ungespeicherter Änderungen vor Versuch 3.280. [Kuratierte Ergebnisse und Grenzen](ORIGINAL-RECOVERY.md).
+
+Ein separater eigener Dialogwächter beantwortet Speicher- und Reloadfrage getrennt. 1.817 hardwarefreie Fälle und 12.506 Assertions bestanden, einschließlich fragmentierter Eingaben, fremder Prompts, Fragenreihenfolge und Timeout ohne Ausgabe. Er hat keinen Gerätezugriff und ist noch nicht an einen neuen Installer angebunden oder nativ geprüft. Der fehlgeschlagene Installer 3.280 bleibt stillgelegt.
 
 Das neue eigene Image `notfunk-rx-combined-3.277.mzip` ist 6.656 Byte groß. Es kombiniert Snapshotparser und Ringbeschreibungsdecoder. Neun vollständige Modellläufe bestehen mit insgesamt 16.217 synthetischen C-CHECKs sowie den geprüften Fehlerpfaden. [Build und tatsächlicher Versuchsausgang](RX-COMBINED-IMAGE.md).
 
-**Der native Versuch ist nicht erfolgreich:** Vor einer Dateiübertragung kam eine Frage nach ungespeicherter Konfiguration. Die fehlerhafte Abbruchsequenz Ctrl-C plus CR führte trotzdem zu einem Originalneustart. Das neue Image wurde nicht übertragen oder gestartet. Der Erhalt vorheriger ungespeicherter Laufzeitänderungen ist nicht nachgewiesen. Danach ließ sich kein vollständiger Konsolenprompt mehr bestätigen. Eigene serielle Sitzungen sind geschlossen; ein Stromneustart wurde beim Benutzer angefragt. Original-BOOT, beide Funkinterfaces und User EXEC müssen erneut geprüft werden. Vorher keine weiteren Bootversuche.
+**Der native Versuch 3.280 war nicht erfolgreich:** Vor einer Dateiübertragung kam eine Frage nach ungespeicherter Konfiguration. Die fehlerhafte Abbruchsequenz Ctrl-C plus CR führte trotzdem zu einem Originalneustart. Das neue Image wurde nicht übertragen oder gestartet. Der Erhalt vorheriger ungespeicherter Laufzeitänderungen ist nicht nachgewiesen. Danach ließ sich zunächst kein vollständiger Konsolenprompt mehr bestätigen; die oben dokumentierte Prüfung 3.289 bestätigt den jetzigen Originalbetrieb. Vor einem weiteren Transfer sind Anbindung und nativer Abbruchnachweis erforderlich.
 
-Aktuelles Inventar: 239 bytegenaue Snapshots. Das kleine Ergänzungspaket baut auf dem unveränderten Gesamtarchiv 3.272 auf; die Zahl der eingefrorenen Gesamtcheckpoints bleibt 59. Letzte bestätigte eigene native AP-Ausführung bleibt 3.255. Ein neuer unabhängiger Review ist offen. Es gibt weiterhin keinen funktionsfähigen RF-Empfänger.
+Aktuelles Inventar: 245 bytegenaue Snapshots. Das kleine Ergänzungspaket 3.283 baut auf dem unveränderten Gesamtarchiv 3.272 auf; die Zahl der eingefrorenen Gesamtcheckpoints bleibt 59. Für 3.292 wurde kein neues Gesamtarchiv erstellt. Letzte bestätigte eigene native AP-Ausführung bleibt 3.255. Ein neuer unabhängiger Review ist offen. Es gibt weiterhin keinen funktionsfähigen RF-Empfänger.
 
 ## Letzter eingefrorener Gesamtstand 3.272
 
