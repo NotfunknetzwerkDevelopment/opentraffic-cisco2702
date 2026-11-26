@@ -1,0 +1,118 @@
+{
+  "work_milestone": "3.325",
+  "created_utc": "2026-11-26T16:22:25.186Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "reviewer_file_writes": false,
+  "hardware_access": false,
+  "network_access_for_primary_source_review": true,
+  "model_network_access": false,
+  "reviewed_source_bindings_sha256": {
+    "src/rx/notfunk_rx_snapshot.c": "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+    "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+    "src/its/notfunk_gn_shb.c": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+    "src/its/notfunk_snapshot_shb.c": "6c9a6fe432fe0c737c0dc7622c98858631e8c89e676c8510034318c728b2dbad",
+    "src/its/notfunk_its_pdu_header.c": "5b42419f596d913860cef1018279473f16f1198b449ef98db63ef5175b164651",
+    "src/its/test_its_pdu_header.c": "a07af0b3fe79b7ce8637303fcb00413da05c8d54914a1a3f15966224c72ee1e1",
+    "src/rx/notfunk_rx_snapshot.h": "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03",
+    "src/its/notfunk_its_g5.h": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/its/notfunk_snapshot_shb.h": "8b83ee71d469f8065b0cda14195d653b13fca7f8d61d43dc1e21cdbaa4aeaa67",
+    "src/its/notfunk_its_pdu_header.h": "6c2af53886e0c8c4e64b43181c4b2c325660a67a7f8dc3c7b27c1b04f0bf40bd",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/verify_preservation_3_325.mjs": "a979a7e9fb915e0966229f773fa79929065c21a10e824eed1deb89944f1405cc",
+    "src/analysis/guard_its_pdu_header_3_325.mjs": "771a651054c2aa12210dd254eb6a93ec056df1d228b472b4f990b3712524ea47",
+    "src/analysis/run_offline_3_325.mjs": "8f37846c4e8a3f9bde1490772e81c16e6c1c3eadf18f564de745c31a92e6050f"
+  },
+  "reviewed_document_sha256": {
+    "AGENTS.md": "73ddc98564207c0d7a5fd8e7c4a945483172ffd0716fad2f39d5d1f004eadfe3",
+    "README.md": "46224f6ad8e71997fc83818396f1ff4a218e321cda34588aa2e9ed9294f28757",
+    "docs/STATUS.md": "ed99ce33537e9317dd0a511ca46135c6653d35f459d32d2629af6051e2f4d097",
+    "docs/PROGRESS.md": "610a1b8514b9f418a1d53fe0baecbae88d587c991ac89bea193441c3d6f8d780",
+    "docs/ITS-PDU-HEADER.md": "1043bbd7598bfdb95bf973f7382f214c1dbbd2ec7e24d4c76af4eea1fbb4b7fb"
+  },
+  "reports": {
+    "evidence/offline-tests-3.325.json": "773c397f837dbce83b1c78f604728e1fadb14cafd3b63d9a74ed9e937ce75bac",
+    "evidence/preservation-3.325.json": "f18c29589310bd7d7754e4a5b89fbee7a0847059ca3cc1420172296488630bb9",
+    "evidence/status-3.325.json": "a13adff31777637e808de518e8427552c5cc285bb26c1e3dba241a15c0b23a83",
+    "evidence/its-pdu-primary-sources-3.325.json": "09c57f254a9123c8001e76dc9efa2cc1bf518cf4fbaf1a5e3a4250b1f6178bad",
+    "evidence/rf-unit-research-3.325.json": "f2c03b69dd4be3b86a85c098ff0da3aaea85f33559edd899cfa60361aaafe9eb"
+  },
+  "own_ELF_sha256": "8925214a376f3e6341723e84a015c723f5582fdb8fc1c91c93db1edb8e8b6266",
+  "independent_read_only_repeat": {
+    "PPC_selftest": true,
+    "new_C_checks": 1215,
+    "PPC_selftest_steps": 845058,
+    "ABI_steps": 13,
+    "ABI_result": [
+      24,
+      4,
+      12,
+      16,
+      20
+    ],
+    "guard_cases": 351,
+    "guard_assertions": 2079,
+    "guard_steps": 17219,
+    "guard_report_exactly_matches_build_report": true,
+    "all_source_bindings_checked": 18,
+    "SP_GPR_CR_and_alignment": true,
+    "Windows_selftest_exit": 0,
+    "Windows_count_exit": 1215,
+    "Windows_exit_control": 17,
+    "Windows_existing_own_PEs_repeated": true,
+    "Windows_hashes_checked_before_and_after": true,
+    "fresh_compiler_build_by_reviewer": false
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "scope": "C-/Build-/ABIreview,Zaehler unabhaengig nachgerechnet, ELF-Rohsymtab und18Sourcebindungen geprueft; kein eigener Build/Selbsttest."
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "scope": "Rohprofil/Authentizitaets-/Body-/RFgrenzen und primaeresCDD-Schema; kein Build."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "scope": "Ganzspannenalias, Fehlerout, Bytezugriffe, Objektausrichtung, exklusiveKopie undGuards; kein Build."
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "scope": "Protokollvertrag,1215CHECKs nachgezaehlt und24tatsaechlicheScratch-App-Kompositionen; kein Build."
+    }
+  ],
+  "final_document_and_preservation_review": {
+    "fresh_preservation_equals_verifier": true,
+    "build_report_preserved": true,
+    "documentation_updated_after_build": true,
+    "differences_only_current_sha256_and_current_matches_historical_of_four_running_docs": true,
+    "all_other_preservation_fields_equal": true,
+    "base_exports_3_300": 256,
+    "full_checkpoints_preserved": 60,
+    "work_3_324_current_immutable": 7,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "primary_source_and_research_review": {
+    "ETSI_CDD_version": "1.3.1",
+    "ITU_X691_date": "2021-02",
+    "explicit_UPER_8_8_32_derivation_checked": true,
+    "dwell_original_hash_ranges_rechecked": 4,
+    "dwell_kHz_not_transferred_to_Tune_objects": true
+  },
+  "resolved_editorial_finding": "Ein Fragezeichen statt Umlaut im neuen RF-Recherchetext vor dem Manifest korrigiert; Zahlen und Bereichshashes unveraendert.",
+  "limits": [
+    "Eigener expliziter Rohheaderleser, keine ITS-Erkennung oder CAM-/DENM-/Body-/Authentizitaetsvalidierung.",
+    "Neue Komposition nur Test; alte GN-/Replay-/Produktdateien und Engines unveraendert.",
+    "Windowsnative ist kein AP-Test, PPC nur Modell. Eigenes ELF ist kein AP-Bootimage.",
+    "Keine Lease-/Cache-/DMA-/RF-/MHz-/Passiv-/Taktfreigabe, kein Hardwarezugriff oder Push."
+  ]
+}

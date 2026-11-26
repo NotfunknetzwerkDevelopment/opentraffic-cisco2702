@@ -251,3 +251,12 @@ Die Originalrohpaare 2400000/2500000 und 4900000/5900000 sind bis Auswahlbyte303
 24 Auswahlfälle, zwölf Kopien/Prefixe, 32 Builder-/Publikationsfälle und sechs Publikationskontrollen: 570 Assertions / 3272 Originalschritte. Zweites Paar und Publikationseingang sind explizite Harnessvorgaben. Nextstore vor Headstore ist kein atomarer Besitzvertrag; Selbstlink und Nullnode sind nur Modellkontrollen. Labelhashes belegen Stringanwesenheit, keine Offsetzuordnung. Keine vollständige Schleife, Helferrückkehr, C-/K-/Apply-/Lease-/Cache-/DMA-/RF-/Passiv-/MHz-/Taktfreigabe.
 
 Fünf lesende Reviews; bestehende Engines/C/Images, neun unveränderliche Dateien plus vier historische Dokumentversionen aus3.323 sowie alle 256 Exporte und 60 Gesamtcheckpoints erhalten. Kein neuer Gesamtcheckpoint oder nativer AP-Test. Online-Recherche erlaubt, Primärbelege3.323 erhalten, lokales Modell ohne Netzwerk. Keine Hardware/COM15/Transfer/AP-Neustart/Push.
+
+
+## Arbeitsstand 3.325: Eigener ITS-Rohkopfleser
+
+Separater C-Baustein für das explizite UPER/CDD1.3.1-Profil; sechs Bytes liefern rohe Version/ID/Station-ID und Bodyspanne. 1215 C-CHECKs unter Windows und im PPC-Modell (845058 Schritte); 351 Guardfälle mit 2079 Assertions / 17219 Schritten. Exakte Quellspannen, alle Byteausrichtungen, 48 Feldbits, Alias/Angrenzen, Ausgabeguards und ABI geprüft. Windows-Erfolg0/Zählexit1215/Exitkontrolle17, keine Compilerwarnungen oder ungebundenen ELF-Symbole.
+
+24 Testkompositionen verwenden die tatsächlichen Appbytes der vollständigen neuen Scratchkopie (Data/QoS, FCS, BTP-A/B, App0/6/9). App0 bleibt GN-erfolgreich und wird nur vom Kopfleser als TRUNCATED behandelt; App6/9 liefern Body0/3. Alte Decoder/Replaydateien unverändert. Keine automatische Erkennung oder CAM-/DENM-/Body-/Identitäts-/Signaturprüfung. [Vertrag und Nachbau](ITS-PDU-HEADER.md).
+
+Eigenes Test-ELF mit79092Byte gesichert, kein AP-Bootimage. Buildbeleg vor Dokumentupdates erhalten; frische Erhaltung danach separat. Sieben unveränderliche Dateien plus vier historische Dokumentversionen aus3.324, alle256 Exporte und60 Gesamtcheckpoints erhalten. Fünf lesende Reviews. Online-Primärquellen genutzt; Build/Modell ohne Netzwerk. Neue Dwell-kHz-Originaltexte noch nicht mit Radio-Tune-Feldern verbunden; Rohwerte ohne belegte Einheit. Keine Hardware/COM15/Transfer/Neustart/Push, kein nativer AP-Test oder RF-/Lease-/DMA-/MHz-/Taktnachweis.

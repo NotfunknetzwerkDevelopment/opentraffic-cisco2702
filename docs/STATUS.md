@@ -1,4 +1,12 @@
-# Aktueller Arbeitsstand 3.324
+# Aktueller Arbeitsstand 3.325
+
+Neuer eigener C-Leser für den expliziten UPER-ItsPduHeader aus CDD1.3.1: rohe Version/ID/Station-ID und Bodyspanne, 24-Byte-Ausgabe. Keine automatische Erkennung, Portheuristik oder Body-/CAM-/DENM-/Identitätsprüfung. Null → Profil → Ganzspannenalias → Länge vor sechs Byte-Reads; Fehlerausgaben bytegleich. [Vertrag, Primärquellen und Nachbau](ITS-PDU-HEADER.md).
+
+1.215 C-CHECKs Windows-nativ und PPC-Modell, dort845.058 Schritte. 351 Guardfälle/2.079 Assertions/17.219 Schritte, alle Byteausrichtungen und48 Einzelbits, exakte Readgrenze, Alias/Angrenzen und ABI geprüft. 24 Snapshot→Scratch→GN/BTP→Header-Testkompositionen mit App0/6/9; App0 bleibt GN-erfolgreich und Header-trunkiert. Alte Decoder und Replaydateien unverändert, neues eigenes Modell-ELF79092Byte, keine neue AP-Firmwareausführung.
+
+Sieben unveränderliche Dateien plus vier historische Dokumentversionen aus3.324, alle256 Exporte und60 Gesamtcheckpoints erhalten; fünf lesende Fachreviews. Buildbericht mit damaligen Dokumenthashes unverändert, frische Erhaltung nach den Dokumentänderungen separat. Online-Primärquellen genutzt, Build/Modell ohne Netzwerk. Neue kHz-Dwelltexte noch nicht mit den Radio-Tune-Objekten verbunden; Rohwerte weiter ohne Einheit. Keine Lease-/Cache-/DMA-/RF-/5900MHz-/10MHz-/Taktnachweise. Hardware/COM15/Transfer/AP-Neustart/Push bleiben ohne gesonderte Zustimmung ausgeschlossen; letzter nativer AP-Lauf3.298, vollständige Original-Recovery3.299b.
+
+# Arbeitsstand 3.324
 
 Ursprüngliche Rohpaare 2400000/2500000 und 4900000/5900000: Byte30352 wählt Pointer/Count, ein 56-Byte-Frame wird tatsächlich nach W=D34EFEF0 kopiert, ein frischer Prefix liest dessen Pointer/Count zurück. Drei Paddingbytes bleiben Startbytes; Kopierzeiger enden+48. Getrennter Builderstart nach unbetretenen Helfern liest die Originalpaare und den kopierten Revisionswert. B0 konstruiert vier Originaltemplatepointer, B3 endet vor seinem weiteren Zweig. [Nachbau und Grenzen](PROFILE-SOURCES.md).
 

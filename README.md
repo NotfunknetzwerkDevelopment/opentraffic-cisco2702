@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.324
+## Aktuelle Weiterentwicklung: 3.325
 
-Die ursprünglichen Rohpaare 2400000/2500000 und 4900000/5900000 sind bis zu Auswahl, 56-Byte-Kopie und begrenztem Objektaufbau verfolgt. 24 Auswahlfälle, zwölf Kopien und 32 Builder-/Listenfälle bestehen mit 570 Assertions / 3.272 Modellschritten. Einheit und RF-Wirkung dieser Zahlen bleiben unbelegt; die getrennten Starts ersetzen keine unbekannten Helferrückgaben.
+Ein neuer eigener ITS-Rohkopfleser ergänzt die Paketverarbeitung mit ausdrücklich gewähltem UPER/CDD-Profil. 1.215 C-CHECKs bestehen unter Windows und im PowerPC-Modell; 351 Guardfälle prüfen Lesegrenzen, Byteordnung, Alias und Ausgabeerhaltung. 24 Testkompositionen lesen die tatsächlichen Appbytes einer vollständigen Scratchkopie. Body, Authentizität und RF bleiben ungeprüft.
 
-[Profilquellen und Grenzen](docs/PROFILE-SOURCES.md) · [Contextquellen](docs/CONTEXT-SOURCES.md) · [Apply-Argumente](docs/APPLY-PARAMETERS.md). Online-Recherche ist jetzt erlaubt: [Primärquellen](docs/ONLINE-RF-SOURCES.md) unterscheiden ein 10-MHz-Enum ohne entsprechenden Hostpfad vom dokumentierten Cisco-Snifferpfad für eine spätere Referenzmessung. Die konkrete Imagekompatibilität, vollständig passiver Zustand, RF-/DMA-Steuerung, echte Empfangsdaten und 5900 MHz / 10 MHz bleiben offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware, Übertragung, Neustart oder Push.
+[Neuer Kopfleser und Build](docs/ITS-PDU-HEADER.md) · [Profilquellen und Grenzen](docs/PROFILE-SOURCES.md) · [Contextquellen](docs/CONTEXT-SOURCES.md). Online-Recherche ist erlaubt: [Primärquellen](docs/ONLINE-RF-SOURCES.md) unterscheiden ein 10-MHz-Enum ohne entsprechenden Hostpfad vom dokumentierten Cisco-Snifferpfad für eine spätere Referenzmessung. Die ursprünglichen Rohwerte bis5900000 sind enger verfolgt, ihre Einheit bleibt offen. Konkrete Imagekompatibilität, vollständig passiver Zustand, RF-/DMA-Steuerung, echte Empfangsdaten und 5900 MHz / 10 MHz sind weiterhin unbelegt. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware, Übertragung, Neustart oder Push.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 
