@@ -224,6 +224,12 @@ Der vollständige Callerpräfix ab D302A1F4 bindet den Tabellenread vor Flagtest
 
 Fünf lesende Spezialreviews prüfen Herkunft und Nebenwirkungen. G-Dateianfang ist kein Livewert; normale Inkrementgrenze 7FFEh→7FFFh, kein FFFF-Wrap erreichbar. Frühe S-/G-Stores und Wort-/Byteasymmetrie belegen keine atomare Paarveröffentlichung oder Generation. Mirror K→Context C und RF-Wirkung bleiben offen. Alte Belege und 60 Gesamtcheckpoints erhalten, keine Hardware, Netzwerkanfrage oder Push. [Nachbau](APPLY-PARAMETERS.md).
 
+## Offline-Arbeitsstand 3.322: Contextbereiche und lokaler Listenrücklauf
+
+Ein reiner C-Linker bildet zwölf Knoten im nominal vom A-Workerbereich getrennten Ursprungsbereich. Zwölf Pops und Pushs stellen die Linktopologie wieder her, behalten jedoch C+0Ch=1. Vollständige Initialisierung, Freigabe und Livezugehörigkeit sind nicht bewiesen. Ein separates Workerfragment bindet das signierte Minimum von A29/K7 an A28 und erreicht bei negativem Ergebnis den echten C44C-Listenrücklauf bis EE08; andere Pfade bleiben davor begrenzt.
+
+Ein Poolzyklus und 50 Clampfälle bestehen mit 520 Hauptassertions / 1.018 Originalschritten. Separate eigene LDRSB-Ergänzung: 40 Fälle / 70 Assertions; alte Engine bytegleich. Der Review ergänzte zwei statische A-Geometriebereiche und sieben Anker; Erstbeleg mit 511 Assertions und Runnerbytes bleibt erhalten. Fünf lesende Reviews prüfen getrennte Regionen, gültige Listeninvarianten und Herkunftsgrenzen. Kein K→C-/RF-/MHz-/Capturebesitzbeweis. Alte Belege und 60 Gesamtcheckpoints erhalten, keine Hardware, Netzwerkanfrage oder Push. [Nachbau](CONTEXT-DOMAINS.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

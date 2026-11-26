@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.321
+## Aktuelle Offline-Weiterentwicklung: 3.322
 
-Die Herkunft der Apply-Argumente ist vom Caller-Eingang bis zum echten BLX oder zur ersten anderen Grenze geprüft. 80 Gate-/Kandidatenfälle, 13 signierte Hilfsfälle und ein fehlender Tabellenslot bestehen mit 959 Assertions. Context und Tabelle bestimmen die Werte; der Wortvergleich wird erst beim Store auf ein Byte gekürzt. Der Apply-Callee und die Hardware bleiben unbetreten.
+Zwei nominal unterschiedliche Contextbereiche sind enger gebunden. Ein zwölfteiliger Linkpool besteht den ursprünglichen Linker sowie zwölf Entnahme- und Rückgabepräfixe. Ein separates Workerfragment bindet K7 an ein A-Feld und erreicht bei negativem Minimum einen echten Listenrücklauf. 520 Hauptassertions sowie 40 eigene Opcodekontrollen mit 70 Assertions bestehen; die Verbindung zum RF-Apply bleibt offen.
 
-[Apply-Argumente](docs/APPLY-PARAMETERS.md) · [Hoher Mirror-Handoff](docs/MIRROR-HANDOFF.md) · [Niedrige Pendingmaske](docs/COMMAND-NOTIFICATION.md). Die Verbindung von Mirror-Ziel zu Apply-Context, RF-/DMA-Steuerung, passiver Zustand, echte Empfangsdaten und 5900 MHz / 10 MHz bleiben offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
+[Contextbereiche und Listen](docs/CONTEXT-DOMAINS.md) · [Apply-Argumente](docs/APPLY-PARAMETERS.md) · [Hoher Mirror-Handoff](docs/MIRROR-HANDOFF.md). Die Verbindung von Mirror-Ziel zu Apply-Context, RF-/DMA-Steuerung, passiver Zustand, echte Empfangsdaten und 5900 MHz / 10 MHz bleiben offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

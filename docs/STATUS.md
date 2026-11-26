@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.321
+# Aktueller Offline-Arbeitsstand 3.322
+
+Der C-Linkpool ist mit zwölf nominalen Knoten und Stride 5EF8h gebunden; der A-Workerbereich umfasst nominal 128 Positionen mit Stride 978h. Reiner Linker und zwölf Pop-/Pushpräfixe sind geprüft. Head-/Linktopologie wird wiederhergestellt, Popstatus C+0Ch bleibt 1. Keine vollständige Contextinitialisierung oder Live-Aliasfreiheit abgeleitet. [Nachbau und Grenzen](CONTEXT-DOMAINS.md).
+
+Separater Clampstart D302EB3C: State 5 überspringt A29/K7, sonst signiertes Minimum nach A28. Nichtnegative Fälle halten vor EB80; negative Fälle durchlaufen C44C und kehren echt bis EE08 zurück. Konsistente getrennte Listen sind Vorgabe. Ein Poolzyklus und 50 Clampfälle bestehen mit 520 Assertions / 1.018 Originalschritten; separate LDRSB-Kontrollen 40/70. Zwei zusätzliche statische Bereiche binden die A-Geometrie, ohne deren Instruktionen auszuführen. Kein ASR-/Tabellensprung oder späterer Workerpfad ausgeführt.
+
+K→C/Apply, RF-/MHz-/Passiv-/DMA-/Taktfunktion bleiben offen. Alte C-Quellen, Engines, Images, Belege, 256 Exportsnapshots und 60 Gesamtcheckpoints erhalten; fünf lesende Reviews. Keine Hardware, COM15, Netzwerkanfrage, Übertragung, Neustart oder Push. Letzter nativer AP-Test 3.298, vollständige Original-Recovery 3.299b.
+
+# Offline-Arbeitsstand 3.321
 
 Der Caller D302A1F4 ist bis zur Abschnittsgrenze A3E4 oder dem ersten Logger-/Applycallee im RAM-Modell ausgeführt. C→T→Q wird vor den Flags gelesen; 400h hat Vorrang vor 80h. Kandidaten stammen aus C+1C oder S+28. Q+C wird als volles Wort verglichen und erst beim Store nach S+35 auf acht Bit gekürzt. [Nachbau und Grenzen](APPLY-PARAMETERS.md).
 
