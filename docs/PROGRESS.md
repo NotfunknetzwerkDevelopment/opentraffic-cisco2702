@@ -242,3 +242,12 @@ Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktu
 Fuenf lesende Fachreviews; vier unabhaengige Modellwiederholungen. Alle alten C-/Engine-/Imagebytes, 256 Exporte, 60 Gesamtcheckpoints sowie elf unveraenderliche Dateien und vier historische Dokumentversionen aus3.322 erhalten. Kein neuer Gesamtcheckpoint oder nativer AP-Test.
 
 Neu ausdruecklich erlaubte Online-Recherche: primaerer mwlwifi-Code unterscheidet das10-MHz-Makro vom tatsaechlichen20/40/80/160-Switch. Cisco dokumentiert2702-Sniffer und einen autonomen IOS-Captureexport. Konkretes Image, Exportformat, passiver Zustand und5900MHz/10MHz sind damit noch nicht nachgewiesen. [Quellen und Grenzen](ONLINE-RF-SOURCES.md). Keine Hardware, COM15, Uebertragung, Neustart oder Push.
+
+
+## Arbeitsstand 3.324: Ursprüngliche Profilquellen
+
+Die Originalrohpaare 2400000/2500000 und 4900000/5900000 sind bis Auswahlbyte30352, Pointer/Count im 56-Byte-Frame, echter Kopie nach W und frischem Prefix gebunden. Drei Paddingbytes bleiben Startbytes; 14 Quellreads und 14 Zielstores sind exakt geprüft, Kopierzeiger+48. Der getrennte Builder nach unbekannten Helfern liest Originalpaare und kopierten Revisionswert. B0 schreibt vier Original-Q-Pointer mit Dateiwörtern Q+C=0/1/2/3; B3 endet vor seinem weiteren Zweig. Zahlen und Q-Wörter bleiben ohne belegte Einheit oder RF-Wirkung. [Details](PROFILE-SOURCES.md).
+
+24 Auswahlfälle, zwölf Kopien/Prefixe, 32 Builder-/Publikationsfälle und sechs Publikationskontrollen: 570 Assertions / 3272 Originalschritte. Zweites Paar und Publikationseingang sind explizite Harnessvorgaben. Nextstore vor Headstore ist kein atomarer Besitzvertrag; Selbstlink und Nullnode sind nur Modellkontrollen. Labelhashes belegen Stringanwesenheit, keine Offsetzuordnung. Keine vollständige Schleife, Helferrückkehr, C-/K-/Apply-/Lease-/Cache-/DMA-/RF-/Passiv-/MHz-/Taktfreigabe.
+
+Fünf lesende Reviews; bestehende Engines/C/Images, neun unveränderliche Dateien plus vier historische Dokumentversionen aus3.323 sowie alle 256 Exporte und 60 Gesamtcheckpoints erhalten. Kein neuer Gesamtcheckpoint oder nativer AP-Test. Online-Recherche erlaubt, Primärbelege3.323 erhalten, lokales Modell ohne Netzwerk. Keine Hardware/COM15/Transfer/AP-Neustart/Push.

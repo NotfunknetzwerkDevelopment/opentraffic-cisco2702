@@ -1,4 +1,12 @@
-# Aktueller Arbeitsstand 3.323
+# Aktueller Arbeitsstand 3.324
+
+Ursprüngliche Rohpaare 2400000/2500000 und 4900000/5900000: Byte30352 wählt Pointer/Count, ein 56-Byte-Frame wird tatsächlich nach W=D34EFEF0 kopiert, ein frischer Prefix liest dessen Pointer/Count zurück. Drei Paddingbytes bleiben Startbytes; Kopierzeiger enden+48. Getrennter Builderstart nach unbetretenen Helfern liest die Originalpaare und den kopierten Revisionswert. B0 konstruiert vier Originaltemplatepointer, B3 endet vor seinem weiteren Zweig. [Nachbau und Grenzen](PROFILE-SOURCES.md).
+
+24 Auswahlfälle, zwölf Kopien/Prefixe, 32 Builder-/Publikationsfälle und sechs Publikationskontrollen bestehen mit570 Assertions/3.272 Originalschritten. Exakte Quellread-/Zielstorefolgen und ganze Request-/Frame-/Ziel-/Objektbytes samt Guards geprüft. Publikation schreibt Next vor Head, besitzt lokal aber keinen Null-/Selbstlinkguard. Diese Modellkontrollen sind keine ungültigen Liveeingaben oder gemessenen Gerätefehler.
+
+Zahlen und Q+C-Wörter bleiben ohne MHz-/Bandbreiteneinheit. Assertionstexte belegen hier nur ihre Anwesenheit, keine T-Offsetzuordnung. Keine vollständige Schleife, Helferrückkehr, K→C-/Apply-, Lease-, Cache-/DMA-, passiver RX- oder RF-Freigabe. Neun unveränderliche Dateien plus vier historische Dokumentversionen aus3.323, alle256 Exporte und60 Gesamtcheckpoints erhalten; vorhandene Engines/C/Images unverändert. Fünf lesende Fachreviews. Online-Recherche bleibt erlaubt, die [Primärbelege3.323](ONLINE-RF-SOURCES.md) erhalten; Modellprogramm ohne Netzwerk. Hardware/COM15/Transfer/AP-Neustart/Push benötigen weiterhin gesonderte Zustimmung. Letzter nativer Lauf3.298, vollständige Original-Recovery3.299b.
+
+# Arbeitsstand 3.323
 
 Record, Tabellenzeiger und erster Index sind durch die tatsächlichen frühen Contextstores und einen frisch gestarteten Apply-Lookup im selben eigenen RAM verbunden. 87 Konstruktorfälle / 50 Lookups bestehen mit 1.175 Assertions / 2.325 Original-Modellschritten. Nullkopf stoppt vor Stores, Mode2-Gate0 vor H-/Headreads. Der Kopf wird nicht entnommen; Mode1/2 enden vor ihrer weiteren Konstruktion. [Nachbau und Grenzen](CONTEXT-SOURCES.md).
 
