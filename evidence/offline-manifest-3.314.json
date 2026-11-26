@@ -1,0 +1,78 @@
+{
+  "work_milestone": "3.314",
+  "created_utc": "2026-11-26T08:32:56.692Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "files": [
+    {
+      "path": "src/analysis/check_ppc_rx_refill_3_314.mjs",
+      "bytes": 17070,
+      "sha256": "710ecd2461716266adb60fea5c17e16d4de7e3979d4411cee9cbbc8e17469b0f"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_314.mjs",
+      "bytes": 1752,
+      "sha256": "597048a3270d7a5dafc59bd9ae58abaae2b580e55ee47bd96e322d626fdfb677"
+    },
+    {
+      "path": "src/analysis/ppc32_integer_model.mjs",
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    {
+      "path": "src/analysis/ppc32_isel_3_275.mjs",
+      "bytes": 1044,
+      "sha256": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54"
+    },
+    {
+      "path": "src/analysis/ppc32_scalar_msr_3_303.mjs",
+      "bytes": 1808,
+      "sha256": "f50e3019140f644fc843c66ae440c5cbac33183a9691dbcfed60fe03b45af660"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 23850,
+      "sha256": "9844946f6e08abea09ccb539cafb97d2f0b3210c51191681a4a08c112f062f6f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7364,
+      "sha256": "497fb763fca19bda916e98ff1f5560341f2a1bf3fadc9b91a3cba2e29a496f9d"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 25210,
+      "sha256": "b00feb84dd00dd854255f53aa78cf52c973e8acdd2048ffe699660fdd3594a17"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 24895,
+      "sha256": "42df1b73592ec83c1461361a5c938cdf7e81576a318702b94507dc5429a47cdd"
+    },
+    {
+      "path": "docs/RX-FREE-PUBLISH.md",
+      "bytes": 7316,
+      "sha256": "e444b3e4d9ca35b517236b4f3fed07041112bf8fc0fed7922cbe59f76a50cd14"
+    },
+    {
+      "path": "evidence/PPC-rx-refill-model-3.314.json",
+      "bytes": 118518,
+      "sha256": "22a601dfef0d9c64efd31662d23b12b216c95c3de94e6a8c1d12dcf8f3ff31b1"
+    },
+    {
+      "path": "evidence/preservation-3.314.json",
+      "bytes": 22723,
+      "sha256": "b931f9f5a4fe071587b0847f768fa801d34877ffccddb817f5f2c911c32d551f"
+    },
+    {
+      "path": "evidence/status-3.314.json",
+      "bytes": 2486,
+      "sha256": "a6614749fb4433f2549fe782b42d2999a5797e8a8829d8148f2d67a9c25508a3"
+    },
+    {
+      "path": "evidence/independent-review-3.314.json",
+      "bytes": 4388,
+      "sha256": "a664ade87b5b0b45b5566e3a5f3659ce47effece9818bce56f622664fdc74b61"
+    }
+  ]
+}

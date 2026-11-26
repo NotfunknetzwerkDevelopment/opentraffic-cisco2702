@@ -176,6 +176,12 @@ Die tatsächliche Ablagerückkehr und der komplette Cache-Hit-Caller sind mit er
 
 168 Grundzyklen, zwei LIFO-Sequenzen, 14 Grenzfälle, drei vor Slotread angehaltene Countkontrollen und vier getrennte beschädigte Cachevorgaben bestehen mit 4.499 Assertions/39.283 Schritten. Fünf lesende Spezialreviews prüfen Quelle und Belege. Die neue Entnahme zeigt keine lokale Capacity-/Owner-/Ref0-Prüfung, keine Paketgeneration oder Livekopierfreigabe. Alte C/Engines/Images/Belege und 60 Gesamtcheckpoints erhalten, keine Hardware-/Netzwerk-/Pushaktion. [Nachbau und Belege](RX-CACHE-CYCLE.md).
 
+## Offline-Arbeitsstand 3.314: kompletter Nachfüller und Free-Publikation
+
+Die ganze Originalfunktion924988..924B30 führt nach Cacheablage mit erhaltenem RAM ein/zwei Cache-Hits, Trackingentnahmen, P24-Neubildung, zwei eigene D-Schutzwortstores und LE32-Free-Publikationen bis zum äußeren BLR aus. P34 bleibt erhalten, nächste Slots werden vorher gelöscht; Ring-/Kennungswraps und der erst nachträgliche Abstandszähler sind getrennt geprüft. FACD-Diagnose bleibt vor924AB0 unbetreten.
+
+96 vollständige Szenarien, vier Schwellenfälle, sechs Grenzen und drei Cursorpräfixe:4.370 Assertions/44.799 Schritte. Fünf lesende Spezialreviews begleiten Quellen und Belege. Gültige Ring-/Tracking-/D-Metadatenbereiche sind synthetische Vorgaben; D/Payload bleiben ungemappt. Free ist weder Done noch RF. Alte C/Engines/Images/Belege und60 Gesamtcheckpoints erhalten, keine Hardware-/Netzwerk-/Pushaktion. [Nachbau](RX-FREE-PUBLISH.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.313
+## Aktuelle Offline-Weiterentwicklung: 3.314
 
-Die ursprüngliche Cacheablage und vollständige Cache-Hit-Entnahme laufen jetzt im selben erhaltenen Modell-RAM: Referenz 1→0→1, ausgeglichene Cacheanzahl und Rückgabe desselben Paketzeigers. Der Entnahmenachlauf berechnet Datenzeiger neu. Beide Originalcaller werden getrennt gestartet; daraus folgt keine Paketgeneration, sichere Livekopie oder Backing-Lebensdauer.
+Der vollständige Originalnachfüller läuft im eigenen RAM-Modell über Cache-Hits, Trackingentnahme und neue D-Adressbildung bis zur LE32-Free-Ring-Publikation und zum echten äußeren Rücksprung. Ein und zwei Pakete werden im selben Funktionslauf bereitgestellt. Free-Publikation ist keine Done-Completion und beweist keinen Empfang.
 
-[Cachezyklus, Nachlauf und Grenzen](docs/RX-CACHE-CYCLE.md) · [Cacheablage 3.312](docs/RX-CACHE-RETURN.md) · [C-API](docs/OFFLINE-SNAPSHOT-API.md). 168 Grundzyklen, zwei LIFO-Sequenzen und getrennte Grenz-/Kontrollfälle bestehen mit 4.499 Assertions/39.283 Schritten. Die Entnahme prüft Capacity, Paketpoolgleichheit und Referenznull nicht selbstständig. Bestehende C-Bausteine, Engines und Diagnoseimages unverändert. Keine Hardware, AP-Imagebau oder Push; 60 Gesamtcheckpoints erhalten.
+[Nachfüller und Free-Publikation](docs/RX-FREE-PUBLISH.md) · [Cachezyklus 3.313](docs/RX-CACHE-CYCLE.md) · [C-API](docs/OFFLINE-SNAPSHOT-API.md). 96 vollständige Szenarien plus getrennte Schwellen-/Grenz-/Cursorfälle bestehen mit 4.370 Assertions/44.799 Schritten. Nur eigene Schutzwörter bei D−24/D−20 sind gemappt, keine Payloadbytes. CPU-Cache/DMA, Livekopie und RF bleiben offen. C-Bausteine, Engines, Diagnoseimages und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.313
+# Aktueller Offline-Arbeitsstand 3.314
+
+Nach gesondert gestarteter Cacheablage führt die ganze Originalfunktion `924988..924B30` im selben RAM Cache-Hits, Trackingentnahme, D-Neubildung und LE32-Free-Stores aus und kehrt über den echten äußeren BLR zurück. D=P20+Headroom+H4BE0+64h ersetzt P24; P34 behält den Cache-Hit-Wert. Nur zwei eigene Schutzwörter pro D sind gemappt, D/Payload bleiben ungemappt. [Details](RX-FREE-PUBLISH.md).
+
+96 vollständige Ein-/Zweipaketszenarien, vier Schwellenfälle, sechs Grenzen und drei Cursorpräfixe bestehen: 4.370 Assertions/44.799 Schritte, null ungerade Zugriffe. Exakte RAM-Vergleiche, Clear-/Schutz-/Publishziele und LE32-Werte, Barrierenreihenfolge, Register und skalarer MSR sind geprüft. Der nachträgliche Kennungsabstandszähler ist kein Publishgate; Cursorpräfixe und FACD-Diagnose bleiben explizite Grenzen.
+
+Free ist keine Done-Completion, keine physische Bus-/DMA-/RF- oder Livekopierfreigabe. C/Engines/Images, 256 Exportsnapshots und 60 Gesamtcheckpoints erhalten; keine C-/nativen Tests, Hardware-/Netzwerk-/Pushaktion. Letzter nativer AP-Test 3.298, vollständige Original-Recovery 3.299b. Die folgenden Abschnitte bewahren ihre historischen Aussagen.
+
+# Offline-Arbeitsstand 3.313
 
 Die Original-Cacheablage und vollständige Cache-Hit-Entnahme teilen unveränderten Modell-RAM zwischen getrennt gestarteten Callern. `8EE048→8EE050` und `924A78→61E010→924A80` führen die tatsächlichen Helfer-/Entnahmerücksprünge aus. Referenz1→0→1, Countn→n+1→n und Rückgabe desselben P; die äußeren RX-Funktionen bleiben unvollständig. [Nachlauf und Nachbau](RX-CACHE-CYCLE.md).
 
