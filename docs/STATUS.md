@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.314
+# Aktueller Offline-Arbeitsstand 3.315
+
+Originalconsumer929BCC läuft unter eigenständigen synthetischen Done-Vorgaben bis vor BL92A274: Slotclear/Cursor, D-/P-Schutzverweise, Markerwechsel, Kennung und T-Rückgabe. Ref1 sowie P24/P34 bleiben im Präfix erhalten. Der Consumerframe bleibt aktiv; kein Nachfüller, vollständiger Consumer oder Headerdecode wird ausgeführt. [Nachweis](RX-DONE-TRACKING.md).
+
+96 Hauptfälle, 16 Grenzen und zwei beschädigte T-Kontrollen bestehen mit1.209 Assertions/9.646 Schritten,0unaligned. T-Bereich inklusiveH4BF8..H5BD8 ergibt255 nominalePositionen gegenüber256 Done-Slots. Slotclear/Cursor vorP-Guards, FEEDBAC2 vorT-Guard; Fehler haben stufengenaue Vorwirkungen. Keine Free→Done-/ARM-/DMA-Annahme, D/Payload ungemappt.
+
+Keine Lease-/RF-Freigabe. C/Engines/Images,256Exportsnapshots und60Gesamtcheckpoints erhalten; keine C-/nativen Tests, Hardware-/Netzwerk-/Pushaktion. Letzter nativer AP-Test3.298, Original-Recovery3.299b. Weitere Arbeit priorisiert RF-/DMA-Quellen und konkrete Messvoraussetzungen. Historische Abschnitte bleiben unverändert.
+
+# Offline-Arbeitsstand 3.314
 
 Nach gesondert gestarteter Cacheablage führt die ganze Originalfunktion `924988..924B30` im selben RAM Cache-Hits, Trackingentnahme, D-Neubildung und LE32-Free-Stores aus und kehrt über den echten äußeren BLR zurück. D=P20+Headroom+H4BE0+64h ersetzt P24; P34 behält den Cache-Hit-Wert. Nur zwei eigene Schutzwörter pro D sind gemappt, D/Payload bleiben ungemappt. [Details](RX-FREE-PUBLISH.md).
 

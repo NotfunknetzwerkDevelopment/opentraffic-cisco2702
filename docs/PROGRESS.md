@@ -182,6 +182,12 @@ Die ganze Originalfunktion924988..924B30 führt nach Cacheablage mit erhaltenem 
 
 96 vollständige Szenarien, vier Schwellenfälle, sechs Grenzen und drei Cursorpräfixe:4.370 Assertions/44.799 Schritte. Fünf lesende Spezialreviews begleiten Quellen und Belege. Gültige Ring-/Tracking-/D-Metadatenbereiche sind synthetische Vorgaben; D/Payload bleiben ungemappt. Free ist weder Done noch RF. Alte C/Engines/Images/Belege und60 Gesamtcheckpoints erhalten, keine Hardware-/Netzwerk-/Pushaktion. [Nachbau](RX-FREE-PUBLISH.md).
 
+## Offline-Arbeitsstand 3.315: Done-Präfix und frühe Trackingrückgabe
+
+Der Originalconsumer ist von929BCC bis vor92A274 mit eigenständig injizierten Done-Metadaten verbunden. Slotclear/Cursor passieren vorP-Guards, FEEDBAC2 vorT-Guard; danach folgen Paketmarker, Kennung und frühe T-Rückgabe bei unveränderter Ref1.96 Hauptfälle/16Grenzen/2beschädigte T-Kontrollen:1.209 Assertions/9.646 Schritte. Keine angenommene Free→Done-Completion, kein Refill-/Consumerabschluss oder Payloaddecode.
+
+Fünf Spezialagenten bleiben eingesetzt; nach Abschluss der CPU-Metadatenbelege liegt die neue Priorität auf RF-/DMA-Steuerung und konkreten lesenden Messvoraussetzungen. Alte C/Engines/Images/Belege und60Gesamtcheckpoints erhalten, keine Hardware-/Netzwerk-/Pushaktion. [Nachbau](RX-DONE-TRACKING.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

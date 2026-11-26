@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.314
+## Aktuelle Offline-Weiterentwicklung: 3.315
 
-Der vollständige Originalnachfüller läuft im eigenen RAM-Modell über Cache-Hits, Trackingentnahme und neue D-Adressbildung bis zur LE32-Free-Ring-Publikation und zum echten äußeren Rücksprung. Ein und zwei Pakete werden im selben Funktionslauf bereitgestellt. Free-Publikation ist keine Done-Completion und beweist keinen Empfang.
+Der Original-Done-Consumer ist nun mit eigenständig injizierten Metadaten bis vor den Nachfülleraufruf verbunden: Slotclear, Schutzprüfungen, Markerwechsel und frühe Trackingrückgabe sind im RAM-Modell ausgeführt. Die Paketreferenz bleibt 1. Dieser Nachweis erzeugt keine Verbindung von Free-Publikation zu Hardwarecompletion oder Empfang.
 
-[Nachfüller und Free-Publikation](docs/RX-FREE-PUBLISH.md) · [Cachezyklus 3.313](docs/RX-CACHE-CYCLE.md) · [C-API](docs/OFFLINE-SNAPSHOT-API.md). 96 vollständige Szenarien plus getrennte Schwellen-/Grenz-/Cursorfälle bestehen mit 4.370 Assertions/44.799 Schritten. Nur eigene Schutzwörter bei D−24/D−20 sind gemappt, keine Payloadbytes. CPU-Cache/DMA, Livekopie und RF bleiben offen. C-Bausteine, Engines, Diagnoseimages und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
+[Done-Tracking und Grenzen](docs/RX-DONE-TRACKING.md) · [Vollständiger Nachfüller 3.314](docs/RX-FREE-PUBLISH.md) · [C-API](docs/OFFLINE-SNAPSHOT-API.md). 96 Hauptfälle, 16 Grenzen und zwei beschädigte T-Kontrollen: 1.209 Assertions/9.646 Schritte. D/Payload bleiben ungemappt; CPU-Cache/DMA, Livekopie und RF offen. C/Engines/Images und 60 Gesamtcheckpoints erhalten, keine Hardware oder Push. Die nächste Priorität liegt auf RF-/DMA-Steuerung und belastbaren Messvoraussetzungen.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 
