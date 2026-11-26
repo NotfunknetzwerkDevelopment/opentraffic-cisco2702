@@ -3,11 +3,13 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.328
+## Aktuelle Weiterentwicklung: 3.329
 
-Ein gemeinsames Offline-C-Programm führt alle sechs unveränderten Selbsttests aus: **21.145 bestehende synthetische CHECKs** unter Windows und zweimal im selben PowerPC-Modell-RAM. Beide Modellläufe bestehen mit je7.620.068 Schritten; echte Suiteaufrufe, Zähler, ABI und Speichergrenzen sind geprüft. Die größte beobachtete SP-Absenkung beträgt **2.336 Byte**. Das eigene Modell-ELF ist im Repository gesichert.
+Die Offline-Replay-CLI übernimmt Eingabebytes jetzt ohne eigene Konvertierungs-, Iterator- oder Längenhaken. Ein reproduzierter `valueOf()`-Fehler in 3.327 konnte einen anderen Record einschleusen; die neue Version 3.329 weist den Gegenfall korrekt ab. Direkter Standardprototyp, native Byteview-/SharedBuffer-Prüfung und intrinsische Kopie sichern die Quelle vor Optionsgettern. Veränderte Prototypen werden ausdrücklich abgewiesen.
 
-[Gemeinsamer C-Test und Nachbau](docs/OFFLINE-COMBINED.md) · [Replay mit Beispiel](docs/REPLAY-PDU.md) · [Radio-Validator](docs/RADIO-VALIDATOR.md). Online-Recherche ist erlaubt: [Primärquellen](docs/ONLINE-RF-SOURCES.md) unterscheiden ein 10-MHz-Enum ohne entsprechenden Hostpfad vom dokumentierten Cisco-Snifferpfad für eine spätere Referenzmessung. Konkrete Imagekompatibilität, vollständig passiver Zustand, RF-/DMA-Steuerung, echte Empfangsdaten und 5900 MHz / 10 MHz sind weiterhin unbelegt. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware, Übertragung, Neustart oder Push.
+19 bisherige Positive, 25 Importfälle, 54 erwartete Abweisungen und neun CLI-Fälle: **242 Assertions**. 35 erfasste erfolgreiche Ketten ergeben 94.168 Snapshot-/1.820 PDU-Modellschritte; abgewiesene Importfälle überlappen die Abweisungsgruppe. Alte Fehlerreproduktion und Quellstände bleiben erhalten. [Vertrag und Nachbau](docs/REPLAY-IMPORT.md).
+
+Elf unveränderliche Dateien plus vier historische Dokumentversionen aus 3.328, alle 256 Exporte und 60 Checkpoints erhalten. Keine C-/Engine-/Imageänderung oder native AP-Ausführung. Online-Recherche erlaubt, lokale Tests ohne Netzwerk. Kein COM15, Transfer, Neustart oder Push. Letzter nativer AP-Test 3.298, Original-Recovery 3.299b; RF/5900 MHz/10 MHz/Sampletakt und Livebesitz bleiben offen.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

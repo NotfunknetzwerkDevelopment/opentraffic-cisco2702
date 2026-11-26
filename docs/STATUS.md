@@ -1,4 +1,12 @@
-# Aktueller Arbeitsstand 3.328
+# Aktueller Arbeitsstand 3.329
+
+Die Offline-Replay-CLI übernimmt Eingabebytes jetzt ohne eigene Konvertierungs-, Iterator- oder Längenhaken. Ein reproduzierter `valueOf()`-Fehler in 3.327 konnte einen anderen Record einschleusen; die neue Version 3.329 weist den Gegenfall korrekt ab. Direkter Standardprototyp, native Byteview-/SharedBuffer-Prüfung und intrinsische Kopie sichern die Quelle vor Optionsgettern. Veränderte Prototypen werden ausdrücklich abgewiesen.
+
+19 bisherige Positive, 25 Importfälle, 54 erwartete Abweisungen und neun CLI-Fälle: **242 Assertions**. 35 erfasste erfolgreiche Ketten ergeben 94.168 Snapshot-/1.820 PDU-Modellschritte; abgewiesene Importfälle überlappen die Abweisungsgruppe. Alte Fehlerreproduktion und Quellstände bleiben erhalten. [Vertrag und Nachbau](REPLAY-IMPORT.md).
+
+Elf unveränderliche Dateien plus vier historische Dokumentversionen aus 3.328, alle 256 Exporte und 60 Checkpoints erhalten. Keine C-/Engine-/Imageänderung oder native AP-Ausführung. Online-Recherche erlaubt, lokale Tests ohne Netzwerk. Kein COM15, Transfer, Neustart oder Push. Letzter nativer AP-Test 3.298, Original-Recovery 3.299b; RF/5900 MHz/10 MHz/Sampletakt und Livebesitz bleiben offen.
+
+# Arbeitsstand 3.328
 
 Neuer eigener Offline-C-Gesamteinstieg mit sechs echten direkten Suiteaufrufen und separaten Teilzählern. Alle **21.145 bestehenden synthetischen CHECKs** bestehen unter Windows sowie zweimal im selben PPC-Modell-RAM ohne Host-BSS-Reset. Die zwölf alten Decoder-/Test-C-Dateien sind unverändert. Der Koordinator setzt seine Ergebnistabelle und Gesamtsumme zurück; die Suiten initialisieren ihre eigenen Daten regulär. [Nachbau und Grenzen](OFFLINE-COMBINED.md).
 
