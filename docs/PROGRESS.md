@@ -282,3 +282,14 @@ Neuer separater Adapter und CLI verknüpfen die bestehenden Modelle nur bei ausd
 Zwei konkrete Reviewbefunde am neuen SharedBuffer-Gate behoben: fremde JavaScript-Kontexte umgingen instanceof; eine eigene buffer-Eigenschaft konnte anschließend den Backingstore verdecken. Der gebundene intrinsische Getter und native Brandtest weisen diese Fälle jetzt vor Kopie ab, ohne eigene Getter auszuführen. Beide Vorstände, Ersttestscript und Erstbericht erhalten. Alte3.311-Dateien bleiben bytegleich und behalten ihre damalige direkte API-Grenze.
 
 Fünf lesende Fachreviews; kein neuer Compilerbuild, keine C-/Engineänderung. Testbericht mit damaligen Dokumenthashes unverändert, frische Erhaltung nach Dokumentupdates separat. Alle16 unveränderlichen Dateien plus vier historischen Dokumentversionen aus3.326,256 Exporte und60 Checkpoints erhalten. Kein AP-Test, COM15, Transfer, Neustart oder Push. Online-Primärrecherche erlaubt, Modell-/CLI-Tests ohne Netzwerk; RF/5900MHz/10MHz/Sampletakt/Livebesitz weiterhin offen.
+
+
+## Arbeitsstand 3.328: Gemeinsamer Offline-C-Gesamttest
+
+Alle sechs bestehenden C-Selbsttests gemeinsam gelinkt und über einen neuen echten C-Einstieg sequenziell ausgeführt. Die zwölf alten Decoder-/Test-C-Dateien bleiben bytegleich und getrennte Translation Units. Eigene Teilzähler erfassen14132/2085/1019/2247/447/1215, Summe21145 bestehende synthetische CHECKs; keine neuen unabhängigen Testfälle behauptet. Windows-Erfolg0/Zählexit21145/Exitkontrolle17, keine Compilerdiagnostik.
+
+PPC-Modell zweimal im selben Memoryobjekt ohne Host-BSS-Reset:je7620068 Hauptschritte und52 Queryschritte. Alle sechs echten Suiteein-/austritte samt Teilstatus/Zähler/ABI beobachtet;73 Struktur-/Endbyteassertions. Größte SP-Absenkung2336Byte, kein vollständiger Schreibfootprint.29 zusätzliche mod16-Abgleiche gespeicherter Aufruf-/Minimumwerte. Endbyte-/Guardoracles sind keine Store-Whitelist. Fehlerzweige des Koordinators bleiben statisch geprüft; beliebige Reihenfolge/Parallelität/Reentranz nicht abgeleitet. [Nachbau und Belege](OFFLINE-COMBINED.md).
+
+Eigener ELF116816Byte gesichert; Code44476ByteRX,Konstanten96ByteRO und65676ByteRW-NOBITS (GNmaximum65580 plusResults96), getrennt vonStack/Resultat.26 Sourcebindungen und keine benannten undefinierten Symbole. Reiner Offline-Testweg ohne AP-Startup/UART/MSR/Bootmonitor. Keine neue native AP-Ausführung.
+
+Fünf lesende Reviews. Buildbericht mit damaligen laufenden Dokumenthashes erhalten; frische Erhaltung danach separat. Alle18 unveränderlichen Dateien plus vier historische Dokumentversionen aus3.327,256 Exporte und60 Gesamtcheckpoints erhalten. Online-Recherche erlaubt; Build/Tests ohne Netzwerk. Kein COM15, Firmwaretransfer, AP-Neustart oder Push. RF/5900MHz/10MHz/physischerSampletakt/Livebesitz bleiben offen.

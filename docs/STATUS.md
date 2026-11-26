@@ -1,4 +1,12 @@
-# Aktueller Arbeitsstand 3.327
+# Aktueller Arbeitsstand 3.328
+
+Neuer eigener Offline-C-Gesamteinstieg mit sechs echten direkten Suiteaufrufen und separaten Teilzählern. Alle **21.145 bestehenden synthetischen CHECKs** bestehen unter Windows sowie zweimal im selben PPC-Modell-RAM ohne Host-BSS-Reset. Die zwölf alten Decoder-/Test-C-Dateien sind unverändert. Der Koordinator setzt seine Ergebnistabelle und Gesamtsumme zurück; die Suiten initialisieren ihre eigenen Daten regulär. [Nachbau und Grenzen](OFFLINE-COMBINED.md).
+
+Je Modelllauf 7.620.068 Hauptschritte und52 Queryschritte, sechs tatsächliche Suiteein-/austritte mit ABI-Prüfung,73 Observerassertions. Größte beobachtete SP-Absenkung: **2.336 Byte**. Ergebnisendbytes und Stackguards sind geprüft; keine Store-Whitelist oder vollständige Messung der Schreibadressen. Zusätzliche29 Ausrichtungsprüfungen gelten nur für gespeicherte Aufruf-/Minimum-SPs. ELF 116.816 Byte; Code44.476 Byte RX, Konstanten96 Byte RO, NOBITS65.676 Byte RW, disjunkt von Stack/Resultat. Keine benannten undefinierten Symbole. Windows-Rückgaben0/21145/17, keine Compilerdiagnostik.
+
+Fehler-/Zählerabweichungszweige des neuen Koordinators sind statisch geprüft, nicht dynamisch ausgeführt. Zwei Wiederholungen erlauben keine allgemeine Parallel-/Reentranz-/Frischeaussage. Das neue ELF bleibt ein reiner Modelltest ohne AP-Startup. 18 unveränderliche Dateien plus vier historische Dokumentversionen aus3.327, alle256 Exporte und60 Checkpoints sind erhalten; fünf lesende Reviews. Der Frischbuildbericht vor Dokumentupdates bleibt unverändert, frische Erhaltung danach separat. Kein AP-Test, COM15, Transfer, Neustart oder Push; letzter nativer AP-Lauf3.298, vollständige Original-Recovery3.299b. RF/5900MHz/10MHz/Sampletakt und Livebesitz bleiben unbelegt.
+
+# Arbeitsstand 3.327
 
 Neue separate Offline-CLI für OTSH→Snapshot/GN/BTP→ITS-Rohkopf mit zwingendem Profil cdd-1.3.1-uper. Altes Replayobjekt unverändert eingebettet; zweite exklusive Appkopie aus demselben privaten Record gegen Grenzen/Recordhash/alten Scratch-Appdigest geprüft. Beide Modelle und ihre Budgets/Handles sind getrennt. Eigenes Snapshot-Test-ELF zusätzlich im Repository gesichert; synthetisches Beispiel ausführbar. [Nachbau und Vertrag](REPLAY-PDU.md).
 
