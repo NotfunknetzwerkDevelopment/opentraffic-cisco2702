@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.322
+## Aktuelle Weiterentwicklung: 3.323
 
-Zwei nominal unterschiedliche Contextbereiche sind enger gebunden. Ein zwölfteiliger Linkpool besteht den ursprünglichen Linker sowie zwölf Entnahme- und Rückgabepräfixe. Ein separates Workerfragment bindet K7 an ein A-Feld und erreicht bei negativem Minimum einen echten Listenrücklauf. 520 Hauptassertions sowie 40 eigene Opcodekontrollen mit 70 Assertions bestehen; die Verbindung zum RF-Apply bleibt offen.
+Die frühen ursprünglichen Contextstores und der anschließende Tabellenread sind enger gebunden: 87 Konstruktorfälle und 50 frisch gestartete Apply-Lookups bestehen mit 1.175 Assertions / 2.325 Modellschritten. Record, Tabelle und Index werden tatsächlich über C zurückgelesen; vollständige Konstruktion und RF-Wirkung bleiben offen.
 
-[Contextbereiche und Listen](docs/CONTEXT-DOMAINS.md) · [Apply-Argumente](docs/APPLY-PARAMETERS.md) · [Hoher Mirror-Handoff](docs/MIRROR-HANDOFF.md). Die Verbindung von Mirror-Ziel zu Apply-Context, RF-/DMA-Steuerung, passiver Zustand, echte Empfangsdaten und 5900 MHz / 10 MHz bleiben offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
+[Contextquellen](docs/CONTEXT-SOURCES.md) · [Contextbereiche und Listen](docs/CONTEXT-DOMAINS.md) · [Apply-Argumente](docs/APPLY-PARAMETERS.md). Online-Recherche ist jetzt erlaubt: [Primärquellen](docs/ONLINE-RF-SOURCES.md) unterscheiden ein nicht erreichbares 10-MHz-Enum vom dokumentierten Cisco-Snifferpfad für eine spätere Referenzmessung. Die konkrete Imagekompatibilität, vollständig passiver Zustand, RF-/DMA-Steuerung, echte Empfangsdaten und 5900 MHz / 10 MHz bleiben offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware, Übertragung, Neustart oder Push.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

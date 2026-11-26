@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.322
+# Aktueller Arbeitsstand 3.323
+
+Record, Tabellenzeiger und erster Index sind durch die tatsächlichen frühen Contextstores und einen frisch gestarteten Apply-Lookup im selben eigenen RAM verbunden. 87 Konstruktorfälle / 50 Lookups bestehen mit 1.175 Assertions / 2.325 Original-Modellschritten. Nullkopf stoppt vor Stores, Mode2-Gate0 vor H-/Headreads. Der Kopf wird nicht entnommen; Mode1/2 enden vor ihrer weiteren Konstruktion. [Nachbau und Grenzen](CONTEXT-SOURCES.md).
+
+C+1Ch ist gemappt, unverändert und ungelesen; S/G und Q-Daten sind ungemappt. Keine vollständige Applybereitschaft, K→C-, Lease-, Cache-/DMA- oder RF-Aussage. Elf unveränderliche Dateien plus vier historische Dokumentversionen aus3.322, alle 256 Exporte und 60 Gesamtcheckpoints erhalten. Fünf lesende Reviews; keine Änderung alter C-Quellen, Engines oder Images.
+
+Online-Recherche wurde ausdrücklich erlaubt und durchgeführt. [Primärquellenbericht](ONLINE-RF-SOURCES.md): mwlwifi enthält ein10-MHz-Enum, aber in der geprüften Version keinen entsprechenden Kanal-Switchpfad. Cisco nennt2702 als Snifferplattform; die konkrete IOS-/Export-/Passivkompatibilität sowie5900MHz/10MHz bleiben ungeprüft. Die lokalen Tests selbst verwenden kein Netzwerk. COM15, Hardwarezugriff, Firmwaretransfer, AP-Neustart und Push bleiben ohne gesonderte ausdrückliche Zustimmung ausgeschlossen. Letzter nativer AP-Test3.298, vollständige Original-Recovery3.299b.
+
+# Offline-Arbeitsstand 3.322
 
 Der C-Linkpool ist mit zwölf nominalen Knoten und Stride 5EF8h gebunden; der A-Workerbereich umfasst nominal 128 Positionen mit Stride 978h. Reiner Linker und zwölf Pop-/Pushpräfixe sind geprüft. Head-/Linktopologie wird wiederhergestellt, Popstatus C+0Ch bleibt 1. Keine vollständige Contextinitialisierung oder Live-Aliasfreiheit abgeleitet. [Nachbau und Grenzen](CONTEXT-DOMAINS.md).
 

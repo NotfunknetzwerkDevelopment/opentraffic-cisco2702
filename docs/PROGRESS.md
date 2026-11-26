@@ -233,3 +233,12 @@ Ein Poolzyklus und 50 Clampfälle bestehen mit 520 Hauptassertions / 1.018 Origi
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.
+
+
+## Arbeitsstand 3.323: Contextquellen und Online-Primaerrecherche
+
+87 Konstruktorfaelle und 50 frisch gestartete fruehe Apply-Lookups bestehen mit 1.175 Assertions / 2.325 Original-Modellschritten. Record/Tabelle/Index gelangen tatsaechlich ueber die gerade konstruierten C-Felder zum Q-Zeiger. Mode0 endet nach dem ersten Indexstore, Mode1/2 vor weiterer Konstruktion; Nullkopf und Gate0 bleiben getrennt. H+24 wird nicht entnommen. C+1C ist gemappt, unveraendert und ungelesen, S/G/Q-Daten sind ungemappt. Keine vollstaendige Initialisierung, K-zu-C-, Lease-, Cache-/DMA- oder RF-Freigabe. [Details](CONTEXT-SOURCES.md).
+
+Fuenf lesende Fachreviews; vier unabhaengige Modellwiederholungen. Alle alten C-/Engine-/Imagebytes, 256 Exporte, 60 Gesamtcheckpoints sowie elf unveraenderliche Dateien und vier historische Dokumentversionen aus3.322 erhalten. Kein neuer Gesamtcheckpoint oder nativer AP-Test.
+
+Neu ausdruecklich erlaubte Online-Recherche: primaerer mwlwifi-Code unterscheidet das10-MHz-Makro vom tatsaechlichen20/40/80/160-Switch. Cisco dokumentiert2702-Sniffer und einen autonomen IOS-Captureexport. Konkretes Image, Exportformat, passiver Zustand und5900MHz/10MHz sind damit noch nicht nachgewiesen. [Quellen und Grenzen](ONLINE-RF-SOURCES.md). Keine Hardware, COM15, Uebertragung, Neustart oder Push.
