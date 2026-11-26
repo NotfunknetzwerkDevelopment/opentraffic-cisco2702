@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.318
+# Aktueller Offline-Arbeitsstand 3.319
+
+Die niedrige Benachrichtigung ist konkret gebunden: 1F7C→OR20h in2D0E8→Übernahme/Löschen→Bit20h-Handler4E58. Frühere Dispatchbits4/8/10 haben Vorrang; ihre Callees werden nicht übersprungen. Reine RAM-Abbruchpfade des Handlers kehren echt zurück, der aktive Pfad hält vor Read4ED8/8000A300. [Nachbau und Grenzen](COMMAND-NOTIFICATION.md).
+
+40 Maskenszenarien, sechs Gatefälle und eine späte sequenzielle Injektion bestehen mit476 Assertions/1182 ARM-Schritten. Posting/Take/Dispatch starten separat nach beziehungsweise vor unbetretenen CPSR-/Thumb-/MMIO-Grenzen. Keine Atomizität, Weck-/Threadsemantik, Ereigniszählung oder Requestgeneration abgeleitet. Gatefelder30732/30731 gegenüber303D2/303D7 sind eigene Vorgaben, nicht die Hauptstores aus3.317.
+
+Keine direkte20h→Apply-Kette, RF-/MHz-/Passiv-/DMA-/Taktfunktion bewiesen. Alte C/Engines/Images/Belege,256 Exportsnapshots und60 Gesamtcheckpoints erhalten; fünf lesende Reviews. Keine Hardware, COM15, Netzwerkanfrage, Übertragung, Neustart oder Push. Letzter nativer AP-Test3.298, vollständige Original-Recovery3.299b.
+
+# Offline-Arbeitsstand 3.318
 
 Eine konkrete bedingte Callbackkante verbindet RFmain mit dem Selektorleser: Installation E0=59EC, RF-Aufruf aus E0, B8-Eingang und D1002448→303D6→D10023D0. Vorherige Helfer und MMIO bleiben unbetreten; der Consumer startet separat. Das Installfragment setzt zugleich303D6=0. Mehrere spätere Schreiber verhindern eine dauerhafte Requestidentität. [Nachbau und Grenzen](RF-PARAMETER-CALLBACK.md).
 

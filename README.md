@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.318
+## Aktuelle Offline-Weiterentwicklung: 3.319
 
-Ein ursprünglich registrierter RF-Callback erreicht bedingt einen konkreten Leser des Selektors aus 3.317. Bankwahl und erste Parameterweitergabe sind bis vor einen MMIO-Store geprüft: 54 Selektorblätter und 72 Consumerfälle, 553 Assertions. Die vollständige RF-Ausführung und echte Laufzeitparameter bleiben offen.
+Die niedrige Benachrichtigung des Commandzweigs ist bis zum Verbraucher und Bit-20h-Handler gebunden. 40 Maskenszenarien, sechs Gatefälle und eine späte RAM-Injektion bestehen mit 476 Assertions. Der Handler kann ohne MMIO zurückkehren; der aktive Pfad hält vor dem ersten Read. Ganze IRQ-/Thread- und RF-Ausführung bleiben offen.
 
-[RF-Callback und Parameterbank](docs/RF-PARAMETER-CALLBACK.md) · [Cisco-Requestfelder 3.317](docs/CISCO-RF-REQUEST.md) · [Externer 10-MHz-Quellpfad](docs/RF-10MHZ-SOURCE.md). Commandnummern, Selektoren und Bankoffsets sind keine MHz-Nachweise. RF-/DMA-Steuerung, passiver Zustand, echte stabile Empfangsbytes und Sampletakt bleiben offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
+[Pendingmaske und Dispatch](docs/COMMAND-NOTIFICATION.md) · [RF-Callback und Parameterbank](docs/RF-PARAMETER-CALLBACK.md) · [Cisco-Requestfelder](docs/CISCO-RF-REQUEST.md). Die Meldung bestätigt keine Requestgeneration, RF-Annahme oder wirksame 5900-/10-MHz-Parameter. RF-/DMA-Steuerung, passiver Zustand, echte stabile Empfangsbytes und Sampletakt bleiben offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

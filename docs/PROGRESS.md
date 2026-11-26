@@ -206,6 +206,12 @@ Installationsstore E0=59EC, RF-Aufruf und bedingter Parameterpfad zum aktuellen3
 
 Fünf lesende Spezialreviews prüfen Quelle, Tabellenoracles und Aussagegrenzen. Mirror D35A1E88 und Apply-State D35557F0 sind weiterhin verschiedene Datenquellen; Chan-/BW-Loggertext ist kein Callback oder MHz-Nachweis. Alte C/Engines/Images/Belege,256 Exportsnapshots und60 Gesamtcheckpoints erhalten. Keine Hardware, Netzwerkanfrage oder Push. [Nachbau und Grenzen](RF-PARAMETER-CALLBACK.md).
 
+## Offline-Arbeitsstand 3.319: Pendingmaske und bedingter Handler
+
+Die niedrige Meldung20h ist an Pendingwort2D0E8, dessen Übernahme/Löschung und Handler4E58 gebunden. Separate RAM-Fragmente prüfen OR, alte/neue Masken und echte Gate-Rücksprünge; aktive Wege stoppen vor MMIO. 40 Maskenszenarien, sechs Gatefälle und eine späte Injektion bestehen mit476 Assertions/1182 ARM-Schritten. Gleiche Bits koaleszieren rechnerisch; IRQ-/Wake-/Wait-/Atomizitäts- oder Requestidentitätsbeweise folgen daraus nicht.
+
+Fünf lesende Spezialreviews prüfen die Kette. Korrekte Thumbziele26BED/26BA5 sind numerisch gebunden, Calls bleiben unbetreten. Kein durchgehender20h→RF-Apply-Nachweis. Alte C/Engines/Images/Belege und60 Gesamtcheckpoints erhalten, keine Hardware, Netzwerkanfrage oder Push. [Nachbau und Grenzen](COMMAND-NOTIFICATION.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.
