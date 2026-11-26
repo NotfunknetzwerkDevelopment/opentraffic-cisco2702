@@ -1,4 +1,12 @@
-# Aktueller Arbeitsstand 3.326
+# Aktueller Arbeitsstand 3.327
+
+Neue separate Offline-CLI für OTSH→Snapshot/GN/BTP→ITS-Rohkopf mit zwingendem Profil cdd-1.3.1-uper. Altes Replayobjekt unverändert eingebettet; zweite exklusive Appkopie aus demselben privaten Record gegen Grenzen/Recordhash/alten Scratch-Appdigest geprüft. Beide Modelle und ihre Budgets/Handles sind getrennt. Eigenes Snapshot-Test-ELF zusätzlich im Repository gesichert; synthetisches Beispiel ausführbar. [Nachbau und Vertrag](REPLAY-PDU.md).
+
+19 Positive /43 erwartete Abweisungen /neun CLI-Fälle,196 Assertions. Positive Ketten summieren66248 Snapshot-/988 PDU-Schritte, ohne zusätzliche alte Vergleichs- oder CLI-Aufrufe. SharedBuffer-Gate nach zwei konkreten Reviewbefunden korrigiert: nativer Brandtest über gebundenen intrinsischen Backingstore-Getter; fremde Kontexte und verdeckte buffer-Eigenschaften geprüft. Vorquellen/Erstbericht erhalten. Die direkte alte3.311-API bleibt historisch unverändert.
+
+16 unveränderliche Dateien plus vier historische Dokumentversionen aus3.326,alle256 Exporte/60 Checkpoints erhalten; fünf lesende Reviews. Testbeleg vor Dokumentupdates unverändert, frische Erhaltung danach separat. Keine C-/Engineänderung oder neue native AP-Ausführung. Quelle und Rohheader ohne CAM-/Authentizitäts-/RF-Aufwertung. Online-Primärquellen genutzt; Tests ohne Netzwerk. Kein COM15, Transfer, AP-Neustart oder Push; letzter nativer AP-Lauf3.298, vollständige Original-Recovery3.299b.
+
+# Arbeitsstand 3.326
 
 Radiofeldrollen LBE/TuneLBE/TuneRBE/RBE und TuneStep/TuneErr sind jetzt an Originalreads und Diagnoseargumente gebunden. Bounds bleiben unsigned, Spanne bis00555554h. Die A32-Helfer26FD4/270C8 berechnen Quotient/Rest tatsächlich mit Rückkehr, ohne Registerpresets; Nullteiler ist ein separat geprüfter Originalsonderpfad. Der Schrittabschnitt führt echte Helperaufrufe bisDE98 oder Diagnosekante aus. [Nachbau und Grenzen](RADIO-VALIDATOR.md).
 

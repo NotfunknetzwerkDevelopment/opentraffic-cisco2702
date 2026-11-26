@@ -271,3 +271,14 @@ Die bislang nur gehashten Rollentexte sind nun an ursprüngliche Feldreads und D
 Die statische Dwell-Spur verbindet Produzent,72-Byte-Kopierargumente, Dispatcher und Wrapper+4 mit dem registrierten Callback. Eine zusammenhängend ausgeführte Allokations-/Kopier-/Loggerkette und J=T sind daraus nicht abgeleitet. Physische Einheit, RF,5900MHz/10MHz und Sampletakt bleiben offen. [Nachbau und Grenzen](RADIO-VALIDATOR.md).
 
 Fünf lesende Fachreviews. Alle älteren Belege,14 unveränderliche Dateien plus vier historische Dokumentversionen aus3.325,256 Exporte und60 Gesamtcheckpoints erhalten. Keine Änderung alter C-/Engine-/Imagebytes oder native AP-Ausführung. Online-Primärrecherche erlaubt; Modellprogramme ohne Netzwerk. Kein COM15, Transfer, Neustart oder Push.
+
+
+## Arbeitsstand 3.327: Nutzbares Offline-Replay mit Rohkopf
+
+Neuer separater Adapter und CLI verknüpfen die bestehenden Modelle nur bei ausdrücklich deklariertem UPER/CDD-Profil. Ein privater Record speist das alte frische Replay; eine zweite eigene Appkopie aus derselben Snapshotspanne wird gegen Grenzen, Recordhash und den tatsächlichen Scratch-Appdigest abgeglichen. Alte Replayausgabe vollständig unverändert eingebettet, neue Rohansicht und Modellbudgets getrennt. Beide eigenen Modell-ELFs plus synthetisches Beispiel im Repository vorhanden. [Beispielaufruf](REPLAY-PDU.md).
+
+19 Erfolge,43 erwartete Abweisungen und neun CLI-Fälle mit196 Assertions. Die19 positiven Ketten summieren66248 Snapshot-/988 PDU-Schritte; zusätzliche alte Vergleichsläufe und CLI-Aufrufe sind nicht darin enthalten. App0..5 bleiben GN-erfolgreich und ergeben erst am Rohkopf Trunkierung. Profile werden nicht aus Ports oder Version/ID gewählt. Kein CAM-/Body-/Authentizitätsnachweis.
+
+Zwei konkrete Reviewbefunde am neuen SharedBuffer-Gate behoben: fremde JavaScript-Kontexte umgingen instanceof; eine eigene buffer-Eigenschaft konnte anschließend den Backingstore verdecken. Der gebundene intrinsische Getter und native Brandtest weisen diese Fälle jetzt vor Kopie ab, ohne eigene Getter auszuführen. Beide Vorstände, Ersttestscript und Erstbericht erhalten. Alte3.311-Dateien bleiben bytegleich und behalten ihre damalige direkte API-Grenze.
+
+Fünf lesende Fachreviews; kein neuer Compilerbuild, keine C-/Engineänderung. Testbericht mit damaligen Dokumenthashes unverändert, frische Erhaltung nach Dokumentupdates separat. Alle16 unveränderlichen Dateien plus vier historischen Dokumentversionen aus3.326,256 Exporte und60 Checkpoints erhalten. Kein AP-Test, COM15, Transfer, Neustart oder Push. Online-Primärrecherche erlaubt, Modell-/CLI-Tests ohne Netzwerk; RF/5900MHz/10MHz/Sampletakt/Livebesitz weiterhin offen.

@@ -1,0 +1,119 @@
+{
+  "work_milestone": "3.327",
+  "created_utc": "2026-11-26T17:25:27.058Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "online_primary_research": true,
+  "files": [
+    {
+      "path": "src/analysis/pdu_record_replay_3_327.mjs",
+      "bytes": 4888,
+      "sha256": "b4558a3d2132e0f226a7b493cb42013bf05bd819eb4754ea7144779f0089474d"
+    },
+    {
+      "path": "src/analysis/replay_snapshot_pdu_3_327.mjs",
+      "bytes": 2296,
+      "sha256": "0ca36a5cc51a222ed2e9641512992ddf2f2e37ec8b95b8e8948b5df661452d5f"
+    },
+    {
+      "path": "src/analysis/check_pdu_record_replay_3_327.mjs",
+      "bytes": 14320,
+      "sha256": "d6598da194e966681fd46a506a0fad6da7ac3066744c824063857ac3108ef549"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_327.mjs",
+      "bytes": 1759,
+      "sha256": "6dd10ec4d3247802c5677754d000f7ad624e76162ae4770cf254fa934408955e"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 35738,
+      "sha256": "70eb9d50991e190505a550901c9f60b89c57ee9c1bdc2c7b2244980a217e8d2f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7569,
+      "sha256": "b619d82bfeda9624e088faf02753fc9947e7bb26d5b08f0d7a0a4a595446be50"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 42645,
+      "sha256": "32770d5a7df6ee72473eaaa43a9358b58c61dbcb5a3976c734fe10af8c645b39"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 40703,
+      "sha256": "5b3954598c011105755025ee4595490edb4a38d6257b7b8a0607f3c584ea266c"
+    },
+    {
+      "path": "docs/REPLAY-PDU.md",
+      "bytes": 7564,
+      "sha256": "54503050d3855774743292bff682d42a26238de3faa0d5287312864c29597d41"
+    },
+    {
+      "path": "firmware/offline-tests/snapshot-shb-3.310.elf",
+      "bytes": 83060,
+      "sha256": "ea0b2005119c7f271ab39af716373fe29e0d30678e86c35bd968c6cbb5b6803a"
+    },
+    {
+      "path": "evidence/pdu-record-replay-3.327.json",
+      "bytes": 61067,
+      "sha256": "2aefe67898579f69dde027d2b6a9445cbe15e321611986eb8af6bb462df20d95"
+    },
+    {
+      "path": "evidence/pdu-record-replay-initial-3.327.json",
+      "bytes": 60602,
+      "sha256": "2bf16bae41bdd7afb04ed0a43c71f8566824131d4914c54c78f09428e9c6d69f"
+    },
+    {
+      "path": "evidence/preservation-3.327.json",
+      "bytes": 44752,
+      "sha256": "a60c20a2a710a00436e3f680681a400b83670cf584251e02d696a91db13e8917"
+    },
+    {
+      "path": "evidence/status-3.327.json",
+      "bytes": 1172,
+      "sha256": "5607cd61253bcebf6e8b33fa3aa197d9a34d313c47b826ade5e23fad99902646"
+    },
+    {
+      "path": "evidence/replay-pdu-corrections-3.327.json",
+      "bytes": 2469,
+      "sha256": "5a9c4c6446491ba784d95d678b483e1b702afe1fd7004ccff1b939037ebcacf9"
+    },
+    {
+      "path": "evidence/replay-pdu-primary-sources-3.327.json",
+      "bytes": 900,
+      "sha256": "9e54f51e407663ea0509109bcb797ddf8ed06dcb58d9658fd6d934e77faccb2f"
+    },
+    {
+      "path": "evidence/pdu-record-replay-example-3.327.json",
+      "bytes": 1841,
+      "sha256": "b4a0dbf08ef95143fe44817ae86b889358cdbb49534f09cb149f9992089dc554"
+    },
+    {
+      "path": "evidence/synthetic-pdu-record-3.327.otsh",
+      "bytes": 258,
+      "sha256": "31c042c23b72a371650157f54d93a84dcddbcd6de320853971fbbfa16c1bb428"
+    },
+    {
+      "path": "evidence/pdu_record_replay-before-shared-brand-3.327.mjs.snapshot",
+      "bytes": 4733,
+      "sha256": "a7d5900f7045ad9822ec1c10b1cf21ccefc1e59e536e4ef2cf92b549bfd674e6"
+    },
+    {
+      "path": "evidence/pdu_record_replay-before-intrinsic-buffer-3.327.mjs.snapshot",
+      "bytes": 4735,
+      "sha256": "acd0bbddeee0074be438a191caa14334fbafc1414a72941640e19eb30b283c4f"
+    },
+    {
+      "path": "evidence/check_pdu_record_replay-initial-3.327.mjs.snapshot",
+      "bytes": 13105,
+      "sha256": "3149117bd3451d4eef719c8d96fab94e24755742eb3a7512adf9e7ee6da8690e"
+    },
+    {
+      "path": "evidence/independent-review-3.327.json",
+      "bytes": 6227,
+      "sha256": "059048a3f2410c584cb503d182f221c9eedf69969ddcf394bd8288f0a1c4846b"
+    }
+  ]
+}

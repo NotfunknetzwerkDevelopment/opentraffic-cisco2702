@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.326
+## Aktuelle Weiterentwicklung: 3.327
 
-Die ursprünglichen Radio-Feldrollen sind über Vergleichsinstruktionen und Diagnoseargumente gebunden. Quotient und Rest entstehen im Modell aus wirklich ausgeführten Originalhelfern mit echter Rückkehr. 5.746 Hauptassertions / 34.858 Schritte sowie 374 eigene Opcodefälle / 1.012 Assertions bestehen. Getrennte Startkontexte, offene Validatorphasen und fehlende physische Einheit bleiben ausdrücklich erhalten.
+Ein neues Offline-Replay liest den eigenen ITS-Rohkopf aus OTSH-Dateien mit ausdrücklich gewähltem UPER-Profil. 19 Positivfälle,43 Abweisungen und neun CLI-Fälle bestehen mit196 Assertions. Beide Modell-ELFs und ein synthetisches Beispiel sind im Repository verfügbar; alte Replay-Ausgaben bleiben unverändert eingebettet. Die neue API weist auch SharedBuffer aus fremden Kontexten und mit verdeckter buffer-Eigenschaft vor der Kopie ab.
 
-[Radio-Validator und Rechenhelfer](docs/RADIO-VALIDATOR.md) · [ITS-Kopfleser](docs/ITS-PDU-HEADER.md) · [Profilquellen](docs/PROFILE-SOURCES.md). Online-Recherche ist erlaubt: [Primärquellen](docs/ONLINE-RF-SOURCES.md) unterscheiden ein 10-MHz-Enum ohne entsprechenden Hostpfad vom dokumentierten Cisco-Snifferpfad für eine spätere Referenzmessung. Konkrete Imagekompatibilität, vollständig passiver Zustand, RF-/DMA-Steuerung, echte Empfangsdaten und 5900 MHz / 10 MHz sind weiterhin unbelegt. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware, Übertragung, Neustart oder Push.
+[Replay mit Beispielaufruf](docs/REPLAY-PDU.md) · [Radio-Validator](docs/RADIO-VALIDATOR.md) · [ITS-Kopfleser](docs/ITS-PDU-HEADER.md). Online-Recherche ist erlaubt: [Primärquellen](docs/ONLINE-RF-SOURCES.md) unterscheiden ein 10-MHz-Enum ohne entsprechenden Hostpfad vom dokumentierten Cisco-Snifferpfad für eine spätere Referenzmessung. Konkrete Imagekompatibilität, vollständig passiver Zustand, RF-/DMA-Steuerung, echte Empfangsdaten und 5900 MHz / 10 MHz sind weiterhin unbelegt. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware, Übertragung, Neustart oder Push.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

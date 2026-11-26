@@ -1,0 +1,54 @@
+{
+  "work_milestone": "3.327",
+  "created_utc": "2026-11-26T17:21:26.859Z",
+  "hardware_access": false,
+  "preserved_sources": [
+    "evidence/pdu_record_replay-before-shared-brand-3.327.mjs.snapshot",
+    "evidence/pdu_record_replay-before-intrinsic-buffer-3.327.mjs.snapshot",
+    "evidence/check_pdu_record_replay-initial-3.327.mjs.snapshot"
+  ],
+  "initial_report": "evidence/pdu-record-replay-initial-3.327.json",
+  "findings": [
+    {
+      "reported_by": "/root/rx_lifetime",
+      "finding_de": "Ein SharedArrayBuffer aus fremdem vm-Kontext umging instanceof und erreichte schon die Recordpruefung.",
+      "resolution_de": "Native util.types-Brandpruefung ergaenzt; echter gueltiger Fremdrealm-Record als Gegenfall.",
+      "resolved": true
+    },
+    {
+      "reported_by": "/root/independent_qa",
+      "confirmed_by": "/root",
+      "finding_de": "Ein gueltiger SAB-Record mit eigener normaler buffer-Eigenschaft wurde trotz tatsaechlich geteiltem Backingstore akzeptiert.",
+      "observed_before_fix": {
+        "real_backing_shared": true,
+        "reported_buffer_property_shared": false,
+        "result_ok": true
+      },
+      "resolution_de": "Gebundener intrinsischer TypedArray.buffer-Getter liest echten Backingstore; danach nativer Brandtest. Eigene Getter werden nicht ausgefuehrt.",
+      "resolved": true
+    }
+  ],
+  "counts_before": {
+    "positives": 18,
+    "rejections": 42,
+    "CLI": 9,
+    "assertions": 193
+  },
+  "counts_after": {
+    "positives": 19,
+    "rejections": 43,
+    "CLI": 9,
+    "assertions": 196
+  },
+  "additional_test_precision_de": "CLI-Header-/FCS-Fehler pruefen nun auch die unveraenderten C-Statuswerte -502/-206.",
+  "legacy_3_311_unchanged": true,
+  "scope_de": "Die Korrekturen schuetzen den neuen Adapter. Direkte historische3.311-API wurde nicht geaendert.",
+  "actual_concurrent_mutation_tested": false,
+  "RF_or_lease_proven": false,
+  "preserved_sha256": {
+    "evidence/pdu_record_replay-before-shared-brand-3.327.mjs.snapshot": "a7d5900f7045ad9822ec1c10b1cf21ccefc1e59e536e4ef2cf92b549bfd674e6",
+    "evidence/pdu_record_replay-before-intrinsic-buffer-3.327.mjs.snapshot": "acd0bbddeee0074be438a191caa14334fbafc1414a72941640e19eb30b283c4f",
+    "evidence/check_pdu_record_replay-initial-3.327.mjs.snapshot": "3149117bd3451d4eef719c8d96fab94e24755742eb3a7512adf9e7ee6da8690e",
+    "evidence/pdu-record-replay-initial-3.327.json": "2bf16bae41bdd7afb04ed0a43c71f8566824131d4914c54c78f09428e9c6d69f"
+  }
+}
