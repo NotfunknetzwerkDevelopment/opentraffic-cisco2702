@@ -188,6 +188,12 @@ Der Originalconsumer ist von929BCC bis vor92A274 mit eigenständig injizierten D
 
 Fünf Spezialagenten bleiben eingesetzt; nach Abschluss der CPU-Metadatenbelege liegt die neue Priorität auf RF-/DMA-Steuerung und konkreten lesenden Messvoraussetzungen. Alte C/Engines/Images/Belege und60Gesamtcheckpoints erhalten, keine Hardware-/Netzwerk-/Pushaktion. [Nachbau](RX-DONE-TRACKING.md).
 
+## Offline-Arbeitsstand 3.316: RF-Quellpfad und messbarer Engpass
+
+Die Arbeit priorisiert jetzt RF-/DMA-Fragen: Ein bytegebundener lokaler v7-Hostpfad enthält10MHz-Enum/MIB-Setter und W8864-Feldkopie mit lokaler AUTO-Ausnahme.153Dateien/4.755.276Byte, ZIP und Kommentarcommit sind frisch gehasht;23Bereiche/419Auditassertions und2Eingabeabweisungen bestehen. Kein Driverbuild oder Hardwarecommand. Getters/SUCCESS, C-Bitfelder, SSU und externe DMA-Layouts bleiben ausdrücklich ohne Cisco-/RF-Wirkungsnachweis.
+
+Ein konkreter späterer Messplan benennt drei lesende Entscheidungsfragen und getrennte Passiv-/Transport-/Frame-/RF-/Zielparametergates. Fehlende Capturemöglichkeit wird nicht durch erfundene Kommandos ersetzt. Erste eigene Textanker wurden korrigiert und separat erhalten. Alte C/Engines/Images/Belege und60Gesamtcheckpoints unverändert, keine Hardware-/Netzwerk-/Pushaktion. [Quellaudit](RF-10MHZ-SOURCE.md) · [Messplan](RF-MEASUREMENT-PLAN.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

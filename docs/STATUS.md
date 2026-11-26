@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.315
+# Aktueller Offline-Arbeitsstand 3.316
+
+Lokaler externer v7-Hostpfad für10MHz im vorgesehenenW8864-Zweig gebunden: Enum1, MIB-Setter und lokale ChannelFlags-Feldkopie; nurAUTO wird im geprüften Kanalsteller ersetzt. ZIP/Kommentarherkunft und alle153Dateien frisch gehasht;23Quellbereiche/10eigene skalare Kontrollen/419Auditassertions plus2Eingabeabweisungen. Kein C-/Kernelbuild oder Treiber-/Hardwarecommand ausgeführt. [Quellnachweis](RF-10MHZ-SOURCE.md).
+
+MIB-/Shadowgetter sind keine wirksame RF-Rücklesung, Wrapper-SUCCESS keine Annahmegarantie. Bitfeld-/Endian-/Cisco-ABI, passiverRX,5900MHz und Sampletakt offen. SSU-Dump mutiert Speicher; externe DMA-/Deskriptorverträge sind nicht Cisco-D80. [Konkreter späterer Messplan](RF-MEASUREMENT-PLAN.md) trennt Bestandsaufnahme, Passivzustand, stabile reale Kopie, Frame und RF. Er erteilt keine Hardwarefreigabe.
+
+Alte C/Engines/Images/Belege,256Exportsnapshots und60Gesamtcheckpoints erhalten; keine Hardware-/COM15-/Netzwerk-/Transfer-/Neustart-/Pushaktion. Letzter nativer AP-Test3.298, vollständige Original-Recovery3.299b. Weiterhin kein funktionsfähiger Funkempfänger. Historische Abschnitte bleiben erhalten.
+
+# Offline-Arbeitsstand 3.315
 
 Originalconsumer929BCC läuft unter eigenständigen synthetischen Done-Vorgaben bis vor BL92A274: Slotclear/Cursor, D-/P-Schutzverweise, Markerwechsel, Kennung und T-Rückgabe. Ref1 sowie P24/P34 bleiben im Präfix erhalten. Der Consumerframe bleibt aktiv; kein Nachfüller, vollständiger Consumer oder Headerdecode wird ausgeführt. [Nachweis](RX-DONE-TRACKING.md).
 

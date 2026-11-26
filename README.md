@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.315
+## Aktuelle Offline-Weiterentwicklung: 3.316
 
-Der Original-Done-Consumer ist nun mit eigenständig injizierten Metadaten bis vor den Nachfülleraufruf verbunden: Slotclear, Schutzprüfungen, Markerwechsel und frühe Trackingrückgabe sind im RAM-Modell ausgeführt. Die Paketreferenz bleibt 1. Dieser Nachweis erzeugt keine Verbindung von Free-Publikation zu Hardwarecompletion oder Empfang.
+Die lokale Marvell-v7-Quelle enthält einen ausdrücklichen 10-MHz-Hostsoftwarepfad im vorgesehenen W8864-Zweig. Herkunft, MIB-Setter und lokale Kanalparameterweitergabe sind geprüft. Compiler-/Wirelayout, Cisco-ABI, Firmwareannahme und tatsächliche RF-Wirkung bleiben offen. Getter lesen MIB-Daten; SUCCESS bestätigt hier keinen wirksamen Empfangsmodus.
 
-[Done-Tracking und Grenzen](docs/RX-DONE-TRACKING.md) · [Vollständiger Nachfüller 3.314](docs/RX-FREE-PUBLISH.md) · [C-API](docs/OFFLINE-SNAPSHOT-API.md). 96 Hauptfälle, 16 Grenzen und zwei beschädigte T-Kontrollen: 1.209 Assertions/9.646 Schritte. D/Payload bleiben ungemappt; CPU-Cache/DMA, Livekopie und RF offen. C/Engines/Images und 60 Gesamtcheckpoints erhalten, keine Hardware oder Push. Die nächste Priorität liegt auf RF-/DMA-Steuerung und belastbaren Messvoraussetzungen.
+[RF-Quellnachweis und Grenzen](docs/RF-10MHZ-SOURCE.md) · [Späterer Messplan](docs/RF-MEASUREMENT-PLAN.md) · [Done-Präfix 3.315](docs/RX-DONE-TRACKING.md). 153 externe Dateien/23 Quellbereiche/419 Auditassertions und zwei Eingabeabweisungen geprüft; kein Treiber oder Hardwarebefehl ausgeführt. RF-/DMA-Steuerung, passiver Zustand und echte stabile Empfangsbytes sind jetzt der Schwerpunkt. C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

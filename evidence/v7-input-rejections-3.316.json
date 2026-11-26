@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "work_milestone": "3.316",
+  "checks": 2,
+  "rejections": [
+    {
+      "expected_error": "Unbekanntes Quellarchiv",
+      "observed_error": "Unbekanntes Quellarchiv"
+    },
+    {
+      "expected_error": "Unbekanntes Quelleninventar",
+      "observed_error": "Unbekanntes Quelleninventar"
+    }
+  ],
+  "external_files_modified": false,
+  "hardware_access": false,
+  "invalid_inputs": [
+    {
+      "type": "ZIP",
+      "bytes": 1056305,
+      "fill_byte": 0,
+      "sha256": "cd63868bc8a0eb17c57f2aa96ac6131b1b426e34dddc8592a7c7ae74df70bd5e"
+    },
+    {
+      "type": "inventory",
+      "bytes": 3,
+      "content_utf8": "{}\n"
+    }
+  ],
+  "source_sha256": {
+    "src/analysis/audit_v7_rf_3_316.mjs": "7713159a8cf7e43459ec2380e7767241927ad66711a15cc94f9e5437b4ddd6f4",
+    "src/analysis/check_v7_inputs_3_316.mjs": "c686d98103a0b2f2f504d82059dd7a329c40eb52c3437be9c637275613196c8a"
+  }
+}
