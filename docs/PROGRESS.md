@@ -212,6 +212,12 @@ Die niedrige Meldung20h ist an Pendingwort2D0E8, dessen Übernahme/Löschung und
 
 Fünf lesende Spezialreviews prüfen die Kette. Korrekte Thumbziele26BED/26BA5 sind numerisch gebunden, Calls bleiben unbetreten. Kein durchgehender20h→RF-Apply-Nachweis. Alte C/Engines/Images/Belege und60 Gesamtcheckpoints erhalten, keine Hardware, Netzwerkanfrage oder Push. [Nachbau und Grenzen](COMMAND-NOTIFICATION.md).
 
+## Offline-Arbeitsstand 3.320: hoher Handoff und 40-Byte-Kopie
+
+Die hohe Übergabe ist als Ready-/Argument-/Datenkante gebunden: D3555A92 undD35E9EB0, danach getrennt gestartete Kopie40BytesD35A1E88→D34F1AAC. Die niedrige20h-Meldung ist ein anderer Pfad. Fünf Gates, zwei Argumentpräfixe,16 unveränderliche Kopien und fünf sequenzielle Quelländerungen bestehen mit339 Hauptassertions/692 Originalschritten. Die eigene enge IA-Blockerweiterung besteht32 Fälle/64 Assertions; alte Engines bleiben bytegleich.
+
+Ready wird vor dem ersten Load gelöscht;16+16+8Bytes werden kopiert, Zeiger enden+32. Geladene Registerbytes bleiben bei kontrollierten Änderungen alt, ohne Race-/IRQ-/DMA-Behauptung. Fünf lesende Spezialreviews prüfen Quelle und Grenzen. Kopieziel und Apply-Context bleiben unverbunden; keine RF-/MHz-/Passiv-/Taktfunktion. Alte Belege und60 Gesamtcheckpoints erhalten; keine Hardware, Netzwerkanfrage oder Push. [Nachbau](MIRROR-HANDOFF.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

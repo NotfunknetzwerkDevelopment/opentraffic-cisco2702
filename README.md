@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.319
+## Aktuelle Offline-Weiterentwicklung: 3.320
 
-Die niedrige Benachrichtigung des Commandzweigs ist bis zum Verbraucher und Bit-20h-Handler gebunden. 40 Maskenszenarien, sechs Gatefälle und eine späte RAM-Injektion bestehen mit 476 Assertions. Der Handler kann ohne MMIO zurückkehren; der aktive Pfad hält vor dem ersten Read. Ganze IRQ-/Thread- und RF-Ausführung bleiben offen.
+Eine zweite hohe Übergabe verbindet Readybyte und Benachrichtigungsargument mit einer ursprünglichen 40-Byte-Mirrorkopie. Getrennte RAM-Fragmente bestehen mit 339 Hauptassertions; die neue eigene IA-Modellerweiterung besteht separat 32 Kontrollen mit 64 Assertions. Helfer-/Threadwirkung und die Verbindung des Kopieziels zum RF-Apply-Context bleiben offen.
 
-[Pendingmaske und Dispatch](docs/COMMAND-NOTIFICATION.md) · [RF-Callback und Parameterbank](docs/RF-PARAMETER-CALLBACK.md) · [Cisco-Requestfelder](docs/CISCO-RF-REQUEST.md). Die Meldung bestätigt keine Requestgeneration, RF-Annahme oder wirksame 5900-/10-MHz-Parameter. RF-/DMA-Steuerung, passiver Zustand, echte stabile Empfangsbytes und Sampletakt bleiben offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
+[Hoher Mirror-Handoff](docs/MIRROR-HANDOFF.md) · [Niedrige Pendingmaske](docs/COMMAND-NOTIFICATION.md) · [RF-Callback und Parameterbank](docs/RF-PARAMETER-CALLBACK.md). Meldung und Kopie bestätigen keine Requestgeneration, RF-Annahme oder wirksame 5900-/10-MHz-Parameter. RF-/DMA-Steuerung, passiver Zustand, echte stabile Empfangsbytes und Sampletakt bleiben offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

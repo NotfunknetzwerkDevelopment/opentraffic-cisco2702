@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.319
+# Aktueller Offline-Arbeitsstand 3.320
+
+Ein eigener hoher Handoff ist gebunden: ReadybyteD3555A92, BenachrichtigungsargumentD35E9EB0 und40Byte-KopieD35A1E88→D34F1AAC. Er ist von Pending20h/2D0EC getrennt. Producer-Readyzweig, Workerpräfix, Gate und Kopie sind separate Modellkontexte; Thumb/C8-CPSR/vorherige Helfer bleiben unbetreten. [Nachbau und Grenzen](MIRROR-HANDOFF.md).
+
+Fünf Gates, zwei Argumentpräfixe,16 stabile Kopien und fünf sequenzielle Quelländerungen bestehen mit339 Assertions/692 Original-Modellschritten. Neue separate IA-Erweiterung:32 eigene Fälle/64 Assertions. Ready wird vor der Kopie gelöscht,40Bytes in16+16+8 geladen/gespeichert, Zeiger enden+32. Kontrollierte Quelländerungen zeigen geladene alte Registerbytes, kein gemessenes Race oder Besitzvertrag.
+
+KopiezielK ist nicht als Apply-StateS oder dessen ausgewählter Context identifiziert. Keine RF-/MHz-/Passiv-/DMA-/Taktfunktion bewiesen. Alte C/Engines/Images/Belege,256 Exportsnapshots und60 Gesamtcheckpoints erhalten; fünf lesende Reviews. Keine Hardware, COM15, Netzwerkanfrage, Übertragung, Neustart oder Push. Letzter nativer AP-Test3.298, vollständige Original-Recovery3.299b.
+
+# Offline-Arbeitsstand 3.319
 
 Die niedrige Benachrichtigung ist konkret gebunden: 1F7C→OR20h in2D0E8→Übernahme/Löschen→Bit20h-Handler4E58. Frühere Dispatchbits4/8/10 haben Vorrang; ihre Callees werden nicht übersprungen. Reine RAM-Abbruchpfade des Handlers kehren echt zurück, der aktive Pfad hält vor Read4ED8/8000A300. [Nachbau und Grenzen](COMMAND-NOTIFICATION.md).
 
