@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.317
+# Aktueller Offline-Arbeitsstand 3.318
+
+Eine konkrete bedingte Callbackkante verbindet RFmain mit dem Selektorleser: Installation E0=59EC, RF-Aufruf aus E0, B8-Eingang und D1002448→303D6→D10023D0. Vorherige Helfer und MMIO bleiben unbetreten; der Consumer startet separat. Das Installfragment setzt zugleich303D6=0. Mehrere spätere Schreiber verhindern eine dauerhafte Requestidentität. [Nachbau und Grenzen](RF-PARAMETER-CALLBACK.md).
+
+Ein Installations-/Dispatchszenario,54 Selektorblätter und72 Consumerfälle bestehen mit553 Assertions/5963 ARM-Schritten. Eigene RO-Tabellen und Runtimewerte; normale Fälle halten nach drei Helferrecheninstruktionen vor Store1F8B8/A0004EF8. Erschöpfung verwendet bewusst zusätzlich gemappte Folgebytes; kein Abweisungs-/Boundsbeweis. Hoher Mirror und separater Apply-State bleiben getrennt, Loggertext ist kein Callback.
+
+Keine neue Engine-/C-/Imageänderung oder native Ausführung. Alte Belege,256 Exportsnapshots und60 Gesamtcheckpoints erhalten; fünf lesende Reviews. Kein Hardware-/COM15-/Netzwerkzugriff, Transfer, Neustart oder Push. Wirksame RF-Parameter,5900/10MHz, Passivzustand, echte Daten/DMA/Kohärenz und Sampletakt bleiben offen. Letzter AP-Test3.298, vollständige Original-Recovery3.299b; kein funktionsfähiger Empfänger.
+
+# Offline-Arbeitsstand 3.317
 
 Die ursprüngliche Cisco-Command-10-Kette ist enger gebunden: PPC-Argumente für 16 Request-/4 Replybytes, tatsächliche Packstores und ARM-Dispatcher/Handler. Header und getrennte unveränderliche Transportkopie sind explizite Testvorgaben, der Wrapper bleibt unbetreten. Der alte Selektor kann eine Umschreibung des Requestbytes auf 4/3/0 auslösen; der spätere Klassifizierer liest den neuen Zustand. [Datenfluss und Nachbau](CISCO-RF-REQUEST.md).
 

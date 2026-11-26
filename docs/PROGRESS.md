@@ -200,6 +200,12 @@ PPC-Command 10 mit 16 Request-/4 Antwortbytes ist über echte Packstores und den
 
 192 Hauptfälle und acht zusätzliche Grenzen: 2.254 Hauptassertions, 6.988 PPC-/14.985 ARM-Schritte. Eine separate eigene Register-Halfword-Erweiterung besteht 18 Fälle/32 Assertions; alte Engines bleiben bytegleich. Fünf lesende Spezialreviews prüfen die Kette. Zwei erste Runnerfehler sind mit Quellständen erhalten; ein Reviewbefund verschärfte die Kontrolle ungültiger Formen. Keine v7-/10-MHz-/5900-MHz- oder RF-Wirkung daraus ableiten. Alte C/Images/Belege, 256 Exportsnapshots und 60 Gesamtcheckpoints erhalten; keine Hardware, Netzwerkanfrage oder Push. [Nachbau und Grenzen](CISCO-RF-REQUEST.md).
 
+## Offline-Arbeitsstand 3.318: bedingte RF-Callbackkante und Parameterbank
+
+Installationsstore E0=59EC, RF-Aufruf und bedingter Parameterpfad zum aktuellen303D6 sind konkret gebunden. Der Consumer und das Selektorblatt laufen mit ausdrücklich synthetischen RAM-Tabellen bis vor dem ersten Store; vorherige Callbackhelfer bleiben unbetreten. Ein Installations-/Dispatchszenario,54 Blattfälle und72 Consumerfälle bestehen mit553 Assertions/5963 ARM-Schritten. Installation setzt den Selektor zugleich0. Sucherschöpfung verwendet Folgebytes; dies ist kein Bounds- oder Abweisungsnachweis.
+
+Fünf lesende Spezialreviews prüfen Quelle, Tabellenoracles und Aussagegrenzen. Mirror D35A1E88 und Apply-State D35557F0 sind weiterhin verschiedene Datenquellen; Chan-/BW-Loggertext ist kein Callback oder MHz-Nachweis. Alte C/Engines/Images/Belege,256 Exportsnapshots und60 Gesamtcheckpoints erhalten. Keine Hardware, Netzwerkanfrage oder Push. [Nachbau und Grenzen](RF-PARAMETER-CALLBACK.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

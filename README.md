@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.317
+## Aktuelle Offline-Weiterentwicklung: 3.318
 
-Der ursprüngliche Cisco-Command 10 ist vom PPC-Aufruf über die Requestfelder bis zum ARM-Handler gebunden. 192 Hauptfälle und acht zusätzliche Grenzen prüfen Originalcode in getrennten RAM-Modellen: Der ARM kann den Selektor vor der Ablage verändern. Header und Transportkopie sind ausdrückliche Testvorgaben. 2.254 Hauptassertions sowie 18 eigene Erweiterungskontrollen mit 32 Assertions bestehen.
+Ein ursprünglich registrierter RF-Callback erreicht bedingt einen konkreten Leser des Selektors aus 3.317. Bankwahl und erste Parameterweitergabe sind bis vor einen MMIO-Store geprüft: 54 Selektorblätter und 72 Consumerfälle, 553 Assertions. Die vollständige RF-Ausführung und echte Laufzeitparameter bleiben offen.
 
-[Cisco-Feldkette und Nachbau](docs/CISCO-RF-REQUEST.md) · [Externer 10-MHz-Quellpfad](docs/RF-10MHZ-SOURCE.md) · [Späterer Messplan](docs/RF-MEASUREMENT-PLAN.md). Command 10 ist keine 10-MHz-Bedeutung; eine gemeinsame Cisco-/v7-ABI und wirksame RF-Parameter bleiben unbelegt. RF-/DMA-Steuerung, passiver Zustand und echte stabile Empfangsbytes sind weiter offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
+[RF-Callback und Parameterbank](docs/RF-PARAMETER-CALLBACK.md) · [Cisco-Requestfelder 3.317](docs/CISCO-RF-REQUEST.md) · [Externer 10-MHz-Quellpfad](docs/RF-10MHZ-SOURCE.md). Commandnummern, Selektoren und Bankoffsets sind keine MHz-Nachweise. RF-/DMA-Steuerung, passiver Zustand, echte stabile Empfangsbytes und Sampletakt bleiben offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 
