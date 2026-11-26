@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.312
+# Aktueller Offline-Arbeitsstand 3.313
+
+Die Original-Cacheablage und vollständige Cache-Hit-Entnahme teilen unveränderten Modell-RAM zwischen getrennt gestarteten Callern. `8EE048→8EE050` und `924A78→61E010→924A80` führen die tatsächlichen Helfer-/Entnahmerücksprünge aus. Referenz1→0→1, Countn→n+1→n und Rückgabe desselben P; die äußeren RX-Funktionen bleiben unvollständig. [Nachlauf und Nachbau](RX-CACHE-CYCLE.md).
+
+168 Grundzyklen, zwei vollständige LIFO-Sequenzen, 14 Grenzfälle, drei Countpräfixe und vier getrennte beschädigte Cachekontrollen bestehen: 4.499 Assertions/39.283 Schritte, null ungerade Zugriffe. `P+34=Basis+Headroom`; `P+24` kann danach durch Basis+Obj210 ersetzt werden. `P+B8` entsteht aus dem echten Prologrücksprungwort und ist VA924A7C. Arrayslots bleiben unverändert. Cachehit prüft weder Capacity noch Paketpoolgleichheit oder Ref0; gültige Invarianten sind ausdrücklich vorgegeben.
+
+Keine Paketgeneration, Backing-Lebensdauer, Live-Lease oder CPU-Cache-/DMA-/RF-Funktion bewiesen. C/Engines/Diagnoseimages, 256 Exportsnapshots und 60 Gesamtcheckpoints erhalten; keine neuen C-/nativen Tests, Hardware-/Netzwerk-/Pushaktion. Letzter nativer AP-Test 3.298, vollständige Original-Recovery 3.299b. Die folgenden Abschnitte bewahren ihre historischen Aussagen.
+
+# Offline-Arbeitsstand 3.312
 
 Der ursprüngliche PPC-Pfad führt von der angenommenen Verarbeitungsrückkehr `8EE048` über `61D37C/61D114/61D0B0`, tatsächliche Referenz-/Reset-/Cache-Stores und echte Rücksprünge bis vor `8EE050`. Unter expliziten RAM-Vorgaben sinkt Referenz1→0, Array[Count] wird P und Count steigt. `8EE050` ist nur die Instruktion nach BL, kein vollständiger äußerer RX-Rücklauf. [Nachbau und Grenzen](RX-CACHE-RETURN.md).
 

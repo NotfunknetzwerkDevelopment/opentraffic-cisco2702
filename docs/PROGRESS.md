@@ -170,6 +170,12 @@ Die frühere Originalgrenze vor `61D114` ist unter expliziten RAM-Vorgaben gesch
 
 Fünf lesende Spezialreviews begleiten die Analyse. Ein falscher erster BLR-Testanker und synthetische FILE-Zielangaben sind korrigiert; Initialquelle, Fehler und neue Belege bleiben erhalten. Keine C-/Engine-/Firmwareänderung oder neuen nativen Tests. 60 Gesamtcheckpoints erhalten, keine Hardware-/Netzwerk-/Pushaktion. Sichere Livekopie, CPU-Cache/DMA und RF bleiben offen. [Nachbau und Belege](RX-CACHE-RETURN.md).
 
+## Offline-Arbeitsstand 3.313: vollständiger Cachezyklus
+
+Die tatsächliche Ablagerückkehr und der komplette Cache-Hit-Caller sind mit erhaltenem RAM verbunden, aber getrennt gestartet. Ref1→0→1, Countbilanz und zwei vollständige LIFO-Sequenzen sind geprüft. Neu sind der gesamte Entnahmenachlauf mit Neubildung von P24/P34, echter Prologherkunft von PB8=VA924A7C und Reset von P17C. Die äußeren RX-Funktionen werden nicht vollständig ausgeführt; der alte3.274-Beleg bleibt ein Fragment.
+
+168 Grundzyklen, zwei LIFO-Sequenzen, 14 Grenzfälle, drei vor Slotread angehaltene Countkontrollen und vier getrennte beschädigte Cachevorgaben bestehen mit 4.499 Assertions/39.283 Schritten. Fünf lesende Spezialreviews prüfen Quelle und Belege. Die neue Entnahme zeigt keine lokale Capacity-/Owner-/Ref0-Prüfung, keine Paketgeneration oder Livekopierfreigabe. Alte C/Engines/Images/Belege und 60 Gesamtcheckpoints erhalten, keine Hardware-/Netzwerk-/Pushaktion. [Nachbau und Belege](RX-CACHE-CYCLE.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.
