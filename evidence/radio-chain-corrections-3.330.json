@@ -1,0 +1,35 @@
+{
+  "work_milestone": "3.330",
+  "failure_report": {
+    "path": "evidence/radio-chain-3.330.json",
+    "bytes": 1280,
+    "sha256": "5fed73940a722287affdf5d12dc1812df208a505bf221466659dd1f1b40ee709"
+  },
+  "failure_initial_sources": [
+    {
+      "path": "evidence/check_radio_chain-initial-3.330.txt",
+      "bytes": 12292,
+      "sha256": "7814a84e66c9e51dfcb084908323ecdb0d94a825932bb384f28c79b079e6da99"
+    },
+    {
+      "path": "evidence/radio_validator_cpu-initial-3.330.txt",
+      "bytes": 430,
+      "sha256": "c19f65d178b7b25c2457b6e14179564f44a172dd296dbcddc9780aefe32b57f8"
+    },
+    {
+      "path": "evidence/verify_preservation-initial-3.330.txt",
+      "bytes": 1759,
+      "sha256": "bb3731384c327bf88e3aabe638b54d68afc16f9fddabf6da7c95e6806a250bd4"
+    }
+  ],
+  "failure": "Own expected store oracle incorrectly included normalization stores when no common binary factor was removed (S=641,E=1,F=1).",
+  "original_reason": "DD18 BNE skips DD38/DD3C when OR(a,b) is odd before first halving.",
+  "fix": "Expected additional G8/GC stores only if halves > 0.",
+  "old_models_changed": false,
+  "final_report": {
+    "path": "evidence/radio-chain-final-3.330.json",
+    "bytes": 127390,
+    "sha256": "5e2da560e8c6d0989505e6c08aa1ead0955907093c25e90ae2d9f242eb9c287d"
+  },
+  "hardware_failure": false
+}

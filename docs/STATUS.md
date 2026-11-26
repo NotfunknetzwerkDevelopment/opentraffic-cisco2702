@@ -1,4 +1,12 @@
-# Aktueller Arbeitsstand 3.329
+# Aktueller Arbeitsstand 3.330
+
+Der Original-Radio-Validator läuft vom Eintritt DBFC durch Bounds, G-Normalisierung, echte Quotienten-/Resthelfer, Schritt- und signierte Gainprüfung bis zur Headpublikation und zum unbetretenen Logger. **43 Pfadfälle, 423 Assertions, 14.319 Original-Modellschritte** bestehen. Frühe G-Stores und ihre Erhaltung bei späteren Diagnosen sind exakt geprüft; Wiederverwendung prüft nur 32-Bit-Produktgleichheit. Bewusst korrumpierte G-Vorgaben bleiben als synthetische Grenzen gekennzeichnet.
+
+Zwei Handoffs mit je drei getrennten eigenen RAMobjekten erhalten die echten G-/Headbytes zwischen frischen CPU-Einstiegen. Kein Logger-/Funktionsrücklauf oder kontinuierlicher realer Aufruf bewiesen. Builderwerte 320/1/1 und Gain 0/10240 sind separat statisch gebunden, vollständige T-/G-/Headwerte synthetisch. Neue Klasse verbindet nur vorhandene RSB-/Divisionssemantik; alte Engines bleiben bytegleich. [Vertrag und Nachbau](RADIO-CHAIN.md).
+
+Die erste falsche Oracle erwartete zusätzliche G-Stores auch ohne Halbierung; Originalzweig und korrigierter Schlusslauf sind getrennt belegt, Erstfehler und drei Quellstände erhalten. 16 unveränderliche Dateien plus vier historische Dokumentversionen aus 3.329, alle 256 Exporte und 60 Checkpoints erhalten. Kein C-/Imagebuild, AP-Test, COM15, Transfer, Neustart oder Push. Online-Recherche erlaubt, Modelle ohne Netzwerk. Echter Empfang, 5900 MHz / 10 MHz, physischer Sampletakt und Livebesitz bleiben offen; letzter nativer AP-Test 3.298, vollständige Recovery 3.299b.
+
+# Arbeitsstand 3.329
 
 Die Offline-Replay-CLI übernimmt Eingabebytes jetzt ohne eigene Konvertierungs-, Iterator- oder Längenhaken. Ein reproduzierter `valueOf()`-Fehler in 3.327 konnte einen anderen Record einschleusen; die neue Version 3.329 weist den Gegenfall korrekt ab. Direkter Standardprototyp, native Byteview-/SharedBuffer-Prüfung und intrinsische Kopie sichern die Quelle vor Optionsgettern. Veränderte Prototypen werden ausdrücklich abgewiesen.
 

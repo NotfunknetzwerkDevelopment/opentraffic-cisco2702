@@ -302,3 +302,12 @@ Die Offline-Replay-CLI übernimmt Eingabebytes jetzt ohne eigene Konvertierungs-
 19 bisherige Positive, 25 Importfälle, 54 erwartete Abweisungen und neun CLI-Fälle: **242 Assertions**. 35 erfasste erfolgreiche Ketten ergeben 94.168 Snapshot-/1.820 PDU-Modellschritte; abgewiesene Importfälle überlappen die Abweisungsgruppe. Alte Fehlerreproduktion und Quellstände bleiben erhalten. [Vertrag und Nachbau](REPLAY-IMPORT.md).
 
 Elf unveränderliche Dateien plus vier historische Dokumentversionen aus 3.328, alle 256 Exporte und 60 Checkpoints erhalten. Keine C-/Engine-/Imageänderung oder native AP-Ausführung. Online-Recherche erlaubt, lokale Tests ohne Netzwerk. Kein COM15, Transfer, Neustart oder Push. Letzter nativer AP-Test 3.298, Original-Recovery 3.299b; RF/5900 MHz/10 MHz/Sampletakt und Livebesitz bleiben offen.
+
+
+## Arbeitsstand 3.330: Verbundener Radio-Validator bis zur Publikation
+
+Der Original-Radio-Validator läuft vom Eintritt DBFC durch Bounds, G-Normalisierung, echte Quotienten-/Resthelfer, Schritt- und signierte Gainprüfung bis zur Headpublikation und zum unbetretenen Logger. **43 Pfadfälle, 423 Assertions, 14.319 Original-Modellschritte** bestehen. Frühe G-Stores und ihre Erhaltung bei späteren Diagnosen sind exakt geprüft; Wiederverwendung prüft nur 32-Bit-Produktgleichheit. Bewusst korrumpierte G-Vorgaben bleiben als synthetische Grenzen gekennzeichnet.
+
+Zwei Handoffs mit je drei getrennten eigenen RAMobjekten erhalten die echten G-/Headbytes zwischen frischen CPU-Einstiegen. Kein Logger-/Funktionsrücklauf oder kontinuierlicher realer Aufruf bewiesen. Builderwerte 320/1/1 und Gain 0/10240 sind separat statisch gebunden, vollständige T-/G-/Headwerte synthetisch. Neue Klasse verbindet nur vorhandene RSB-/Divisionssemantik; alte Engines bleiben bytegleich. [Vertrag und Nachbau](RADIO-CHAIN.md).
+
+Die erste falsche Oracle erwartete zusätzliche G-Stores auch ohne Halbierung; Originalzweig und korrigierter Schlusslauf sind getrennt belegt, Erstfehler und drei Quellstände erhalten. 16 unveränderliche Dateien plus vier historische Dokumentversionen aus 3.329, alle 256 Exporte und 60 Checkpoints erhalten. Kein C-/Imagebuild, AP-Test, COM15, Transfer, Neustart oder Push. Online-Recherche erlaubt, Modelle ohne Netzwerk. Echter Empfang, 5900 MHz / 10 MHz, physischer Sampletakt und Livebesitz bleiben offen; letzter nativer AP-Test 3.298, vollständige Recovery 3.299b.

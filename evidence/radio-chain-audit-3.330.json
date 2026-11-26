@@ -1,0 +1,65 @@
+{
+  "work_milestone": "3.330",
+  "source_report": {
+    "path": "evidence/radio-chain-final-3.330.json",
+    "bytes": 127390,
+    "sha256": "5e2da560e8c6d0989505e6c08aa1ead0955907093c25e90ae2d9f242eb9c287d"
+  },
+  "derived_only": true,
+  "path_cases": 43,
+  "published_or_logger_entries": 22,
+  "diagnostic_entries": 21,
+  "diagnostic_lines": [
+    36,
+    37,
+    43,
+    48,
+    53,
+    55,
+    57,
+    59
+  ],
+  "real_helper_entries": 162,
+  "synthetic_corrupt_G_examples": [
+    {
+      "name": "cached-0-0",
+      "exact_left": "0",
+      "exact_right": "0",
+      "low32_left": 0,
+      "low32_right": 0,
+      "published": true
+    },
+    {
+      "name": "cached-2147483649-80",
+      "exact_left": "687194767680",
+      "exact_right": "320",
+      "low32_left": 320,
+      "low32_right": 320,
+      "published": true
+    },
+    {
+      "name": "cached-zero-rate",
+      "exact_left": "0",
+      "exact_right": "0",
+      "low32_left": 0,
+      "low32_right": 0,
+      "published": true
+    }
+  ],
+  "G_original_bytes": null,
+  "G_sparse_read_error": "ARM-Sparsemap-Loch",
+  "expected_fixture_S_E_F": [
+    320,
+    1,
+    1
+  ],
+  "expected_fixture_gain_min_max": [
+    0,
+    10240
+  ],
+  "builder_execution": false,
+  "CPU_context_reset_at_each_handoff_start": true,
+  "G_and_head_not_reset_between_handoff_starts": true,
+  "complete_original_return": false,
+  "hardware_access": false
+}

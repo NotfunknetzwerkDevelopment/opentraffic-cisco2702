@@ -1,0 +1,98 @@
+{
+  "work_milestone": "3.330",
+  "created_utc": "2026-11-26T18:01:07.776Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "files": [
+    {
+      "path": "src/analysis/check_radio_chain_3_330.mjs",
+      "bytes": 12304,
+      "sha256": "8a036c83aabbfc66da25f5f4f826db42487971e093991bdba5095f4a28564831"
+    },
+    {
+      "path": "src/analysis/radio_validator_cpu_3_330.mjs",
+      "bytes": 430,
+      "sha256": "c19f65d178b7b25c2457b6e14179564f44a172dd296dbcddc9780aefe32b57f8"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_330.mjs",
+      "bytes": 1759,
+      "sha256": "bb3731384c327bf88e3aabe638b54d68afc16f9fddabf6da7c95e6806a250bd4"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 38846,
+      "sha256": "fda03d4f71f68258e504084f20e02256d4d8a5b617d5d5eae4a14a7c7a9bd340"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8162,
+      "sha256": "328136f40814c859180abab0c0a3460a502c6abe1e6020704e264c69125b9529"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 47175,
+      "sha256": "c8e2b92e90f7542aaa477567e93f4430637f9d405a66a5b7c25a1b1cf1d85a0a"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 45342,
+      "sha256": "0c6e20ae547501e2458e69ba86d451a6888602d01a8caa3b71fd010c1153572d"
+    },
+    {
+      "path": "docs/RADIO-CHAIN.md",
+      "bytes": 7110,
+      "sha256": "6c1d774d670707c506041226e492b7d767ac4e2252377ecbd244211d55aa23c8"
+    },
+    {
+      "path": "evidence/radio-chain-3.330.json",
+      "bytes": 1280,
+      "sha256": "5fed73940a722287affdf5d12dc1812df208a505bf221466659dd1f1b40ee709"
+    },
+    {
+      "path": "evidence/radio-chain-final-3.330.json",
+      "bytes": 127390,
+      "sha256": "5e2da560e8c6d0989505e6c08aa1ead0955907093c25e90ae2d9f242eb9c287d"
+    },
+    {
+      "path": "evidence/radio-chain-audit-3.330.json",
+      "bytes": 1398,
+      "sha256": "a58c976d3f98e0f2e8be7f42c742459482f881446866d2326fff3f61e1c4f7dd"
+    },
+    {
+      "path": "evidence/radio-chain-corrections-3.330.json",
+      "bytes": 1320,
+      "sha256": "aeea97940680cdda7740fe63467e0034f0e4ce27d00c6e8838856b1d6217d4b9"
+    },
+    {
+      "path": "evidence/check_radio_chain-initial-3.330.txt",
+      "bytes": 12292,
+      "sha256": "7814a84e66c9e51dfcb084908323ecdb0d94a825932bb384f28c79b079e6da99"
+    },
+    {
+      "path": "evidence/radio_validator_cpu-initial-3.330.txt",
+      "bytes": 430,
+      "sha256": "c19f65d178b7b25c2457b6e14179564f44a172dd296dbcddc9780aefe32b57f8"
+    },
+    {
+      "path": "evidence/verify_preservation-initial-3.330.txt",
+      "bytes": 1759,
+      "sha256": "bb3731384c327bf88e3aabe638b54d68afc16f9fddabf6da7c95e6806a250bd4"
+    },
+    {
+      "path": "evidence/preservation-3.330.json",
+      "bytes": 49837,
+      "sha256": "030bdcf684846edb3010ac65e8630df60c6c68887ae73921bc48c6a859f094d5"
+    },
+    {
+      "path": "evidence/status-3.330.json",
+      "bytes": 769,
+      "sha256": "2f3349a9ff34e22e63b077900f80483ba927ee77c09cefc7bc18503946622593"
+    },
+    {
+      "path": "evidence/independent-review-3.330.json",
+      "bytes": 2511,
+      "sha256": "5a71e012bddc495c2e95ed698e0c6e0adc8e36065e5c394bb9ef00f9566caa1b"
+    }
+  ]
+}
