@@ -164,6 +164,12 @@ Ein eigenes pointerfreies OTSH-v1-Dateiformat führt über explizite MPDU-/FCS-D
 
 19 positive Modellaufrufe und getrennte C-/Record-/Artefakt-/Budget-/Datei-/CLI-Fälle bestehen mit 244 Assertions. Die 19 Erfolge benötigen zusammen 3.007.896 Schritte. Fünf ausschließlich lesende Reviews fanden zwei korrigierte Vorfassungsfehler: mehrdeutige Windows-Pfade und eine ungebundene ELF-Importgrenze. Privater Artefakthandle und neue Regressionen schließen die Lücken. Alte C-Quellen/Engines/Belege und 60 Gesamtcheckpoints erhalten; keine native C-Wiederholung, Hardware, Firmwareübertragung oder Push. [Format, Nachbau und Belege](OFFLINE-REPLAY.md).
 
+## Offline-Arbeitsstand 3.312: verbundener Paketcache-Rücklauf
+
+Die frühere Originalgrenze vor `61D114` ist unter expliziten RAM-Vorgaben geschlossen: letzte Referenz1→0, Paketresets, Arrayslot und Countstore, tatsächliche Helferrücksprünge und Rückkehr zur BL-Folgeinstruktion `8EE050`. Der vorherige Callback `8EE044` bleibt unbetreten; die äußere RX-Funktion wird nicht vollständig ausgeführt. 112 Cache-Rückläufe, 40 weitere Grenzfälle, 28 skalare Guards und drei eigene Count-Injektionen bestehen mit 2.503 Assertions/19.046 Schritten. Backingbytes sind nicht gemappt. Die frühe signierte Kapazitätsprüfung schützt ohne weitere Invariante nicht den späteren erneuten Countread.
+
+Fünf lesende Spezialreviews begleiten die Analyse. Ein falscher erster BLR-Testanker und synthetische FILE-Zielangaben sind korrigiert; Initialquelle, Fehler und neue Belege bleiben erhalten. Keine C-/Engine-/Firmwareänderung oder neuen nativen Tests. 60 Gesamtcheckpoints erhalten, keine Hardware-/Netzwerk-/Pushaktion. Sichere Livekopie, CPU-Cache/DMA und RF bleiben offen. [Nachbau und Belege](RX-CACHE-RETURN.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.311
+# Aktueller Offline-Arbeitsstand 3.312
+
+Der ursprüngliche PPC-Pfad führt von der angenommenen Verarbeitungsrückkehr `8EE048` über `61D37C/61D114/61D0B0`, tatsächliche Referenz-/Reset-/Cache-Stores und echte Rücksprünge bis vor `8EE050`. Unter expliziten RAM-Vorgaben sinkt Referenz1→0, Array[Count] wird P und Count steigt. `8EE050` ist nur die Instruktion nach BL, kein vollständiger äußerer RX-Rücklauf. [Nachbau und Grenzen](RX-CACHE-RETURN.md).
+
+112 Erfolge, 40 weitere Grenzfälle einschließlich zweier regulärer Nullpaketrückläufe, 28 skalare signierte Guards und drei explizite Count-Injektionen bestehen: 2.503 Assertions/19.046 Original-Modellschritte, null ungerade Zugriffe. Exakte Arrays, nichtnullige Resetstartmuster, vollständige Bytevergleiche und Storebreiten geprüft. Fremde Helfer/Callbacks bleiben unbetreten. Der Kapazitätsvergleich ist signiert, Count wird nach dem Referenzstore erneut gelesen; Schutz vor fremden Änderungen bleibt offen.
+
+Backingzeiger bleiben ungemappte Zahlen. Keine Live-Lease, Kopierfreigabe, CPU-Cache-/DMA-/RF-Aussage. C/Engines/Diagnoseimages, 256 Exportsnapshots und 60 Gesamtcheckpoints erhalten; keine neuen C-/nativen Tests. Kein Hardwarezugriff, Firmwaretransfer, Neustart oder Push. Letzter nativer AP-Test 3.298, vollständige Original-Recovery 3.299b. Die folgenden Abschnitte bewahren ihre historischen Aussagen.
+
+# Offline-Arbeitsstand 3.311
 
 Eigener OTSH-v1-Dateidecoder mit 48-Byte-LE-Header und exakt einem begrenzten Snapshot. CPU-/Tokenwerte bleiben Metadaten; feste Modellpointer und getrennte RO-Eingaben/frische RW-Ausgaben werden selbst erzeugt. Die unveränderte Offline-C-API 3.310 läuft ausschließlich im PPC-Modell. Ein privater verifizierter Artefakthandle bindet das bekannte ELF. Erst C-Erfolg erlaubt JSON und Appdigest aus tatsächlichen Scratchbytes. [Format und Nachbau](OFFLINE-REPLAY.md).
 

@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.311
+## Aktuelle Offline-Weiterentwicklung: 3.312
 
-Ein eigener OTSH-Dateidecoder führt die unveränderte C-Schnittstelle aus 3.310 im PPC-Modell aus: begrenztes lokales Dateilesen, explizites MPDU-/FCS-Format, vollständige Kopie und frischer GN-/BTP-Decode. JSON entsteht erst nach Gesamterfolg; der Appdigest bindet die tatsächlich kopierten Bytes. Quellenlabels bleiben ungeprüfte Deklarationen.
+Der ursprüngliche PPC-Freigabepfad läuft unter expliziten RAM-Vorgaben über die letzte Referenz 1→0 und die Ablage im Software-Paketcache bis zur nächsten Aufruferinstruktion zurück. Helferrücksprünge und Paketresets werden tatsächlich im Modell ausgeführt. Der neue Rücklauf begründet keine sichere Livekopie oder Backing-Lebensdauer.
 
-[Dateiformat, CLI und Tests](docs/OFFLINE-REPLAY.md) · [C-API 3.310](docs/OFFLINE-SNAPSHOT-API.md) · [Snapshot-Vertrag](docs/SNAPSHOT-CONTRACT.md). 19 positive Modellaufrufe und getrennte Record-/C-/Artefakt-/Budget-/Datei-/CLI-Prüfungen bestehen mit 244 Assertions. Fünf lesende Reviews, zwei korrigierte Vorfassungsfehler. Bestehende C-Bausteine, Engines und Diagnoseimages bleiben unverändert. Sichere Live-Kopie, DMA und RF bleiben offen. Kein Hardwarezugriff, AP-Imagebau oder Push; 60 Gesamtcheckpoints erhalten.
+[Cache-Rücklauf und Grenzen](docs/RX-CACHE-RETURN.md) · [OTSH-Dateidecoder 3.311](docs/OFFLINE-REPLAY.md) · [C-API](docs/OFFLINE-SNAPSHOT-API.md). 112 Cache-Rückläufe, 40 Grenzfälle, 28 skalare Guards und drei Count-Injektionen bestehen mit 2.503 Assertions/19.046 Schritten. Count wird nach dem frühen signierten Vergleich erneut gelesen; Schutz gegen fremde Änderungen bleibt offen. Bestehende C-Bausteine, Engines und Diagnoseimages unverändert. Keine Hardware, AP-Imagebau oder Push; 60 Gesamtcheckpoints erhalten.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 
