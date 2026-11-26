@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.320
+# Aktueller Offline-Arbeitsstand 3.321
+
+Der Caller D302A1F4 ist bis zur Abschnittsgrenze A3E4 oder dem ersten Logger-/Applycallee im RAM-Modell ausgeführt. C→T→Q wird vor den Flags gelesen; 400h hat Vorrang vor 80h. Kandidaten stammen aus C+1C oder S+28. Q+C wird als volles Wort verglichen und erst beim Store nach S+35 auf acht Bit gekürzt. [Nachbau und Grenzen](APPLY-PARAMETERS.md).
+
+80 Hauptfälle, 13 signierte Hilfsfälle und ein fehlender Tabellenslot: 959 Assertions / 4.172 Originalschritte. Separate eigene MVN-/SXTH-/LDRSH-Erweiterung: 88 Fälle / 158 Assertions. Frühe Status-/G-Stores, exakte Bytezustände, aktiver 128-Byte-Frame und tatsächliche Apply-Rücklese nach r0/r1 sind geprüft. Kein Callee oder Funktionsrücklauf ausgeführt; der Tabellenfehler ist nur ein Modellfall. G besitzt Dateianfangsbytes, keine gemessenen Livewerte.
+
+K ist nicht als C identifiziert. Keine RF-/MHz-/Passiv-/DMA-/Taktfunktion bewiesen. Alte C-Quellen, Engines, Images, Belege, 256 Exportsnapshots und 60 Gesamtcheckpoints erhalten; fünf lesende Reviews. Keine Hardware, COM15, Netzwerkanfrage, Übertragung, Neustart oder Push. Letzter nativer AP-Test 3.298, vollständige Original-Recovery 3.299b.
+
+# Offline-Arbeitsstand 3.320
 
 Ein eigener hoher Handoff ist gebunden: ReadybyteD3555A92, BenachrichtigungsargumentD35E9EB0 und40Byte-KopieD35A1E88→D34F1AAC. Er ist von Pending20h/2D0EC getrennt. Producer-Readyzweig, Workerpräfix, Gate und Kopie sind separate Modellkontexte; Thumb/C8-CPSR/vorherige Helfer bleiben unbetreten. [Nachbau und Grenzen](MIRROR-HANDOFF.md).
 

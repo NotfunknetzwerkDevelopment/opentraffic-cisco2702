@@ -218,6 +218,12 @@ Die hohe Übergabe ist als Ready-/Argument-/Datenkante gebunden: D3555A92 undD35
 
 Ready wird vor dem ersten Load gelöscht;16+16+8Bytes werden kopiert, Zeiger enden+32. Geladene Registerbytes bleiben bei kontrollierten Änderungen alt, ohne Race-/IRQ-/DMA-Behauptung. Fünf lesende Spezialreviews prüfen Quelle und Grenzen. Kopieziel und Apply-Context bleiben unverbunden; keine RF-/MHz-/Passiv-/Taktfunktion. Alte Belege und60 Gesamtcheckpoints erhalten; keine Hardware, Netzwerkanfrage oder Push. [Nachbau](MIRROR-HANDOFF.md).
 
+## Offline-Arbeitsstand 3.321: konkrete Apply-Argumentherkunft
+
+Der vollständige Callerpräfix ab D302A1F4 bindet den Tabellenread vor Flagtests, die 400h-/80h-Priorität, Kandidaten aus C+1C/S+28, den Wortvergleich vor dem Bytestore und die tatsächliche Rücklese S+4/S+35 vor dem BLX. Stopps bleiben A3E4, erster Logger oder Applyentry; kein Funktionsrücklauf. 80 Hauptfälle, 13 Hilfsfälle und ein fehlender Slot bestehen mit 959 Assertions / 4.172 Originalschritten. Separate eigene Opcodeerweiterung MVN/SXTH/LDRSH: 88 Fälle / 158 Assertions; alte Engine bytegleich.
+
+Fünf lesende Spezialreviews prüfen Herkunft und Nebenwirkungen. G-Dateianfang ist kein Livewert; normale Inkrementgrenze 7FFEh→7FFFh, kein FFFF-Wrap erreichbar. Frühe S-/G-Stores und Wort-/Byteasymmetrie belegen keine atomare Paarveröffentlichung oder Generation. Mirror K→Context C und RF-Wirkung bleiben offen. Alte Belege und 60 Gesamtcheckpoints erhalten, keine Hardware, Netzwerkanfrage oder Push. [Nachbau](APPLY-PARAMETERS.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.

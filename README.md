@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.320
+## Aktuelle Offline-Weiterentwicklung: 3.321
 
-Eine zweite hohe Übergabe verbindet Readybyte und Benachrichtigungsargument mit einer ursprünglichen 40-Byte-Mirrorkopie. Getrennte RAM-Fragmente bestehen mit 339 Hauptassertions; die neue eigene IA-Modellerweiterung besteht separat 32 Kontrollen mit 64 Assertions. Helfer-/Threadwirkung und die Verbindung des Kopieziels zum RF-Apply-Context bleiben offen.
+Die Herkunft der Apply-Argumente ist vom Caller-Eingang bis zum echten BLX oder zur ersten anderen Grenze geprüft. 80 Gate-/Kandidatenfälle, 13 signierte Hilfsfälle und ein fehlender Tabellenslot bestehen mit 959 Assertions. Context und Tabelle bestimmen die Werte; der Wortvergleich wird erst beim Store auf ein Byte gekürzt. Der Apply-Callee und die Hardware bleiben unbetreten.
 
-[Hoher Mirror-Handoff](docs/MIRROR-HANDOFF.md) · [Niedrige Pendingmaske](docs/COMMAND-NOTIFICATION.md) · [RF-Callback und Parameterbank](docs/RF-PARAMETER-CALLBACK.md). Meldung und Kopie bestätigen keine Requestgeneration, RF-Annahme oder wirksame 5900-/10-MHz-Parameter. RF-/DMA-Steuerung, passiver Zustand, echte stabile Empfangsbytes und Sampletakt bleiben offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
+[Apply-Argumente](docs/APPLY-PARAMETERS.md) · [Hoher Mirror-Handoff](docs/MIRROR-HANDOFF.md) · [Niedrige Pendingmaske](docs/COMMAND-NOTIFICATION.md). Die Verbindung von Mirror-Ziel zu Apply-Context, RF-/DMA-Steuerung, passiver Zustand, echte Empfangsdaten und 5900 MHz / 10 MHz bleiben offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 
