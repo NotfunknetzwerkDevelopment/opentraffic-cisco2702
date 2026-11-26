@@ -1,4 +1,12 @@
-# Aktueller Offline-Arbeitsstand 3.316
+# Aktueller Offline-Arbeitsstand 3.317
+
+Die ursprüngliche Cisco-Command-10-Kette ist enger gebunden: PPC-Argumente für 16 Request-/4 Replybytes, tatsächliche Packstores und ARM-Dispatcher/Handler. Header und getrennte unveränderliche Transportkopie sind explizite Testvorgaben, der Wrapper bleibt unbetreten. Der alte Selektor kann eine Umschreibung des Requestbytes auf 4/3/0 auslösen; der spätere Klassifizierer liest den neuen Zustand. [Datenfluss und Nachbau](CISCO-RF-REQUEST.md).
+
+192 Hauptfälle mit vollständigem Handler-Rücklauf und acht zusätzliche Grenz-/Trunkierungsfälle bestehen: 2.254 Hauptassertions, 6.988 PPC-/14.985 ARM-Schritte. Neue separate Register-Halfword-Erweiterung: 18 eigene Fälle/32 Assertions. Gleiche Waitwörter erlauben die echte Rückkehr aus 11478; sonst Halt vor MMIO C00001D4. Hoher Callee D302D748 und Steuerhelfer 11A04 bleiben unbetreten, vorherige RAM-Wirkungen sind geprüft.
+
+Keine 10-MHz-/5900-MHz-Bedeutung aus Commandnummer oder Rohfeldern ableiten. Wirksames RF-Anwenden, passiver RX, echte Daten, DMA/Kohärenz und Sampletakt offen. Alte C/Engines/Images/Belege, 256 Exportsnapshots und 60 Gesamtcheckpoints erhalten. Fünf lesende Spezialreviews; Fehler und Korrekturen separat bewahrt. Keine Hardware, COM15, Übertragung, Neustart, Netzwerkanfrage oder Push. Letzter nativer AP-Test 3.298, Original-Recovery 3.299b. Weiterhin kein funktionsfähiger Funkempfänger.
+
+# Offline-Arbeitsstand 3.316
 
 Lokaler externer v7-Hostpfad für10MHz im vorgesehenenW8864-Zweig gebunden: Enum1, MIB-Setter und lokale ChannelFlags-Feldkopie; nurAUTO wird im geprüften Kanalsteller ersetzt. ZIP/Kommentarherkunft und alle153Dateien frisch gehasht;23Quellbereiche/10eigene skalare Kontrollen/419Auditassertions plus2Eingabeabweisungen. Kein C-/Kernelbuild oder Treiber-/Hardwarecommand ausgeführt. [Quellnachweis](RF-10MHZ-SOURCE.md).
 

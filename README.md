@@ -3,11 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Offline-Weiterentwicklung: 3.316
+## Aktuelle Offline-Weiterentwicklung: 3.317
 
-Die lokale Marvell-v7-Quelle enthält einen ausdrücklichen 10-MHz-Hostsoftwarepfad im vorgesehenen W8864-Zweig. Herkunft, MIB-Setter und lokale Kanalparameterweitergabe sind geprüft. Compiler-/Wirelayout, Cisco-ABI, Firmwareannahme und tatsächliche RF-Wirkung bleiben offen. Getter lesen MIB-Daten; SUCCESS bestätigt hier keinen wirksamen Empfangsmodus.
+Der ursprüngliche Cisco-Command 10 ist vom PPC-Aufruf über die Requestfelder bis zum ARM-Handler gebunden. 192 Hauptfälle und acht zusätzliche Grenzen prüfen Originalcode in getrennten RAM-Modellen: Der ARM kann den Selektor vor der Ablage verändern. Header und Transportkopie sind ausdrückliche Testvorgaben. 2.254 Hauptassertions sowie 18 eigene Erweiterungskontrollen mit 32 Assertions bestehen.
 
-[RF-Quellnachweis und Grenzen](docs/RF-10MHZ-SOURCE.md) · [Späterer Messplan](docs/RF-MEASUREMENT-PLAN.md) · [Done-Präfix 3.315](docs/RX-DONE-TRACKING.md). 153 externe Dateien/23 Quellbereiche/419 Auditassertions und zwei Eingabeabweisungen geprüft; kein Treiber oder Hardwarebefehl ausgeführt. RF-/DMA-Steuerung, passiver Zustand und echte stabile Empfangsbytes sind jetzt der Schwerpunkt. C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
+[Cisco-Feldkette und Nachbau](docs/CISCO-RF-REQUEST.md) · [Externer 10-MHz-Quellpfad](docs/RF-10MHZ-SOURCE.md) · [Späterer Messplan](docs/RF-MEASUREMENT-PLAN.md). Command 10 ist keine 10-MHz-Bedeutung; eine gemeinsame Cisco-/v7-ABI und wirksame RF-Parameter bleiben unbelegt. RF-/DMA-Steuerung, passiver Zustand und echte stabile Empfangsbytes sind weiter offen. Alte C/Engines/Images und 60 Gesamtcheckpoints erhalten; keine Hardware oder Push.
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

@@ -194,6 +194,12 @@ Die Arbeit priorisiert jetzt RF-/DMA-Fragen: Ein bytegebundener lokaler v7-Hostp
 
 Ein konkreter späterer Messplan benennt drei lesende Entscheidungsfragen und getrennte Passiv-/Transport-/Frame-/RF-/Zielparametergates. Fehlende Capturemöglichkeit wird nicht durch erfundene Kommandos ersetzt. Erste eigene Textanker wurden korrigiert und separat erhalten. Alte C/Engines/Images/Belege und60Gesamtcheckpoints unverändert, keine Hardware-/Netzwerk-/Pushaktion. [Quellaudit](RF-10MHZ-SOURCE.md) · [Messplan](RF-MEASUREMENT-PLAN.md).
 
+## Offline-Arbeitsstand 3.317: Cisco-Request und veränderlicher Selektor
+
+PPC-Command 10 mit 16 Request-/4 Antwortbytes ist über echte Packstores und den ARM-Dispatcher an Handler 5CE8 gebunden. Die Requestkopie und der Header sind ausdrücklich synthetisch; es gibt keinen ausgeführten Hostwrapper oder Hardwaretransport. Unter gleichen vorgegebenen Waitwörtern läuft der Handler über echte Helferrücksprünge bis 2A04. Alter Selektor und Kontrollword können das Eingangsbyte auf 4/3/0 verändern, danach wird mit dem neuen Selektor klassifiziert.
+
+192 Hauptfälle und acht zusätzliche Grenzen: 2.254 Hauptassertions, 6.988 PPC-/14.985 ARM-Schritte. Eine separate eigene Register-Halfword-Erweiterung besteht 18 Fälle/32 Assertions; alte Engines bleiben bytegleich. Fünf lesende Spezialreviews prüfen die Kette. Zwei erste Runnerfehler sind mit Quellständen erhalten; ein Reviewbefund verschärfte die Kontrolle ungültiger Formen. Keine v7-/10-MHz-/5900-MHz- oder RF-Wirkung daraus ableiten. Alte C/Images/Belege, 256 Exportsnapshots und 60 Gesamtcheckpoints erhalten; keine Hardware, Netzwerkanfrage oder Push. [Nachbau und Grenzen](CISCO-RF-REQUEST.md).
+
 ## Fortschritte künftig festhalten
 
 Für jeden abgeschlossenen Meilenstein überprüfbare Belege ergänzen, den aktuellen Status aktualisieren und einen eigenen Commit erstellen. Modelltests, Hardwaretests und offene Annahmen getrennt ausweisen. Alte Belege und fehlgeschlagene Versuche nicht überschreiben.
