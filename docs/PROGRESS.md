@@ -260,3 +260,14 @@ Separater C-Baustein für das explizite UPER/CDD1.3.1-Profil; sechs Bytes liefer
 24 Testkompositionen verwenden die tatsächlichen Appbytes der vollständigen neuen Scratchkopie (Data/QoS, FCS, BTP-A/B, App0/6/9). App0 bleibt GN-erfolgreich und wird nur vom Kopfleser als TRUNCATED behandelt; App6/9 liefern Body0/3. Alte Decoder/Replaydateien unverändert. Keine automatische Erkennung oder CAM-/DENM-/Body-/Identitäts-/Signaturprüfung. [Vertrag und Nachbau](ITS-PDU-HEADER.md).
 
 Eigenes Test-ELF mit79092Byte gesichert, kein AP-Bootimage. Buildbeleg vor Dokumentupdates erhalten; frische Erhaltung danach separat. Sieben unveränderliche Dateien plus vier historische Dokumentversionen aus3.324, alle256 Exporte und60 Gesamtcheckpoints erhalten. Fünf lesende Reviews. Online-Primärquellen genutzt; Build/Modell ohne Netzwerk. Neue Dwell-kHz-Originaltexte noch nicht mit Radio-Tune-Feldern verbunden; Rohwerte ohne belegte Einheit. Keine Hardware/COM15/Transfer/Neustart/Push, kein nativer AP-Test oder RF-/Lease-/DMA-/MHz-/Taktnachweis.
+
+
+## Arbeitsstand 3.326: Radio-Validator und echte Rechenhelfer
+
+Die bislang nur gehashten Rollentexte sind nun an ursprüngliche Feldreads und Diagnoseargumente gebunden. Unsigned Bounds und Spannenlimit werden getrennt vom Schritt-/Restabschnitt ausgeführt. 26FD4/270C8 sind A32-Einstiege; Quotient, Rest, Wrapperstack und Rückkehr stammen aus Originalinstruktionen. Der Original-Nullteilerpfad wird gesondert geprüft, ohne mathematische Division durch null.
+
+630 Bounds-, 480 Divisions-, 80 Schritt- und zwei Füllpräfixfälle bestehen mit5746 Assertions/34858 Schritten. Separate LSR-/MUL-Erweiterung:374 eigene Opcodefälle/1012 Assertions. Der unabhängige Review fand eine unzulässig akzeptierte LDR/STR-Shiftform; enger Bit4-Guard und gemappte Gegenfälle beheben sie. Vorherige Modulbytes bleiben erhalten. Eine erste falsche Erwartung zum r2-Endpointer im unaligned Füllpräfix ist korrigiert; Erstfehler und Runnerbytes bleiben ebenfalls erhalten. Das echte Füllziel ist D10048FC, nicht der andere Callort D30438FC.
+
+Die statische Dwell-Spur verbindet Produzent,72-Byte-Kopierargumente, Dispatcher und Wrapper+4 mit dem registrierten Callback. Eine zusammenhängend ausgeführte Allokations-/Kopier-/Loggerkette und J=T sind daraus nicht abgeleitet. Physische Einheit, RF,5900MHz/10MHz und Sampletakt bleiben offen. [Nachbau und Grenzen](RADIO-VALIDATOR.md).
+
+Fünf lesende Fachreviews. Alle älteren Belege,14 unveränderliche Dateien plus vier historische Dokumentversionen aus3.325,256 Exporte und60 Gesamtcheckpoints erhalten. Keine Änderung alter C-/Engine-/Imagebytes oder native AP-Ausführung. Online-Primärrecherche erlaubt; Modellprogramme ohne Netzwerk. Kein COM15, Transfer, Neustart oder Push.

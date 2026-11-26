@@ -1,4 +1,12 @@
-# Aktueller Arbeitsstand 3.325
+# Aktueller Arbeitsstand 3.326
+
+Radiofeldrollen LBE/TuneLBE/TuneRBE/RBE und TuneStep/TuneErr sind jetzt an Originalreads und Diagnoseargumente gebunden. Bounds bleiben unsigned, Spanne bis00555554h. Die A32-Helfer26FD4/270C8 berechnen Quotient/Rest tatsächlich mit Rückkehr, ohne Registerpresets; Nullteiler ist ein separat geprüfter Originalsonderpfad. Der Schrittabschnitt führt echte Helperaufrufe bisDE98 oder Diagnosekante aus. [Nachbau und Grenzen](RADIO-VALIDATOR.md).
+
+630 Bounds / 480 Divisionen / 80 Schritt- / zwei Füllpräfixfälle: 5.746 Assertions / 34.858 Originalschritte. Neue separate LSR-/MUL-Erweiterung mit374 eigenen Fällen/1.012 Assertions; frühere Engines unverändert. Im Review gefundene illegale LDR/STR-Shiftform wird jetzt exakt abgewiesen, Vorstände erhalten. Frühe falsche r2-Oracle im unaligned Füllpräfix korrigiert; echte Callargumente werden davor gemessen. Richtiges Füllziel D10048FC, keine vollständige Füllung. Assertcallee bleibt unbetreten und beweist keinen Abbruch.
+
+Bounds und Step starten getrennt; G-/Ratenzweige, letzte Kontrolle und Headpublikation bleiben offen. Statische Dwell-/Wrapperkanten enger gebunden, weiterhin keine durchgehend ausgeführte Kopier-/Callback-/Loggerkette oder J=T-Gleichsetzung. Zahlen ohne physische Einheit/RF-Wirkung. 14 unveränderliche Dateien plus vier historische Dokumentversionen aus3.325, alle256 Exporte und60 Checkpoints erhalten; fünf lesende Reviews. Keine C-/Imageänderung, Hardware, COM15, Transfer, AP-Neustart oder Push. Online-Primärrecherche erlaubt, Modell ohne Netzwerk; letzter nativer AP-Lauf3.298, vollständige Recovery3.299b.
+
+# Arbeitsstand 3.325
 
 Neuer eigener C-Leser für den expliziten UPER-ItsPduHeader aus CDD1.3.1: rohe Version/ID/Station-ID und Bodyspanne, 24-Byte-Ausgabe. Keine automatische Erkennung, Portheuristik oder Body-/CAM-/DENM-/Identitätsprüfung. Null → Profil → Ganzspannenalias → Länge vor sechs Byte-Reads; Fehlerausgaben bytegleich. [Vertrag, Primärquellen und Nachbau](ITS-PDU-HEADER.md).
 
