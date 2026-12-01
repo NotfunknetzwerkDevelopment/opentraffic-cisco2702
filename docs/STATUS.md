@@ -1,4 +1,12 @@
-# Aktueller Arbeitsstand 3.330
+# Aktueller Arbeitsstand 3.331
+
+Der B0-Profilbuilder läuft durchgehend von D3028438 bis D3028694: Ratenbytes 320/1/1, Originalpaar-Bounds, Schritt 1000/Fehler 0, Templatepointer und signed16-Gain 0/10240 entstehen aus Originalinstruktionen. Ein getrennter CPU-Kontext führt anschließend die echten vier Callerinstruktionen ab D302870C aus und übergibt denselben unveränderten Record im selben eigenen RAM an den Validator. **32 Fälle, 901 Assertions und 13.184 Original-Modellschritte** bestehen; acht Positivfälle publizieren, je acht Kontrollen erreichen Diagnose 3Bh/2Bh/37h.
+
+W-Konfiguration, Boardbyte, Allokationsergebnis T, Paariteration sowie G/Head/Stack bleiben eigene Vorgaben. Der Abschnitt 8694..870C einschließlich Helfer D10046BC bleibt unbetreten; sein Erhalt der Recordbytes ist nicht bewiesen. Ohne Gainabschnitt sind die gleichen A5A5-Startwerte eine gezielte Abbruchkontrolle. Zwei weitere Kontrollen mutieren ausdrücklich E beziehungsweise Err. Kein vollständiger Funktionsrücklauf, wirksamer RF-Zustand oder physischer Einheitenbeweis. [Datenfluss und Nachbau](PROFILE-TO-RADIO.md).
+
+Vorentwurf, reproduzierter Abbruch und erste falsche Pointeroracle bleiben separat erhalten. Alle 14 unveränderlichen 3.330-Dateien und vier historischen Dokumentversionen sind gebunden; alle 256 Exporte und 60 Gesamtcheckpoints bleiben erhalten. Fünf lesende Spezialreviews. Keine alte Engine-/C-/Imageänderung oder native AP-Ausführung. Lokale Tests ohne Netzwerk; Online-Primärrecherche weiterhin erlaubt. Kein COM15, Firmwaretransfer, AP-Neustart oder Push. Letzter nativer AP-Test 3.298, vollständige Original-Recovery 3.299b; echter Empfang bei 5900 MHz / 10 MHz, DMA, Livebesitz und Sampletakt bleiben offen.
+
+# Arbeitsstand 3.330
 
 Der Original-Radio-Validator läuft vom Eintritt DBFC durch Bounds, G-Normalisierung, echte Quotienten-/Resthelfer, Schritt- und signierte Gainprüfung bis zur Headpublikation und zum unbetretenen Logger. **43 Pfadfälle, 423 Assertions, 14.319 Original-Modellschritte** bestehen. Frühe G-Stores und ihre Erhaltung bei späteren Diagnosen sind exakt geprüft; Wiederverwendung prüft nur 32-Bit-Produktgleichheit. Bewusst korrumpierte G-Vorgaben bleiben als synthetische Grenzen gekennzeichnet.
 

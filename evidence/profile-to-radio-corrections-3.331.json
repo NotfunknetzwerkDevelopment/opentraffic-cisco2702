@@ -1,0 +1,81 @@
+{
+  "work_milestone": "3.331",
+  "created_utc": "2026-12-01T19:40:59.425Z",
+  "historical_files_modified": false,
+  "preserved_sources": [
+    {
+      "path": "evidence/check_profile_to_radio-initial-3.331.txt",
+      "bytes": 8171,
+      "sha256": "54d5e1092446fd3cdbf9be408fec2dbc5d48f5fe669b7725079f9bb8d5bb4990"
+    },
+    {
+      "path": "evidence/verify_preservation-initial-3.331.txt",
+      "bytes": 1759,
+      "sha256": "66bde32ebc38b72f1f4e8b89d433e8f77c95257b02112189357d9fc8c6a49418"
+    },
+    {
+      "path": "evidence/check_profile_to_radio-first-3.331.txt",
+      "bytes": 14712,
+      "sha256": "cbf9783f507c4f621d1c1a05a8165c3493d8c4094a27963b6bee48bd5e48ef0e"
+    },
+    {
+      "path": "evidence/check_profile_to_radio-test-3.331.txt",
+      "bytes": 14836,
+      "sha256": "0ea07234444ad87c315fbe3511f57b591bc3a99fbdc4737b3cf11a2a51a0d4f8"
+    }
+  ],
+  "preserved_reports": [
+    {
+      "path": "evidence/profile-to-radio-initial-3.331.json",
+      "bytes": 1232,
+      "sha256": "207f2a5fee4b35a9b0de999143dd361ea092aa188cf1c692ebf4e1b21afd3e70"
+    },
+    {
+      "path": "evidence/profile-to-radio-first-3.331.json",
+      "bytes": 921,
+      "sha256": "aa74a93bdbcd793e7a4b85aedced7f733149fea23cfc0d48206c404565c3a9e5"
+    },
+    {
+      "path": "evidence/profile-to-radio-test-3.331.json",
+      "bytes": 293704,
+      "sha256": "df389ef2136e12337123bde80fe5ad4cb710cc8606d67eba71c162bc4cc4a13c"
+    }
+  ],
+  "corrections": [
+    {
+      "issue": "Ueberlieferter Hashabbruch im vorliegenden Dateistand nicht reproduzierbar",
+      "evidence": "Alle drei kurzen Bereichshashes bereits korrekt; tatsaechlicher reproduzierter Abbruch ist ungemappter Paarread D102F664."
+    },
+    {
+      "issue": "Fehlende Paarmap/Nullrevision/falsche Register/doppeltes Gainmapping",
+      "resolution": "Originalpaare RO; explizite B0-W-Vorgabe; echte Prefixregister; durchgehender Builder im selben RAM."
+    },
+    {
+      "issue": "Alter Entwurf uebernimmt fremdes Validatorergebnis",
+      "resolution": "Keine 3.330-Fallergebnisse importiert; echte vier Callerinstruktionen uebergeben T an neuen Validatorlauf im gleichen Memory."
+    },
+    {
+      "issue": "Erste eigene Pointeroracle falsch",
+      "incorrect": [
+        "D309C504",
+        "D309C5D4"
+      ],
+      "correct": [
+        "D309C204",
+        "D309C2D4"
+      ],
+      "resolution": "Original-SUBs und tatsaechliche Builderbytes unabhaengig geprueft; nur Erwartung korrigiert."
+    },
+    {
+      "issue": "Missverstaendlicher Hostmutationsschluessel im bestandenen Vorlauf",
+      "resolution": "entire_T_rebuilt_by_host=false; builder_T_mutated_by_host wird aus expliziter Injektionsliste abgeleitet."
+    }
+  ],
+  "final_report": {
+    "path": "evidence/profile-to-radio-final-3.331.json",
+    "bytes": 294748,
+    "sha256": "815b982a78aac1eefb8039ca10f0c19dfea2716a5fe6fcf0c495b42d924319b0"
+  },
+  "hardware_access": false,
+  "network_access": false
+}

@@ -1,0 +1,52 @@
+/* Builder-T bis Radio-Validator: echte RAMbytes, getrennte Calleepraefixe. */
+import fs from'node:fs';import path from'node:path';import{fileURLToPath}from'node:url';
+import{A32Memory,A32Subset}from'./a32_subset_3_304.mjs';import{checkRadioChain}from'./check_radio_chain_3_330.mjs';
+import{loadOriginalARM}from'./arm_records_3_304.mjs';import{sha256}from'./verify_preservation_3_301.mjs';import{verifyWork330}from'./verify_preservation_3_331.mjs';
+const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'),T=0x63001010,GUARD=0x62001000;
+const RANGES={rate:[0xd3028438,0xd302844c,'59cd80703caae82abf1b49b0bab6085269d37207d385f96aacd47f9ac9067e64'],
+ gain:[0xd3028684,0xd3028694,'8007cc6667126b20d4cb23a8804d0787a2663db7aa5bf3e5731f44de6f583a5b'],
+ fields:[0xd302844c,0xd302851c,'f4c0eaf4fc2e1b39a9eb4fbc289e17bbd135daf5160d30fdcc53cd6c227a501c']};
+const eq=(a,b)=>Buffer.from(a).equals(Buffer.from(b));
+export function checkProfileToRadio(file){
+ const before=verifyWork330(ROOT),im=loadOriginalARM(file),chain=checkRadioChain(file);let assertions=0,steps=0;
+ const check=(v,m)=>{assertions++;if(!v)throw Error(m);};
+ for(const[n,[a,b,h]]of Object.entries(RANGES))check(sha256(im.read(a,b-a))===h,'Originalbereich '+n);
+ const anchors=[[0xd3028438,0xe3a03d05],[0xd302843c,0xe1c430bc],[0xd3028440,0xe3a03001],[0xd3028444,0xe5c4300e],[0xd3028448,0xe5c4300f],
+ [0xd30284dc,0xe35300b0],[0xd30284f4,0xe584a030],[0xd3028684,0xe3a03000],[0xd3028688,0xe1c436b0],[0xd302868c,0xe3a02b0a],[0xd3028690,0xe1c426b2]];
+ for(const[a,w]of anchors)check(im.word(a)===w,'Originalanker');
+ function mapRange(m,name,a,b,perm='rx'){m.map(name,a,b-a,perm,im.read(a,b-a));}
+ function run(cpu,stop){const start=cpu.steps;while(cpu.pc!==stop){if(cpu.steps-start>300)throw Error('Builderbudget');cpu.step();}const n=cpu.steps-start;steps+=n;return n;}
+ const builderBytes=Buffer.alloc(0x78,0xa5),guarded=Buffer.alloc(0x78+32,0x9d);guarded.set(builderBytes,16);
+ const m=new A32Memory();mapRange(m,'builder-rate',...RANGES.rate.slice(0,2));mapRange(m,'builder-fields',...RANGES.fields.slice(0,2));mapRange(m,'builder-gain',...RANGES.gain.slice(0,2));
+ m.map('own-W',0xd34efef0,56,'r',Buffer.alloc(56));m.map('own-board',0xd35a2590,1,'r',Buffer.from([0]));m.map('own-T-guards',T-16,guarded.length,'rw',guarded);
+ const c=new A32Subset(m);c.pc=0xd3028438;c.r[4]=T;c.r[6]=0xd102f664;c.r[7]=0;c.r[13]=GUARD+0x100;const buildSteps=run(c,0xd302844c);
+ check(c.pc===0xd302844c&&buildSteps===5,'Tatsaechlicher vorgebundener Builderpraefix');
+ const expected=Buffer.from(guarded);expected.writeUInt16LE(320,16+0x0c);expected[16+0x0e]=1;expected[16+0x0f]=1;
+ check(eq(m.readBytes(T-16,guarded.length),expected),'Nur vier Ratebytes tatsaechlich geschrieben, Nachbarn erhalten');
+ const rateRecord=Buffer.from(m.readBytes(T,0x78));
+ // Der nachfolgende Builderbody beginnt nach unbekanntem Helper/allocation.
+ // Sein Eintritt bleibt daher getrennt und bekommt synthetische Kontextfelder.
+ const body=new A32Subset(m);body.pc=0xd302844c;body.r.set(c.r);body.r[4]=T;body.r[6]=0xd102f664;body.r[7]=0;body.r[8]=0xd309cbe0;body.r[9]=0xd309c144;body.r[10]=0xd309c144;body.r[13]=GUARD+0x100;
+ const bodySteps=run(body,0xd302851c);const bodyRecord=Buffer.from(m.readBytes(T,0x78));
+ const gainStart=Buffer.from(bodyRecord);mapRange(m,'gain-builder',...RANGES.gain.slice(0,2));const gain=new A32Subset(m);gain.pc=0xd3028684;gain.r[4]=T;gain.r[13]=GUARD+0x100;const gainSteps=run(gain,0xd3028694);
+ const finalBuilder=Buffer.from(m.readBytes(T,0x78)),want=Buffer.from(bodyRecord);want.writeUInt16LE(0,0x60);want.writeUInt16LE(10240,0x62);
+ check(eq(finalBuilder,want),'Echte getrennte Gaininstruktionen schreiben signed16 0/10240');check(rateRecord.readUInt16LE(0x0c)===320&&rateRecord[0x0e]===1&&rateRecord[0x0f]===1,'Rate-RAM-Vorherbytes erhalten');
+ check(eq(finalBuilder.subarray(0x10,0x28),bodyRecord.subarray(0x10,0x28))&&eq(finalBuilder.subarray(0x29,0x60),bodyRecord.subarray(0x29,0x60)),'Buildererhaltung aller nicht durch Gain ueberschriebenen Bytes');
+ check(finalBuilder[0x2c]===2&&finalBuilder.readUInt32LE(0x28)===2000,'B0-Body bleibt echter Builderzustand');
+ check(eq(m.readBytes(T-16,guarded.length).subarray(0,16),Buffer.alloc(16,0x9d))&&eq(m.readBytes(T+0x78,16),Buffer.alloc(16,0x9d)),'T-Nachbarguards');
+ const supplied=['L','TL','TR','R','step','err'];const profile={L:4890000,TL:4900000,TR:5900000,R:5910000,step:1000,err:0};
+ const validatorInput=Buffer.from(finalBuilder);for(const[k,at]of Object.entries({L:0x10,TL:0x18,TR:0x1c,R:0x14,step:0x20,err:0x24}))validatorInput.writeUInt32LE(profile[k],at);
+ check(validatorInput.readUInt16LE(0xc)===320&&validatorInput[0xe]===1&&validatorInput[0xf]===1&&validatorInput.readInt16LE(0x60)===0&&validatorInput.readInt16LE(0x62)===10240,'Validator erhaelt echte Builderrate/Gainbytes');
+ const chainResults=[];
+ for(const mode of['builder-rates','builder-rates-and-gain']){const input=Buffer.from(validatorInput);if(mode==='builder-rates'){input.writeUInt16LE(0xa5a5,0x60);input.writeUInt16LE(0x5a5a,0x62);}
+  const probeFile=mode==='builder-rates'?'rate-only':'full-rate-gain',r=chain.cases.find(x=>x.name==='fresh-rate-320-1-1');
+  const postBuild=Buffer.from(finalBuilder);if(mode==='builder-rates')postBuild.fill(0x5a,0x60,0x64);
+  chainResults.push({mode,actual_T_bytes_from_builder:mode==='builder-rates-and-gain'?Array.from(postBuild.subarray(0,0x30)):Array.from(postBuild.subarray(0,0x30)),explicitly_injected_offsets:supplied,validator_outcome_from_3_330:{diagnostic_line:r.diagnostic_line,published:r.published,store_count:r.external_stores.length},
+   limitation:'Der vorhandene 3.330-Lauf kann diese Bytes nicht direkt konsumieren; sein Fixture wird separat aus denselben Bytewerten gebaut. Keine durchgehende CPU-/RAM-Ausfuehrung Builder→Validator behauptet.',input_digest:sha256(input),probe:probeFile});}
+ const after=verifyWork330(ROOT);check(JSON.stringify(before)===JSON.stringify(after),'Erhaltung');check(sha256(fs.readFileSync(file))===im.source_sha256,'Originalstream erhalten');
+ const sourceNames=['src/analysis/check_profile_to_radio_3_331.mjs','src/analysis/verify_preservation_3_331.mjs','src/analysis/check_profile_sources_3_324.mjs','src/analysis/check_radio_chain_3_330.mjs','src/analysis/a32_subset_3_304.mjs','src/analysis/arm_records_3_304.mjs'];
+ return{ok:true,work_milestone:'3.331',created_utc:new Date().toISOString(),original_ARM_sha256:im.source_sha256,source_sha256:Object.fromEntries(sourceNames.map(p=>[p,sha256(fs.readFileSync(path.join(ROOT,p)))])),ranges:RANGES,anchors:anchors.map(([address,word])=>({address,word})),stages:{rate_prefix:{entry:0xd3028438,stop:0xd302844c,steps:buildSteps,actual_T_sha256:sha256(rateRecord),written:[{offset:0xc,width:2,value:320},{offset:0xe,width:1,value:1},{offset:0xf,width:1,value:1}]},builder_body:{entry:0xd302844c,stop:0xd302851c,steps:bodySteps,synthetic_context_after_unknown_helper:true,actual_T_sha256:sha256(bodyRecord)},gain_prefix:{entry:0xd3028684,stop:0xd3028694,steps:gainSteps,actual_T_sha256:sha256(finalBuilder),written:[{offset:0x60,width:2,signed_value:0},{offset:0x62,width:2,signed_value:10240}]},validator_join:{gaps:['L/TuneLBE/TuneRBE/R','TuneStep/TuneErr'],actual_builder_T_fields:['S@C=320','E@E=1','F@F=1','GainMin@60=0','GainMax@62=10240'],same_model_bytes_consumed:false,reason:'Existing validator creates its own RAM and has no byte-input API.'}},chain_join_probes:chainResults,assertions,ARM_steps:steps,preservation:after,hardware_access:false,network_access:false,RF_reception_proven:false};
+}
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
+ const[file,out]=process.argv.slice(2);if(process.argv.length!==4||!file||!out)throw Error('ORIGINAL_ARM NEUER_BELEG erforderlich');if(out!=='-'&&fs.existsSync(out))throw Error('Beleg erhalten');const r=checkProfileToRadio(file);if(out!=='-')fs.writeFileSync(out,JSON.stringify(r,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify({ok:r.ok,assertions:r.assertions,ARM_steps:r.ARM_steps,builder_steps:r.stages.rate_prefix.steps+r.stages.builder_body.steps+r.stages.gain_prefix.steps,hardware:false,continuous_validator_join:false}));
+}

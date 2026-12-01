@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "error": "1/0/0/complete ganze Builderbytes und Nachbarn",
+  "stack": "Error: 1/0/0/complete ganze Builderbytes und Nachbarn\n    at check (file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/check_profile_to_radio_3_331.mjs:39:55)\n    at checkProfileToRadio (file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/check_profile_to_radio_3_331.mjs:82:4)\n    at file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/check_profile_to_radio_3_331.mjs:156:14\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:105:5)",
+  "source_sha256": "cbf9783f507c4f621d1c1a05a8165c3493d8c4094a27963b6bee48bd5e48ef0e"
+}
