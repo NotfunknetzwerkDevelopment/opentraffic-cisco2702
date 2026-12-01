@@ -1,4 +1,10 @@
-# Aktueller Arbeitsstand 3.331
+# Hardwarebeobachtung3.332: Bestandsaufnahme unvollständig
+
+COM15 lässt sich mit9600Baud/8N1 öffnen. Nach anfänglich leerer Leitung wurden der Start des Original-IOS15.3(3)JK8b, eine bestandene Image-Integritätsprüfung und Up-Ereignisse beider Funkinterfaces beobachtet. Der AP meldet wiederholt erfolglose WLC-Suche. Vier begrenzte Sitzungen erhielten keinen authentifizierten EXEC-Prompt; keine IOS-Statusabfrage wurde abgeschlossen. Alle eigenen Ports sind geschlossen. Dies ist eine unvollständige Bestandsaufnahme, kein Empfangstest.
+
+Keine Firmwareübertragung, kein angeforderter AP-Neustart und keine RF-/Konfigurationsänderung. Bootursache unbekannt. Der letzte vollständige eigene native Test bleibt3.298 mitRecovery3.299b; aktuelle Original-BOOT-/Image-MD5-/Konfigurationswerte sind noch nicht frisch abgefragt. Serienmeldungen undRadio-up belegen weder Funkframes noch5900MHz/10MHz, passiven Zustand oder Sampletakt. Entwicklungsstand3.331 mit32Fällen/901Assertions bleibt unverändert. [Beobachtungen und Grenzen](SERIAL-INVENTORY.md).
+
+# Abgeschlossener Entwicklungsstand3.331
 
 Der B0-Profilbuilder läuft durchgehend von D3028438 bis D3028694: Ratenbytes 320/1/1, Originalpaar-Bounds, Schritt 1000/Fehler 0, Templatepointer und signed16-Gain 0/10240 entstehen aus Originalinstruktionen. Ein getrennter CPU-Kontext führt anschließend die echten vier Callerinstruktionen ab D302870C aus und übergibt denselben unveränderten Record im selben eigenen RAM an den Validator. **32 Fälle, 901 Assertions und 13.184 Original-Modellschritte** bestehen; acht Positivfälle publizieren, je acht Kontrollen erreichen Diagnose 3Bh/2Bh/37h.
 
