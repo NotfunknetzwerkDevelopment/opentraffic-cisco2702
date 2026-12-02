@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "work_milestone": "3.333",
+  "component": "strict local PCAPNG opaque frame reader",
+  "assertions": 283,
+  "rejections": 211,
+  "positive_parses": 15,
+  "actual_C_artifacts": [
+    {
+      "path": "evidence/export-chain-final-secured-GN-without-FCS.3.333.pcapng",
+      "bytes": 168,
+      "sha256": "c680c31a13628049d2e64d94a9b000afa31d320d5c18bf9eef58cdb7bf03c7c6"
+    },
+    {
+      "path": "evidence/export-chain-final-secured-GN-with-FCS.3.333.pcapng",
+      "bytes": 172,
+      "sha256": "2a31e4c66a45ab0f4075904b4dd271548a07e0f2537b00113352d21761198cc4"
+    },
+    {
+      "path": "evidence/export-chain-final-management-without-FCS.3.333.pcapng",
+      "bytes": 124,
+      "sha256": "3ddfb7618d00130ca05e95f3e11c7b99fd96f35d0912cabdcaa33b6b3dff6155"
+    },
+    {
+      "path": "evidence/export-chain-final-management-with-FCS.3.333.pcapng",
+      "bytes": 128,
+      "sha256": "ecf261182210766245e939d2046ee439bc727f31e6dff51c6439b1b3837c0a62"
+    },
+    {
+      "path": "evidence/export-chain-final-opaque-MAC-without-FCS.3.333.pcapng",
+      "bytes": 116,
+      "sha256": "c6900e6dbf96fa084a78ff7b8ed1f2d39dac6de8d587743034763e85f6f08ea7"
+    },
+    {
+      "path": "evidence/export-chain-final-opaque-MAC-with-FCS.3.333.pcapng",
+      "bytes": 120,
+      "sha256": "063333240ad6ca2df38b49e9984fe74d24b0437ef9017b344f44a193e85fcb61"
+    },
+    {
+      "path": "evidence/export-chain-final-opaque-corrupt-FCS-preserved.3.333.pcapng",
+      "bytes": 120,
+      "sha256": "8e5c3397360e29f220887da25e4d6dff3abbd793bce908bf884396827b4a71cd"
+    }
+  ],
+  "export_chain_report_sha256": "aea227c180389a0b8b81f99966bb9f0ff717344bd0641ff1eb0e6bba7e1be2f1",
+  "source_sha256": {
+    "src/bridge/pcapng_frames.mjs": "2bd771a6d8dcfec06078bd7b98464adccfe8435294e7ed0bc066ca53f234a4cd",
+    "src/analysis/check_pcapng_frames_3_333.mjs": "9999eeee74869c4a2a90f4a581325e5ebb3dbb4d6ee2b3bfd0d3b91adc07abee"
+  },
+  "CLI_cases": 5,
+  "new_files_written_by_tests": false,
+  "old_C_selftests_reexecuted": false,
+  "hardware_access": false,
+  "network_access": false,
+  "RF_reception_proven": false
+}

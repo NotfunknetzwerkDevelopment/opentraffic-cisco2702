@@ -1,3 +1,11 @@
+# Aktueller Entwicklungsstand3.333
+
+Eigene C-Exporter erzeugen jetzt das bestehende OTSH-v1 und standardisierte PCAPNG-Dateien aus explizit exklusiven Kopien. Eine echte C-Komposition verbindet OTSH-Ausgabe, unveränderten Reader, Snapshotparse/Vollkopie und PCAPNG; ein neuer Hostreader übernimmt daraus vollständige MAC-Frames. Als gesichert deklarierte GN-Daten, Managementframes und absichtlich schlechte FCS werden unverändert exportiert. Das ist ein funktionsfähiger Offline-Datenpfad, noch keine Gewinnung echter Funkframes.
+
+OTSH:526.799 C-CHECKs Windows/PPC; PCAPNG:1.708 C-CHECKs Windows/PPC und188 zusätzlicheGuardfälle. Exportkette:7Positive/15Negative,264Assertions,72C-Aufrufe. Hostreader:283Assertions/211erwarteteAbweisungen. Original-RAM-Builder:32Fälle/624Assertions/21.120Schritte nun durchgehend mit echtem6Byte-Kopierhelper-Rücklauf; engeOpcodekontrolle1.082Fälle/5.357Assertions. Neuer RX-View-Nachlauf:72Fälle/1.171Assertions, keinePayloadkopie.
+
+Der normale Cisco-Pfad trennt Header beiD+62 und Körper beiD+80. D+80 allein ist keine belegte vollständige MPDU. Exklusivität, Frameformat und FCS bleiben explizite Aufrufervoraussetzungen. RF-Anwendung, alleTX/ACK/CTS/Beacon-Sperren,5900MHz/10MHz, echtePayloadkopie/DMA und OpenTraffic-Serverzustellung bleiben unbewiesen. Kein neuer AP-Boot, Firmwaretransfer, RF-Eingriff oder Push. Der interaktive COM15-Dialog ist nach3.332 noch offen; alle eigenen Ports sind geschlossen. [Schnittstellen und Nachbau](EXCLUSIVE-FRAME-EXPORT.md).
+
 # Hardwarebeobachtung3.332: Bestandsaufnahme unvollständig
 
 COM15 lässt sich mit9600Baud/8N1 öffnen. Nach anfänglich leerer Leitung wurden der Start des Original-IOS15.3(3)JK8b, eine bestandene Image-Integritätsprüfung und Up-Ereignisse beider Funkinterfaces beobachtet. Der AP meldet wiederholt erfolglose WLC-Suche. Vier begrenzte Sitzungen erhielten keinen authentifizierten EXEC-Prompt; keine IOS-Statusabfrage wurde abgeschlossen. Alle eigenen Ports sind geschlossen. Dies ist eine unvollständige Bestandsaufnahme, kein Empfangstest.

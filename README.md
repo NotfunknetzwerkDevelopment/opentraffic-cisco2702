@@ -3,17 +3,13 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-Aktuelle Hardwarebeobachtung3.332: Original-IOS-Start überCOM15 beobachtet, interaktiver EXEC-Dialog noch nicht hergestellt. Kein Empfangstest erfolgt. [Details](docs/SERIAL-INVENTORY.md).
+## Aktuelle Weiterentwicklung:3.333
 
-## Letzte abgeschlossene Weiterentwicklung: 3.331
+Eigene C-Exporter erzeugen jetzt das bestehende OTSH-v1 und standardisierte PCAPNG-Dateien aus explizit exklusiven Kopien. Eine echte C-Komposition verbindet OTSH-Ausgabe, unveränderten Reader, Snapshotparse/Vollkopie und PCAPNG; ein neuer Hostreader übernimmt daraus vollständige MAC-Frames. Als gesichert deklarierte GN-Daten, Managementframes und absichtlich schlechte FCS werden unverändert exportiert. Das ist ein funktionsfähiger Offline-Datenpfad, noch keine Gewinnung echter Funkframes.
 
-Der B0-Profilbuilder läuft durchgehend von D3028438 bis D3028694: Ratenbytes 320/1/1, Originalpaar-Bounds, Schritt 1000/Fehler 0, Templatepointer und signed16-Gain 0/10240 entstehen aus Originalinstruktionen. Ein getrennter CPU-Kontext führt anschließend die echten vier Callerinstruktionen ab D302870C aus und übergibt denselben unveränderten Record im selben eigenen RAM an den Validator. **32 Fälle, 901 Assertions und 13.184 Original-Modellschritte** bestehen; acht Positivfälle publizieren, je acht Kontrollen erreichen Diagnose 3Bh/2Bh/37h.
+OTSH:526.799 C-CHECKs Windows/PPC; PCAPNG:1.708 C-CHECKs Windows/PPC und188 zusätzlicheGuardfälle. Exportkette:7Positive/15Negative,264Assertions,72C-Aufrufe. Hostreader:283Assertions/211erwarteteAbweisungen. Original-RAM-Builder:32Fälle/624Assertions/21.120Schritte nun durchgehend mit echtem6Byte-Kopierhelper-Rücklauf; engeOpcodekontrolle1.082Fälle/5.357Assertions. Neuer RX-View-Nachlauf:72Fälle/1.171Assertions, keinePayloadkopie.
 
-W-Konfiguration, Boardbyte, Allokationsergebnis T, Paariteration sowie G/Head/Stack bleiben eigene Vorgaben. Der Abschnitt 8694..870C einschließlich Helfer D10046BC bleibt unbetreten; sein Erhalt der Recordbytes ist nicht bewiesen. Ohne Gainabschnitt sind die gleichen A5A5-Startwerte eine gezielte Abbruchkontrolle. Zwei weitere Kontrollen mutieren ausdrücklich E beziehungsweise Err. Kein vollständiger Funktionsrücklauf, wirksamer RF-Zustand oder physischer Einheitenbeweis. [Datenfluss und Nachbau](docs/PROFILE-TO-RADIO.md).
-
-Vorentwurf, reproduzierter Abbruch und erste falsche Pointeroracle bleiben separat erhalten. Alle 14 unveränderlichen 3.330-Dateien und vier historischen Dokumentversionen sind gebunden; alle 256 Exporte und 60 Gesamtcheckpoints bleiben erhalten. Fünf lesende Spezialreviews. Keine alte Engine-/C-/Imageänderung oder native AP-Ausführung. Lokale Tests ohne Netzwerk; Online-Primärrecherche weiterhin erlaubt. Kein COM15, Firmwaretransfer, AP-Neustart oder Push. Letzter nativer AP-Test 3.298, vollständige Original-Recovery 3.299b; echter Empfang bei 5900 MHz / 10 MHz, DMA, Livebesitz und Sampletakt bleiben offen.
-
-[Radio-Validator 3.330](docs/RADIO-CHAIN.md) · [Replayimport](docs/REPLAY-IMPORT.md) · [Gemeinsamer C-Test](docs/OFFLINE-COMBINED.md).
+Der normale Cisco-Pfad trennt Header beiD+62 und Körper beiD+80. D+80 allein ist keine belegte vollständige MPDU. Exklusivität, Frameformat und FCS bleiben explizite Aufrufervoraussetzungen. RF-Anwendung, alleTX/ACK/CTS/Beacon-Sperren,5900MHz/10MHz, echtePayloadkopie/DMA und OpenTraffic-Serverzustellung bleiben unbewiesen. Kein neuer AP-Boot, Firmwaretransfer, RF-Eingriff oder Push. Der interaktive COM15-Dialog ist nach3.332 noch offen; alle eigenen Ports sind geschlossen. [Vertrag und Nachbau](docs/EXCLUSIVE-FRAME-EXPORT.md).
 
 ## Letzter gesicherter Hardwarestand: 3.300
 
