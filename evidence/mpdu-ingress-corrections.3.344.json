@@ -1,0 +1,55 @@
+{
+  "work_milestone": "3.344",
+  "kind": "new test-harness freestanding corrections, no production logic/engine change",
+  "preserved": [
+    {
+      "path": "evidence/mpdu-ingress-first-link-failure.3.344.json",
+      "sha256": "f53b242fd5ee34f615b5923bc24f69c8f3155aebb895b470660b3df769304a54"
+    },
+    {
+      "path": "evidence/mpdu-ingress-first-model-failure.3.344.json",
+      "sha256": "60f38dc699ad8375fde1f4f51a8c9defcdda6d5754c1509b79857c76209224f3"
+    },
+    {
+      "path": "evidence/mpdu-ingress-test-before-copy-fix.3.344.c.snapshot",
+      "sha256": "39880984e31cd35e9acb133c96048055bfde0ee45251a2adcfe385cdee066b2e"
+    },
+    {
+      "path": "evidence/mpdu-ingress-test-before-byte-fix.3.344.c.snapshot",
+      "sha256": "4806b4b7076255d2f901c19d1049bf05ddf9d91b9bb2f3e7c2a9f2d2431ca84a"
+    }
+  ],
+  "first_problem": "Windows C selftest passed; PPC test link rejected compiler-generated memcpy references from aggregate test request/sink assignments.",
+  "first_fix": "Only new test harness changed to explicit volatile scalar/member copies; no libc shim and no production change.",
+  "second_problem": "PPC model selftest then rejected unsupported opcode31:662(STWBRX) in the new test fixture generator; no new ISA semantics were added.",
+  "second_opcode_audit": [
+    {
+      "PC": 1073743692,
+      "word": 2090868012,
+      "nearest_symbol": "nf_mpdu_ingress_test_fixture"
+    }
+  ],
+  "second_fix": "Only fixture byte writes/CRC-tail reads and writes became volatile byte accesses to retain unaligned byte-level harness behavior.",
+  "final_header_wording": "After first complete success, header wording changed from exported to unchanged serialization into the complete record, making prepared bytes distinct from callback-confirmed prefix. Full rebuild retained identical production/callback ELF bytes.",
+  "unchanged_production": [
+    {
+      "path": "src/rx/notfunk_mpdu_ingress.c",
+      "sha256": "e68c8500b6152ebd2346efb6dcc9b6dfd720e9a233055ae37b281c9934ee0b09",
+      "unchanged_across_all_attempts": true
+    }
+  ],
+  "production_ELF_identical_after_header_wording": true,
+  "production_ELF_sha256": "f8b0a049aff28576b631ed04025a73ac03cfb851e7a1adac8e71c781514e390c",
+  "final_report": {
+    "path": "evidence/mpdu-ingress-final.3.344.json",
+    "sha256": "8633dbea6932bd087bb8266d9cb39e9a2e388ab3ba120f413248dbc8fd0bd65b"
+  },
+  "final_source_sha256": {
+    "src/rx/notfunk_mpdu_ingress.c": "e68c8500b6152ebd2346efb6dcc9b6dfd720e9a233055ae37b281c9934ee0b09",
+    "src/rx/notfunk_mpdu_ingress.h": "d61748dbcaafb19b3f57e5c5724940db0540623ecbec05bff614241401d53495",
+    "src/rx/test_mpdu_ingress.c": "0dea0c2719a151dadb3dd74a2da6ba2c91fb61c30422480ffa9c56e5668ec22a",
+    "src/analysis/run_mpdu_ingress_3_344.mjs": "9878ccd918563f49cb94a7c9368ce22623a8231ca3471de717508e8a0a46e37b"
+  },
+  "hardware_access": false,
+  "network_access": false
+}

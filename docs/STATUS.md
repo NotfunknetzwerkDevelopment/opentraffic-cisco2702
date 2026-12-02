@@ -1,3 +1,15 @@
+# Integrierter nativer Softwarebaustein3.344
+
+Der neue freestanding C-Koordinator verbindet eine ausdrücklich vollständige, exklusive MPDU-Kopie mit optionaler ITS-/GN-Analyse, PCAPNG und dem typisierten Stream-Sink. Analysefehler filtern keine Rohframes. Ganze Kapazitäten und Aliase werden vor Schreibzugriffen geprüft; bei Sinkfehler bleibt der bestätigte Prefix getrennt vom vollständig vorbereiteten Record.
+
+Windows und das PPC-Modell bestehen je126 C-CHECKs;40 Produktionsfälle bestehen278 Observerassertions bei54.453 PPC-Schritten. Ein unabhängiger Review prüft zehn weitere Produktionsaufrufe mit293 Assertions und51.034 Modellschritten. Die neue C-Komposition ersetzt die bisher nur in JS-Modellrunnern ausgeführte Verbindung der bestehenden Bausteine.
+
+Der getrennte Hosttest verarbeitet drei tatsächliche C-Callbackrecords:476 PCAPNGbytes,242 MPDUbytes. Protected-Daten und defekte FCS bleiben unverändert. Drei lokale TLS-/MQTT-Sitzungen empfangen drei synthetische MPDUs;56 Assertions und der unabhängige Wiederholungslauf stimmen bis auf den Erstellzeitpunkt exakt überein. Der79-Byte-Abbruch bleibt unvollständig; eine neue Section repariert den beschädigten Stream nicht. [Vertrag, Nachbau und Belege](NATIVE-MPDU-INGRESS-3.344.md).
+
+Der Übergang vom echten Cisco-RX-Produzenten zur benötigten vollständigen exklusiven MPDU ist weiterhin offen. Der ARM-Statusdecoder prüft nur Längenfelder; D+80 ist nicht automatisch ein vollständiger MAC-Frame. Frame/FCS-Aufbau, Besitz bis Kopierende und Cache-/DMA-Sichtbarkeit sind nicht nachgewiesen. Die neue öffentliche Primärquellenprüfung liefert ebenfalls keinen8864-spezifischen vollständigen TX-/ACK-/CTS-/Beacon-Sperrvertrag oder5900-MHz-/10-MHz-RX-Vertrag. Ein Radar-Monitorbefehl oder Host-Monitorklon ersetzt diese Verträge nicht.
+
+Keine neue AP-/COM15-Aktion, Installation, Firmwareübertragung oder Neustart. Echte Cisco-Funkpakete und tatsächliche OpenTraffic-Zustellung:0Nachweise. Eigene ELFs sind keine installierbare Empfängerfirmware. Der geprüfte Vorgänger3.343 ist auf dem bestehenden privaten Entwurfs-PR mit966 identischen Git-Dateiblobs bestätigt; die ursprüngliche lokale Commitgeschichte wurde mit übertragen. [Uploadbeleg3.343](../evidence/github-publication-3.343.json).
+
 # Integrierter Softwarestand 3.342–3.343
 
 Eigener freestanding C-Decoder für exklusive ARM-RX-Statuskopien ergänzt. Windows/PPC bestehen je92 C-CHECKs;41 Original-ARM/C-Paare und14 zusätzliche C-Schutzfälle bestehen795 Assertions. Der unveränderte Cortex-A5-Zielbuild führt in Unicorns Cortex-A7-Softwaremodell16 Fälle mit247 Assertions und2.511 Instruktionsereignissen aus; ein unabhängiger Neubau reproduziert alle Ergebnisse bis auf den Zeitstempel exakt. Das bestätigt Softwareverhalten, keinen A5-/Cisco-/DMA-/Funkempfang. ARM-Statusslot und Hosttokenring bleiben getrennte Schnittstellen.

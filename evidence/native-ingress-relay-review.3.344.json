@@ -1,0 +1,201 @@
+{
+  "ok": true,
+  "work_milestone": "3.344",
+  "created_utc": "2026-12-02T19:05:51.949Z",
+  "component": "Unabhaengiger lesender Provenienzreview und frischer localhost-Reproduktionslauf der C-Callback-zu-Host-Integration",
+  "reviewer": "/root/model_test_review",
+  "open_findings": [],
+  "binding_checks": 47,
+  "source_sha256": {
+    "src/analysis/check_native_ingress_relay_3_344.mjs": "27e07655b7a85c3f18a1cf3e53ba179a5062ebee225221c15b2e6dee94903821",
+    "src/bridge/pcapng_stream.mjs": "6c025c48e47066e77114571f392ebd002f7c282dedff1f1d576ff7f37375f9b5",
+    "src/bridge/pcapng_frames.mjs": "2bd771a6d8dcfec06078bd7b98464adccfe8435294e7ed0bc066ca53f234a4cd",
+    "src/bridge/pcapng_mqtt_relay.mjs": "d284f2429b6cdff27222dec68a3d58bf8f5e2743f35d8bada966e1b1b462abdf",
+    "src/bridge/mqtt_frame_publish.mjs": "cd0141d3225281164478cce99a978befda2b80aa13ee05b0c2835da621c0f453"
+  },
+  "reference_run": {
+    "path": "evidence/native-ingress-relay-final.3.344.json",
+    "bytes": 8673,
+    "sha256": "3e5ce16b9688bc0f0ae57958f09cc7c990d001142a64d217895868db29cec198"
+  },
+  "independent_run": {
+    "path": "evidence/native-ingress-relay-independent.3.344.json",
+    "bytes": 8673,
+    "sha256": "53255b5057b6e77b347bb039bd970bd388c7fa279d2ec303b39667fa0bf41e16",
+    "command": [
+      "node",
+      "src/analysis/check_native_ingress_relay_3_344.mjs",
+      "evidence/mpdu-ingress-final.3.344.json",
+      "evidence/native-ingress-relay-independent.3.344.json"
+    ]
+  },
+  "comparison": {
+    "excluded_fields": [
+      "created_utc"
+    ],
+    "all_other_report_fields_exactly_equal": true,
+    "normalized_report_sha256": "e0b4067f6c7c507edf4d517118e0292afe9741d75e134d84bc44ee3275adfe65",
+    "no_case_or_counter_fields_excluded": true
+  },
+  "producer_binding": {
+    "author_report": {
+      "path": "evidence/mpdu-ingress-final.3.344.json",
+      "sha256": "8633dbea6932bd087bb8266d9cb39e9a2e388ab3ba120f413248dbc8fd0bd65b"
+    },
+    "production_ELF": {
+      "path": "build/mpdu-ingress-3.344/final/ingress-production.elf",
+      "sha256": "f8b0a049aff28576b631ed04025a73ac03cfb851e7a1adac8e71c781514e390c",
+      "bytes": 74700,
+      "symbols": {
+        "": 0,
+        "notfunk_mpdu_ingress.c": 0,
+        "reset": 1073743300,
+        "commit": 1073743424,
+        "notfunk_its_g5.c": 0,
+        "fcs": 1073744296,
+        "notfunk_gn_shb.c": 0,
+        "nf_gn_shb_decode.base_ms": 1073750016,
+        "notfunk_pcapng.c": 0,
+        "notfunk_stream_sink.c": 0,
+        "nf_mpdu_ingress_run": 1073741824,
+        "nf_its_g5_classify": 1073743652,
+        "nf_gn_shb_decode": 1073744548,
+        "nf_pcapng_begin": 1073745192,
+        "nf_pcapng_packet": 1073745900,
+        "nf_stream_send": 1073746720
+      },
+      "undefined_symbols": []
+    },
+    "separate_actual_C_callback_ELF": {
+      "path": "build/mpdu-ingress-3.344/final/capture-callback.elf",
+      "sha256": "acf49d383473f3a47d2bc3c4c451bbf5ccf307ec45c1c5e7d584f47ba0972e75",
+      "bytes": 66116,
+      "symbol": "nf_mpdu_ingress_capture_byte",
+      "entry": 1090519040,
+      "context_layout": {
+        "bytes": 524,
+        "used_BE32": 0,
+        "attempts_BE32": 4,
+        "fail_at_BE32": 8,
+        "captured_bytes": 12,
+        "capture_capacity": 512
+      },
+      "undefined_symbols": []
+    },
+    "fixture_index": {
+      "path": "build/mpdu-ingress-3.344/final/fixtures/index.json",
+      "sha256": "a63a4a1a5471a3a07f2bd107a3a8819581db07a63cda411d74cffa6d36edc577"
+    },
+    "actual_callback_captures": [
+      {
+        "name": "good-unsecured-ITS",
+        "path": "build/mpdu-ingress-3.344/final/fixtures/good-unsecured-ITS.pcapng",
+        "sha256": "9af33cebdcb8093bf477bdee38dd6623d6ff1aebb6a0085028a60d01db9e9903",
+        "confirmed_bytes": 160,
+        "prepared_bytes": 160,
+        "input_MPDU_bytes": 82,
+        "input_format": 1,
+        "complete": true,
+        "C_return_code": 0,
+        "expected_link_status": 0,
+        "expected_GN_status": 0
+      },
+      {
+        "name": "protected-opaque",
+        "path": "build/mpdu-ingress-3.344/final/fixtures/protected-opaque.pcapng",
+        "sha256": "f5b8c5d7003696167b14b42fe4cef22ce4f041ad0dff5e2765e9b9f88baa7164",
+        "confirmed_bytes": 156,
+        "prepared_bytes": 156,
+        "input_MPDU_bytes": 78,
+        "input_format": 2,
+        "complete": true,
+        "C_return_code": 0,
+        "expected_link_status": -203,
+        "expected_GN_status": 1
+      },
+      {
+        "name": "bad-FCS",
+        "path": "build/mpdu-ingress-3.344/final/fixtures/bad-FCS.pcapng",
+        "sha256": "cd72ed7fe8448d5d5b9f39f2e0e67d1e7a1aa05e383b31827702095484b847db",
+        "confirmed_bytes": 160,
+        "prepared_bytes": 160,
+        "input_MPDU_bytes": 82,
+        "input_format": 1,
+        "complete": true,
+        "C_return_code": 0,
+        "expected_link_status": -206,
+        "expected_GN_status": 1
+      },
+      {
+        "name": "sink-partial",
+        "path": "build/mpdu-ingress-3.344/final/fixtures/sink-partial.pcapng",
+        "sha256": "a2a1e02769a7326012c16cfeaec1c4869af028ae96ee9a106838310abe728db4",
+        "confirmed_bytes": 79,
+        "prepared_bytes": 160,
+        "input_MPDU_bytes": 82,
+        "input_format": 1,
+        "complete": false,
+        "C_return_code": -704,
+        "expected_link_status": 0,
+        "expected_GN_status": 0
+      }
+    ],
+    "all_C_source_hashes_verified": true,
+    "old_C_selftests_or_40case_suite_repeated": false
+  },
+  "immutable_host_binding": {
+    "path": "evidence/pcapng-mqtt-relay-final.3.338.json",
+    "sha256": "2086fc3cda47a4fe89d55ad70e1842e543815314aadd5a457bd91116c9198d8d",
+    "all_four_existing_modules_byte_unchanged": true
+  },
+  "counts": {
+    "assertions": 56,
+    "complete_C_records": 3,
+    "PCAPNG_input_bytes": 476,
+    "raw_MPDU_bytes": 242,
+    "local_TLS_sessions": 3,
+    "local_MQTT_CONNECT": 3,
+    "local_MQTT_PUBLISH": 3,
+    "local_MQTT_DISCONNECT": 3,
+    "public_network_connections": 0
+  },
+  "partial_transfer": {
+    "actual_confirmed_C_callback_bytes": 79,
+    "fully_prepared_record_bytes": 160,
+    "C_main_status": -704,
+    "decoder_error": "truncated_block",
+    "appended_section_error": "block_length_copy",
+    "frames_emitted": 0,
+    "partial_relay_frames_emitted": 0,
+    "automatic_repair_or_retry_claimed": false
+  },
+  "preexisting_oracle_correction": {
+    "path": "evidence/native-ingress-relay-oracle-correction.3.344.json",
+    "sha256": "753d1dbb8c4d5d98eae9c9180ca376591bd30778e4382d0411117fa54f14bacd",
+    "preserved_initial_source": {
+      "path": "evidence/native-ingress-relay-before-session-oracle.3.344.mjs.snapshot",
+      "sha256": "bb4af716922760273f9ba325100e1009018eed728037c5d2a1b2795b0379d379"
+    },
+    "scope": "Nur eigene Sessionanzahloracle; batchFrames2 ist eine Obergrenze, bei11Byte-Pulls entstehen drei getrennte Queueflushes/Sitzungen.",
+    "production_and_old_host_modules_changed": false
+  },
+  "reviewed_properties": [
+    "Die Eingaberecords werden als gespeicherte tatsaechliche Capturebytes des kompilierten typisierten C-Callbacks gelesen. index.mpdu_hex dient nur dem Bytevergleich, nicht der Erzeugung des Hostinputs.",
+    "Produktion/Callback sind getrennte hashgebundene eigene PPC-ELFs. Der vorherige C-Lauf speichert den echten C-Kontextprefix; keine JS-Services oder erfundenen Callbackrueckgaben erzeugen diese Fixtures.",
+    "Der vorhandene Relay reframed intern fuer seinen bestehenden Publisher byteerhaltend; MQTT transportiert die MPDUpayloads, nicht den ganzen urspruenglichen PCAPNG-Container. Kein80211-Header oder FCS wird erfunden.",
+    "Protected und bad-FCS bleiben vollstaendig erhalten, einschliesslich deklarierter FCS. Die optionale Strip-declared4-Policy wurde im Dry-run geprueft; der echte lokale TLS-Lauf verwendet Preserve.",
+    "Die drei echten C-Sections bestehen Decoderchecks bei Einbyte-, Siebenbyte- und gemischten Chunkgrenzen sowie drei Queueflushes im11Byte-TLS-Lauf.",
+    "Der79Byte-Teilrecord liefert keinen Frame; direktes Anhaengen der getesteten neuen Section macht den Stream fatal statt ihn zu reparieren. Kein genereller Resynchronisierungsmanager wird behauptet.",
+    "OpenSSL erzeugt ephemere Testschluessel ausschliesslich im Projekt/private/work. Der Listener und die explizite BrokerURI verwenden127.0.0.1; TLSpruefung bleibt aktiviert, keine Truststoreaenderung."
+  ],
+  "physical_AP_or_COM_access": false,
+  "actual_Cisco_RF_packets": 0,
+  "actual_OpenTraffic_delivery": false,
+  "third_party_or_capture_bytes_copied_to_public_review": false,
+  "old_source_files_changed": false,
+  "limits": [
+    "Der C-Fixtureproducer laeuft im begrenzten PPC-Softwaremodell; es handelt sich ausschliesslich um eigene synthetische Eingaben, keine echte Cisco-RX-/RF-Aufnahme.",
+    "Der Empfaenger ist ein lokaler TLS-/MQTT-Testbeobachter, nicht OpenTraffic. QoS0-Schreibabschluss ist kein allgemeiner Zustellvertrag.",
+    "Keine UART-/MMIO-/Cache-/IRQ-/DMA-/RF-Ausfuehrung, Livelease, volleSendeunterdrueckung oder5900MHz-/10MHz-Funktion wird dadurch nachgewiesen."
+  ]
+}

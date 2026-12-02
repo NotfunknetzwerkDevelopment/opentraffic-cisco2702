@@ -1,0 +1,178 @@
+{
+  "ok": true,
+  "work_milestone": "3.344",
+  "reviewer": "rx_dma_review",
+  "review_date": "2026-12-02",
+  "review_kind": "Lesender Quell-/Callsite- und hashgebundener Originalwortreview; keine neue CPU-Modell- oder Hardwareausfuehrung",
+  "conclusion": {
+    "legitimate_actual_Cisco_RX_to_344_provider_available": false,
+    "production_fix_demonstrated": false,
+    "reason": "Die vorhandene Kette beginnt weiterhin mit einer bereits vollstaendigen exklusiven unveraenderlichen MPDUkopie. Kein gepruefter nativer RX-Einstieg erzeugt diese Eingabe mit belegtem Format, Sichtbarkeit und Lebensdauer.",
+    "claim_limit": "Aussage ueber den konkret geprueften Stand und die folgende letzte Kopieralternative; keine Behauptung, alle denkbaren Offlineanalysen oder Originalpfade seien ausgeschoepft."
+  },
+  "source_sha256": {
+    "src/rx/notfunk_mpdu_ingress.c": "e68c8500b6152ebd2346efb6dcc9b6dfd720e9a233055ae37b281c9934ee0b09",
+    "src/rx/notfunk_mpdu_ingress.h": "d61748dbcaafb19b3f57e5c5724940db0540623ecbec05bff614241401d53495",
+    "src/rx/notfunk_rx_snapshot.c": "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+    "src/rx/notfunk_rx_snapshot.h": "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03",
+    "src/rx/notfunk_arm_rx_status.c": "f9c8b620aaacb111fa8071cca613da695b8572f0a4df5980891e44211c154ab6",
+    "src/rx/notfunk_arm_rx_status.h": "5500b5105c2dbd25db9fb3cbbd3898daf15acd5c0968aae87f0b9c8d2f77746d",
+    "src/host/notfunk_rx_combined.c": "5e6b413d9b68507c75870e346de71927c438fae73474a1e9c20fee8879994bf6",
+    "src/analysis/check_sniffer_headroom_3_335.mjs": "cb320d6b3e432089e7a7eac88f1ac0d261627692445da36974b68d1c12a743f1",
+    "docs/RX-FRAME-BOUNDARY.md": "44c0b7c443bc81b8f7a0ede68ce7588f538832f69762c16ad109ad3ec9fa35fb",
+    "docs/SNIFFER-FRAME-CONTRACT-3.334.md": "be1e64202fadd70c36a43064aadf3629bc9d9d7df0fae6d9bd4de2a378999525",
+    "docs/SNIFFER-CAPTURE-3.335.md": "618cbce204bcc2e6fcf2230286e6ab29de4bd08bd669d55b1a1e0830d13d05f2",
+    "docs/RX-REFERENCE-BODY.md": "f2c29f2901144b8985d4ada95bef015af35c7f189ecca07df734104dfcc6c723",
+    "docs/RX-STATUS-SOURCE-3.338.md": "097d03cd35467f4af554042e1f480004169c13bc07c3e1319efd5011aed140c6",
+    "docs/ARM-HOST-ABI-REVIEW-3.342.md": "8a1a702ca7a8e41e010c88492de351f9c4dd3c60243341438a4f1f6c2409101f"
+  },
+  "original_input": {
+    "name": "main-xx-payload",
+    "bytes": 44866296,
+    "sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+    "access": "ausschliesslich gelesen"
+  },
+  "original_slices": [
+    {
+      "FILE_start_hex": "9EA6A0",
+      "FILE_end_exclusive_hex": "9EA710",
+      "sha256": "5decf75abd4a1477c9d59853e1a2ad7aaa72714777d77bccf060836269ccb0f4",
+      "scope": "Statischer Ausschnitt, keine Behauptung einer vollstaendig ausgefuehrten Funktion"
+    },
+    {
+      "FILE_start_hex": "2FE69C",
+      "FILE_end_exclusive_hex": "2FE78C",
+      "sha256": "d93234cdf131b2fbb6fe71c471bd857bad46c65a519bef56d8c1f893b10bb811",
+      "scope": "Statischer Ausschnitt, keine Behauptung einer vollstaendig ausgefuehrten Funktion"
+    },
+    {
+      "FILE_start_hex": "301314",
+      "FILE_end_exclusive_hex": "301400",
+      "sha256": "e5cecac7f4bda0f0dfb63bd2bdb2233df905701d93704faee741cf95e96275bd",
+      "scope": "Statischer Ausschnitt, keine Behauptung einer vollstaendig ausgefuehrten Funktion"
+    },
+    {
+      "FILE_start_hex": "30560C",
+      "FILE_end_exclusive_hex": "3056D0",
+      "sha256": "29e35ce6e6198775b06bca5b726e8f21207c49add34892add941c994b2a37a6e",
+      "scope": "Statischer Ausschnitt, keine Behauptung einer vollstaendig ausgefuehrten Funktion"
+    },
+    {
+      "FILE_start_hex": "3056C0",
+      "FILE_end_exclusive_hex": "3058C4",
+      "sha256": "44976b3640bf654437fe4fb0a9be10f34d43af991131eae8717f89825e14cbba",
+      "scope": "Statischer Ausschnitt, keine Behauptung einer vollstaendig ausgefuehrten Funktion"
+    },
+    {
+      "FILE_start_hex": "303DAC",
+      "FILE_end_exclusive_hex": "303E64",
+      "sha256": "f5ce0df54cada81f3aa618c3ad949a778277b611219b58666bb26db5c2ccccde",
+      "scope": "Statischer Ausschnitt, keine Behauptung einer vollstaendig ausgefuehrten Funktion"
+    },
+    {
+      "FILE_start_hex": "304508",
+      "FILE_end_exclusive_hex": "304708",
+      "sha256": "53dea406d71ff5f75f879f088e3722da2b956d55928dd01b8db97f03f461ca6c",
+      "scope": "Statischer Ausschnitt, keine Behauptung einer vollstaendig ausgefuehrten Funktion"
+    },
+    {
+      "FILE_start_hex": "3481C4",
+      "FILE_end_exclusive_hex": "3482B4",
+      "sha256": "1e46f4a8147c739939805a834ecc8f70b3e49c2704f6df1d23db35dcedba00bb",
+      "scope": "Statischer Ausschnitt, keine Behauptung einer vollstaendig ausgefuehrten Funktion"
+    },
+    {
+      "FILE_start_hex": "4080AC",
+      "FILE_end_exclusive_hex": "408100",
+      "sha256": "d818c392cc28ded862a069425aba89357351e467ac14e8c3946c61e920484701",
+      "scope": "Statischer Ausschnitt, keine Behauptung einer vollstaendig ausgefuehrten Funktion"
+    },
+    {
+      "FILE_start_hex": "408270",
+      "FILE_end_exclusive_hex": "4082C0",
+      "sha256": "a5a8ccbab1dd61fe013354f721878965d616e29fa7d2cf49c31a11b3d0a56441",
+      "scope": "Statischer Ausschnitt, keine Behauptung einer vollstaendig ausgefuehrten Funktion"
+    }
+  ],
+  "reviewed_source_boundaries": [
+    {
+      "boundary": "Interner ARM-Statusslot",
+      "anchors": "1B15C..1B184; src/rx/notfunk_arm_rx_status.h",
+      "finding": "Ready und gleiche Laengen <=0x2000 reichen schon mit zwei CPUkopiebytes bei Frame+0x60. Kein Frame, kein Hosttoken, keine MPDU, kein DMA-/Leasebeweis."
+    },
+    {
+      "boundary": "Normaler 8006-Hosttransport",
+      "anchors": "929CFC/929D04/929DD0..929DD8; src/rx/notfunk_rx_snapshot.c",
+      "finding": "Header D+0x62 ist getrennt von Body D+0x80. Hostpayloadkopie beginnt am Body und rekonstruiert keinen MAC-Header. Die beiden Bereiche zu verkleben waere eine unbelegte Formatannahme."
+    },
+    {
+      "boundary": "Engster zusammenhaengender Sniffer-Quellkandidat",
+      "anchors": "8EF184->8E622C; 8EF1AC..8EF1CC; 8EF1E4->9EA5DC",
+      "finding": "Der Originalpfad rekonstruiert variablen Header, ergaenzt bedingt Softwarebytes und vier Trailerbytes und uebergibt P in r4. P+0x24/P+0x48 beschreiben eine numerisch zusammenhaengende Spanne; echte Gesamtbounds, Format/FCS und stabile Quellenlebensdauer sind weiterhin nicht belegt."
+    },
+    {
+      "boundary": "Vorhandene eigene C-Einstiege",
+      "anchors": "src/host/notfunk_rx_combined.c:7; src/rx/notfunk_mpdu_ingress.h:33",
+      "finding": "Der gepruefte native kombinierte Einstieg fuehrt nur Snapshot-/Layoutselftests aus. Die produktiven C-Dateien enthalten keinen RXloop-Aufruf der neuen Status- oder Ingressfunktionen. Der Ingress fordert seine fertige MPDUeingabe bereits als Aufruferpflicht."
+    }
+  ],
+  "last_headroom_and_copy_alternative": {
+    "static_findings": [
+      "9EA6DC laedt u16[P+0x48] nach r4; 9EA6E8 ruft 2FE69C mit P und gewuenschtem Headroom auf.",
+      "2FE69C kann bei ausreichend signiert verglichenem Headroom dasselbe P zurueckgeben. Die historischen 3.335-Tests haben diesen Ruecklauf wirklich ausgefuehrt; dieser Review wiederholt sie nicht.",
+      "Der andere Zweig ist ein echter bedingter Kopierpfad: 2FE6F8->301314, dann 2FE728->30560C, bedingt 2FE754->3481C4 und 2FE760->301FD8 fuer das alte Paket. Es wird daher nicht behauptet, der Originalcode koenne niemals eine neue Paketkopie erzeugen.",
+      "Der gebundene Allocatorpraefix 301314..301400 enthaelt bereits einen globalen indirekten Hook. Eine gueltige allokierte Rueckgabe mit unabhaengigem Backing und ausreichender Kapazitaet ist hier nicht bewiesen oder eingesetzt worden.",
+      "30560C erhaelt altes/neues P sowie explizite Source-/Zielpointer und die angeforderte Laenge. Die Helfer 303DAC und 303DEC koennen die Kopierlaenge anhand von Source-/Zielenden vermindern.",
+      "303DAC hat einen Zweig mit Sourceende P+0x24+u16[P+0x48]; der andere Zweig haengt von P+0x20, Poolfeldern und einem globalen Halbwort ab. 303DEC hat ebenfalls poolabhaengige Zielgrenzen. Das sind keine selbstaendigen Beweise fuer eine reale gueltige Allokation.",
+      "Bei getrennten Paketobjekten ruft 305704 den Metadatenkopierer 304508 auf. Dessen betrachteter Pfad kopiert 0x4c0 Objektbytes, erhaelt unter anderem die vorherigen Zielallokationsfelder P+0x20/P+0xb0 und setzt die Zielreferenz spaeter auf eins.",
+      "Der nachfolgende Block 305780..305888 passt zahlreiche enthaltene Paketpointer an die neue Datenbasis an. Der optionale Sondermetadatenpfad und der alte Releasepfad sind weitere tatsaechliche Callees, keine vorausgesetzten No-ops."
+    ],
+    "conclusion": "Statisch vorhandener bedingter Paket-/Bytekopierpfad, aber kein allgemeines Deepcopyversprechen des Headroomhelfers und kein nachgewiesener 344-Provider. Eine neue Zielreferenz und neue numerische Pointer beweisen weder stabile Sourcebytes waehrend des Kopierens noch Cache-/DMA-Sichtbarkeit, vollstaendige Kopiermenge oder MPDU/FCSformat.",
+    "new_original_CPU_runs": 0,
+    "allocator_returns_or_callbacks_fabricated": false
+  },
+  "minimum_external_contracts_for_a_real_provider": [
+    {
+      "contract": "Tatsaechlicher ausgewaehlter Producer-/Callbackpfad",
+      "required": "Zur konkreten Imageversion passende Laufzeitbindung des Sniffercallbackslots und gueltiger Modus-/Statusvorbedingungen. Dateianfangswerte und synthetische Flags genuegen nicht."
+    },
+    {
+      "contract": "Vollstaendige Source und Adressraum",
+      "required": "Echte unterliegende Allokationsgrenzen fuer P+0x24..P+0x24+u16[P+0x48], keine numerischen Ueberlaeufe und belegte ARM/PPC/Hostadresszuordnung. Laengenfelder oder ein Zweibytefenster ersetzen diese Bytes nicht."
+    },
+    {
+      "contract": "Besitz bis zum Ende der Kopie",
+      "required": "Begruendeter Acquire-/Releasevertrag, der Source-Backing vor Freigabe, Ringreuse und konkurrierenden CPU-/DMA-Schreibern waehrend der ganzen Kopie schuetzt. Eine beobachtete Referenz1, identische Token oder IRQmaskierung nur einer CPU genuegen dafuer nicht."
+    },
+    {
+      "contract": "Completion und Sichtbarkeit",
+      "required": "Fuer die ganze Source belegte Producercompletion, Cache-/Mappingpolitik und erforderliche Maintenance-/Barrierreihenfolge. Die skalaren RAMmodelle oder ein SYNC/ISYNC-Opcode allein liefern keinen physischen Koharenzbeweis."
+    },
+    {
+      "contract": "MPDU-/FCSvertrag am konkreten Kopierpunkt",
+      "required": "Unterstuetzte Framegeometrie und Header-/QoS-/HT-/Kryptoumformungen, verbindliche Bedeutung/Position der vier Trailerbytes oder explizit belegte Abwesenheit einer FCS. Ein unabhaengig bekannter vollstaendiger Referenzframe kann einzelne Faelle bestaetigen; ein allgemeiner Provider braucht einen auf seine zulaessigen Faelle begrenzten Vertrag."
+    },
+    {
+      "contract": "Eigenes unabhaengiges Ziel",
+      "required": "Tatsaechlich volle kopierte Bytezahl und eigenes nicht aliasierendes Ziel, unveraenderlich bis zum Ende von 344. Bei Originalallocatorverwendung muessen Rueckgabe, Backingkapazitaet und Lebensdauer dieses konkreten Pfads gebunden sein."
+    },
+    {
+      "contract": "Zusaetzliches Gate vor physischem RX",
+      "required": "Unabhaengiger vollstaendiger TX-/Autoantwort-Sperrvertrag und belastbarer 5900MHz-/10MHz-/Takt-/RFbezug. Ein fertiger MPDUprovider oder PCAPNGexport ersetzt dieses Gate nicht."
+    }
+  ],
+  "next_step_recommendation": {
+    "implement_new_provider_or_copy_API_now": false,
+    "reason": "Ein weiterer Wrapper mit als wahr deklarierten Lease-/Formatfeldern wuerde keine der fehlenden Voraussetzungen herstellen. Kein konkreter Produktionsfehler wurde nachgewiesen, dessen reine Offlinekorrektur den realen RXprovider oeffnet.",
+    "tight_optional_original_analysis": "301314 samt tatsaechlicher Pool-/Hookvertraege zusammen mit 303DAC/303DEC, 304508 und 30560C auf garantiert getrenntes Zielbacking, unverkuerzte Kopiermenge und Metadatenaliasfolgen binden. Das koennte den Software-Kopiervertrag verengen; Format und physische Sourcesichtbarkeit bleiben separate Voraussetzungen. Nicht als neuer generischer Status- oder synthetischer UARTlauf behandeln.",
+    "functional_resume_boundary": "Erst eine begruendet erworbene vollstaendige echte Sourcekopie mit dem obigen Besitz-/Formatvertrag an nf_mpdu_ingress_run anschliessen; davor keine D+0x62/D+0x80-Rekonstruktion und keinen ARMstatus-zu-Hosttokenadapter.",
+    "off_device_capture_limit": "Ein bereits unabhaengig erworbener vollstaendiger immutable Capture-Record kann als eigener externer Eingang verarbeitet werden. Ein eventueller Peekremote-NG-Adapter allein schafft jedoch keinen nativen Cisco-RXprovider."
+  },
+  "review_changes": {
+    "new_file_only": "evidence/native-provider-gap-review.3.344.json",
+    "existing_files_changed": false
+  },
+  "hardware_access": false,
+  "network_access": false,
+  "private_credentials_or_original_bytes_included": false
+}
