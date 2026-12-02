@@ -1,3 +1,9 @@
+# Integrierter Arbeitsstand 3.341
+
+Zusatzstand 3.341 prüft zwei öffentliche CAM-Beispieldateien gegen unveränderte C-Parser. Ihre Ethernetcontainer bleiben unverändert; das enge GN-Profil weist sie korrekt ab. Zehn separate PDU-Headeroperationen sind unter explizitem Aufruferschema geprüft. Die neue statische RF-Aufrufanalyse klärt weitere Grenzen, keinen vollständigen TX-Sperrvertrag. Für den nächsten echten Funknachweis sind Angaben zur verfügbaren Prüfumgebung angefragt. [Fortsetzungsstand und notwendige Nachweise](RESUME-3.341.md).
+
+Der fortlaufende Hosttransport aus3.340 bleibt unverändert geprüft; 18.102.060 Byte PCAPNG-Eingabe und133.665 synthetische Brokerframes sind getrennte Messwerte. Kein echter Cisco-Funkempfang, keine installierbare Empfängerfirmware oder OpenTraffic-Hardwarezustellung. Keine neue Hardwareaktion oder Veröffentlichung.
+
 # Integrierter Offline-Arbeitsstand 3.340
 
 Der fortlaufende Hostpfad hat 18.102.060 Byte PCAPNG-Eingabe verarbeitet; am lokalen TLS-/MQTT-Testserver wurden 133.665 synthetische Frames geprüft. Queue, Backpressure und korrigierte Partialdeadline sind unabhängig geprüft. Standard ist die Vorschau; es gibt keinen voreingestellten öffentlichen Broker. QoS0-Schreibabschluss ist keine Zustellbestätigung durch OpenTraffic.
