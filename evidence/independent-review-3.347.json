@@ -1,0 +1,48 @@
+{
+  "work_milestone": "3.347",
+  "created_utc": "2026-12-02T20:06:09.140Z",
+  "current_source_binding_occurrences": 121,
+  "current_unique_source_files": 29,
+  "review_reports": [
+    {
+      "path": "evidence/packet-copy-independent-review.3.345.json",
+      "bytes": 11336,
+      "sha256": "2c877572d100306b5e6e4cccc4bbeab10f52fd94f6b152aabfbbf99d0225e702"
+    },
+    {
+      "path": "evidence/sniffer-origin-independent-review.3.345.json",
+      "bytes": 6458,
+      "sha256": "c8b57c43ad27b68a73fb002ac020ae486243cc03827dc5a6be73d31647cc6c85"
+    },
+    {
+      "path": "evidence/gn-rx-independent-review.3.346.json",
+      "bytes": 8471,
+      "sha256": "e6f64c919a1afee2d692e4e0ea4dc4fcbf5bdacb6a750dfbba1b4e02866dff83"
+    },
+    {
+      "path": "evidence/gn-rx-memory-review.3.346.json",
+      "bytes": 5953,
+      "sha256": "a17a3f1a5a910e7e039065bd470c6d3a9ce6f78dd77731c40009d7b418e09456"
+    },
+    {
+      "path": "evidence/gn-rx-pdu-independent-review.3.347.json",
+      "bytes": 9800,
+      "sha256": "fc313cf7c76b5519987bef7a29fdd2bf15bb910e641d136b7c4699bb362b8d1b"
+    },
+    {
+      "path": "evidence/gn-rx-pdu-memory-review.3.347.json",
+      "bytes": 7571,
+      "sha256": "b35f24bcce9a90cde8cd225ff56c589c8fb9904f6e4160f5d9d40ab393c1d8ed"
+    }
+  ],
+  "standalone_GN_independent_calls": 13,
+  "standalone_GN_assertions": 161,
+  "native_composition_independent_calls": 8,
+  "native_composition_assertions": 145,
+  "same_context_corpus_assertions": 336,
+  "same_context_corpus_equal_except_created_utc": true,
+  "root_private_output_review": "private/work/root-ppc-private-output-review-3.345.json",
+  "open_findings": [],
+  "actual_hardware_test": false,
+  "actual_Cisco_RF_packets": 0
+}

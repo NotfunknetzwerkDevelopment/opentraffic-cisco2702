@@ -1,0 +1,88 @@
+import fs from 'node:fs';
+import {Memory} from '../../../src/analysis/ppc32_integer_model.mjs';
+import {PPC32Isel} from '../../../src/analysis/ppc32_isel_3_275.mjs';
+import {sha256} from '../../../src/analysis/verify_preservation_3_301.mjs';
+
+const ORIGINAL='C:/Users/cler/Cisco2702-Analysis/Unpacked/main-xx-payload';
+const SHA='ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db';
+const raw=fs.readFileSync(ORIGINAL);if(raw.length!==44866296||sha256(raw)!==SHA)throw Error('Original SHA');
+const CB=0x01003000,va=x=>(x+CB)>>>0,OP=0x60000000,NP=0x60002000;
+const PS=0x61000000,PD=0x61001000,BS=0x65000000,BD=0x66000000;
+const STACK=0x62000000,SP=STACK+0xf00,RET=0x70000000,H=0x84;
+const ranges=[[0x30560c,0x3058c8],[0x303dac,0x303e40],[0x304508,0x304718],[0x4080ac,0x4080c4],[0x4080e0,0x408370]];
+const same=(a,b)=>Buffer.from(a).equals(Buffer.from(b));
+class Trace extends Memory {
+ constructor(){super();this.active=false;this.events=[];}
+ note(op,a,n,v){if(this.active)this.events.push({op,a:a>>>0,n,v:v>>>0,FILE:(this.currentPC-CB)>>>0});}
+ read8(a){const v=super.read8(a);this.note('r',a,1,v);return v;}
+ read16(a){const v=super.read16(a);this.note('r',a,2,v);return v;}
+ read32(a){const v=super.read32(a);this.note('r',a,4,v);return v;}
+ write8(a,v){super.write8(a,v);this.note('w',a,1,v&255);}
+ write16(a,v){super.write16(a,v);this.note('w',a,2,v&65535);}
+ write32(a,v){super.write32(a,v);this.note('w',a,4,v);}
+}
+function mapCode(m){for(const[a,z]of ranges)m.map('original-'+a.toString(16),va(a),z-a,'rx',raw.subarray(a,z));}
+function cpu(m,entry,args){const c=new PPC32Isel(m);for(let i=0;i<32;i++)c.r[i]=(0xa5000000+i*0x10101)>>>0;c.r[1]=SP;c.pc=va(entry);c.lr=RET;c.cr=0x5a5aa5a5;args.forEach((v,i)=>c.r[3+i]=v>>>0);return c;}
+function packet(base,data,pool,len,fill){
+ const b=Buffer.alloc(0x4c0,fill);for(const off of[0,0x44,0x80,0xa8,0xb4,0x1b4,0x304,0x308,0x3bc,0x4a8,0x4ac])b.writeUInt32BE(0,off);
+ b.writeUInt16BE(7,0x1c);b.writeUInt16BE(0,0x14c);b.writeUInt16BE(0,0x314);
+ b.writeUInt32BE(base,0x20);b.writeUInt32BE(pool,0xb0);b.writeUInt16BE(len,0x48);
+ for(const[off,v]of[[4,data+1],[8,0],[12,data+3],[16,0],[0x24,data],[0x28,data+2],[0x2c,0],[0x30,data+4],[0x34,data+4],[0x5c,data+6]])b.writeUInt32BE(v>>>0,off);
+ return b;
+}
+const pointerFields=[4,8,12,16,0x24,0x28,0x2c,0x30,0x34,0x5c];
+function wantedPacket(source,destination,delta,sameP){
+ const out=Buffer.from(sameP?source:source);
+ if(!sameP){
+  for(const[off,n]of[[0x78,4],[0x7c,4],[0x80,4],[0x84,4],[0xac,2],[0xa8,4],[0xb0,4],[0x20,4],[0x38,4],[0xb8,4],[0x4b8,4],[0x4bc,4],[0x4b0,4],[0x4b4,4]])destination.copy(out,off,off,off+n);
+  out.writeUInt16BE(1,0x1c);out.writeUInt16BE(0,0x14c);out.writeUInt16BE(0,0x314);
+  for(const off of[0,0xb4,0x304,0x308])out.writeUInt32BE(0,off);
+ }
+ for(const off of pointerFields){const old=source.readUInt32BE(off);out.writeUInt32BE(old?(old+delta)>>>0:0,off);}
+ return out;
+}
+function guarded(m,name,address,bytes){m.map(name,address-16,bytes.length+32,'rw',Buffer.concat([Buffer.alloc(16,0x79),bytes,Buffer.alloc(16,0x79)]));}
+function runCopy(spec){
+ const m=new Trace();mapCode(m);m.map('own-stack',STACK,0x1000,'rw',Buffer.alloc(0x1000,0x6d));
+ m.map('own-global-debug',0x0563e470,4,'r',Buffer.alloc(4));const hb=Buffer.alloc(2);hb.writeUInt16BE(H);m.map('own-global-prefix',0x0404fd50,2,'r',hb);
+ const sameP=!!spec.sameP,alias=sameP||!!spec.alias,sourceData=BS+(spec.dataOffset??H),destData=alias?sourceData+(spec.shift??0):BD+H;
+ const len=spec.len??64,request=spec.request??len,sourceCap=spec.sourceCap??0,destCap=spec.destCap??128;
+ const old=packet(BS,sourceData,PS,len,0xa5),initialNew=packet(alias?BS:BD,destData,PD,0x1234,0xc3);
+ const sourcePool=Buffer.alloc(0xa0);sourcePool.writeUInt32BE(sourceCap,0x80);const destPool=Buffer.alloc(0xa0);destPool.writeUInt32BE(destCap,0x80);
+ m.map('own-source-pool',PS,sourcePool.length,'r',sourcePool);if(!sameP)m.map('own-dest-pool',PD,destPool.length,'r',destPool);
+ guarded(m,'old-packet',OP,old);if(!sameP)guarded(m,'new-packet',NP,initialNew);
+ const srcBacking=Buffer.from(Array.from({length:0x400},(_,i)=>(i*73+0x29^(i>>>2))&255)),dstBacking=Buffer.alloc(0x400,0xcc);
+ guarded(m,'source-backing',BS,srcBacking);if(!alias)guarded(m,'dest-backing',BD,dstBacking);
+ const c=cpu(m,0x30560c,[OP,sameP?OP:NP,sourceData,destData,request]),saved=Array.from(c.r),initialCR=c.cr;
+ const clamp=(end,start,n)=>end<((start+n)>>>0)?Math.min(n,(end-start)>>>0):n;
+ const srcEnd=sourceCap?(BS+H+sourceCap)>>>0:(sourceData+len)>>>0;
+ const sourceN=clamp(srcEnd,sourceData,request),dstEnd=sameP?(sourceCap?(BS+H+sourceCap)>>>0:0):(alias?BS:BD)+H+destCap;
+ const effective=sameP&&!sourceCap?sourceN:clamp(dstEnd>>>0,destData,sourceN);
+ const copyCalls=[],visits=[];m.active=true;let failure=null;
+ try{while(c.pc!==RET){if(c.steps>=30000)throw Error('Budget');const f=(c.pc-CB)>>>0;visits.push(f);if(f===0x4080e0||f===0x408270)copyCalls.push({FILE:f,args:Array.from(c.r.slice(3,6))});c.step();}}catch(e){failure={error:e.message,pc:(c.pc-CB)>>>0,trace:c.trace()};}finally{m.active=false;}
+ if(failure)return{name:spec.name,spec,failure,steps:c.steps};
+ const delta=(destData-sourceData)>>>0,want=wantedPacket(old,initialNew,delta,sameP),got=Buffer.from(m.readBytes(sameP?OP:NP,0x4c0));
+ const dataWrites=m.events.filter(e=>e.op==='w'&&((e.a>=BS&&e.a<BS+0x400)||(e.a>=BD&&e.a<BD+0x400)));
+ const wantSrc=Buffer.from(srcBacking),wantDst=Buffer.from(dstBacking),srcOff=sourceData-BS,destOff=destData-(alias?BS:BD);
+ if(alias){if(sameP){srcBacking.copy(wantSrc,destOff,srcOff,srcOff+effective);}else for(let i=0;i<effective;i++)wantSrc[destOff+i]=wantSrc[srcOff+i];}
+ else srcBacking.copy(wantDst,destOff,srcOff,srcOff+effective);
+ const mismatch=[];for(let i=0;i<got.length;i++)if(got[i]!==want[i])mismatch.push({offset:i,got:got[i],want:want[i]});
+ const stackN=m.read32(SP-0x38),actualP48=got.readUInt16BE(0x48),newRef=got.readUInt16BE(0x1c);
+ return{name:spec.name,spec,steps:c.steps,sourceData,destData,request,sourceN,effective,stackN,actualP48,newRef,return_r3:c.r[3],expected_return_r3:want.readUInt32BE(4),copyCalls,
+  exact_destination_packet:same(got,want),packet_mismatches:mismatch.slice(0,30),exact_source_backing:same(m.readBytes(BS,0x400),wantSrc),exact_destination_backing:alias?null:same(m.readBytes(BD,0x400),wantDst),data_store_bytes:dataWrites.reduce((n,e)=>n+e.n,0),dataWrites,
+  old_packet_unchanged:sameP?null:same(m.readBytes(OP,old.length),old),ABI_restored:c.r[1]===SP&&c.r.slice(14).every((v,i)=>v===saved[14+i])&&(c.cr&0x00fff000)===(initialCR&0x00fff000),misaligned:m.misalignedCount,
+  visits,events:m.events};
+}
+const cases=[
+ {name:'disjoint-full'},
+ {name:'destination-exact',sourceCap:96,destCap:64},
+ {name:'destination-clamp',destCap:32},
+ {name:'source-clamp',sourceCap:32},
+ {name:'direct-zero-request',request:0},
+ {name:'same-P-positive-overlap',sameP:true,len:8,sourceCap:64,dataOffset:H+1,shift:2},
+ {name:'same-P-negative-overlap',sameP:true,len:8,sourceCap:64,dataOffset:H+1,shift:-2},
+ {name:'distinct-P-positive-overlap',alias:true,len:8,sourceCap:64,destCap:64,dataOffset:H+1,shift:2}
+];
+const selected=process.argv[2]??'all';const rows=cases.filter(x=>selected==='all'||x.name===selected).map(runCopy);
+const out=process.argv[3];if(out)fs.writeFileSync(out,JSON.stringify({original_SHA:SHA,rows},null,2)+'\n',{flag:'wx'});
+for(const r of rows){const{events,visits,dataWrites,...small}=r;console.log(JSON.stringify(small));}

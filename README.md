@@ -3,7 +3,9 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.344
+## Aktuelle Weiterentwicklung: 3.347
+
+Neue eigene C-Bausteine verarbeiten GN-SHB-Beobachtungen und den ausdrücklich gewählten ITS-PDU-Header. Die native Komposition ruft beide Decoder im selben CPU-Kontext auf und schreibt ihre92 Ergebnisbytes erst nach beiden Erfolgen. Rohe Hop-Felder bleiben erhalten; Abweichungen vom bisherigen1/1-Senderprofil werden gekennzeichnet. Alte Parser und Transportmodule bleiben unverändert. Zehn unveränderte öffentliche GN-Referenzen durchlaufen die native Komposition bis zum PDU-Header;37 Altversionspakete bleiben abgewiesen. Die unabhängigen Tests bestätigen336 Corpusassertions und die nativen C-Aufrufgrenzen. Das ist keine Cisco-Funkmessung, CAM-Bodyvalidierung oder tatsächliche OpenTraffic-Zustellung. [Native GN-/PDU-Komposition](docs/NATIVE-GN-PDU-3.347.md), [Decoder-/Kopierverträge](docs/NATIVE-RX-CONTRACT-3.346.md).
 
 Der neue freestanding C-Koordinator verbindet eine ausdrücklich vollständige, exklusive MPDU-Kopie mit optionaler ITS-/GN-Analyse, PCAPNG und dem typisierten Stream-Sink. Analysefehler filtern keine Rohframes. Ganze Kapazitäten und Aliase werden vor Schreibzugriffen geprüft; bei Sinkfehler bleibt der bestätigte Prefix getrennt vom vollständig vorbereiteten Record. 126 C-CHECKs je Windows/PPC sowie zehn unabhängige Produktionsfälle bestehen. Drei tatsächliche synthetische C-Ausgaben erreichen im getrennten Hosttest bytegleich einen lokalen TLS-/MQTT-Testserver; das ist kein Funk- oder OpenTraffic-Nachweis. [Nativer Datenpfad und Grenzen](docs/NATIVE-MPDU-INGRESS-3.344.md).
 

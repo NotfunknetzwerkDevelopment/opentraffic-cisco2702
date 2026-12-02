@@ -1,0 +1,51 @@
+{
+  "work_milestone": "3.347",
+  "created_utc": "2026-12-02T20:06:09.140Z",
+  "project_completed": false,
+  "working_installable_receiver": false,
+  "actual_Cisco_RF_packets": 0,
+  "hardware_access": false,
+  "GN_observer": {
+    "C_checks_per_Windows_PPC": 50,
+    "production_cases": 35,
+    "observer_assertions": 218,
+    "PPC_steps": 2526
+  },
+  "native_GN_PDU": {
+    "C_checks_per_Windows_PPC": 31,
+    "production_cases": 28,
+    "observer_assertions": 302,
+    "PPC_steps": 4622,
+    "view_bytes": 92,
+    "output_words": 23,
+    "same_CPU_context": true
+  },
+  "public_reference_processing": {
+    "assertions": 336,
+    "actual_native_composition_calls": 47,
+    "actual_GN_calls": 47,
+    "actual_PDU_calls": 10,
+    "successful_chains": 10,
+    "unsupported_legacy_versions": 37,
+    "independently_reproduced_except_timestamp": true,
+    "schema_explicitly_declared_not_detected": true,
+    "actual_RF_capture_proven": false,
+    "raw_bytes_IDs_positions_exported": false,
+    "header_bytes_normalized": false
+  },
+  "passive_TX_suppression_proven": false,
+  "frequency_5900_MHz_proven": false,
+  "bandwidth_10_MHz_proven": false,
+  "live_RX_copy_lease_proven": false,
+  "actual_OpenTraffic_delivery_proven": false,
+  "actual_OpenTraffic_target_confirmed": false,
+  "checkpoints": 60,
+  "export_snapshots": 256,
+  "GitHub_current_progress_upload_authorized": true,
+  "GitHub_predecessor_verified": "3.344",
+  "remaining": [
+    "Actual native complete MPDU/FCS/QoS source with valid backing, acquisition and cache/DMA visibility",
+    "RX-preserving total transmission suppression plus physical5900MHz/10MHz evidence under separately approved test conditions",
+    "Actual OpenTraffic target URL/repository/version and successful real-packet delivery"
+  ]
+}

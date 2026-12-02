@@ -1,0 +1,395 @@
+{
+  "kind": "static original allocator contract, not allocation success",
+  "status": "static_contract_passed",
+  "work_milestone": "3.345",
+  "created_utc": "2026-12-02T19:34:23.836Z",
+  "original": {
+    "bytes": 44866296,
+    "sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+    "code_FILE_to_VA_bias": 16789504,
+    "data_VA_to_FILE_bias": 34699168
+  },
+  "source_sha256": {
+    "src/analysis/check_allocator_contract_3_345.mjs": "d5b00760d9be26280ebe3f9888ebe0df001595156342a9bf2b88b7e2f932e32a"
+  },
+  "assertions": 144,
+  "original_CPU_steps": 0,
+  "ranges": {
+    "allocator": {
+      "begin": 3150612,
+      "end_exclusive": 3151976,
+      "sha256": "8bff0682a353a2dc6fe29675f2ac0f734b482475e164a3dd72ff92b51d061597"
+    },
+    "pool_callback": {
+      "begin": 3141300,
+      "end_exclusive": 3141860,
+      "sha256": "ac979ab71831cbbf0d00b3fddffa415acd60704eec085ef01524e892cdafdd5f"
+    },
+    "pool_wrapper": {
+      "begin": 3141076,
+      "end_exclusive": 3141300,
+      "sha256": "5df5dd90ebccdb8e5e8e534ed96f76af9d1d9a207321549aeb727072fc9d8d67"
+    },
+    "pool_constructor": {
+      "begin": 3758540,
+      "end_exclusive": 3758908,
+      "sha256": "813b9a08f87c07c05855b0a3b36b47f68aa54baed5532b192b44747f16fd7e14"
+    },
+    "packet_constructor": {
+      "begin": 3146032,
+      "end_exclusive": 3147732,
+      "sha256": "67ac28b925e017d73446e041772b102fa7ac31151f11dabaa82f1bd11a80cbc9"
+    },
+    "caller_pc_reader": {
+      "begin": 4230000,
+      "end_exclusive": 4230016,
+      "sha256": "d9f6b9fb1f54394fa95e8157019d2d7405312da7def11c7833d8211fcc37c85e"
+    },
+    "mandatory_default_leaf": {
+      "begin": 1761848,
+      "end_exclusive": 1761852,
+      "sha256": "f332ea5b5437103cbb6f1508679da89eec9288ad775c96c439a17fccabe3de8e"
+    },
+    "header_allocator_wrapper": {
+      "begin": 31439492,
+      "end_exclusive": 31439552,
+      "sha256": "cbcd5bb8bc7fc6ee7f3d4ad97e7312cccc188a7025d728831351169bfbb6c39b"
+    },
+    "heap_prefix": {
+      "begin": 3687572,
+      "end_exclusive": 3687828,
+      "sha256": "47c93e51e8e3d5c049e74981bc6cc710d597aa2f6254091cf7f09d9aae474f4d"
+    },
+    "allocator_failure_notification": {
+      "begin": 3164788,
+      "end_exclusive": 3165160,
+      "sha256": "1eeb21939f860a63dc74fec9dafcc91637ca5e207b1165b8ac4e8d394c18d13b"
+    },
+    "list_registration_prefix": {
+      "begin": 3755492,
+      "end_exclusive": 3755612,
+      "sha256": "9ec428227734265412bf1e190179ebb318e8dfcb05a546a0517a43b1c8573370"
+    },
+    "max_pool_reader": {
+      "begin": 3149292,
+      "end_exclusive": 3149336,
+      "sha256": "05cbe72e1f368aad476d28586e964ada1380f1ae712f29f239a721c9b280cb2c"
+    }
+  },
+  "checks": {
+    "original_instruction_words": 105,
+    "relative_calls": 10,
+    "default_table_entries": 9,
+    "range_hashes": 12,
+    "scalar_contexts": 4
+  },
+  "numerical_checks": [
+    {
+      "name": "headroom16C",
+      "inputs": {
+        "N": 64,
+        "header_delta": 4,
+        "headroom": 364,
+        "A": 368,
+        "request": 300,
+        "pool80": 300,
+        "B": 1677721600
+      },
+      "P20": 1677721604,
+      "destination": 1677721968,
+      "requested_backing_bytes": 504,
+      "exclusive_end_mathematical": "1677722104",
+      "exclusive_end_mod32": 1677722104,
+      "mathematical_available_bytes": 136,
+      "capacity_identity": true,
+      "own_NoWrap_profile_accepts": true,
+      "original_allocator_executed": false,
+      "original_error_or_heap_return_claimed": false
+    },
+    {
+      "name": "headroom18F-extra-capacity",
+      "inputs": {
+        "N": 128,
+        "header_delta": 16,
+        "headroom": 399,
+        "A": 416,
+        "request": 412,
+        "pool80": 540,
+        "B": 1677721600
+      },
+      "P20": 1677721604,
+      "destination": 1677722004,
+      "requested_backing_bytes": 744,
+      "exclusive_end_mathematical": "1677722344",
+      "exclusive_end_mod32": 1677722344,
+      "mathematical_available_bytes": 340,
+      "capacity_identity": true,
+      "own_NoWrap_profile_accepts": true,
+      "original_allocator_executed": false,
+      "original_error_or_heap_return_claimed": false
+    },
+    {
+      "name": "high-aligned-end",
+      "inputs": {
+        "N": 64,
+        "header_delta": 4,
+        "headroom": 364,
+        "A": 368,
+        "request": 300,
+        "pool80": 300,
+        "B": 4294966788
+      },
+      "P20": 4294966792,
+      "destination": 4294967156,
+      "requested_backing_bytes": 504,
+      "exclusive_end_mathematical": "4294967292",
+      "exclusive_end_mod32": 4294967292,
+      "mathematical_available_bytes": 136,
+      "capacity_identity": true,
+      "own_NoWrap_profile_accepts": true,
+      "original_allocator_executed": false,
+      "original_error_or_heap_return_claimed": false
+    },
+    {
+      "name": "exclusive-end-wrap-control",
+      "inputs": {
+        "N": 64,
+        "header_delta": 4,
+        "headroom": 364,
+        "A": 368,
+        "request": 300,
+        "pool80": 300,
+        "B": 4294966792
+      },
+      "P20": 4294966796,
+      "destination": 4294967160,
+      "requested_backing_bytes": 504,
+      "exclusive_end_mathematical": "4294967296",
+      "exclusive_end_mod32": 0,
+      "mathematical_available_bytes": 136,
+      "capacity_identity": true,
+      "own_NoWrap_profile_accepts": false,
+      "original_allocator_executed": false,
+      "original_error_or_heap_return_claimed": false
+    }
+  ],
+  "calls": [
+    {
+      "FILE": 3150704,
+      "target_FILE": 4230000
+    },
+    {
+      "FILE": 3141152,
+      "target_FILE": 3758540
+    },
+    {
+      "FILE": 3146152,
+      "target_FILE": 31439492
+    },
+    {
+      "FILE": 3146248,
+      "target_FILE": 3687572
+    },
+    {
+      "FILE": 3146772,
+      "target_FILE": 31439428
+    },
+    {
+      "FILE": 3151796,
+      "target_FILE": 3164788
+    },
+    {
+      "FILE": 31439528,
+      "target_FILE": 3693312
+    },
+    {
+      "FILE": 3687728,
+      "target_FILE": 3711464
+    },
+    {
+      "FILE": 3141220,
+      "target_FILE": 3662968
+    },
+    {
+      "FILE": 3141248,
+      "target_FILE": 3149292
+    }
+  ],
+  "default_callback_table": {
+    "VA": 74661236,
+    "sha256": "94717476d3007ad829f525a2cf095e9954889a2f61b8a296e7655bad11ea9791",
+    "entries": [
+      {
+        "pool_offset": 8,
+        "VA": 19935536,
+        "FILE": 3146032
+      },
+      {
+        "pool_offset": 12,
+        "VA": 19931392,
+        "FILE": 3141888
+      },
+      {
+        "pool_offset": 16,
+        "VA": 19930804,
+        "FILE": 3141300
+      },
+      {
+        "pool_offset": 20,
+        "VA": 19937236,
+        "FILE": 3147732
+      },
+      {
+        "pool_offset": 24,
+        "VA": 19923560,
+        "FILE": 3134056
+      },
+      {
+        "pool_offset": 28,
+        "VA": 19923576,
+        "FILE": 3134072
+      },
+      {
+        "pool_offset": 32,
+        "VA": 19935032,
+        "FILE": 3145528
+      },
+      {
+        "pool_offset": 36,
+        "VA": 19923592,
+        "FILE": 3134088
+      },
+      {
+        "pool_offset": 40,
+        "VA": 19929352,
+        "FILE": 3139848
+      }
+    ]
+  },
+  "hooks": {
+    "mandatory": {
+      "slot_VA": 74661216,
+      "call_FILE": 3150720,
+      "null_test": false,
+      "file_initializer": {
+        "VA": 74661216,
+        "FILE": 39962048,
+        "word": 18551352,
+        "not_live": true
+      },
+      "initial_leaf_FILE": 1761848,
+      "leaf_is_BLR": true,
+      "runtime_target_proven": false
+    },
+    "optional_packet_constructor": {
+      "slot_VA": 74661360,
+      "read_FILE": 3146796,
+      "null_guard_FILE": 3146800,
+      "conditional_call_FILE": 3146816,
+      "file_initializer": {
+        "VA": 74661360,
+        "FILE": 39962192,
+        "word": 0,
+        "not_live": true
+      },
+      "runtime_null_proven": false
+    }
+  },
+  "request_guards": {
+    "size_register": "r25",
+    "negative_guard_FILE": 3150728,
+    "global_signed_max_VA": 90431360,
+    "global_compare_FILE": 3150740,
+    "pool_signed_capacity_offset": 128,
+    "pool_compare_FILE": 3150876,
+    "pool_skip_if_size_greater_FILE": 3150880,
+    "OldP_not_an_argument": true,
+    "no_explicit_source_backing_nonalias_check": true
+  },
+  "standard_backing_branch": {
+    "pool100_required_nonnull": true,
+    "pool80_required_signed_positive": true,
+    "object_request_bytes": 1216,
+    "object_allocator_FILE": 31439492,
+    "object_heap_callee_FILE": 3693312,
+    "backing_allocator_FILE": 3687572,
+    "backing_arguments": [
+      "native BE32 heap/pool ID [Pool100+4]",
+      "Pool80+0xCC",
+      0,
+      0,
+      0
+    ],
+    "backing_pointer_register": "r26",
+    "P20": "B+4",
+    "P24_and_P34_initial": "P20+0x84",
+    "P_B0": "Pool",
+    "P24_and_P34_returned_by_301314": "P20+u16[0404FD50]",
+    "backing_allocation_failure": "30040C..414 frees packet object via1DFBA44; returns r24=0 after normal helper return",
+    "default_wrapper_pool84": 132,
+    "default_wrapper_pool8C": 68,
+    "global_halfword_file_initializer": 132,
+    "global_halfword_live_value_proven": false
+  },
+  "conditional_capacity_identity": {
+    "conditions": [
+      "default configured nonzero-capacity pool wrapper completed",
+      "same Pool80/Pool8C across construction and copy",
+      "H=u16[0404FD50]=0x84",
+      "32-bit arithmetic does not wrap",
+      "heap call succeeded with a valid block of its requested size"
+    ],
+    "identity": "P20+H+Pool80+Pool8C = (B+4)+0x84+Pool80+0x44 = B+(Pool80+0xCC)",
+    "establishes_only": "configuration/request/end-address consistency; no live or uniqueness guarantee"
+  },
+  "named_remaining_boundaries": [
+    {
+      "FILE": 31439528,
+      "target_FILE": 3693312,
+      "purpose": "packet-object heap allocation, no result inserted"
+    },
+    {
+      "FILE": 3687728,
+      "target_FILE": 3711464,
+      "purpose": "backing heap validation/selection before deep heap state"
+    },
+    {
+      "FILE": 3755592,
+      "target": "[[list_root+0x34]+0x0C]",
+      "purpose": "runtime list registration callback"
+    },
+    {
+      "FILE": 3150916,
+      "target": "[Pool+0x10]",
+      "purpose": "custom pool path flag0x20 trusts callback return"
+    },
+    {
+      "FILE": 3151164,
+      "target": "[Pool+0x10]",
+      "purpose": "default pool obtain path, may use cached objects"
+    }
+  ],
+  "disjointness_conclusion": "No unconditional backing nonalias proof.301314 receives size only, cached/callback/heap uniqueness relies on further software invariants; default file initializer is not a live binding. No original path is claimed to guarantee a disjoint target for an arbitrary OldP.",
+  "own_C_allocator_inventory": {
+    "searched": "production src/**/*.c,*.h for malloc/calloc/realloc/free/arena/bump/nf_*alloc; test files excluded",
+    "found": "only host-side Unicorn harness malloc/free, no freestanding owned target allocator found",
+    "new_allocator_implemented": false
+  },
+  "hardware_access": false,
+  "network_access": false,
+  "live_global_values_inferred_from_file": false,
+  "original_returns_inserted": false,
+  "raw_original_bytes_exported": false,
+  "scalar_conditions": [
+    "Eigene numerische Kontexte, keine eingesetzten Allocatorreturns.",
+    "Akzeptierter Request nichtnegativ signed32 und <=Pool80 sowie unbekanntem LiveGlobalMax.",
+    "H84 und Pool8C44 sind stabile Standardkonfigurationsvorgaben, keine Livewerte.",
+    "Backing und Pointer-/Endarithmetik ohne32Bit-Wrap; exklusives Ende2^32 wird durch das eigene Zusatzprofil ausgeschlossen.",
+    "Gueltiger erfolgreicher Heapblock der angefragten Groesse ist eine Bedingung, keine ausgefuehrte oder bewiesene Heap-Rueckgabe."
+  ],
+  "antecedent_independently_reviewed": {
+    "static_report_sha256": "aa02c67b9cf379a736656a00642f8349c69df954d749bfd50645cb2de33b3db5",
+    "author_summary_sha256": "9cd15ed08650fae5610130363ee5ac9c86d107608041f4e9fd3368712de22831",
+    "public_promotion_new_source": true
+  }
+}

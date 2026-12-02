@@ -1,3 +1,15 @@
+# Integrierte Softwareverträge und native GN-/PDU-Verarbeitung3.345–3.347
+
+Neue eigene C-Bausteine verarbeiten GN-SHB-Beobachtungen und den ausdrücklich gewählten ITS-PDU-Header. Die native Komposition ruft beide Decoder im selben CPU-Kontext auf und schreibt ihre92 Ergebnisbytes erst nach beiden Erfolgen. Rohe Hop-Felder bleiben erhalten; Abweichungen vom bisherigen1/1-Senderprofil werden gekennzeichnet. Alte Parser und Transportmodule bleiben unverändert.
+
+Der GN-Beobachter besteht je50 C-CHECKs unter Windows/PPC und35 Produktionsfälle mit218 Observerassertions. Die zusätzliche native Komposition besteht je31 C-CHECKs und28 Produktionsfälle mit302 Observerassertions;23 Ergebniswörter werden erst nach dem erfolgreichen GN- und PDU-Aufruf freigegeben. Fehler bewahren die gesamte Ausgabekapazität. Das Headerprofil ist ausdrücklich vom Aufrufer vorzugeben; Ports oder Nachrichtennamen wählen kein Schema aus.
+
+Der tatsächliche347-Corpuslauf ruft für47 unveränderte öffentliche GN-Spannen jeweils einen nativen Kompositionseinstieg auf. Darin laufen47 GN- und10 PDU-Decoderaufrufe im selben CPU-Kontext:10 Erfolge,37 VERSION-Abweisungen,336 Assertions. Der unabhängige Bericht stimmt bis auf den Zeitstempel exakt überein. StationIDs, Positionen und Capturebytes werden nicht veröffentlicht. Der vorgelagerte346-Test koppelt zwei C-Aufrufe noch über den Host;347 schließt diese native Kopplungslücke. [API, Nachbau und Reviewbelege](NATIVE-GN-PDU-3.347.md).
+
+Der ursprüngliche Kopiervertrag ist enger gebunden: In ausdrücklich inkompatiblen Gegenkontrollen können32 tatsächlich kopierte Bytes mit einer verbleibenden Metadatenlänge64 einhergehen. Unter den zusätzlich gebundenen Standardallokator-/NoWrapbedingungen wird dagegen die vollständige Kopiermenge hergeleitet. Weder P48 noch der Rückgabewert allein beweisen eine vollständige exklusive Kopie. Private Originalausschnitte und alle zugehörigen Assembler-/Objekt-/Cachedateien entstehen im neuen Werkzeug nun zwingend unter dem ignorierten privaten Projektpfad. [Abgegrenzte Decoder-, Kopier- und Formatverträge](NATIVE-RX-CONTRACT-3.346.md).
+
+Der echte Cisco-RX-Provider bleibt offen: vollständige MPDU-/FCS-/QoS-Geometrie, gültige Sourcebounds, Besitz bis Kopierende sowie Cache-/DMA-Sichtbarkeit sind nicht hinreichend gebunden. Bedingte Pool-Nullinitialisierung und spätere erhaltende Frame54-Stores erklären den aktuellen Producerstatus nicht. Physische TX-/ACK-/CTS-/Beacon-Unterdrückung,5900MHz/10MHz und tatsächliche OpenTraffic-Zustellung bleiben unbewiesen. Keine neue AP-/COM15-Aktion, Firmwareübertragung, Installation oder Neustart; eigene ELF-Bibliotheken sind keine AP-Bootimages. Die konkrete OpenTraffic-Zielanwendung/Backend-URL ist weiterhin angefragt.
+
 # Integrierter nativer Softwarebaustein3.344
 
 Der neue freestanding C-Koordinator verbindet eine ausdrücklich vollständige, exklusive MPDU-Kopie mit optionaler ITS-/GN-Analyse, PCAPNG und dem typisierten Stream-Sink. Analysefehler filtern keine Rohframes. Ganze Kapazitäten und Aliase werden vor Schreibzugriffen geprüft; bei Sinkfehler bleibt der bestätigte Prefix getrennt vom vollständig vorbereiteten Record.

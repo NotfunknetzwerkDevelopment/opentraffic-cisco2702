@@ -1,0 +1,35 @@
+{
+  "work_milestone": "3.345",
+  "kind": "Eigener anfaenglicher WholePacket-Oraclefehler, kein Original- oder Enginefehler",
+  "own_initial_source": {
+    "path": "evidence/packet-copy-before-AC-oracle-fix.3.345.mjs.snapshot",
+    "sha256": "49447542de2c3ba09a8dd393dc56cc72fe69863d1ef2191550ebfcb9fa85bc57"
+  },
+  "private_full_initial_report_sha256": "18c24e37c9b079031de9bc7ba7ff46cec3afd527ce5f153edb72cadd90808fb5",
+  "original_model_returned": true,
+  "steps": 1044,
+  "requested": 64,
+  "actual_stack_count": 64,
+  "actual_P48": 64,
+  "NewRef": 1,
+  "whole_packet_match": false,
+  "packet_mismatches": [
+    {
+      "offset": 172,
+      "got": 0,
+      "want": 195
+    },
+    {
+      "offset": 173,
+      "got": 1,
+      "want": 195
+    }
+  ],
+  "exact_source_backing": true,
+  "exact_dest_backing": true,
+  "ABI_restored": true,
+  "correction": "Target+AC wird vor Restore auf sein Bit0 maskiert. Die Erstoracle erwartete irrtuemlich die ganze alte Halbwortzahl C3C3; Originalruecklauf ergab korrekt0001.",
+  "hardware_access": false,
+  "network_access": false,
+  "Original_bytes_included": false
+}
