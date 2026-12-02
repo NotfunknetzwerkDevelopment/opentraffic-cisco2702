@@ -3,13 +3,13 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.337
+## Aktuelle Weiterentwicklung: 3.340
 
-Der neue Hostdecoder verarbeitet fortlaufende PCAPNG-Daten mit begrenztem Blockpuffer statt wachsender Framehistorie. 1.259 Assertions und ein Lauf über 17.860.752 Byte/153.972 Frames bestehen; ein im unabhängigen Review gefundener Promise-Randfall ist korrigiert. Der Decoder ist die Grundlage für die fortlaufende Weiterleitung, noch kein nativer UART- oder Funkempfänger.
+Der fortlaufende Hostpfad hat 18.102.060 Byte PCAPNG-Eingabe verarbeitet; am lokalen TLS-/MQTT-Testserver wurden 133.665 synthetische Frames geprüft. Queue, Backpressure und korrigierte Partialdeadline sind unabhängig geprüft. Standard ist die Vorschau; es gibt keinen voreingestellten öffentlichen Broker. QoS0-Schreibabschluss ist keine Zustellbestätigung durch OpenTraffic.
 
-Die ursprüngliche Softwaredivision 80/Contextindex und ihr erster Multiplikationsconsumer sind enger gebunden. Daraus folgt keine physische Kanalbreite. Weitere RX-Statusrouten und FMan-/MAC-/MDIO-Plattformadressen sind nachvollziehbar eingegrenzt; Live-Pufferbesitz, konkrete PHY-/Cache-/DMA-Werte und sämtliche Sendesperren bleiben offen. Eine historische MMIO-Handtranskription ist ausdrücklich korrigiert: Read1B118 adressiert8000A3F0. Historische Dateien bleiben unverändert erhalten.
+Die native Analyse bindet weitere Status-/Ring-/MAC-/PHY-Pfade. Der Snifferstatus beeinflusst ein konkretes MAC-Registeroperandbit; ein anderer ursprünglicher Writer kann es wieder löschen. Bitbedeutung und alle TX-/ACK-/CTS-/Beacon-Sperren sind weiterhin ungeklärt. Getrennte RAM-Modellabschnitte ersetzen weder DMA-Ausführung noch Live-Pufferbesitz.
 
-Kein AP-Zugriff, Firmwaretransfer, Neustart, öffentlicher Brokerkontakt oder Push. Echter Empfang bei 5900 MHz/10 MHz, eine installierbare funktionsfähige Empfängerfirmware und echte OpenTraffic-Zustellung sind weiterhin nicht nachgewiesen. [Code, Benutzung und Grenzen](docs/CONTINUOUS-STREAM-3.337.md).
+Es gibt weiterhin keine installierbare funktionsfähige Empfängerfirmware und keinen Nachweis echter Cisco-ITS-G5-Pakete bei 5900 MHz/10 MHz. Kein AP-Zugriff, Firmwaretransfer, Neustart oder Push. Originale und frühere Checkpoints bleiben erhalten. [Umfang, API und native Grenzen](docs/CONTINUOUS-RELAY-3.340.md).
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

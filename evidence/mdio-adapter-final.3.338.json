@@ -1,0 +1,527 @@
+{
+  "ok": true,
+  "work_milestone": "3.338",
+  "created_utc": "2026-12-02T14:29:45.218Z",
+  "original_PPC_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "source_sha256": {
+    "src/analysis/check_ppc_mdio_adapter_3_338.mjs": "02b012421fc1c6a088d17795e14136be324fe3efc4684ac7780522282a72e548",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "ranges": {
+    "IOS_write_adapter": [
+      6419616,
+      6419704,
+      "492a8e13bfde47658df4a93cf7cb33af73042f08dba6f6ae10f69b640dd12723"
+    ],
+    "IOS_read_adapter": [
+      6419704,
+      6419792,
+      "5a5e059321e2f0abc0df0accf6721aa38804dd580ca4750d54a69b7c38294a7f"
+    ],
+    "MAC0_getter": [
+      31879592,
+      31879612,
+      "2b925e663d8c020ced489582692ab041a777968be87b985cc901e7283e77e90f"
+    ],
+    "read_slot_wrapper": [
+      32088580,
+      32088680,
+      "0308be0e22bb7e1a2333140b85efb7c57c32dd1f46594818ae17f86fb39ef8f2"
+    ],
+    "write_slot_wrapper": [
+      32088680,
+      32088780,
+      "440f53ebf37480d346cf53f8c647377ffe1567bbc3fd69101446cde3d740f426"
+    ],
+    "MDIO_read_prefix": [
+      32362796,
+      32362860,
+      "e7aeac4140b541e3f82d85ea45fdf5c421b0b7c26c8b777ce5282aa9f68fb015"
+    ],
+    "PHY_ID_conditional": [
+      6432280,
+      6432360,
+      "a9f9974f5d48281e4207d9441a84acb013aff83124733ece3f098ead7511ba08"
+    ]
+  },
+  "anchors": [
+    {
+      "FILE": 6419732,
+      "word": 945815552
+    },
+    {
+      "FILE": 6419748,
+      "word": 1468270142
+    },
+    {
+      "FILE": 6419752,
+      "word": 1470432830
+    },
+    {
+      "FILE": 6419756,
+      "word": 2137447288
+    },
+    {
+      "FILE": 31879592,
+      "word": 1025508636
+    },
+    {
+      "FILE": 31879596,
+      "word": 959003024
+    },
+    {
+      "FILE": 31879600,
+      "word": 1026097223
+    },
+    {
+      "FILE": 31879604,
+      "word": 2154386140
+    },
+    {
+      "FILE": 32088592,
+      "word": 2147680380
+    },
+    {
+      "FILE": 32088656,
+      "word": 2080965542
+    },
+    {
+      "FILE": 32088660,
+      "word": 1317012513
+    },
+    {
+      "FILE": 32088692,
+      "word": 2147680376
+    },
+    {
+      "FILE": 32088760,
+      "word": 1317012513
+    },
+    {
+      "FILE": 32362848,
+      "word": 2212692128
+    },
+    {
+      "FILE": 32362860,
+      "word": 2417950728
+    },
+    {
+      "FILE": 6432300,
+      "word": 947912707
+    },
+    {
+      "FILE": 6432328,
+      "word": 796921297
+    }
+  ],
+  "assertions": 226,
+  "original_model_steps": 880,
+  "cases": [
+    {
+      "input_PHY_argument": 0,
+      "input_register_argument": 2,
+      "adapter_PHY_low8": 0,
+      "adapter_register_low8": 2,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 2,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 0,
+      "input_register_argument": 3,
+      "adapter_PHY_low8": 0,
+      "adapter_register_low8": 3,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 3,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 0,
+      "input_register_argument": 258,
+      "adapter_PHY_low8": 0,
+      "adapter_register_low8": 2,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 2,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 0,
+      "input_register_argument": 259,
+      "adapter_PHY_low8": 0,
+      "adapter_register_low8": 3,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 3,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 1,
+      "input_register_argument": 2,
+      "adapter_PHY_low8": 1,
+      "adapter_register_low8": 2,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 258,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 1,
+      "input_register_argument": 3,
+      "adapter_PHY_low8": 1,
+      "adapter_register_low8": 3,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 259,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 1,
+      "input_register_argument": 258,
+      "adapter_PHY_low8": 1,
+      "adapter_register_low8": 2,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 258,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 1,
+      "input_register_argument": 259,
+      "adapter_PHY_low8": 1,
+      "adapter_register_low8": 3,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 259,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 256,
+      "input_register_argument": 2,
+      "adapter_PHY_low8": 0,
+      "adapter_register_low8": 2,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 2,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 256,
+      "input_register_argument": 3,
+      "adapter_PHY_low8": 0,
+      "adapter_register_low8": 3,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 3,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 256,
+      "input_register_argument": 258,
+      "adapter_PHY_low8": 0,
+      "adapter_register_low8": 2,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 2,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 256,
+      "input_register_argument": 259,
+      "adapter_PHY_low8": 0,
+      "adapter_register_low8": 3,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 3,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 257,
+      "input_register_argument": 2,
+      "adapter_PHY_low8": 1,
+      "adapter_register_low8": 2,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 258,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 257,
+      "input_register_argument": 3,
+      "adapter_PHY_low8": 1,
+      "adapter_register_low8": 3,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 259,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 257,
+      "input_register_argument": 258,
+      "adapter_PHY_low8": 1,
+      "adapter_register_low8": 2,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 258,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 257,
+      "input_register_argument": 259,
+      "adapter_PHY_low8": 1,
+      "adapter_register_low8": 3,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 259,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 4294967295,
+      "input_register_argument": 2,
+      "adapter_PHY_low8": 255,
+      "adapter_register_low8": 2,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 65282,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 4294967295,
+      "input_register_argument": 3,
+      "adapter_PHY_low8": 255,
+      "adapter_register_low8": 3,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 65283,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 4294967295,
+      "input_register_argument": 258,
+      "adapter_PHY_low8": 255,
+      "adapter_register_low8": 2,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 65282,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    },
+    {
+      "input_PHY_argument": 4294967295,
+      "input_register_argument": 259,
+      "adapter_PHY_low8": 255,
+      "adapter_register_low8": 3,
+      "actual_MAC_global_slot": 90410092,
+      "actual_MAC_object": 1610612736,
+      "declared_MDIO_base": 3760066848,
+      "first_controller_store_operand": 65283,
+      "first_controller_store_address": 3760066856,
+      "stop_FILE": 32362860,
+      "first_controller_store_executed": false,
+      "active_stack_bytes": 80,
+      "steps": 44,
+      "stack_store_count": 14,
+      "static_native_PHY_address_proven": false,
+      "physical_PHY_address_bits_proven": false
+    }
+  ],
+  "MAC0_global_slot": 90410092,
+  "direct_and_virtual_edges": [
+    {
+      "caller": 6419744,
+      "callee": 31879592,
+      "mode": "actual BL/return"
+    },
+    {
+      "caller": 6419760,
+      "callee": 32088580,
+      "mode": "actual BL"
+    },
+    {
+      "caller": 32088660,
+      "callee": 32362796,
+      "mode": "actual BCTRL from own field MAC+7C"
+    }
+  ],
+  "write_adapter_static": {
+    "entry": 6419616,
+    "wrapper": 32088680,
+    "slot_offset": 120,
+    "executed": false
+  },
+  "PHY_ID_branch_static": {
+    "read_register": 3,
+    "call_FILE": 6432312,
+    "compare_FILE": 6432328,
+    "compared_halfword": 3537,
+    "vendor_or_PHY_model_inferred": false,
+    "PHY_ID_measured": false,
+    "executed": false
+  },
+  "injected_helper_returns": false,
+  "MMIO_mapped": false,
+  "MMIO_operations_executed": 0,
+  "hardware_access": false,
+  "network_access": false,
+  "limits": [
+    "MAC0-Slot und virtuelle Readkante sind original gebunden; Slotinhalt, MACobjekt, MDIObasis und PHYargumente bleiben eigene RAM-Vorgaben.",
+    "Die beiden IOS-Adapter nutzen den festen MAC0-Getter. Daraus folgt keine PHYadresse0; die PHYadresse ist ein getrenntes Argument.",
+    "Low8-Maskierung ist beobachtete Softwarearithmetik, keine Zusage zulaessiger physischer PHYadressbits.",
+    "Stopp vor erstem MDIO-Controlstore1EDD16C. Keine Command-/Busy-/PHY-Datenphase, kein Aufruf des spaeteren Wartehelpers, kein Messwert.",
+    "Hardware-Gates aus337 bleiben offen: realeSVR/Revision, aktivePort-/PHYwerte,Clock/Pinmux,MMU-/Cache-/DMAattribute."
+  ]
+}

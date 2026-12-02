@@ -1,0 +1,43 @@
+{
+  "work_milestone": "3.338",
+  "correction_type": "own_static_MOV_MOVT_address_transcription",
+  "original_instruction_words": [
+    {
+      "PC": 110864,
+      "word": 3818924554
+    },
+    {
+      "PC": 110868,
+      "word": 3813154816
+    },
+    {
+      "PC": 110872,
+      "word": 3851555824
+    },
+    {
+      "PC": 110912,
+      "word": 3818958848
+    },
+    {
+      "PC": 110916,
+      "word": 3813191682
+    }
+  ],
+  "lower_immediate": 40960,
+  "MOVT_immediate": 32768,
+  "actual_MMIO_base": 2147524608,
+  "actual_cursor_read_address": 2147525616,
+  "previous_own_wrong_address": 2684355568,
+  "descriptor_return_word": 2147614720,
+  "preserved_337_doc": "evidence/rx-status-route-doc-before-address-correction.3.338.md.snapshot",
+  "preserved_337_doc_sha256": "b65ff2f3cc25662ea54cfacfe4c84b1abeae307cb53e6b4c6a378f510d34d19d",
+  "independent_root_dynamic_check": "Root fuehrte Original1B110+1B114 mit A32RegisterHalfword aus: r2=8000A000; Read1B118 stoppt Unmapped/forbidden r4 at0x8000a3f0. Private eigeneProbe private/work/probe_rx_address338.mjs; keine Hardware.",
+  "independent_root_probe_sha256": "4c97722b3695f8dfec18b76092a42f08d3c93468d234ef31f0b4ef55726de160",
+  "corrected_337_doc": "docs/RX-STATUS-ROUTE-3.337.md",
+  "corrected_337_doc_sha256": "f32ee761680988b620cf8b398264a0c9b3c3587bfb07d610a627c747eee48bf2",
+  "frozen_336_files_edited": false,
+  "model_or_original_source_changed_by_address_correction": false,
+  "hardware_access": false,
+  "numerical_model_report": "evidence/rx-status-source-final.3.338.json",
+  "numerical_model_report_sha256": "bc201d4335f0c49f40ff1936383c974f48a16c336f158329c3827a86aa910e1f"
+}

@@ -1,0 +1,169 @@
+{
+  "work_milestone": "3.340",
+  "integrates_components": [
+    "3.338",
+    "3.339",
+    "3.340"
+  ],
+  "created_utc": "2026-12-02T16:21:55.767Z",
+  "components": [
+    {
+      "name": "Bounded continuous PCAPNG to MQTT relay",
+      "source": "src/bridge/pcapng_mqtt_relay.mjs",
+      "report": "evidence/pcapng-mqtt-relay-final.3.338.json",
+      "reviewer": "model_test_review",
+      "validated": "135461Assertions/28Faelle;18102060Bytes/133665synthetischeLoopbackframes;zusaetzlicheDeadline-/Queuepruefungen",
+      "source_binding": {
+        "path": "src/bridge/pcapng_mqtt_relay.mjs",
+        "bytes": 13918,
+        "sha256": "d284f2429b6cdff27222dec68a3d58bf8f5e2743f35d8bada966e1b1b462abdf"
+      },
+      "report_binding": {
+        "path": "evidence/pcapng-mqtt-relay-final.3.338.json",
+        "bytes": 39987,
+        "sha256": "2086fc3cda47a4fe89d55ad70e1842e543815314aadd5a457bd91116c9198d8d"
+      }
+    },
+    {
+      "name": "Original ARM status-slot source and bounded UBFX",
+      "source": "src/analysis/check_rx_status_source_3_338.mjs",
+      "report": "evidence/rx-status-source-final.3.338.json",
+      "reviewer": "model_test_review",
+      "validated": "115Faelle+2Readabweisungen/696Assertions/965Schritte;6975Opcodefaelle/20146Assertions",
+      "source_binding": {
+        "path": "src/analysis/check_rx_status_source_3_338.mjs",
+        "bytes": 12704,
+        "sha256": "b4d5fb489868c63d8240e9cc97dae8e948e4a41fc3258fbad6430cb68c624183"
+      },
+      "report_binding": {
+        "path": "evidence/rx-status-source-final.3.338.json",
+        "bytes": 42390,
+        "sha256": "bc201d4335f0c49f40ff1936383c974f48a16c336f158329c3827a86aa910e1f"
+      }
+    },
+    {
+      "name": "Original IOS to MDIO read-prefix binding",
+      "source": "src/analysis/check_ppc_mdio_adapter_3_338.mjs",
+      "report": "evidence/mdio-adapter-final.3.338.json",
+      "reviewer": "model_test_review",
+      "validated": "20Faelle/226Assertions/880Schritte;ersterControllerstoreunbetreten",
+      "source_binding": {
+        "path": "src/analysis/check_ppc_mdio_adapter_3_338.mjs",
+        "bytes": 8587,
+        "sha256": "02b012421fc1c6a088d17795e14136be324fe3efc4684ac7780522282a72e548"
+      },
+      "report_binding": {
+        "path": "evidence/mdio-adapter-final.3.338.json",
+        "bytes": 16640,
+        "sha256": "c8e4de77ea1c3662acee40ffc2c03edb45e798d864b604a944ac591a61874bdf"
+      }
+    },
+    {
+      "name": "Original sniffer flag and MAC table selection",
+      "source": "src/analysis/check_sniffer_mac_control_3_338.mjs",
+      "report": "evidence/sniffer-mac-final.3.338.json",
+      "reviewer": "model_test_review",
+      "validated": "185Faelle/1218Assertions/3873Schritte;Bit29numerischohneTX-Vertrag",
+      "source_binding": {
+        "path": "src/analysis/check_sniffer_mac_control_3_338.mjs",
+        "bytes": 10976,
+        "sha256": "a180ee00e63807a6e32a8f2f0bf2556e42b2cc25e0caca87e302149993a066ba"
+      },
+      "report_binding": {
+        "path": "evidence/sniffer-mac-final.3.338.json",
+        "bytes": 39437,
+        "sha256": "f7b9a71609da505e0f8c75538214a49494ea90f537a7d1669882b6331e379e48"
+      }
+    },
+    {
+      "name": "Conditional original ring initialization and postindex store",
+      "source": "src/analysis/check_rx_ring_init_3_339.mjs",
+      "report": "evidence/rx-ring-init-final.3.339.json",
+      "reviewer": "preservation_docs_review",
+      "validated": "3607Assertions/3646Schritte;270Opcodefaelle/787Assertions;539zusaetzlicheReviewpruefungen;255MMIO-Lueckenexplizit",
+      "source_binding": {
+        "path": "src/analysis/check_rx_ring_init_3_339.mjs",
+        "bytes": 14350,
+        "sha256": "95aa1aa7a27cca377e5cf41602cdbcebbc9943517d190897efbf8b5268b19943"
+      },
+      "report_binding": {
+        "path": "evidence/rx-ring-init-final.3.339.json",
+        "bytes": 181769,
+        "sha256": "eddfe0c22658e43ddffc8f4ca652f32a0e49432b2d39a0a1a2cf1884a10b1a7b"
+      }
+    },
+    {
+      "name": "Original MAC slots and separate PHY argument identity",
+      "source": "src/analysis/check_ppc_mac_phy_identity_3_339.mjs",
+      "report": "evidence/mac-phy-identity-final.3.339.json",
+      "reviewer": "rx_dma_review",
+      "validated": "109Assertions/7Helperfaelle/28Schritte;zusaetzlicheisolierteWriter-/Getterpruefungen;keinePHY-ID-Messung",
+      "source_binding": {
+        "path": "src/analysis/check_ppc_mac_phy_identity_3_339.mjs",
+        "bytes": 10997,
+        "sha256": "1cad8c0d6ec4efd624bbc94a1d2af300cfb131b10d450eb8d8c0c2a38c5bd8bb"
+      },
+      "report_binding": {
+        "path": "evidence/mac-phy-identity-final.3.339.json",
+        "bytes": 8243,
+        "sha256": "1dda6527d0b81248d8da283231b835b4fbc936439d4e8e58dc8d5e5d31f08578"
+      }
+    },
+    {
+      "name": "Original sniffer flag producer",
+      "source": "src/analysis/check_sniffer_flag_builder_3_339.mjs",
+      "report": "evidence/sniffer-flag-builder-final.3.339.json",
+      "reviewer": "model_test_review",
+      "validated": "216Faelle/1955Assertions/3306Schritte;zusaetzlich960PPCGuardfaelle/3840AssertionsfuerRF338/339",
+      "source_binding": {
+        "path": "src/analysis/check_sniffer_flag_builder_3_339.mjs",
+        "bytes": 7355,
+        "sha256": "e34d49705552f66270ac7cf251d7a4096191efbe409b03f97f1258b103701af0"
+      },
+      "report_binding": {
+        "path": "evidence/sniffer-flag-builder-final.3.339.json",
+        "bytes": 70437,
+        "sha256": "9c77bb033782c831f3736e55ebaf8969f86a6e79589093be2debcf360373bb57"
+      }
+    },
+    {
+      "name": "Original A300 alternate writers and limits",
+      "source": "src/analysis/check_mac_a300_writers_3_340.mjs",
+      "report": "evidence/mac-a300-writers-final.3.340.json",
+      "reviewer": "model_test_review",
+      "validated": "81Faelle/412Assertions/177Schritte;576zusaetzlicheSuffixfaelle/2432Assertions;IOvollstaendigblockiert",
+      "source_binding": {
+        "path": "src/analysis/check_mac_a300_writers_3_340.mjs",
+        "bytes": 10223,
+        "sha256": "3d1deea7df07f7ea97b66e46cd4c2dd76729624e35bb83c11cb6e4a77c6c7fc7"
+      },
+      "report_binding": {
+        "path": "evidence/mac-a300-writers-final.3.340.json",
+        "bytes": 26716,
+        "sha256": "25895e926bff21bf40fe1247a0517dcbcb951a539626afb1ee4ae715f0a2c755"
+      }
+    }
+  ],
+  "current_report_source_bindings_checked": 48,
+  "integration_review": {
+    "agent": "ppc_ios_review",
+    "fresh_bindings_checked": 55,
+    "original_RF_rerun": "185/1218/3873",
+    "original_RX_loader_CRC_checks": 8653
+  },
+  "root_pending_source_timeout_reproduction": {
+    "before_fix": "unsettled after10250ms;Abort resolved with fataldecoder",
+    "after_fix": "rejected relay_failed/partial_timeout beforeAbort",
+    "network_access": false
+  },
+  "documentation_and_preservation_reviewer": "rx_dma_review",
+  "resolved_findings": [
+    "Partialblock deadline now propagates while waiting for a source pull",
+    "Network attempts and preflight batch attempts distinguished; original errors preserved"
+  ],
+  "open_findings": [],
+  "physical_AP_access": false,
+  "RF_receiver_working": false,
+  "loopback_network_test": true,
+  "public_broker_contact": false
+}
