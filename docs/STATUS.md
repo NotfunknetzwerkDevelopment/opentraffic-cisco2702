@@ -1,3 +1,11 @@
+# Integrierter Offline-Arbeitsstand 3.337
+
+Der neue Hostdecoder verarbeitet fortlaufende PCAPNG-Daten mit begrenztem Blockpuffer statt wachsender Framehistorie. 1.259 Assertions und ein Lauf über 17.860.752 Byte/153.972 Frames bestehen; ein im unabhängigen Review gefundener Promise-Randfall ist korrigiert. Der Decoder ist die Grundlage für die fortlaufende Weiterleitung, noch kein nativer UART- oder Funkempfänger.
+
+Die ursprüngliche Softwaredivision 80/Contextindex und ihr erster Multiplikationsconsumer sind enger gebunden. Daraus folgt keine physische Kanalbreite. Weitere RX-Statusrouten und FMan-/MAC-/MDIO-Plattformadressen sind nachvollziehbar eingegrenzt; Live-Pufferbesitz, konkrete PHY-/Cache-/DMA-Werte und sämtliche Sendesperren bleiben offen. Eine historische MMIO-Handtranskription ist ausdrücklich korrigiert: Read1B118 adressiert8000A3F0. Historische Dateien bleiben unverändert erhalten.
+
+Kein AP-Zugriff, Firmwaretransfer, Neustart, öffentlicher Brokerkontakt oder Push. Echter Empfang bei 5900 MHz/10 MHz, eine installierbare funktionsfähige Empfängerfirmware und echte OpenTraffic-Zustellung sind weiterhin nicht nachgewiesen. [Code, Benutzung und Grenzen](CONTINUOUS-STREAM-3.337.md).
+
 # Integrierter Offline-Arbeitsstand 3.336
 
 Eigener C-Export und Stream-Sink sind bis durch den vorhandenen eigenen UART-Assembler im PPC-Modell verbunden. Ein generischer Hostexport verarbeitet vollständige PCAPNG-Frames und kann sie per MQTT 3.1.1/TLS an ein ausdrücklich konfiguriertes Ziel senden. Standard ist die lokale Vorschau. Alle MQTT-Verbindungstests verwenden ausschließlich lokale Testserver; die korrigierte CA-Vorprüfung besteht 150 Assertions mit 37 Loopbackfällen. QoS0-Schreibabschluss bestätigt keine Brokerzustellung.

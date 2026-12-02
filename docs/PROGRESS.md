@@ -347,3 +347,12 @@ Für den nativen Ethernetpfad liegen ein eigener QEF-Format-/CRC-Prüfer und ein
 Echter Empfang, vollständige Sendeunterdrückung, 5900 MHz bei 10 MHz, RX-Pufferbesitz/Cache/DMA, native Ethernetinitialisierung und Zustellung echter Pakete an OpenTraffic bleiben offen. Die neuen ELFs sind keine installierbaren AP-Bootimages. Es gab keinen AP-Zugriff, Firmwaretransfer, Neustart, öffentlichen Brokerkontakt oder Push. Originale und alte Checkpoints werden bytegenau erhalten. [Umfang, Nachbau und Grenzen](OFFLINE-TRANSPORT-3.336.md).
 
 Zwei unabhängige Reviews fanden korrigierbare Grenzen: ungültige CA-PEM-Blöcke wurden vor einem Verbindungsversuch nicht strikt abgewiesen; die neue Zertifikatsprüfung weist sie vollständig vor Netzwerkzugriff ab. Eine SNAP-Aussage lag hinter dem tatsächlichen Modellstopp; Beschreibung und Beleg sind auf den ausgeführten Bereich begrenzt. Erstquellen und alte Berichte bleiben separat erhalten.
+
+
+## Arbeitsstand 3.337: Fortlaufender Stream und begrenzte Originalpfade
+
+Der neue Hostdecoder verarbeitet fortlaufende PCAPNG-Daten mit begrenztem Blockpuffer statt wachsender Framehistorie. 1.259 Assertions und ein Lauf über 17.860.752 Byte/153.972 Frames bestehen; ein im unabhängigen Review gefundener Promise-Randfall ist korrigiert. Der Decoder ist die Grundlage für die fortlaufende Weiterleitung, noch kein nativer UART- oder Funkempfänger.
+
+Die ursprüngliche Softwaredivision 80/Contextindex und ihr erster Multiplikationsconsumer sind enger gebunden. Daraus folgt keine physische Kanalbreite. Weitere RX-Statusrouten und FMan-/MAC-/MDIO-Plattformadressen sind nachvollziehbar eingegrenzt; Live-Pufferbesitz, konkrete PHY-/Cache-/DMA-Werte und sämtliche Sendesperren bleiben offen. Eine historische MMIO-Handtranskription ist ausdrücklich korrigiert: Read1B118 adressiert8000A3F0. Historische Dateien bleiben unverändert erhalten.
+
+Kein AP-Zugriff, Firmwaretransfer, Neustart, öffentlicher Brokerkontakt oder Push. Echter Empfang bei 5900 MHz/10 MHz, eine installierbare funktionsfähige Empfängerfirmware und echte OpenTraffic-Zustellung sind weiterhin nicht nachgewiesen. [Code, Benutzung und Grenzen](CONTINUOUS-STREAM-3.337.md).

@@ -3,13 +3,13 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.336
+## Aktuelle Weiterentwicklung: 3.337
 
-Eigener C-Export und Stream-Sink sind bis durch den vorhandenen eigenen UART-Assembler im PPC-Modell verbunden. Ein generischer Hostexport verarbeitet vollständige PCAPNG-Frames und kann sie per MQTT 3.1.1/TLS an ein ausdrücklich konfiguriertes Ziel senden. Standard ist die lokale Vorschau. Alle MQTT-Verbindungstests verwenden ausschließlich lokale Testserver; die korrigierte CA-Vorprüfung besteht 150 Assertions mit 37 Loopbackfällen. QoS0-Schreibabschluss bestätigt keine Brokerzustellung.
+Der neue Hostdecoder verarbeitet fortlaufende PCAPNG-Daten mit begrenztem Blockpuffer statt wachsender Framehistorie. 1.259 Assertions und ein Lauf über 17.860.752 Byte/153.972 Frames bestehen; ein im unabhängigen Review gefundener Promise-Randfall ist korrigiert. Der Decoder ist die Grundlage für die fortlaufende Weiterleitung, noch kein nativer UART- oder Funkempfänger.
 
-Für den nativen Ethernetpfad liegen ein eigener QEF-Format-/CRC-Prüfer und ein FMan-TX-Deskriptorformatter vor: 684 beziehungsweise 464 C-CHECKs je Windows/PPC, zusätzlich gezielte Produktionsfälle. Der Formatter schreibt ausschließlich Offline-RAM und setzt READY nicht. Die archivierten Produktions-ELFs enthalten eigene Implementierungen; QEF-Testbinaries mit öffentlicher NXP-Referenz bleiben im privaten Buildbereich. Sniffer- und RF-Analysen grenzen ursprüngliche Daten- und Softwarecodepfade weiter ein, einschließlich eines bedingten Vierbyte-Copys vom bisherigen Paketende.
+Die ursprüngliche Softwaredivision 80/Contextindex und ihr erster Multiplikationsconsumer sind enger gebunden. Daraus folgt keine physische Kanalbreite. Weitere RX-Statusrouten und FMan-/MAC-/MDIO-Plattformadressen sind nachvollziehbar eingegrenzt; Live-Pufferbesitz, konkrete PHY-/Cache-/DMA-Werte und sämtliche Sendesperren bleiben offen. Eine historische MMIO-Handtranskription ist ausdrücklich korrigiert: Read1B118 adressiert8000A3F0. Historische Dateien bleiben unverändert erhalten.
 
-Echter Empfang, vollständige Sendeunterdrückung, 5900 MHz bei 10 MHz, RX-Pufferbesitz/Cache/DMA, native Ethernetinitialisierung und Zustellung echter Pakete an OpenTraffic bleiben offen. Die neuen ELFs sind keine installierbaren AP-Bootimages. Es gab keinen AP-Zugriff, Firmwaretransfer, Neustart, öffentlichen Brokerkontakt oder Push. Originale und alte Checkpoints werden bytegenau erhalten. [Umfang, Nachbau und Grenzen](docs/OFFLINE-TRANSPORT-3.336.md).
+Kein AP-Zugriff, Firmwaretransfer, Neustart, öffentlicher Brokerkontakt oder Push. Echter Empfang bei 5900 MHz/10 MHz, eine installierbare funktionsfähige Empfängerfirmware und echte OpenTraffic-Zustellung sind weiterhin nicht nachgewiesen. [Code, Benutzung und Grenzen](docs/CONTINUOUS-STREAM-3.337.md).
 
 ## Letzter gesicherter Hardwarestand: 3.300
 

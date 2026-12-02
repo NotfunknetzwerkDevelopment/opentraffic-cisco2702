@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "created_utc": "2026-12-02T14:26:33.791Z",
+  "reviewer": "root",
+  "source_sha256": {
+    "src/analysis/check_rx_status_route_3_337.mjs": "aa3090e844367abd66de18dae77b84b0fead1983c426321f59735911cf38764f",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/a32_register_halfword_3_317.mjs": "7adbec9c4c9fc432bc56bb89288c4e1ef8adff5e25b38ee8f242db1683d4229e",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+  },
+  "method": [
+    "Independent manual comparison of original-route predicates, mapped spans and byte oracles",
+    "Fresh complete check_rx_status_route execution from hash/CRC-pinned ARM input"
+  ],
+  "cases": 672,
+  "assertions": 8741,
+  "original_steps": 13488,
+  "route_summary": {
+    "19080": 360,
+    "1b748": 168,
+    "1b734": 24,
+    "19e74": 120
+  },
+  "writer100_cases": 480,
+  "model_findings": [],
+  "MMIO_executed": false,
+  "flag80_origin_proven": false,
+  "physical_AP_access": false,
+  "document_sha256": "f32ee761680988b620cf8b398264a0c9b3c3587bfb07d610a627c747eee48bf2",
+  "document_correction": "Current337 note corrects historical address to8000A3F0, with old version preserved. Root separately executed two original prefix instructions and observed unmapped-read boundary."
+}

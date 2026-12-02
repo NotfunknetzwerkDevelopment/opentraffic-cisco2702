@@ -1,0 +1,8 @@
+{
+  "initial_source": "evidence/rf-ratio-initial-source.3.337.txt",
+  "initial_source_sha256": "fc0df013657ea07251864e72b0f395652e7181c7cf08f31ae80afaf0f58524f8",
+  "first_error": "downstream/80/1/1/2080 Stopp unmittelbar nach erstem r9-Consumer",
+  "cause": "The own preinstruction store observer classified A32 media operations such as UXTB as transfer stores by bits27..26 alone. The underlying CPU model was correct; exception was caught before the expected consumer stop.",
+  "correction": "Use the immediate-transfer bits27..25=010 for this bound immediate-store observer; actual write trace remains checked exactly, so any unpredicted store fails.",
+  "hardware_access": false
+}
