@@ -1,3 +1,13 @@
+# Integrierte MPDU-/GN-/PDU-Empfangsdiagnostik 3.348
+
+Der neue eigene C-Koordinator verbindet vollständige exklusive MPDU-Kopien mit der GN-/PDU-Empfangsdiagnostik und der bestehenden PCAPNG-/Stream-Ausgabe. Analysefehler filtern keine Rohdaten. Volle äußere Kapazitäten werden vor Analyse, Stores und Callbacks geprüft; 140 Ergebnisbytes werden erst nach der beendeten Transferstufe geschrieben.
+
+Je 52 C-CHECKs unter Windows und im PPC-Modell sowie 25 Produktionsfälle mit 277 Assertions bestehen. Elf unabhängige Aufrufe bestehen 333 Assertions. Der direkte Vergleich mit 3.344 liefert beim gleichen synthetischen RHL1/MHL10-Frame exakt dieselben 164 Callbackbytes und ergänzt die neue GN-/PDU-Diagnostik. Drei Produktionsbuilds sind bytegleich. [Vertrag, Nachbau und getrennte Nachweise](NATIVE-MPDU-RX-PDU-3.348.md).
+
+Echte Cisco-RX-Kopie mit FCS/QoS, Backing-Lebensdauer und Cache/DMA sowie RX-erhaltende vollständige Sendeunterdrückung und physische 5900 MHz/10 MHz bleiben unbewiesen. Die geprüften Scan-/CAC-/Antennen-/Fertigungsalternativen liefern keinen ausreichenden Steuervertrag. Der konkrete OpenTraffic-Backendvertrag ist weiterhin angefragt. Kein neuer AP-/COM15-Zugriff, Transfer, Neustart oder OpenTraffic-Zustellnachweis; das eigene ELF ist kein AP-Bootimage.
+
+Der vorangehende Stand 3.347 ist im bestehenden privaten Entwurfs-PR mit 1045 identischen Dateiblobs bestätigt; main bleibt erhalten. [Uploadbeleg](../evidence/github-publication-3.347.json). Alle 60 Gesamtcheckpoints und 256 Export-Snapshots sind erhalten.
+
 # Integrierte Softwareverträge und native GN-/PDU-Verarbeitung3.345–3.347
 
 Neue eigene C-Bausteine verarbeiten GN-SHB-Beobachtungen und den ausdrücklich gewählten ITS-PDU-Header. Die native Komposition ruft beide Decoder im selben CPU-Kontext auf und schreibt ihre92 Ergebnisbytes erst nach beiden Erfolgen. Rohe Hop-Felder bleiben erhalten; Abweichungen vom bisherigen1/1-Senderprofil werden gekennzeichnet. Alte Parser und Transportmodule bleiben unverändert.

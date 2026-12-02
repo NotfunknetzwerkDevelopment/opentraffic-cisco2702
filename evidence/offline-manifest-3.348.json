@@ -1,0 +1,124 @@
+{
+  "work_milestone": "3.348",
+  "created_utc": "2026-12-02T20:34:32.666Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "project_completed": false,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 50143,
+      "sha256": "744361ce93bcade865cab3851ca6f3dabeea178763e45ad416f3cc47d7af7e24"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11074,
+      "sha256": "8a5b6a607e576bc3b63bf8d35c6cce0dc66f249492294f329bcc947b093ebc9e"
+    },
+    {
+      "path": "artifacts/offline/mpdu-rx-pdu-ingress-production-3.348.elf",
+      "bytes": 79156,
+      "sha256": "7d6156c3dc9994e48e3fb6bc04d8822d79e268973e6a890c3f40c1d397f93dc9"
+    },
+    {
+      "path": "docs/NATIVE-MPDU-RX-PDU-3.348.md",
+      "bytes": 6733,
+      "sha256": "d017907fd8b8f9280dc1e23583fa2269834efa112446de87734ef107a3e0abcf"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 61307,
+      "sha256": "2a35798f085c8719d52084eae7c46424844a178ee2cbd207647f980f935b2a7d"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 64510,
+      "sha256": "cefd8b252887bb5527c442f6c1d13e7f6238f33104decbe9d42a7ef728d2bf87"
+    },
+    {
+      "path": "evidence/github-publication-3.347.json",
+      "bytes": 984,
+      "sha256": "090d1cb9cadd615f18719f6f396b79f7fd1a8938105a2f4c2377aa1241f0b793"
+    },
+    {
+      "path": "evidence/independent-review-3.348.json",
+      "bytes": 4955,
+      "sha256": "b277ce016b68e01ffd7c033b5ce8a172820c90db3d570cacaa69ef9ceba5afcd"
+    },
+    {
+      "path": "evidence/mpdu-rx-pdu-buffer-correction.3.348.json",
+      "bytes": 1564,
+      "sha256": "73f8c23fc1a6d7bfe5692f65a6267918e19247baf9d392bf3ea2e7a00c57e027"
+    },
+    {
+      "path": "evidence/mpdu-rx-pdu-harness-corrections.3.348.json",
+      "bytes": 1786,
+      "sha256": "2433139adb37013ea30ee7a34f0cbb2083a4c2f3cdd41a6eeca02a1887b75a3a"
+    },
+    {
+      "path": "evidence/mpdu-rx-pdu-independent-review.3.348.json",
+      "bytes": 19643,
+      "sha256": "fce8b82ed11978e353eddd354996a60e01bce2f16e31339295901d3a5224009d"
+    },
+    {
+      "path": "evidence/mpdu-rx-pdu-ingress-final.3.348.json",
+      "bytes": 3193570,
+      "sha256": "4c6c637aff5c67f561fb9db4426bfb63ceb4c725be36c65342e6718a650d40e4"
+    },
+    {
+      "path": "evidence/mpdu-rx-pdu-memory-review.3.348.json",
+      "bytes": 10928,
+      "sha256": "6d40555a0d94b0a5671139a91e825234e2e41ef465ae1cecf65d90b6c9fa65ca"
+    },
+    {
+      "path": "evidence/mpdu-rx-pdu-runner-before-buffer-fix.3.348.mjs.snapshot",
+      "bytes": 24091,
+      "sha256": "971ea24dee4168e2de298371783764b0b4f71d510649114941166b941632b16b"
+    },
+    {
+      "path": "evidence/mpdu-rx-pdu-runner-before-harness-fix.3.348.mjs.snapshot",
+      "bytes": 24102,
+      "sha256": "91d9ebb43ee9f88af0b25b79c5f94c837f02e6098462e7b6b67fc09d66e35e64"
+    },
+    {
+      "path": "evidence/preservation-3.348.json",
+      "bytes": 68734,
+      "sha256": "c06669a865e8d9410d0d5c456ca5503571256c09639b6b0a8e6d21a6df7db290"
+    },
+    {
+      "path": "evidence/radio-control-alternatives-3.348.json",
+      "bytes": 8176,
+      "sha256": "81f6cb1f9ea5598f4733f93daba95140fdeb1ddb6e350b2c0d82d5fa76c08f25"
+    },
+    {
+      "path": "evidence/status-3.348.json",
+      "bytes": 1846,
+      "sha256": "2381bd773e386961f478a13b0198b080607a7aad87505452d518d8fe5ddf87c7"
+    },
+    {
+      "path": "src/analysis/run_mpdu_rx_pdu_ingress_3_348.mjs",
+      "bytes": 24091,
+      "sha256": "4ec911f2f1c9f2ae8e5a09df0b33faf33a3e2187c06dda57af851546ddf5b49b"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_348.mjs",
+      "bytes": 2215,
+      "sha256": "6346a3aee9d5ad4ab18292829caac4e71c2457865f20076abad84a5bceef0278"
+    },
+    {
+      "path": "src/rx/notfunk_mpdu_rx_pdu_ingress.c",
+      "bytes": 5407,
+      "sha256": "06a26b9c549d98bc3de6708708891ba0fb6c7b1123cd01fec038957ae7bd6881"
+    },
+    {
+      "path": "src/rx/notfunk_mpdu_rx_pdu_ingress.h",
+      "bytes": 3505,
+      "sha256": "18e17567dae317f27705f143b58ec4a6d7b83af10b584b4dfa5d1ca0d96d2d80"
+    },
+    {
+      "path": "src/rx/test_mpdu_rx_pdu_ingress.c",
+      "bytes": 6319,
+      "sha256": "21a64a3f3ada5f95a66cca6475d7b439718d6d21341753df128a8be6a4ead36f"
+    }
+  ]
+}
