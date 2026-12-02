@@ -1,0 +1,106 @@
+{
+  "work_milestone": "3.316",
+  "created_utc": "2026-11-26T08:59:08.452Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Statischer lokaler externer v7-RF-Audit, Herkunft, Source-/Branchgrenzen, zwei Eingabehashabweisungen und späterer Messplan. Keine Cisco-Firmware-/RF-Funktionsprüfung.",
+  "hardware_access": false,
+  "network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/audit_v7_rf_3_316.mjs": "7713159a8cf7e43459ec2380e7767241927ad66711a15cc94f9e5437b4ddd6f4",
+    "src/analysis/verify_preservation_3_316.mjs": "22f95c0fd21d5ea876edc112358be903b7e35bf8ec6b6e38fe07b86dab96b0c4",
+    "src/analysis/check_v7_inputs_3_316.mjs": "c686d98103a0b2f2f504d82059dd7a329c40eb52c3437be9c637275613196c8a",
+    "AGENTS.md": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+    "README.md": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+    "docs/STATUS.md": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+    "docs/PROGRESS.md": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+    "docs/RF-10MHZ-SOURCE.md": "7ab0edba4734a60a71a32c6bc60cefa5b4e5e0b6ec8a6d2ec2facf7f40772b54",
+    "docs/RF-MEASUREMENT-PLAN.md": "18c414ed5f397311ef49dbc8c80ae70e0f1b16d53fedf8a39692cfa7f1925e77"
+  },
+  "reports": {
+    "evidence/v7-rf-audit-3.316.json": "2955201939ac1615fdce879a204f2ce7b80ee24baa704c58ba3ab7afe1b2a3dc",
+    "evidence/v7-input-rejections-3.316.json": "3fa084641639a46fd8a1bdb84a4ae96e68101a53332382159500acb77bbea441",
+    "evidence/preservation-3.316.json": "b20f1f5174310c73db2acab69fa02fc9abc5bf99d8b26a18fab688887de42745",
+    "evidence/status-3.316.json": "be1a7f64ea09659dea8ae71973aa5bfc43f8ae08766de1b789cb15a9705c1914",
+    "evidence/v7-audit-corrections-3.316.json": "12ee2843e70e8300a23d962a57471d3c1f5d03eca0e8ab17d847e7b180d06755",
+    "evidence/v7-audit-initial-3.316.mjs.snapshot": "0a7c8000de564056ea6963d320076db2700be35db8458e49fb5afd9ef05c10ae",
+    "evidence/v7-audit-first-failure-3.316.json": "f48c63dcb493ba4c237e561de60a9730a6fced5095cdae7145552ef73b11af25",
+    "evidence/v7-input-first-rejections-3.316.json": "2dcd40f5f0c3d294e02f24f200ee46416e858fd2470c9364a620373264697152",
+    "evidence/v7-input-checker-initial-3.316.mjs.snapshot": "ad03ab7ca99d8bf10e512b233deca9a1398abcb9b36a37ba721b300ad266a1d5"
+  },
+  "independent_read_only_repeat": {
+    "revision": "d",
+    "files": 153,
+    "bytes": 4755276,
+    "source_ranges": 23,
+    "own_scalar_controls": 10,
+    "assertions": 419,
+    "final_fixed_scope_assertion_source_reviewed": true,
+    "final_results_equal_repeated_revision": true,
+    "no_additional_final_audit_repeat": true
+  },
+  "independent_ZIP_content_check": {
+    "central_directory_entries": 176,
+    "directories": 23,
+    "regular_files": 153,
+    "uncompressed_bytes": 4755276,
+    "all_file_lengths_CRC32_and_inventory_SHA256_checked": true,
+    "all_decompression_only_in_RAM": true,
+    "files_written": false,
+    "remote_commit_authentication": false
+  },
+  "negative_input_checks": {
+    "main_checks_executed": 2,
+    "reviewer_reexecuted": false,
+    "source_and_report_read": true,
+    "invalid_inputs_are_own_generated_bytes": true,
+    "same_length_wrong_ZIP_hash_branch_checked": true,
+    "initial_size_only_case_preserved": true
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "read_only_audit_repeat": true,
+      "scope": "10MHz-Hostpfad, lokale AUTO-Ausnahme, MIB-/Radio-/SSU-/A600-Grenzen, keine Cisco-/RF-Wirkungsübertragung."
+    },
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "read_only_audit_repeat": true,
+      "additional_range_branch_checks": 35,
+      "final_binding_checks": 15,
+      "scope": "SOC/SUPERFLY, C-Bitfelder und Action-Endiangrenze, Wrapper-/Completionstatus, Kanalnummern ohne Frequenzinferenz."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "read_only_audit_repeat": false,
+      "scope": "Externe bedingte DMA-/RX-Layouts, getrennte FROMDEVICE/ZERO_COPY/BIDIRECTIONAL-Pfade, keine FCS-/Cisco-/Leaseübertragung."
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "read_only_audit_repeat": false,
+      "scope": "Messplan mit reiner Stufe0 und getrennten Passiv-/Capture-/Frame-/RF-/Zielparameter-/Taktgates, keine Hardwarefreigabe."
+    }
+  ],
+  "independent_preservation": {
+    "base_3_300": 256,
+    "work_3_315_current_immutable": 10,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "correction_evidence": "evidence/v7-audit-corrections-3.316.json",
+  "open_concrete_findings": [],
+  "limits": [
+    "Externe Quelle und lokale Herkunft, kein Remote-/Git-Authentizitätsnachweis und keine Übertragung auf Cisco-ABI.",
+    "419 Hash-/Text-/Branchchecks sind keine ausgeführten Kernel-/Firmware-/RF-Tests.",
+    "Messplan ist keine Hardwarefreigabe oder vorhandene Capture-/Leasemöglichkeit.",
+    "Der lokale wlFwSetChannel-Zweig erhält10MHz-Feldwert; volle Apply-Kette/Firmwareannahme/physischerModus bleiben offen."
+  ],
+  "resolved_findings": [
+    "Negativer ZIP-Hashfall auf korrekte Länge korrigiert; erster Größenabweisungsbeleg samt Checker erhalten."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "work_milestone": "3.342",
+  "kind": "own JavaScript output-store oracle correction",
+  "historical_failure": "All92 C checks passed on Windows and PPC. First actual production call returned correct fields, then the observer incorrectly required stores in C member order0,4,8,12,16.",
+  "actual_store_offsets": [
+    4,
+    8,
+    12,
+    16,
+    0
+  ],
+  "reason": "The contract gives no successful publish/store ordering. The compiler may reorder ordinary aligned output word stores. Error paths still perform no output stores.",
+  "correction": "Only runner checks changed: require exactly five distinct aligned word stores at offsets0/4/8/12/16, with no order requirement; all actual field bytes/tails remain checked.",
+  "preserved": [
+    {
+      "path": "evidence/arm-rx-status-initial-failure.3.342.json",
+      "sha256": "ccba6e79f5af19b75616eb9c63b4c0d0ac11bd7b4109cce70e9e89c1f0c6cd9b"
+    },
+    {
+      "path": "evidence/arm-rx-status-runner-before-correction.3.342.mjs.snapshot",
+      "sha256": "02cdaf017d2a0ee9215dc1b99778d0f3754adb2ca8b0066d03cc480f0c5a0df2"
+    },
+    {
+      "path": "build/arm-rx-status-3.342/run-final/status-production.elf",
+      "sha256": "8850ec162eb7c65dcf0501fd34d45ebdb36b0afef400306c6af0fce94bf3b77a"
+    }
+  ],
+  "unchanged_C_sources": [
+    {
+      "path": "src/rx/notfunk_arm_rx_status.c",
+      "sha256": "f9c8b620aaacb111fa8071cca613da695b8572f0a4df5980891e44211c154ab6",
+      "same_as_initial_snapshot": true
+    },
+    {
+      "path": "src/rx/notfunk_arm_rx_status.h",
+      "sha256": "5500b5105c2dbd25db9fb3cbbd3898daf15acd5c0968aae87f0b9c8d2f77746d",
+      "same_as_initial_snapshot": true
+    },
+    {
+      "path": "src/rx/test_arm_rx_status.c",
+      "sha256": "f3413826f2c7b13e8b309785c17c13e0984553c4ebdd6c308e7d1e68f76597e5",
+      "same_as_initial_snapshot": true
+    }
+  ],
+  "corrected_runner": {
+    "path": "src/analysis/run_arm_rx_status_3_342.mjs",
+    "sha256": "898e887aadb37dcc25dd4b7a68d0662057a71068887e76edea445e7a804fdb2a"
+  },
+  "corrected_report": {
+    "path": "evidence/arm-rx-status-final.3.342.json",
+    "sha256": "30224c182dc2bf210e9c5eb6a70d9ef79a03af1dba2cde89d28b7073e2b0d91b"
+  },
+  "production_ELF_identical": true,
+  "production_ELF_sha256": "8850ec162eb7c65dcf0501fd34d45ebdb36b0afef400306c6af0fce94bf3b77a",
+  "hardware_access": false
+}

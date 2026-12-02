@@ -1,0 +1,964 @@
+{
+  "ok": true,
+  "work_milestone": "3.316",
+  "created_utc": "2026-11-26T08:55:35.886Z",
+  "hardware_access": false,
+  "network_access": false,
+  "provenance": {
+    "inventory_sha256": "40a13cab7dfe1dca74d2063564ee2cb10eb9321cd9e70ab08cd45ad33a7d7b50",
+    "archive_sha256": "af747559f56ac0e891442ab7943b55fe550d251d3646f27e946c4d47abfcef38",
+    "archive_bytes": 1056305,
+    "archive_freshly_rehashed": true,
+    "ZIP_comment_commit": "d87a75953857f809d5cd80ed3acd14bf9ebc39c0",
+    "ZIP_comment_freshly_checked": true,
+    "remote_commit_verified": false
+  },
+  "external_files_verified": 153,
+  "external_total_bytes": 4755276,
+  "external_selected_files": [
+    {
+      "path": "mrvl_wlan_v7drv-master/Makefile.pub",
+      "bytes": 299,
+      "sha256": "0b0aa62edc82250c32d57c53c348057713af57d6ca95fe91e5df7b32fe9b0e28"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/Makefile",
+      "bytes": 9393,
+      "sha256": "c0fe6c63799ed4349e7318a8dc862ce2dfc0f13ea8ae12e63df6caa9c3d93306"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/incl/hostcmd.h",
+      "bytes": 100712,
+      "sha256": "061b58a08d9cc11abfd1b1f290c907561cc6f4972764ce8cec85abc68b68af66"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/wlsys/domain.c",
+      "bytes": 17957,
+      "sha256": "07849922b2daf57a5551c31d083fefecf704c78357334675b930c604a33330d6"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxApi.c",
+      "bytes": 255629,
+      "sha256": "cb7031c4350e974c02ccaf3e6fe718d5373e6b0d45e7f5750cb2c813a0e0e2f4"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxDesc.c",
+      "bytes": 13138,
+      "sha256": "aac5cbbe11f26e3231cb3d6dfc8f64e7f70bad29283838a1bba5c548a1aece9b"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxDesc.h",
+      "bytes": 9271,
+      "sha256": "191c2387ea114e5142810dc6912091b43f01ff8bc6ee7e9a02acb34f09a56ad8"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxFwcmd.c",
+      "bytes": 218682,
+      "sha256": "71263a9037d910b2069f5b77a621c2eeef40014871e54a112acdf132c004c961"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxIntf.c",
+      "bytes": 91250,
+      "sha256": "d3b5bc3e67212533f32572ff4378397e4556f8ad0ef32b5d6736f539ac4fd28b"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxRecv.c",
+      "bytes": 9447,
+      "sha256": "61213b8f4b07b4a2308f7111b6ee6f8855e8af2e5cecb4efc96d5ac110aa0f6c"
+    }
+  ],
+  "ranges": [
+    {
+      "path": "mrvl_wlan_v7drv-master/Makefile.pub",
+      "first_line": 1,
+      "last_line_inclusive": 9,
+      "label": "intended W8864 build",
+      "normalized_LF_sha256": "0b0aa62edc82250c32d57c53c348057713af57d6ca95fe91e5df7b32fe9b0e28"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/Makefile",
+      "first_line": 283,
+      "last_line_inclusive": 296,
+      "label": "conditional SOC definitions",
+      "normalized_LF_sha256": "1dad2dc7069705267331dd3644d43ced18d2418df0d8e368c32289ba1b58e9d5"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/incl/hostcmd.h",
+      "first_line": 60,
+      "last_line_inclusive": 73,
+      "label": "SUPERFLY define",
+      "normalized_LF_sha256": "d01ebf5f2249f6b4ddc90a1ad9cb42c1fe462ef31112110bb913ff6082dc84fa"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/incl/hostcmd.h",
+      "first_line": 940,
+      "last_line_inclusive": 997,
+      "label": "width enums and conditional bitfields",
+      "normalized_LF_sha256": "efc42a359cadd3b96691a127a6c27a9485a00c02fc9094913ad474c95fa88bf6"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/incl/hostcmd.h",
+      "first_line": 297,
+      "last_line_inclusive": 309,
+      "label": "external RF command identifier",
+      "normalized_LF_sha256": "5a70526f9fa64ee28074544f03bf12276882dd1725fd85cdf5d4df447360c6d9"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxApi.c",
+      "first_line": 2258,
+      "last_line_inclusive": 2284,
+      "label": "MIB width setter",
+      "normalized_LF_sha256": "8485405efac1921350387dec6afb9c6ed61ade61ca2d8940a4427f8a3d4c2b0d"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxApi.c",
+      "first_line": 812,
+      "last_line_inclusive": 830,
+      "label": "frequency getter is ShadowMIB",
+      "normalized_LF_sha256": "2e962e53f8975a09309a246e878e6710fbda40f44fc02ca9559d4178fff50b5c"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxApi.c",
+      "first_line": 3543,
+      "last_line_inclusive": 3568,
+      "label": "width getter is MIB data",
+      "normalized_LF_sha256": "019f0e34faf321caf42449dcc9375cfd723d77c664441152472b0e4ec3e084f4"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxFwcmd.c",
+      "first_line": 2666,
+      "last_line_inclusive": 2721,
+      "label": "local channel serializer branch",
+      "normalized_LF_sha256": "0e5014d3e20b74532f12b83999c60d4efa9fc17f3848e69373646cfc1be69e08"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxFwcmd.c",
+      "first_line": 3424,
+      "last_line_inclusive": 3462,
+      "label": "completion and busy success boundaries",
+      "normalized_LF_sha256": "39f8125d33bda65850ec33bba89fae81019542f69d17689dd1735eca9b46314a"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxFwcmd.c",
+      "first_line": 3470,
+      "last_line_inclusive": 3501,
+      "label": "completion polls command identifier",
+      "normalized_LF_sha256": "0f161bd8f09c318c0f7a3a4cb5dea164b394473e325907f8b9d960a30b480312"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxFwcmd.c",
+      "first_line": 3585,
+      "last_line_inclusive": 3601,
+      "label": "channel wrapper logs failure then returns success",
+      "normalized_LF_sha256": "8f27b55331b60715f193173042d74c3c952b7a4cdf630e52836865aa20cbfae0"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxFwcmd.c",
+      "first_line": 636,
+      "last_line_inclusive": 665,
+      "label": "radio control fields not passive contract",
+      "normalized_LF_sha256": "042a5ed50b755604ffc84b4cbedb4ca518fae6429f7e1651940ed1ad2a7ceeca"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxIntf.c",
+      "first_line": 745,
+      "last_line_inclusive": 810,
+      "label": "combined TX RX AP initialization",
+      "normalized_LF_sha256": "4326fe97c2c19db4c7549f0a1101dc933b82bb5ea4f8a92ea78f801fc51e3e42"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxDesc.h",
+      "first_line": 186,
+      "last_line_inclusive": 218,
+      "label": "conditional external descriptor",
+      "normalized_LF_sha256": "1b85d0508bc048fb69ea934eb73e881110d9b8fd4ac9408d565dbb9b6e8eebc9"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxDesc.c",
+      "first_line": 242,
+      "last_line_inclusive": 255,
+      "label": "external coherent allocation",
+      "normalized_LF_sha256": "5a381a4aadf0cd068179727b184cbb52646708c82dc0546d2fc32526eccf17e2"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxDesc.c",
+      "first_line": 298,
+      "last_line_inclusive": 311,
+      "label": "external initial RX mapping",
+      "normalized_LF_sha256": "9b410e6fef4bdd4776f549c0d97d5f8c979e7ab0d25d117162d693916b35ef82"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxRecv.c",
+      "first_line": 113,
+      "last_line_inclusive": 164,
+      "label": "conditional ZERO_COPY unmap",
+      "normalized_LF_sha256": "5a6db86484c803a6753843421b88a0e7ee223b7ea1a1d3b31aa7560c0efb87d7"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxRecv.c",
+      "first_line": 300,
+      "last_line_inclusive": 336,
+      "label": "replenish mapping and ownership handoff",
+      "normalized_LF_sha256": "6a714a44cbea46a41b965797fbcb3e12c3f62edef6ee89d166cef72bf90dfd3a"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/Makefile",
+      "first_line": 62,
+      "last_line_inclusive": 72,
+      "label": "optional SSU build default",
+      "normalized_LF_sha256": "85c608bbe03495d756fc21dc264eb5270dccc1affcfef1c696438a36228f05a7"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxApi.c",
+      "first_line": 6921,
+      "last_line_inclusive": 6938,
+      "label": "SSU dump also clears memory",
+      "normalized_LF_sha256": "e41c4ecf73d79a57bca4234bbcc60162e1c193423974a21f3f14b4065a96e1c7"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxRecv.c",
+      "first_line": 125,
+      "last_line_inclusive": 139,
+      "label": "A600 latency use only",
+      "normalized_LF_sha256": "5ec8a76c89e200dd765a6c40e86cbe9ac64e42919787469b40b52a5fd25db7bb"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/wlsys/domain.c",
+      "first_line": 184,
+      "last_line_inclusive": 350,
+      "label": "channel table isolated from power table",
+      "normalized_LF_sha256": "5ac418bd8d06a55ccb332282e5d4e873545d7c58e6a0c716b5f2f1b42fc02a4a"
+    }
+  ],
+  "width_macros": {
+    "CH_AUTO_WIDTH": 0,
+    "CH_10_MHz_WIDTH": 1,
+    "CH_20_MHz_WIDTH": 2,
+    "CH_40_MHz_WIDTH": 4,
+    "CH_80_MHz_WIDTH": 5
+  },
+  "source_branch_controls": [
+    {
+      "FreqBand": 1,
+      "requested_width": 0,
+      "local_output_width": 4,
+      "C_driver_executed": false,
+      "wire_bytes_generated": false
+    },
+    {
+      "FreqBand": 1,
+      "requested_width": 1,
+      "local_output_width": 1,
+      "C_driver_executed": false,
+      "wire_bytes_generated": false
+    },
+    {
+      "FreqBand": 1,
+      "requested_width": 2,
+      "local_output_width": 2,
+      "C_driver_executed": false,
+      "wire_bytes_generated": false
+    },
+    {
+      "FreqBand": 1,
+      "requested_width": 4,
+      "local_output_width": 4,
+      "C_driver_executed": false,
+      "wire_bytes_generated": false
+    },
+    {
+      "FreqBand": 1,
+      "requested_width": 5,
+      "local_output_width": 5,
+      "C_driver_executed": false,
+      "wire_bytes_generated": false
+    },
+    {
+      "FreqBand": 4,
+      "requested_width": 0,
+      "local_output_width": 5,
+      "C_driver_executed": false,
+      "wire_bytes_generated": false
+    },
+    {
+      "FreqBand": 4,
+      "requested_width": 1,
+      "local_output_width": 1,
+      "C_driver_executed": false,
+      "wire_bytes_generated": false
+    },
+    {
+      "FreqBand": 4,
+      "requested_width": 2,
+      "local_output_width": 2,
+      "C_driver_executed": false,
+      "wire_bytes_generated": false
+    },
+    {
+      "FreqBand": 4,
+      "requested_width": 4,
+      "local_output_width": 4,
+      "C_driver_executed": false,
+      "wire_bytes_generated": false
+    },
+    {
+      "FreqBand": 4,
+      "requested_width": 5,
+      "local_output_width": 5,
+      "C_driver_executed": false,
+      "wire_bytes_generated": false
+    }
+  ],
+  "channel_number_tables": {
+    "ETSI": [
+      [
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        100,
+        104,
+        108,
+        112,
+        116,
+        120,
+        124,
+        128,
+        132,
+        136,
+        140
+      ],
+      [
+        36,
+        40,
+        44,
+        48
+      ]
+    ],
+    "ALL": [
+      [
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        100,
+        104,
+        108,
+        112,
+        116,
+        120,
+        124,
+        128,
+        132,
+        136,
+        140,
+        149,
+        153,
+        157,
+        161,
+        165,
+        183,
+        184,
+        185,
+        187,
+        188,
+        189
+      ]
+    ]
+  },
+  "assertions": 419,
+  "source_findings": {
+    "external_10MHz_host_path_present": true,
+    "SOC_W8864_branch_bound": true,
+    "local_auto_only_override": true,
+    "getter_is_effective_RF_readback": false,
+    "channel_wrapper_success_proves_firmware_acceptance": false,
+    "raw_Action_late_assignment_present": true,
+    "compiler_bitfield_wire_layout_verified": false,
+    "Cisco_ABI_identity_verified": false,
+    "passive_RX_only_contract_proven": false,
+    "SSU_dump_is_read_only": false,
+    "external_DMA_layout_is_Cisco_D80": false,
+    "RF5900_supported_proven": false,
+    "physical_sample_clock_proven": false
+  },
+  "driver_compiled_or_executed": false,
+  "kernel_or_hardware_command_executed": false,
+  "wire_command_bytes_generated": false,
+  "RF_reception_proven": false,
+  "preservation": {
+    "ok": true,
+    "inventory_path": "evidence/export-inventory-3.300.json",
+    "inventory_sha256": "9327b60f99bb77bf96eae83425efae6bca3966a9d26411931dedab4439e544cd",
+    "snapshot_files_rehashed": 256,
+    "mismatches": 0,
+    "last_frozen_checkpoint": "3.300",
+    "frozen_checkpoint_count": 60,
+    "work_milestone": "3.316",
+    "new_full_checkpoint": false,
+    "original_inventory_metadata": {
+      "last_frozen_checkpoint": "3.272",
+      "checkpoint_count": 59,
+      "interpretation": "Veraltete Felder im erhaltenen Original; 59 Vorgaenger plus Manifest3.300 ergeben60."
+    },
+    "scope": "Laenge/SHA256 aller256 Exportdateien einschliesslich Archive; keine erneute Ausfuehrung historischer Tests.",
+    "work_3_301": {
+      "manifest_sha256": "799580bbbc58f8569e0e4a48c0057baf30ce4799494566fab8fdea8c95ef7931",
+      "current_immutable_files_rehashed": 22,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+          "historical_sha256": "125407d62afea5e8987349cba17c2a80dc353576a29dea0815ea626d8f7338cc",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+          "historical_sha256": "5336cf111593ade7ff79256b51b1a66295660ec943b165abe823d1b58d29cf88",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+          "historical_sha256": "7a1dfb4adc81ffbae1d31f09f38e40d07c6764230f6f46c1036bd5f0d82b828c",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+          "historical_sha256": "246c845def03494f3dc8e6e5d3e57115c16dd5ef43e034e89dc57a0faa651d42",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+      "mismatches": 0
+    },
+    "work_3_302": {
+      "manifest_sha256": "d0c2ba6204e1dcf7d423dc9572f1c3f0f06402e8dc1e720f134f63af3bdfcf18",
+      "current_immutable_files_rehashed": 27,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+          "historical_sha256": "fded7dd14628b88ec33e72489e80395c48de23c8074cc64a8e90f1087abcf234",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+          "historical_sha256": "baae5ff76fa52853f3cee00202e18419cc1432efd6e009de8488cfe9cb1f46e7",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+          "historical_sha256": "e75bf05fa1d1f9d68a9c25d7e1d81c60e9c2acf206c74bc74b7f18ade968dcb4",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+          "historical_sha256": "cb3fe4e76bb7a8ba389c9412eff89d0ea69d118a8ab059ba88e264e22e739f7e",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+      "mismatches": 0
+    },
+    "work_3_303": {
+      "manifest_sha256": "10c81355e7087641e711bb68563d21e0801429567e11179bd88667d38e42b400",
+      "current_immutable_files_rehashed": 15,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "c03d6cdae84dca6f293fee28c00732e91edc6758",
+          "historical_sha256": "b7d95ccc271b9178f6b2db81e7bb94dce8d2a2f28c0a7ceba23000cb727aa53a",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "c03d6cdae84dca6f293fee28c00732e91edc6758",
+          "historical_sha256": "8151d6793502b4698efe950a636b53c30ce0cbf064ebece2ad1fd91d61e7d78a",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "c03d6cdae84dca6f293fee28c00732e91edc6758",
+          "historical_sha256": "2d326ff485befe4a60e2d87755e3e81f9bc9e90b8d6811c4d24faf2b27b6c396",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "c03d6cdae84dca6f293fee28c00732e91edc6758",
+          "historical_sha256": "eb7a7f39aaa8dddead08e3710b63fb6b6439d107dec12db65a49dda7e72bba8f",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "c03d6cdae84dca6f293fee28c00732e91edc6758",
+      "mismatches": 0
+    },
+    "work_3_304": {
+      "manifest_sha256": "054553317f6181f334732cb466b67bd90d29f4eb9db86210b317c53b5201aa5b",
+      "current_immutable_files_rehashed": 14,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "06ebeb7b870dcad6e73db15562fb9dc760e0e51d",
+          "historical_sha256": "4953a24ef2b2ff9afd38e0ada054992dc117791e74b0058c38b7e21b36b0644d",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "06ebeb7b870dcad6e73db15562fb9dc760e0e51d",
+          "historical_sha256": "27b674bdd8416956a2aa2d0ee07316a139dd9f51c02176133cf660d8ae188303",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "06ebeb7b870dcad6e73db15562fb9dc760e0e51d",
+          "historical_sha256": "035dc6ba17dc28357cab872dbd6fa49ef10c07cb7885f327c87e8a3a327fe056",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "06ebeb7b870dcad6e73db15562fb9dc760e0e51d",
+          "historical_sha256": "63e430abf7887a05475bbbcc1c235ed57eb22af19052fe6d9046c31df5c60a2d",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "06ebeb7b870dcad6e73db15562fb9dc760e0e51d",
+      "mismatches": 0
+    },
+    "work_3_305": {
+      "manifest_sha256": "d70ce1ae6019c248f76e740e71c13f5b83cd7e9d07122983f3e6b26c09b9853f",
+      "current_immutable_files_rehashed": 13,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "3c4530084d33912da623686b81a4bf72cc53aea5",
+          "historical_sha256": "a7ee0c0d0f082b4b2864a16bfe5de8f8b6c0546039992e02e5df07566507dd8d",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "3c4530084d33912da623686b81a4bf72cc53aea5",
+          "historical_sha256": "c49e3775b6e0cf3f40a56a8357707b8874b6197720c5146106d2b4955f39dbdb",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "3c4530084d33912da623686b81a4bf72cc53aea5",
+          "historical_sha256": "34aebf0f2f7da56607438e9e045b77f206d3ef29907479a929a9bc7548ca877d",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "3c4530084d33912da623686b81a4bf72cc53aea5",
+          "historical_sha256": "9c9ded5b51f405a3735c5dbb8423675479a96c7d158c1612a6ab2f86b5a37eb8",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "3c4530084d33912da623686b81a4bf72cc53aea5",
+      "mismatches": 0
+    },
+    "work_3_306": {
+      "manifest_sha256": "cc220ed681b452bce55e7e3bbba9423f12e287e99283558d1afbab1029390591",
+      "current_immutable_files_rehashed": 11,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "896de0f6d5e9c5664a90c157c2449183d42286cb",
+          "historical_sha256": "a20e50f33343c4ea974c04c1a8f7f837dcdc5fcdcc91618614b420bdf6b3eb59",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "896de0f6d5e9c5664a90c157c2449183d42286cb",
+          "historical_sha256": "a627e49181ed1f96d9bb0fb8e7e86057b94014c0e3744d59dfa49b008771f54c",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "896de0f6d5e9c5664a90c157c2449183d42286cb",
+          "historical_sha256": "e15fecaedefd5354167168093ebccc97bddb0f9ef25b208fc35a63d495380a44",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "896de0f6d5e9c5664a90c157c2449183d42286cb",
+          "historical_sha256": "f2690480cc63314430d13d4f3dd9b00240cd6847e54b41ef5cb65b3b4f8f59bd",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "896de0f6d5e9c5664a90c157c2449183d42286cb",
+      "mismatches": 0
+    },
+    "work_3_307": {
+      "manifest_sha256": "dcb8a7c953cc8f84533441af2fe0c2ac135a52b7be68a2d2fee617ad8d93a55e",
+      "current_immutable_files_rehashed": 9,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "14ac49d6bbf54a78c42f27b7e7990781adec7d01",
+          "historical_sha256": "a76f7992b82e1b331e4a2be67eec0d28720bb3bf692736fc501a7d3475622f94",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "14ac49d6bbf54a78c42f27b7e7990781adec7d01",
+          "historical_sha256": "15da869235fc066758426f7d7cd15f6088988621e9fa4976a1c960428ccab2c9",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "14ac49d6bbf54a78c42f27b7e7990781adec7d01",
+          "historical_sha256": "94a53a79deb72923af2bb4b2ce5b738d14ddbe61b69c74f564c1f57b35c30cc5",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "14ac49d6bbf54a78c42f27b7e7990781adec7d01",
+          "historical_sha256": "9bfc1eda75db47e0394c927dcd5dae1eca5cfbb5bb0206363c4bec75436d5e49",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "14ac49d6bbf54a78c42f27b7e7990781adec7d01",
+      "mismatches": 0
+    },
+    "work_3_308": {
+      "manifest_sha256": "c9c8a7b72097d75e7d6baccbd08bc32c0681cf82fbffa448cb7c4103435c490c",
+      "current_immutable_files_rehashed": 12,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "c8dd6bb41496475ab53d1d9e62080c5fb90a230b",
+          "historical_sha256": "4b66b472b77d9f5bc02ac565ac1aa869134478fdc4a12617e2eece1e3ad09166",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "c8dd6bb41496475ab53d1d9e62080c5fb90a230b",
+          "historical_sha256": "582766ee5c21b5617d84f3f9c7af6e1bf768f141de723ca33cfd98fd842133b6",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "c8dd6bb41496475ab53d1d9e62080c5fb90a230b",
+          "historical_sha256": "16dcb43ebe81d9db259447d96679f82f5150d679065196e83a41b4a59dfb9c5f",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "c8dd6bb41496475ab53d1d9e62080c5fb90a230b",
+          "historical_sha256": "82a3ad851801cb9e02f6de4f23437771acaf7ee090927ff77333c96d007095a4",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "c8dd6bb41496475ab53d1d9e62080c5fb90a230b",
+      "mismatches": 0
+    },
+    "work_3_309": {
+      "manifest_sha256": "9517f8ff444b1d7b6c3557dcb7466f5600c1f9df033732022f9a95d6b95b9df7",
+      "current_immutable_files_rehashed": 15,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "03290f92b77fc02471aac99079352bbb4479855f",
+          "historical_sha256": "715f6ef29d11689cccc53f87c94be526eb21d4ebbb9ecf09d39fd1b48a9e5bcc",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "03290f92b77fc02471aac99079352bbb4479855f",
+          "historical_sha256": "e54ee9eb0baa152123703d3cf5f8aba6ada4e1d35c76e5265038597422a11968",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "03290f92b77fc02471aac99079352bbb4479855f",
+          "historical_sha256": "2c2e22a860cc79b3653c43790260584b5e26e0b0164f5838ca87f11cb8a4bb96",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "03290f92b77fc02471aac99079352bbb4479855f",
+          "historical_sha256": "940bac1210f5c185745de0ffe4918681e0c222d0580e36cb096e13c6a87ee6d8",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "03290f92b77fc02471aac99079352bbb4479855f",
+      "mismatches": 0
+    },
+    "work_3_310": {
+      "manifest_sha256": "862163e7c100363b4780ddeb3b37fca67938f5747d534d81e5b3c7f10b31a336",
+      "current_immutable_files_rehashed": 24,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "6192de7159b378c2e71a3693e89f18a636bdad23",
+          "historical_sha256": "122fba29a269bc35be69880da77de5b2035a55101480dbf18c39a105c4b3bd43",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "6192de7159b378c2e71a3693e89f18a636bdad23",
+          "historical_sha256": "b22fee6d7ebe32178b108020b56d1f8128b8974f41a159f2853a3ed10f8ddcaa",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "6192de7159b378c2e71a3693e89f18a636bdad23",
+          "historical_sha256": "0061d4b6d2e1a88f4d3f35e5ea1d6c29782fb3888b4231ec8ed1d96d2f85acc2",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "6192de7159b378c2e71a3693e89f18a636bdad23",
+          "historical_sha256": "68162c1f97c2138048ed1b0537dbf64acae02ba6ddfa910b65bfe64f95003e2d",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "6192de7159b378c2e71a3693e89f18a636bdad23",
+      "mismatches": 0
+    },
+    "work_3_311": {
+      "manifest_sha256": "a12182bd65b9f09e03d20f4187abc5013f8eb072b7ac6b816056c37e74418f57",
+      "current_immutable_files_rehashed": 12,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "b4b6fd965877b2432c4075c0e5365ab06e0cd3ea",
+          "historical_sha256": "a1aeab29bb26358bafd56d1848b1032d9628e4678378ab6c58c79f5bb55eb71b",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "b4b6fd965877b2432c4075c0e5365ab06e0cd3ea",
+          "historical_sha256": "44e2e0c6761d73a59828db99a73f9b66b8cf53a5201867f4cc2eaa75927beb08",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "b4b6fd965877b2432c4075c0e5365ab06e0cd3ea",
+          "historical_sha256": "9bab73315d26497e92cf8ffb317b3cb7031576d665fe64a160241a766b6bea35",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "b4b6fd965877b2432c4075c0e5365ab06e0cd3ea",
+          "historical_sha256": "a7161c873f019050f45b6402b561d59a8f86871fc2c20ae2669e5e22956cc4f8",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "b4b6fd965877b2432c4075c0e5365ab06e0cd3ea",
+      "mismatches": 0
+    },
+    "work_3_312": {
+      "manifest_sha256": "847e344d5ddd48b17379b7b56421439905c0a164015038b4b08440fdcb240678",
+      "current_immutable_files_rehashed": 14,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "13a7c6a3f229a4a48a32e5aa4678e9321fcc9513",
+          "historical_sha256": "f0a9035df32c8edb257cb93f62ea03931c94bc040675ec046084907e393909be",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "13a7c6a3f229a4a48a32e5aa4678e9321fcc9513",
+          "historical_sha256": "db773acb8e7ee2164ccb003be6d515fbd52c95a2730cdf54a3a411b11dc2395e",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "13a7c6a3f229a4a48a32e5aa4678e9321fcc9513",
+          "historical_sha256": "04aa4cd5051aca4ef163d6bdb7729c2ccb124bdfb456416235e04f5c2d020715",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "13a7c6a3f229a4a48a32e5aa4678e9321fcc9513",
+          "historical_sha256": "df53045793b06aad352010dabc9fc624e61df56fc3fffb4b6a58be0fa2166c90",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "13a7c6a3f229a4a48a32e5aa4678e9321fcc9513",
+      "mismatches": 0
+    },
+    "work_3_313": {
+      "manifest_sha256": "98889a9432b5062b0e8d3aa95c9496768b7dff3eed4e0c7d9a06e861886e8ab7",
+      "current_immutable_files_rehashed": 10,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "9666521832af71fb4f198ceab335f66e6f1f3577",
+          "historical_sha256": "f85e5690bf4326f611f29913992cb408070bc2f47dc3eba12dd76ebf3f527e52",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "9666521832af71fb4f198ceab335f66e6f1f3577",
+          "historical_sha256": "c8f5d0e7dcc6d24dca18a39a7518552c7d94f3c6bb781f0d0c447b7cb0558e1e",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "9666521832af71fb4f198ceab335f66e6f1f3577",
+          "historical_sha256": "dcdad34a5e769654ce8a5804109e578f3cbfc5e67995d14a4c1961a9138dc6fd",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "9666521832af71fb4f198ceab335f66e6f1f3577",
+          "historical_sha256": "8394ec1faaf993ff19d651b837b8790d536598922250d6fc39d79c0d8884ba96",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "9666521832af71fb4f198ceab335f66e6f1f3577",
+      "mismatches": 0
+    },
+    "work_3_314": {
+      "manifest_sha256": "22f7a6b23950173b6b4da7557a26f6606e463930eb16b52dcebe41f8ba91addc",
+      "current_immutable_files_rehashed": 10,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "6cb2b8cb94abdb35fb1e85bc776c1697a9ac9325",
+          "historical_sha256": "9844946f6e08abea09ccb539cafb97d2f0b3210c51191681a4a08c112f062f6f",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "6cb2b8cb94abdb35fb1e85bc776c1697a9ac9325",
+          "historical_sha256": "497fb763fca19bda916e98ff1f5560341f2a1bf3fadc9b91a3cba2e29a496f9d",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "6cb2b8cb94abdb35fb1e85bc776c1697a9ac9325",
+          "historical_sha256": "b00feb84dd00dd854255f53aa78cf52c973e8acdd2048ffe699660fdd3594a17",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "6cb2b8cb94abdb35fb1e85bc776c1697a9ac9325",
+          "historical_sha256": "42df1b73592ec83c1461361a5c938cdf7e81576a318702b94507dc5429a47cdd",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "6cb2b8cb94abdb35fb1e85bc776c1697a9ac9325",
+      "mismatches": 0
+    },
+    "work_3_315": {
+      "manifest_sha256": "2c3c360f9034f242ff21f784d16ba777f3ee3a8c5c361ae176a4bc85b2d013ab",
+      "current_immutable_files_rehashed": 10,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "0ca57cf25ccb2d0d98c1f01c1af88c9f01d195fd",
+          "historical_sha256": "7ed2c578b988b19b3941e28f1f9d9152ead84693ff3216a85aabc0799297e779",
+          "current_sha256": "c8d1f379a0613d7aed7c75ed3f923579559d893f6c3affde168610351dcdb906",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "0ca57cf25ccb2d0d98c1f01c1af88c9f01d195fd",
+          "historical_sha256": "729d2336821e3279d04856017baa8b19d171ef17ae287c7c78517329d35b156e",
+          "current_sha256": "15c4cae69c3d399945775b68766a4b4ba90352d81c35b8cb990599a37f41e34e",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "0ca57cf25ccb2d0d98c1f01c1af88c9f01d195fd",
+          "historical_sha256": "8d6417e90e496f6c9593b76a7bc3126bb603d4d074ae90a8fe89a7910e2bea64",
+          "current_sha256": "96ab26119c0b5d9367cf0da86d6a22d95220ec5c4d769cbc7917237780b24fac",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "0ca57cf25ccb2d0d98c1f01c1af88c9f01d195fd",
+          "historical_sha256": "5abeb269e01dfac1591fdda5397962efff746087259fd806c78139097676e57e",
+          "current_sha256": "70f30f64bf24b0d2f446aba9df1dd92b8d02ee33462fb6658975998493811017",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "0ca57cf25ccb2d0d98c1f01c1af88c9f01d195fd",
+      "mismatches": 0
+    }
+  },
+  "source_sha256": {
+    "src/analysis/audit_v7_rf_3_316.mjs": "7713159a8cf7e43459ec2380e7767241927ad66711a15cc94f9e5437b4ddd6f4",
+    "src/analysis/verify_preservation_3_316.mjs": "22f95c0fd21d5ea876edc112358be903b7e35bf8ec6b6e38fe07b86dab96b0c4"
+  },
+  "limits": [
+    "Externe lokale Softwarequelle, keine Cisco-Firmware-/RF-Unterstützungszusage. Nur Quelltext und eigene skalare Branchrechnung.",
+    "Buildsymbole/Bitfelder/Packing/Endianness werden statisch beschrieben, keine Wire-ABI oder lauffähiger Driverbuild geprüft.",
+    "Inventar und Quellarchiv frisch gehasht; Commit stammt aus lokalem ZIP-Kommentar, kein Remoteabruf.",
+    "Keine fertigen Firmwarecommandbytes, Radio-/Kanaländerung, SSU-Ausführung oder Capture-/Leasemöglichkeit erzeugt."
+  ]
+}

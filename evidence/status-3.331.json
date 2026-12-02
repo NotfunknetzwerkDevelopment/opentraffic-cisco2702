@@ -1,0 +1,38 @@
+{
+  "work_milestone": "3.331",
+  "new_full_checkpoint": false,
+  "prior_full_checkpoints": 60,
+  "exports_preserved": 256,
+  "original_RAM_path_cases": 32,
+  "positive_cases": 8,
+  "diagnostic_cases": 24,
+  "assertions": 901,
+  "ARM_steps": 13184,
+  "continuous_B0_builder": true,
+  "same_builder_and_validator_memory": true,
+  "actual_validator_call_instructions_executed": true,
+  "unknown_helper_gap_executed": false,
+  "full_original_function_return": false,
+  "CPU_model_semantics_added": false,
+  "old_engine_files_changed": false,
+  "own_W_board_G_head_stack_fixtures": true,
+  "preservation_of_failures_and_initial_sources": true,
+  "hardware_access": false,
+  "network_access": false,
+  "COM15_access": false,
+  "firmware_transfer": false,
+  "AP_restart": false,
+  "git_push": false,
+  "RF_receiver_working": false,
+  "physical_sample_clock_proven": false,
+  "final_report": {
+    "path": "evidence/profile-to-radio-final-3.331.json",
+    "bytes": 294748,
+    "sha256": "815b982a78aac1eefb8039ca10f0c19dfea2716a5fe6fcf0c495b42d924319b0"
+  },
+  "fresh_preservation": {
+    "path": "evidence/preservation-3.331.json",
+    "bytes": 51532,
+    "sha256": "6fa5dc6240dbe483cf970727dee95808fb45aa6687eabe4ce0c0819b03a1fbd0"
+  }
+}

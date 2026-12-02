@@ -1,0 +1,91 @@
+{
+  "work_milestone": "3.308",
+  "created_utc": "2026-11-25T20:31:42.873Z",
+  "new_full_checkpoint": false,
+  "hardware_access": false,
+  "previous_manifest": "evidence/offline-manifest-3.307.json",
+  "previous_manifest_sha256": "dcb8a7c953cc8f84533441af2fe0c2ac135a52b7be68a2d2fee617ad8d93a55e",
+  "scope": "Eigene neue Testquellen, unveränderte unmittelbare C-/Engineabhängigkeiten, aktuelle Dokumentation und kuratierte Belege. Keine Originalfirmware; Manifest enthält sich nicht selbst.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 18949,
+      "sha256": "4b66b472b77d9f5bc02ac565ac1aa869134478fdc4a12617e2eece1e3ad09166"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7252,
+      "sha256": "582766ee5c21b5617d84f3f9c7af6e1bf768f141de723ca33cfd98fd842133b6"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 18820,
+      "sha256": "16dcb43ebe81d9db259447d96679f82f5150d679065196e83a41b4a59dfb9c5f"
+    },
+    {
+      "path": "docs/SNAPSHOT-CONTRACT.md",
+      "bytes": 5228,
+      "sha256": "00850eb42bb4767eab1c455fddc8fb48c71f7b9c27a64bbe077600ba28fd4227"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 17429,
+      "sha256": "82a3ad851801cb9e02f6de4f23437771acaf7ee090927ff77333c96d007095a4"
+    },
+    {
+      "path": "evidence/independent-review-3.308.json",
+      "bytes": 4308,
+      "sha256": "7f79b8fd4c97a91e06277c1f23652a0145ac74658eb6ac5d59db1dc3c57ce426"
+    },
+    {
+      "path": "evidence/preservation-3.308.json",
+      "bytes": 12553,
+      "sha256": "0cad228436e62441f43ae2658c29039e3a900749395b39d1b52152a3364fcf07"
+    },
+    {
+      "path": "evidence/snapshot-contract-3.308.json",
+      "bytes": 21170,
+      "sha256": "f2a0e4b6cd9b337b9c0cf9233869daec51534dcc3ba2a2ec293b422ee1cc703c"
+    },
+    {
+      "path": "evidence/status-3.308.json",
+      "bytes": 2551,
+      "sha256": "25fb58940bc8ee1def219d10cde021c8c4872a1e210a68eef38911e78ad2301f"
+    },
+    {
+      "path": "evidence/test-correction-3.308.json",
+      "bytes": 1351,
+      "sha256": "09c30e6ddcdf249a9e62a893a69f21a475f0b214b672e73735d023ab62d8ac06"
+    },
+    {
+      "path": "src/analysis/check_snapshot_contract_3_308.mjs",
+      "bytes": 9283,
+      "sha256": "8c8720ab45bed14d28b68e5f55a540cc3d14cd33dcf234fc51bcd692d0d246ee"
+    },
+    {
+      "path": "src/analysis/offline_ppc_calls_3_308.mjs",
+      "bytes": 3265,
+      "sha256": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4"
+    },
+    {
+      "path": "src/analysis/ppc32_integer_model.mjs",
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_308.mjs",
+      "bytes": 1803,
+      "sha256": "0a5cd34fec5f83492fbb9e5c96261dab1a1271c3305569a5bb221c5201a5345d"
+    },
+    {
+      "path": "src/rx/notfunk_rx_snapshot.c",
+      "bytes": 3641,
+      "sha256": "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4"
+    },
+    {
+      "path": "src/rx/notfunk_rx_snapshot.h",
+      "bytes": 1703,
+      "sha256": "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "work_milestone": "3.326",
+  "created_utc": "2026-11-26T16:58:26.666Z",
+  "hardware_access": false,
+  "initial_test_oracle_correction_de": "Im unaligned Fuellpraefix wird r2 zum Endpointer. Die erste Oracle erwartete dort noch die Laenge78h. Callargumente werden jetzt am Calleeentry getrennt vom spaeteren Registerzustand gemessen.",
+  "initial_failure": "evidence/validator-initial-failure-3.326.json",
+  "preserved_initial_sources": [
+    "evidence/check_radio_validator-initial-3.326.mjs.snapshot",
+    "evidence/a32_divide_ops-initial-3.326.mjs.snapshot"
+  ],
+  "model_addressing_bug": {
+    "reported_by": "/root/independent_qa",
+    "original_word": "e7910332",
+    "initial_registers": {
+      "r1": "00001ffc",
+      "r2": 8,
+      "r3": 1
+    },
+    "mapped_word_address": "00002000",
+    "initial_incorrect_behavior_de": "Ungueltige registergesteuerte LSR-Offsetform erreichte den gemappten Speicher statt Formabweisung.",
+    "correct_behavior_de": "Load/Store-Offset mit Bit4=1 wird vor Datenwirkung als A32-Div-LSR-Address-Form abgewiesen.",
+    "preserved_before_fix": "evidence/a32_divide_ops-before-address-guard-3.326.mjs.snapshot",
+    "new_controls": 6,
+    "opcode_cases_before": 368,
+    "opcode_assertions_before": 1000,
+    "opcode_cases_after": 374,
+    "opcode_assertions_after": 1012,
+    "original_positive_path_steps_unchanged": 34858,
+    "resolved": true
+  },
+  "negative_control_precision_de": "Nur konkrete LSR-/MUL-/Address-Formfehler gelten als erwartete Abweisung. Andere Exceptions werden weitergeworfen. Ein mit Halfworddekodierung kollidierender Testword wurde durch eine echte LSR-Form mit Rm=PC ersetzt.",
+  "exploratory_address_correction_de": "D3028428 ruftD10048FC. D30438FC ist ein anderer Callort. Fruehere Erkundungsnachricht nicht als Beweis der falschen Zieladresse verwenden.",
+  "old_engine_sources_unchanged": true,
+  "full_validator_or_native_RF_demonstrated": false,
+  "preserved_source_sha256": {
+    "evidence/check_radio_validator-initial-3.326.mjs.snapshot": "9eb1653c11932f7e471a867c2fd1cf2a86de5fe882d036d013e425ef14e5ef50",
+    "evidence/a32_divide_ops-initial-3.326.mjs.snapshot": "42ba58f523b941070e73f26928233f90a3f2c54d72a2d6e333c1abce2539fb21",
+    "evidence/a32_divide_ops-before-address-guard-3.326.mjs.snapshot": "0a9454f47020b9a4cbccddc33a22514eb1bf6b5c9d6a2afab6ccd4ffbcbc4453"
+  },
+  "static_dwell_review_correction": {
+    "initial_export": "evidence/dwell-static-chain-initial-3.326.json",
+    "initial_sha256": "dec66d547bae8d6a32d6abebbcbca867503aecca479420ee66adc949e7a0716d",
+    "ranges_before": 10,
+    "ranges_after": 18,
+    "resolution_de": "Such-/Callerbereiche ergaenzt und Kanten auf bedingte Recordidentitaet begrenzt. Erster freier Slot und erster belegter Contexttreffer sind unterschiedliche Auswahlen; kein Frische- oder Generationsbeweis."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "work_milestone": "3.325",
+  "created_utc": "2026-11-26T16:23:01.853Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "online_primary_research": true,
+  "new_own_C_component": true,
+  "files": [
+    {
+      "path": "src/its/notfunk_its_pdu_header.c",
+      "bytes": 997,
+      "sha256": "5b42419f596d913860cef1018279473f16f1198b449ef98db63ef5175b164651"
+    },
+    {
+      "path": "src/its/notfunk_its_pdu_header.h",
+      "bytes": 1671,
+      "sha256": "6c2af53886e0c8c4e64b43181c4b2c325660a67a7f8dc3c7b27c1b04f0bf40bd"
+    },
+    {
+      "path": "src/its/test_its_pdu_header.c",
+      "bytes": 5767,
+      "sha256": "a07af0b3fe79b7ce8637303fcb00413da05c8d54914a1a3f15966224c72ee1e1"
+    },
+    {
+      "path": "src/analysis/run_offline_3_325.mjs",
+      "bytes": 7745,
+      "sha256": "8f37846c4e8a3f9bde1490772e81c16e6c1c3eadf18f564de745c31a92e6050f"
+    },
+    {
+      "path": "src/analysis/guard_its_pdu_header_3_325.mjs",
+      "bytes": 3638,
+      "sha256": "771a651054c2aa12210dd254eb6a93ec056df1d228b472b4f990b3712524ea47"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_325.mjs",
+      "bytes": 1758,
+      "sha256": "a979a7e9fb915e0966229f773fa79929065c21a10e824eed1deb89944f1405cc"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 33487,
+      "sha256": "73ddc98564207c0d7a5fd8e7c4a945483172ffd0716fad2f39d5d1f004eadfe3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7618,
+      "sha256": "46224f6ad8e71997fc83818396f1ff4a218e321cda34588aa2e9ed9294f28757"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 39551,
+      "sha256": "ed99ce33537e9317dd0a511ca46135c6653d35f459d32d2629af6051e2f4d097"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 37051,
+      "sha256": "610a1b8514b9f418a1d53fe0baecbae88d587c991ac89bea193441c3d6f8d780"
+    },
+    {
+      "path": "docs/ITS-PDU-HEADER.md",
+      "bytes": 6932,
+      "sha256": "1043bbd7598bfdb95bf973f7382f214c1dbbd2ec7e24d4c76af4eea1fbb4b7fb"
+    },
+    {
+      "path": "firmware/offline-tests/its-pdu-header-3.325.elf",
+      "bytes": 79092,
+      "sha256": "8925214a376f3e6341723e84a015c723f5582fdb8fc1c91c93db1edb8e8b6266"
+    },
+    {
+      "path": "evidence/offline-tests-3.325.json",
+      "bytes": 58758,
+      "sha256": "773c397f837dbce83b1c78f604728e1fadb14cafd3b63d9a74ed9e937ce75bac"
+    },
+    {
+      "path": "evidence/preservation-3.325.json",
+      "bytes": 41362,
+      "sha256": "f18c29589310bd7d7754e4a5b89fbee7a0847059ca3cc1420172296488630bb9"
+    },
+    {
+      "path": "evidence/status-3.325.json",
+      "bytes": 1351,
+      "sha256": "a13adff31777637e808de518e8427552c5cc285bb26c1e3dba241a15c0b23a83"
+    },
+    {
+      "path": "evidence/its-pdu-primary-sources-3.325.json",
+      "bytes": 1244,
+      "sha256": "09c57f254a9123c8001e76dc9efa2cc1bf518cf4fbaf1a5e3a4250b1f6178bad"
+    },
+    {
+      "path": "evidence/rf-unit-research-3.325.json",
+      "bytes": 1799,
+      "sha256": "f2c03b69dd4be3b86a85c098ff0da3aaea85f33559edd899cfa60361aaafe9eb"
+    },
+    {
+      "path": "evidence/independent-review-3.325.json",
+      "bytes": 6231,
+      "sha256": "66067233226397275eeff2d44c62ecc9bcdba278611f66412412d81aa5d29134"
+    }
+  ]
+}

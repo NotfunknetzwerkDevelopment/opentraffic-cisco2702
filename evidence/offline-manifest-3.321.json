@@ -1,0 +1,68 @@
+{
+  "work_milestone": "3.321",
+  "created_utc": "2026-11-26T12:49:12.578Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "files": [
+    {
+      "path": "src/analysis/check_apply_inputs_3_321.mjs",
+      "bytes": 10567,
+      "sha256": "fe71fd55c5d6eb4fa7feda20c23757cad3a7c7dc4d47547d0840574d93523e3d"
+    },
+    {
+      "path": "src/analysis/a32_apply_ops_3_321.mjs",
+      "bytes": 4123,
+      "sha256": "9ab65a663ac04db9b974b21f20fff9869b26169656210eebb6d4746d84d57c52"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_321.mjs",
+      "bytes": 1758,
+      "sha256": "6936444038fb80d9c087fdcf389c66c0d1139982d21fd283d17e9d0115c907bd"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 28997,
+      "sha256": "d83084ba4b659c2ab9b707dea979b70b21adb80d5a2ada2d115eaa10e593c86d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7297,
+      "sha256": "b04cd86b0d5b7bac7b8185b61c0a71df65b29debcf6d9a6ade2d1f9ec47a407e"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 33663,
+      "sha256": "e8bad2c6a46168ba2f7c08265ecc199a80aef6758e33e10bfd32b75c60efe768"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 31657,
+      "sha256": "83845fab2df261541263ba42322de1f3a2758366d074bc9376f3422a5861dfd5"
+    },
+    {
+      "path": "docs/APPLY-PARAMETERS.md",
+      "bytes": 5782,
+      "sha256": "d9bd76fbf09b6e38843a9b430ac18a36e7ddf795827de7fe767de37f755883ac"
+    },
+    {
+      "path": "evidence/apply-inputs-3.321.json",
+      "bytes": 89436,
+      "sha256": "92aa22711fd6783be00b39e8f2eb0fdf6e96edcf45070c032a87fa64af6f690d"
+    },
+    {
+      "path": "evidence/preservation-3.321.json",
+      "bytes": 34585,
+      "sha256": "1154e21ffd3385f076561ecd02b49cdc14b5d3eb3b67b14ef26a9b5a4485e323"
+    },
+    {
+      "path": "evidence/status-3.321.json",
+      "bytes": 2005,
+      "sha256": "778046b63ad100335eb52bc5755e816100cd545c74d23dd12629bc3f4b7f1768"
+    },
+    {
+      "path": "evidence/independent-review-3.321.json",
+      "bytes": 4703,
+      "sha256": "5ec3e2f5f1c45aadc0cac4a6b44e0e558ab9641644a78ebf70ee63fe9d9f3a60"
+    }
+  ]
+}

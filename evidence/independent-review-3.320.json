@@ -1,0 +1,113 @@
+{
+  "work_milestone": "3.320",
+  "created_utc": "2026-11-26T11:38:40.606Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Qualifizierter Readyzweig, Worker- und Argumentpräfixe, Readygates und separate 40-Byte-Mirrorkopie mit enger eigener IA-Erweiterung. Keine Thread-, Lease- oder RF-Funktionsprüfung.",
+  "hardware_access": false,
+  "network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_mirror_handoff_3_320.mjs": "1125e5423b4994ae537efdb282e2503b1deebe2194971fa3413d9579a173ead4",
+    "src/analysis/a32_block_ia_3_320.mjs": "4fe3804d5e2aeaa37df5383994b329d91f7089cc89cf9f3907515cbf97e34576",
+    "src/analysis/verify_preservation_3_320.mjs": "8cc65f74393212ee28a5e8369ea0a98d8145edb610e84276c2600f26c1712b30",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "AGENTS.md": "7d8b738cdf8854250c817ef7169fc66e8f27f8b10e2e68840e16dfe805495bc9",
+    "README.md": "451264ff737d21de4792a7d1261e4e796ea710720df568996641cd71b3596885",
+    "docs/STATUS.md": "83a14edaa53fdab8a4bcc1f42df16f4abad0fc9c3f93a1b6d64726b96b99fee5",
+    "docs/PROGRESS.md": "45089e92ba265690eb2905cea6f30a492f7e8ee316b5bc86e76990e4906bf4c8",
+    "docs/MIRROR-HANDOFF.md": "ae5c0a59392f54f7c5af4fbac242c5dc5f757186bb01750ea89e99d33bce023c"
+  },
+  "reports": {
+    "evidence/mirror-handoff-3.320.json": "04d8ca8568a35431b1238bb2ff8f496aaba7fec3c712387b23087ad6e024e7e3",
+    "evidence/preservation-3.320.json": "2a7db232b56cc009396a167e8b84f0f9a55fbc9b7abe588bef116e65dbd18667",
+    "evidence/status-3.320.json": "872675b255374436d75cb9049d75ccb958958dacf72f06bab11045e9a7fdc59e"
+  },
+  "independent_read_only_repeat": {
+    "final_source_executed": true,
+    "ready_cases": 5,
+    "wait_argument_probes": 2,
+    "immutable_copy_cases": 16,
+    "sequential_injections": 5,
+    "main_assertions": 339,
+    "original_ARM_steps": 692,
+    "own_IA_cases": 32,
+    "own_IA_assertions": 64,
+    "source_and_report_equal": true,
+    "report_preservation_equals_standalone_and_fresh": true,
+    "old_prefix_lengths": [
+      16,
+      16,
+      32,
+      32,
+      40
+    ],
+    "original_source_word_reads": 10,
+    "original_destination_word_writes": 10,
+    "final_pointer_delta": 32
+  },
+  "additional_QA_only_controls": {
+    "own_IA_cases": 12,
+    "assertions": 24,
+    "scope": "Basisregister in der Liste ohne Writeback; exakte Writeback-Abweisung; bestehende SP-PUSH/POP-Delegation; Abweisung ungerader Zugriffe; Adresswrap; Predikation; PC-/LR-Formgrenzen.",
+    "files_written": false,
+    "replay_script_archived": false,
+    "included_in_main_or32_64_counts": false
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "read_only_model_repeat": true,
+      "final_report_source_hashes_checked": 5,
+      "scope": "Originale LDM/STM-Wörter, 16+16+8 Byte und Zeiger +32, Thumbargumente, hashgleiche alte Engines und finale Dokumentgrenzen."
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "read_only_model_repeat": true,
+      "final_report_source_hashes_checked": 5,
+      "scope": "Getrennte hohe und niedrige Argumente, qualifizierter Producer, signierter OR-Guard und offene Verbindung von K zum Apply-Context; keine RF-, MHz- oder Schedulerwirkung."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "read_only_model_repeat": true,
+      "final_report_source_hashes_checked": 5,
+      "scope": "RO-Quelle, Zielnachbarn, Löschen vor dem Lesen, 16/32/40 bereits geladene Registerbytes und RW-Ziel ohne Capture-, C-API- oder Leasefreigabe."
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "read_only_model_repeat": false,
+      "final_report_source_hashes_checked": 5,
+      "scope": "40 eigene Fixturebytes werden nicht vom Request erzeugt; getrennte Helferkontexte und nur sequenzielle Quelländerungen; K ist nicht als Apply-State identifiziert."
+    }
+  ],
+  "final_static_bindings": {
+    "producer_signed_guard": "signed(Byte[K+7])>0 OR signed(r9 low8)>0",
+    "producer_entry_assumes_guard_branch": true,
+    "ready": "D3555A92",
+    "source_M": "D35A1E88",
+    "destination_K": "D34F1AAC",
+    "notification_argument": "D35E9EB0",
+    "lower_pending_object_is_different": "2D0EC",
+    "notification_target": "26BED",
+    "wait_target": "26BA5",
+    "C8_contains_CPSR_instructions": true,
+    "helpers_executed": false
+  },
+  "independent_preservation": {
+    "base_exports_3_300": 256,
+    "full_checkpoints_preserved": 60,
+    "work_3_319_current_immutable": 7,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "limits": [
+    "Nur vollständig gemappter Modell-RAM; keine Bus-, Abort-, IRQ-, Cache- oder DMA-Semantik.",
+    "Mirrorbytes bleiben eigene Fixtures; kein Nachweis ihrer Erzeugung aus einem Request oder einer atomaren Übergabe.",
+    "K bleibt schreibbar und wird weiterverarbeitet; keine Capturekopie, C-API-Lease, RF-Annahme oder 5900-/10-MHz-/Taktfreigabe."
+  ]
+}

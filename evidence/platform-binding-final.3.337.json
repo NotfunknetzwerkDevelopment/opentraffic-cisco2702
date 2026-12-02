@@ -1,0 +1,340 @@
+{
+  "ok": true,
+  "work_milestone": "3.337",
+  "created_utc": "2026-12-02T14:23:22.107Z",
+  "original_PPC_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "source_sha256": {
+    "src/analysis/check_ppc_platform_binding_3_337.mjs": "cdbc9b977eb762ceb4c69901293c5a59d78bf283e219173abacec7e09a403b51",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "ranges": {
+    "resource_getter": [
+      32375628,
+      32375964,
+      "7463d878166ca7d005e3519c690806ed9b8234a6cc509385f72e9626de677b38"
+    ],
+    "resource_table": [
+      33777616,
+      33778560,
+      "1cbd9b9869dfaaae882aff83864305816fa4a1a724b1a05602861bd8c616d4b3"
+    ],
+    "fman_config_call": [
+      31920060,
+      31920296,
+      "1b0e74629ec357ae4adfd264dce394f00fbc3d5acf11cf5e88409b8d4fb3e043"
+    ],
+    "fman_constructor": [
+      31843624,
+      31843952,
+      "128ff8e533cef06a4b788024644cc4e923e3ea35ee44fd7d4d80ebede1f4ee81"
+    ],
+    "MAC_config_call": [
+      31913344,
+      31913652,
+      "3c368fcb5c32f6cf10ce7e91c48c812a136b170d2ff09dd3515bc1d56114f6c3"
+    ],
+    "MAC_dispatch": [
+      32091760,
+      32091876,
+      "e9e5ba7145fbccb4ee9625bf060b400b34cd92f0505f746f0c49b6bc2810aa4d"
+    ],
+    "MAC_constructor": [
+      32327908,
+      32328864,
+      "2caa19405bd21a5323ff4e80b590aaf1b1b25f106e23258e3953a143f829aa81"
+    ],
+    "MDIO_accessors": [
+      32362716,
+      32363024,
+      "94fa76533a94c170d7c268372eab3bc84a959718505a0cb8da7cb9e53252cf4c"
+    ],
+    "port_id_table": [
+      31923040,
+      31923160,
+      "8564388ff80d8231d44b84590910a06eb18fd0b268a56f5acbab83f04a52450d"
+    ],
+    "port_call_first": [
+      31915256,
+      31915488,
+      "f2adf10810af519adc27468165176717516c06eae6b0363addb6fcaf7bc1d9f7"
+    ],
+    "port_call_second": [
+      31915588,
+      31915624,
+      "b98d95050890574918b7a7e92e6bc22ffc35639de6d88a287ef36539d5cdbd1c"
+    ],
+    "DMA_mode": [
+      31842056,
+      31842264,
+      "fc01003f4ff235e471632c5108445ce553e4e2094804e7f8b98b7734b46bf902"
+    ],
+    "CCSR_wrapper": [
+      32377660,
+      32378144,
+      "8e886d9fb2db5c735641d07d847ad7f4e97a14836848badff875020ccf35b7e1"
+    ],
+    "SVR_getter": [
+      32376776,
+      32377176,
+      "8d9ca7f8b034b4945f295e6c9bb3f69a6b4afd4449132edf4024883df4fc06c0"
+    ]
+  },
+  "assertions": 99,
+  "static_only": true,
+  "original_instructions_executed": false,
+  "call_edges": [
+    {
+      "FILE": 31922084,
+      "target_FILE": 32377660,
+      "link": true
+    },
+    {
+      "FILE": 31920104,
+      "target_FILE": 32375628,
+      "link": true
+    },
+    {
+      "FILE": 31920292,
+      "target_FILE": 31843624,
+      "link": true
+    },
+    {
+      "FILE": 31913636,
+      "target_FILE": 32375628,
+      "link": true
+    },
+    {
+      "FILE": 31913648,
+      "target_FILE": 32091760,
+      "link": true
+    },
+    {
+      "FILE": 32091792,
+      "target_FILE": 32327908,
+      "link": true
+    },
+    {
+      "FILE": 31923188,
+      "target_FILE": 31914584,
+      "link": true
+    },
+    {
+      "FILE": 31915484,
+      "target_FILE": 31913344,
+      "link": true
+    },
+    {
+      "FILE": 31915620,
+      "target_FILE": 31913344,
+      "link": true
+    }
+  ],
+  "resource_table": {
+    "VA": 68476784,
+    "FILE": 33777616,
+    "entry_bytes": 16,
+    "entry_count": 59,
+    "selected_rows": [
+      {
+        "index": 38,
+        "FILE": 33778224,
+        "type": 238,
+        "instance": 0,
+        "selector": 0,
+        "offset": 1048576
+      },
+      {
+        "index": 50,
+        "FILE": 33778416,
+        "type": 247,
+        "instance": 0,
+        "selector": 0,
+        "offset": 1966080
+      },
+      {
+        "index": 51,
+        "FILE": 33778432,
+        "type": 247,
+        "instance": 1,
+        "selector": 0,
+        "offset": 1974272
+      }
+    ]
+  },
+  "conditional_CCSR_base": 3758096384,
+  "conditional_FMan_base": 3759144960,
+  "base_contract": "CCSR0 stammt aus dem zuvor gebundenen Original-Resourcewrapper. Zahlen sind statische Pfadoperanden, keine gemessenen Liveadressen.",
+  "port_ID_bytes": [
+    1,
+    2,
+    8,
+    9,
+    4,
+    5,
+    11,
+    10,
+    16,
+    16,
+    8,
+    8
+  ],
+  "port_ID_stores": [
+    {
+      "FILE": 31923076,
+      "stack_offset": 11,
+      "value": 9
+    },
+    {
+      "FILE": 31923088,
+      "stack_offset": 14,
+      "value": 11
+    },
+    {
+      "FILE": 31923092,
+      "stack_offset": 13,
+      "value": 5
+    },
+    {
+      "FILE": 31923104,
+      "stack_offset": 12,
+      "value": 4
+    },
+    {
+      "FILE": 31923112,
+      "stack_offset": 15,
+      "value": 10
+    },
+    {
+      "FILE": 31923120,
+      "stack_offset": 19,
+      "value": 8
+    },
+    {
+      "FILE": 31923128,
+      "stack_offset": 17,
+      "value": 16
+    },
+    {
+      "FILE": 31923136,
+      "stack_offset": 8,
+      "value": 1
+    },
+    {
+      "FILE": 31923140,
+      "stack_offset": 9,
+      "value": 2
+    },
+    {
+      "FILE": 31923148,
+      "stack_offset": 10,
+      "value": 8
+    },
+    {
+      "FILE": 31923152,
+      "stack_offset": 16,
+      "value": 16
+    },
+    {
+      "FILE": 31923156,
+      "stack_offset": 18,
+      "value": 8
+    }
+  ],
+  "port_selections": [
+    {
+      "port_id": 1,
+      "group": 0,
+      "slot": 0,
+      "resource_instance": 0,
+      "conditional_MAC_base": 3760062464,
+      "conditional_MDIO_base": 3760066848,
+      "PHY_address_inferred": false
+    },
+    {
+      "port_id": 2,
+      "group": 0,
+      "slot": 1,
+      "resource_instance": 1,
+      "conditional_MAC_base": 3760070656,
+      "conditional_MDIO_base": 3760075040,
+      "PHY_address_inferred": false
+    }
+  ],
+  "MAC_object_fields": {
+    "base_offset": 156,
+    "MDIO_base_offset": 160,
+    "MDIO_delta": 4384,
+    "MDIO_write_slot": 120,
+    "MDIO_read_slot": 124,
+    "MDIO_write_FILE": 32362716,
+    "MDIO_read_FILE": 32362796
+  },
+  "MAC_constructor_choice": {
+    "parameter_halfword_offset": 14,
+    "less_or_equal_decimal": 9999,
+    "chosen_FILE": 32327908,
+    "other_branch_FILE": 32360432,
+    "caller_parameter_word": 328680,
+    "selected_halfword": 1000,
+    "interpreted_as_PHY_address": false
+  },
+  "MDIO_read_contract": {
+    "address_expression": "(r4 << 8) | r5",
+    "address_register_offset": 8,
+    "command_offset": 4,
+    "command_start_value": 1,
+    "busy_status_offset": 20,
+    "busy_mask": 1,
+    "data_offset": 16,
+    "output_halfword_pointer_register": 6,
+    "controller_register_stores_present": true,
+    "PHY_data_write_proven": false,
+    "read_only_MMIO_helper": false,
+    "PHY_address_fixed_by_accessor": false
+  },
+  "DMA_profile": {
+    "object_pointer_offset": 3720,
+    "relative_to_FMan": 794624,
+    "mode_register_offset": 4,
+    "mode_store_FILE": 31842260,
+    "configuration_offsets_read": [
+      20,
+      24,
+      28,
+      32,
+      33,
+      52,
+      56,
+      60,
+      64,
+      68,
+      72
+    ],
+    "MMU_attributes_or_cache_coherence_proven": false,
+    "live_mode_value_proven": false,
+    "Independent_Mode_selected_in_original_proven": false
+  },
+  "remaining_native_values": [
+    "Tatsaechlicher SVR/Revision und Objekt+20-Bypasszustand",
+    "Aktiver MAC-/MDIO-Port und externe PHYadresse/PHY-ID",
+    "Clock/Pinmux/SerDes und Linkzustand",
+    "DMA-Moduswert, CPU-Adressabbildung sowie Cache-/Snoopattribute fuer neue eigene Speicherbereiche"
+  ],
+  "later_readonly_verification": [
+    "Nur nach ausdruecklicher Hardwarefreigabe: vorhandene IOS-Diagnosewerte zu SVR, aktiver MAC-/MDIO-Instanz, PHYadresse und PHY-ID sichern.",
+    "SVR-Originalleseadresse unter bestaetigtem CCSRvertrag: E00E00A4. Nicht den alternativen softwarefesten P1023-1.0-Zweig als Messwert ausgeben.",
+    "Aktuelle MAC-Objektfelder+9C/+A0 und FMan-Objektfeld+E88 in bereits gueltigem IOS-Kontext nur lesen; keine Initialisierer/Getter mit unbekannten Nebenwirkungen aufrufen.",
+    "DMMR und zugehoerige CPU-MMU-/Cacheattribute nur getrennt bestaetigen. MDIO1EDD12C schreibt Controllerregister und ist dafuer keine schreibfreie Abfrage."
+  ],
+  "hardware_access": false,
+  "MMIO_access": false,
+  "network_access": false,
+  "raw_original_exported": false,
+  "microcode_exported": false,
+  "limits": [
+    "Statische Originalkanten, kein durchgehender CPU-/Runtime-/Live-DMA-Beweis.",
+    "F7-Instanz0/1 und Bytecodes1/2 sind MAC-Portslots, keine PHY-Busadressen.",
+    "Die generischen PHY-Initialisierer bleiben getrennt; vorhandene Funktionsnamen/Strings beweisen keine Cisco-PHYbestueckung.",
+    "Registeradress- und Callbackbindung berechtigen zu keiner nativen Initialisierung ohne geklaerte Boot-/Clock-/DMA-/PHYvoraussetzungen."
+  ]
+}

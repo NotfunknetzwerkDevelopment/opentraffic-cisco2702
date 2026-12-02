@@ -1,0 +1,84 @@
+{
+  "work_milestone": "3.328",
+  "created_utc": "2026-11-26T17:41:27.023Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "pure_offline_C_combination": true,
+  "files": [
+    {
+      "path": "src/analysis/combined_offline_selftest_3_328.c",
+      "bytes": 1593,
+      "sha256": "5b4a57a171f5cc235f3123e9a02016185728a252834c456f26dc34bf11e3346e"
+    },
+    {
+      "path": "src/analysis/observe_combined_3_328.mjs",
+      "bytes": 5388,
+      "sha256": "077f7f537a8e9efe058cbf995274f28e4025b682b29332f98206f244ea356faf"
+    },
+    {
+      "path": "src/analysis/run_offline_3_328.mjs",
+      "bytes": 7238,
+      "sha256": "02984ae5e92eb78c59c6a73a2cabdba0a795aa7d04dae6dd6c7fc67049da41c8"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_328.mjs",
+      "bytes": 1759,
+      "sha256": "32473088b2b7e57f3a653bd2d7db3c2e45505e007e9e59d156944b6e691c3ac6"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 36923,
+      "sha256": "736399637a0a308047e426778345ec3bdf9b35bf659cbbf71058e99c1b55abd7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7558,
+      "sha256": "8724df2538d2999dd9cf02cf2354482364b6a1f38dec59ab0ad0490c40a1d99b"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 44419,
+      "sha256": "8811ebf8ccc5276a1d79aad261094aff0ab54640f0a7a9e41b1c8c787ba2ccf3"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 42490,
+      "sha256": "1626829753e94d8ae8c9354e663a408c8fe62c7dbb629af7843015bfe02002fd"
+    },
+    {
+      "path": "docs/OFFLINE-COMBINED.md",
+      "bytes": 6981,
+      "sha256": "8f0ba8a4fea10e08e9e1cdc8714d44498e563fed2206c9994cb1b39092577b9d"
+    },
+    {
+      "path": "firmware/offline-tests/combined-3.328.elf",
+      "bytes": 116816,
+      "sha256": "0aa3e07d6957968287af216b8411f908ccf5e05f862383f9521f13eddb3705ba"
+    },
+    {
+      "path": "evidence/combined-offline-3.328.json",
+      "bytes": 77826,
+      "sha256": "5c8a92087d247a51ee53894e88d30ba7ecc6166da6ba011754a901d454164df6"
+    },
+    {
+      "path": "evidence/combined-alignment-3.328.json",
+      "bytes": 2420,
+      "sha256": "3d2e3dfb6defed905dc4ce63343deb0586b50ed74f16bd8d91060bd186cf8961"
+    },
+    {
+      "path": "evidence/preservation-3.328.json",
+      "bytes": 46447,
+      "sha256": "8e2543613472419f3754ed34357e1c78ca02fa16c833693806729ccd910ff2c5"
+    },
+    {
+      "path": "evidence/status-3.328.json",
+      "bytes": 1479,
+      "sha256": "02bb6202e633b2dfa643b1c14e4c61df23956be531288d36908c528978ddfb94"
+    },
+    {
+      "path": "evidence/independent-review-3.328.json",
+      "bytes": 6748,
+      "sha256": "361953ac2fccfa09acef4b5bfb4f7e732da4a53f1c8488f0f9eddb2a34c5832c"
+    }
+  ]
+}

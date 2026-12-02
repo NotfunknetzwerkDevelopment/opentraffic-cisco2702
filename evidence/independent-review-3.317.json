@@ -1,0 +1,115 @@
+{
+  "work_milestone": "3.317",
+  "created_utc": "2026-11-26T10:41:06.052Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Originale Cisco-Hostfelder, synthetischer Packstart/Header, getrennte RO-Testkopie, ARM-Handler mit echtem Gleichheitsruecklauf und Stopgrenzen. Keine RF-Funktionspruefung.",
+  "hardware_access": false,
+  "network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_cisco_rf_request_3_317.mjs": "c06a26b2df567f0af60b278039e9ba6daa2267720b0605c91ca3688ef2108079",
+    "src/analysis/a32_register_halfword_3_317.mjs": "7adbec9c4c9fc432bc56bb89288c4e1ef8adff5e25b38ee8f242db1683d4229e",
+    "src/analysis/verify_preservation_3_317.mjs": "8690c17e7a5ac7a9d533601f5e0ae17f568aab804bab9e018345e2fe47f8e26a",
+    "AGENTS.md": "358b9aa27dd38f8d904834233e1a692546981c27ed7d2119f749f53d9aa3b6ce",
+    "README.md": "464ae0b002f03e70f23bb7605e50cd0a5296191518f82ae3c64f0f12f32a379a",
+    "docs/STATUS.md": "bdac6a0c21dbdc2edf695acf844181a894aa3a592fddc80e7fd6adf32b084970",
+    "docs/PROGRESS.md": "bd196b24bd6b3837a84f68ca61040466a93a2bc89be984e0c0b358b07b7ec09d",
+    "docs/CISCO-RF-REQUEST.md": "def0ab7d5fbc037034da0a34bbf5fde8b507c08e5f27b664a8e3729bebca6898"
+  },
+  "reports": {
+    "evidence/cisco-rf-request-final-3.317.json": "858587fd3cd341860af1e03f2a6dc2bf89e5aaba506d071bfc3063ec5e0a3e7b",
+    "evidence/preservation-final-3.317.json": "fc0bca967ba27052cf28fb56a7f335fba362567c2b3e2c423f41fe4add5ea6e0",
+    "evidence/cisco-rf-request-3.317.json": "87f171e44cf4c242237aaff334bf4f80c8bc5b3265752a76f8b4ef8975fdca59",
+    "evidence/preservation-3.317.json": "b9d1c5c8d423869ed762f0c7dbdcbcb84cfcf596ed29a4ffbb0244911cda91c0",
+    "evidence/status-3.317.json": "e3df0823f6c54988a991914b6443f8f04de8a2a8ba75d496ce616c49022c5462",
+    "evidence/rf-request-corrections-3.317.json": "5dea1c51f0eb21c6c7a5781930c00d0dd8e2b17d77b6267b8c9ffae718e9d0f1",
+    "evidence/rf-request-first-run-3.317.mjs.snapshot": "311a219321e17f01fcd7c5aff306b9faec996bafbc16f326e938bf0b87ab3211",
+    "evidence/rf-request-first-failure-3.317.json": "5dfb03ac04a3f30542d1075798f6c1257475e5bab3ec489cce5113413d14735c",
+    "evidence/rf-request-second-run-3.317.mjs.snapshot": "cc29253b6d069f03e6b1c7e22d7ac57a3b9baa67c5da4b4e321957c96c4bf54f",
+    "evidence/rf-request-second-failure-3.317.json": "62b5c4a7522ca09bb876ba6419fb5c6db072b5db9347b99393132b69dd2bd0e3"
+  },
+  "independent_read_only_repeat": {
+    "final_source_executed": true,
+    "complete_main_cases": 192,
+    "additional_cases": 8,
+    "main_assertions": 2254,
+    "extension_cases": 18,
+    "extension_assertions": 32,
+    "PPC_steps": 6988,
+    "ARM_steps": 14985,
+    "source_and_document_stable_during_run": true,
+    "final_source_and_report_equal": true
+  },
+  "additional_QA_only_controls": {
+    "preliminary_original_ARM_cases": 152,
+    "preliminary_assertions": 596,
+    "preliminary_ARM_steps": 2932,
+    "separate_own_extension_cases": 32,
+    "separate_extension_assertions": 85,
+    "files_written": false,
+    "replay_script_archived": false,
+    "included_in_main_counts": false
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "scope": "PPC-Packer/Endianswap, Replyheader, 16Bit-Vorgaben und QA-Formabweisung;608 lesende Finalkontrollen ohne erneuten CPU-Lauf.",
+      "final_read_only_report_controls": 608,
+      "model_run_repeated": false
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "scope": "Cisco-Rohfelder, alte/neue Selektoren, Trennung von Command10/v7-Enums/010A/RF; lesender Zwischenlauf, finaler Dokudelta ohne erneute Ausfuehrung.",
+      "earlier_source_read_only_model_repeat": true,
+      "earlier_source_main_assertions": 2249,
+      "final_delta_source_and_document_reviewed": true
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "scope": "Exakte RAM-/Nachbarbytes, Waitgleichheit, MMIO- und Calleegrenzen samt Vorwirkungen; nur r0/r1 am hohen Callee garantiert.",
+      "earlier_source_read_only_model_repeat": true,
+      "earlier_source_main_assertions": 2249,
+      "final_six_source_hashes_checked": true
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "scope": "Explizite RO-Harnesskopie, synthetischer Header/Packentry, Lowbyte- und RF-Aussagegrenzen, Dokument-/Reportabgleich.",
+      "model_run_repeated": false,
+      "final_six_source_hashes_checked": true
+    }
+  ],
+  "resolved_findings": [
+    {
+      "finding": "Invalidkontrollen akzeptierten beliebige Errors.",
+      "reviewer": "/root/ppc_ios",
+      "resolution": "Exakter Formfehler gefordert; asymmetrische Byteoracles und Predikation ergaenzt.",
+      "resolved": true
+    },
+    {
+      "finding": "Neue Dokumenttexte hatten vor dem Einfrieren Fragezeichen statt Umlauten.",
+      "reviewers": [
+        "/root/ppc_ios",
+        "/root/independent_qa"
+      ],
+      "resolution": "UTF-8 korrigiert. Erster Erfolg/Erhaltung erhalten, frischer Schlusslauf und finale Erhaltung separat erzeugt und verlinkt.",
+      "resolved": true
+    }
+  ],
+  "independent_preservation": {
+    "base_exports_3_300": 256,
+    "full_checkpoints_preserved": 60,
+    "work_3_316_current_immutable": 15,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "limits": [
+    "Nur benannter Offlineumfang; keine gesamte historische Firmwarepruefung.",
+    "Keine native Ausfuehrung, kein Hardwarecommand oder RF-/5900-/10MHz-/Taktbeweis.",
+    "Zusaetzliche QA-Kontrollen wurden nur im RAM ausgefuehrt; reproduzierbarer Haupttest und18 eigene Kontrollen sind als Quelltext enthalten."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "tool_milestone": "3.327",
+  "snapshot_replay": {
+    "ok": true,
+    "record_format": "OTSH",
+    "record_version": 1,
+    "decoder_milestone": "3.310",
+    "tool_milestone": "3.311",
+    "record_sha256": "31c042c23b72a371650157f54d93a84dcddbcd6de320853971fbbfa16c1bb428",
+    "decoder_ELF_sha256": "ea0b2005119c7f271ab39af716373fe29e0d30678e86c35bd968c6cbb5b6803a",
+    "source_kind_declared": "synthetic",
+    "source_kind_verified": false,
+    "MPDU_format_declared": "without_fcs",
+    "software_fcs_verified": false,
+    "snapshot": {
+      "bytes": 210,
+      "cpu_base": 33619968,
+      "buffer_offset": 0,
+      "wire_length": 210,
+      "payload_offset": 128,
+      "payload_length": 82
+    },
+    "link": {
+      "frame_control": 8,
+      "mac_header_bytes": 24,
+      "network_offset": 32,
+      "network_bytes": 50,
+      "ether_type": 35143,
+      "qos_tid": null
+    },
+    "gn": {
+      "version": 1,
+      "lifetime_ms_decoded": 3000,
+      "transport": "btp-a",
+      "destination_port": 4660,
+      "source_port": 22136,
+      "destination_port_info": null
+    },
+    "application": {
+      "bytes": 6,
+      "offset_mpdu": 76,
+      "offset_snapshot": 204,
+      "sha256": "f1f9804d33187e82e490c19bb961ff10517d1750486945e118629bf7acf13fc3"
+    },
+    "model_instruction_steps": 1745,
+    "model_step_limit": 10000000,
+    "hardware_provenance_verified": false,
+    "live_ownership_verified": false
+  },
+  "its_pdu_header": {
+    "input_profile_declared": "cdd-1.3.1-uper",
+    "decoder_milestone": "3.325",
+    "decoder_ELF_sha256": "8925214a376f3e6341723e84a015c723f5582fdb8fc1c91c93db1edb8e8b6266",
+    "protocol_version": 2,
+    "message_id": 2,
+    "station_id": 25209855,
+    "body_offset_application": 6,
+    "body_bytes": 0,
+    "model_instruction_steps": 52,
+    "model_step_limit": 10000
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "work_milestone": "3.310",
+  "created_utc": "2026-11-25T21:33:21.075Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Neue Offline-C-Schnittstelle, eigener Windows-/PPC-Build und Selbsttest, exakte Guards, Alias-/Fehlervertrag, Erhaltung und aktuelle Dokumentation. Keine vollständige historische Firmwareprüfung.",
+  "hardware_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/rx/notfunk_rx_snapshot.c": "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+    "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+    "src/its/notfunk_gn_shb.c": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+    "src/its/notfunk_snapshot_shb.c": "6c9a6fe432fe0c737c0dc7622c98858631e8c89e676c8510034318c728b2dbad",
+    "src/its/test_snapshot_shb.c": "eacdbcf0cf27843c1abc5e7616df92360ef16b04aeea8658e2d4a75441261351",
+    "src/rx/notfunk_rx_snapshot.h": "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03",
+    "src/its/notfunk_its_g5.h": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/its/notfunk_snapshot_shb.h": "8b83ee71d469f8065b0cda14195d653b13fca7f8d61d43dc1e21cdbaa4aeaa67",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/verify_preservation_3_310.mjs": "ac5ed0e3e55b09a52c493c656a89f29baf1791a888b53683f1396f18d84bdee9",
+    "src/analysis/guard_snapshot_shb_3_310.mjs": "bccead9a7e3109a9b53a0c67aeecc8737769fa3f1692b86101624995ac229eb0",
+    "src/analysis/run_offline_3_310.mjs": "68f0f9fbf4cc38c0144d593f7c79d58fa4a3b7777a74de45e0c85435b5cefbcd",
+    "AGENTS.md": "122fba29a269bc35be69880da77de5b2035a55101480dbf18c39a105c4b3bd43",
+    "README.md": "b22fee6d7ebe32178b108020b56d1f8128b8974f41a159f2853a3ed10f8ddcaa",
+    "docs/STATUS.md": "68162c1f97c2138048ed1b0537dbf64acae02ba6ddfa910b65bfe64f95003e2d",
+    "docs/PROGRESS.md": "0061d4b6d2e1a88f4d3f35e5ea1d6c29782fb3888b4231ec8ed1d96d2f85acc2",
+    "docs/OFFLINE-SNAPSHOT-API.md": "27d968d6555acf46be3afd5de710af88bbaf628ea87706c78a87655951672ce4"
+  },
+  "reports": {
+    "evidence/offline-tests-3.310.json": "e5e943ff2816cfc11bfdf1b0f50e2a9f371d969faa4292b04d3923b82bd0654c"
+  },
+  "independent_native_Windows_repeat": {
+    "normal_exit": 0,
+    "count_exit": 447,
+    "normal_sha256": "3c26796e5092dc0153101687da0ec25310d21498f2128c31b564272af47bf0f0",
+    "count_sha256": "f7a335b86d953a5a5c1c228d2275859a24b451173bb3027a56d23a45795dc17a",
+    "scope": "Finale Programme aus Build-e direkt ausgeführt; keine PE-Byteidentität zwischen Buildordnern vorausgesetzt."
+  },
+  "independent_read_only_PPC_repeat": {
+    "C_checks": 447,
+    "selftest_result": 0,
+    "selftest_steps": 693495,
+    "ABI_result": 0,
+    "ABI_steps": 15,
+    "PPC_layout": [
+      32,
+      128,
+      12,
+      24,
+      28,
+      124
+    ],
+    "guard_cases": 79,
+    "guard_assertions": 280,
+    "guard_steps": 99544,
+    "misaligned_accesses": 0
+  },
+  "own_ELF_final_binding": {
+    "sha256": "ea0b2005119c7f271ab39af716373fe29e0d30678e86c35bd968c6cbb5b6803a",
+    "bytes": 83060,
+    "undefined_symbols": [],
+    "libc_or_compiler_rt_symbols_present": false,
+    "final_e_C_and_guard_results_equal_independently_repeated_d": true
+  },
+  "PPC_specialist": {
+    "agent": "/root/ppc_ios",
+    "read_only_repeat_passed": true,
+    "scope": "Frische Symbolauflösung, 32/56-/128-Byte-ABI, direkte Memberstores, eigenständiger Link, partielle/Tailaliase und unveränderte Engine."
+  },
+  "lifetime_review": {
+    "agent": "/root/rx_lifetime",
+    "read_only_repeat_passed": true,
+    "scope": "Ganze Scratchkapazität, nur zulässige Zieländerungen, erhaltenes Ergebnis nach späterem Fehler und fehlende neue Scratchgeneration."
+  },
+  "integration_review": {
+    "agent": "/root/its_opentraffic",
+    "source_and_report_review_passed": true,
+    "scope": "Neue API-Codes gegen weitergereichte Parsercodes, leere Payload/NULL, frische Kette, relative Offsets und 32 vollständige Ergebnisfelder."
+  },
+  "RF_boundary_review": {
+    "agent": "/root/marvell_rf",
+    "read_only_repeat_passed": true,
+    "final_documentation_review_passed": true,
+    "scope": "MPDU/FCS nur Deklaration, SoftwareCRC, keine Lease/Status-/Cisco-/RF-Herkunft, mathematische Aliasproben keine normalen C-Objekte."
+  },
+  "independent_preservation": {
+    "base_3_300": 256,
+    "work_3_301_current_immutable": 22,
+    "work_3_302_current_immutable": 27,
+    "work_3_303_current_immutable": 15,
+    "work_3_304_current_immutable": 14,
+    "work_3_305_current_immutable": 13,
+    "work_3_306_current_immutable": 11,
+    "work_3_307_current_immutable": 9,
+    "work_3_308_current_immutable": 12,
+    "work_3_309_current_immutable": 15,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "resolved_findings": [
+    "Wire-Fixturebreite im alten Modell; keine Engineerweiterung.",
+    "NULL-Scratch/cap0 und Tail-only-Aliase gezielt ergänzt.",
+    "Fester Selbsttest-/Guardumfang, Count-EXE-Hash und expliziter ABI-Abfragestatus."
+  ],
+  "open_concrete_findings": [],
+  "correction_evidence": "evidence/test-correction-3.310.json",
+  "limits": [
+    "Neue C-API benötigt bereits exklusive unveränderliche Kopien und explizite MPDU-/FCS-Deklaration; keine Livefreigabe.",
+    "Ergebnis bleibt bei Fehler erhalten, Scratch kann nach späterem Fehler verändert sein; keine Generations- oder atomare Veröffentlichungsgarantie.",
+    "Normale gültige RO-/RW-Puffer und absichtlich mathematische Aliase in RO/ungemappten Regionen sind getrennte Testklassen.",
+    "COPY/RANGE sind defensive, nicht natürlich erreichte Zweige. Keine Vollabdeckung behauptet.",
+    "Windows-native Ausführung und eigenes PPC-Modell sind kein neuer nativer AP-, IRQ-/Cache-/DMA-/RF-Nachweis."
+  ]
+}

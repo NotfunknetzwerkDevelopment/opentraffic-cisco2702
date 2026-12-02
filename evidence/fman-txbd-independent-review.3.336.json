@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "reviewer": "root",
+  "created_utc": "2026-12-02T14:09:59.210Z",
+  "source_sha256": {
+    "src/platform/notfunk_fman_txbd.c": "6151029ac0c3479fe988c5b99479a382041899dd3b4b3b9c6e91ed23b88a73bf",
+    "src/platform/test_fman_txbd.c": "9311886f5af25529646682f8e15c0dd6a674b7bec38bf4e6adc222a32d9cecec",
+    "src/platform/notfunk_fman_txbd.h": "ab79f390bd8ee06f8bda4015b6cc8ef74c6debf5fc7958a540e13a2e54c55aae",
+    "src/analysis/run_fman_txbd_3_336.mjs": "5d893f94a22eba28d97bbb2aff77a1c9bf48ebc8ed36301f8434342bc7bd9242",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "method": [
+    "Separate compiler build and complete Windows/PPC runner execution",
+    "Manual C/header review of span, alignment, whole-capacity aliases and output stores",
+    "Independent read of pinned U-Boot struct/READY/LAST and publication order through GitHub connector"
+  ],
+  "primary_files": [
+    {
+      "path": "drivers/net/fm/fm.h",
+      "git_blob_sha1": "38fdbcdc421e5b70779c4e9fbcc776134a04b5eb",
+      "lines": "33..86;137..138",
+      "url": "https://github.com/u-boot/u-boot/blob/183acb700378a8cfc5d50a01a65de93fb2c24586/drivers/net/fm/fm.h#L33-L86"
+    },
+    {
+      "path": "drivers/net/fm/eth.c",
+      "git_blob_sha1": "cb099cd84962fa7ba09da632683c1fd8622466ff",
+      "lines": "101..131;261..317;445..498",
+      "url": "https://github.com/u-boot/u-boot/blob/183acb700378a8cfc5d50a01a65de93fb2c24586/drivers/net/fm/eth.c#L445-L498"
+    },
+    {
+      "path": "arch/powerpc/include/asm/io.h",
+      "git_blob_sha1": "1f12c29ba8351584974052d97d292de57c786cd4",
+      "lines": "110..113",
+      "url": "https://github.com/u-boot/u-boot/blob/183acb700378a8cfc5d50a01a65de93fb2c24586/arch/powerpc/include/asm/io.h#L110-L113"
+    }
+  ],
+  "production_ELF_sha256": "dc1ae36f505f330345a93ba95cc17113d409f4dec5f258fb71ae2f351d0e6eb7",
+  "production_ELF_bytes": 66604,
+  "C_checks_per_Windows_and_PPC": 464,
+  "positive_cases": 88,
+  "negative_cases": 50,
+  "observer_assertions": 978,
+  "findings": [],
+  "scope": "Offline byte formatter; no live descriptor, cache/DMA, READY/QD publication or Cisco execution verified",
+  "hardware_access": false,
+  "source_code_changed": false
+}

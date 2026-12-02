@@ -1,0 +1,19 @@
+{
+  "work_milestone": "3.336",
+  "type": "own_fixture_correction",
+  "initial_source_sha256": "0764bc91ec7d674b2a86becc54cd37140b7cac2bbf488087f9ff0f694081610f",
+  "corrected_source_sha256": "923f173db3c5b0bdade6e9c35ca9cfd990406414b69c8ace79bc2bad7b03af2c",
+  "initial_error": "0/8/0/0/4/0 r14..28 erhalten",
+  "cause": "Fixture setze r23=Context+B0000, aber r24 blieb Sentinel. Original92A558 bildet r23 tatsaechlich erneut aus r24+B0000. Fixture setzt nun auch r24=Context.",
+  "original_or_hardware_failure": false,
+  "engine_changed": false,
+  "initial_source": "evidence/sniffer-tail-initial.3.336.mjs.snapshot",
+  "initial_failure": "evidence/sniffer-tail-initial-failure.3.336.json",
+  "curation": "Ausschliesslich eigener Runner und numerische eigene Fehlermeldung, keine Originalfirmwarebytes.",
+  "prior_correction_report": "evidence/sniffer-tail-correction.3.336.json",
+  "prior_correction_report_sha256": "26dd0918118d0c57790580fbf9c7ca0f57cda46e48e8a448567501d942f95b46",
+  "curated_snapshot_sha256": {
+    "evidence/sniffer-tail-initial.3.336.mjs.snapshot": "0764bc91ec7d674b2a86becc54cd37140b7cac2bbf488087f9ff0f694081610f",
+    "evidence/sniffer-tail-initial-failure.3.336.json": "1d727233a42e9df94b5f793af52e6c561b9ad45bc085a98abb83ea763cb7ca7c"
+  }
+}

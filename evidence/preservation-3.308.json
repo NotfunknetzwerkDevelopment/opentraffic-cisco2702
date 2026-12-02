@@ -1,0 +1,269 @@
+{
+  "ok": true,
+  "inventory_path": "evidence/export-inventory-3.300.json",
+  "inventory_sha256": "9327b60f99bb77bf96eae83425efae6bca3966a9d26411931dedab4439e544cd",
+  "snapshot_files_rehashed": 256,
+  "mismatches": 0,
+  "last_frozen_checkpoint": "3.300",
+  "frozen_checkpoint_count": 60,
+  "work_milestone": "3.308",
+  "new_full_checkpoint": false,
+  "original_inventory_metadata": {
+    "last_frozen_checkpoint": "3.272",
+    "checkpoint_count": 59,
+    "interpretation": "Veraltete Felder im erhaltenen Original; 59 Vorgaenger plus Manifest3.300 ergeben60."
+  },
+  "scope": "Laenge/SHA256 aller256 Exportdateien einschliesslich Archive; keine erneute Ausfuehrung historischer Tests.",
+  "work_3_301": {
+    "manifest_sha256": "799580bbbc58f8569e0e4a48c0057baf30ce4799494566fab8fdea8c95ef7931",
+    "current_immutable_files_rehashed": 22,
+    "prior_document_versions_rehashed": [
+      {
+        "path": "AGENTS.md",
+        "git_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+        "historical_sha256": "125407d62afea5e8987349cba17c2a80dc353576a29dea0815ea626d8f7338cc",
+        "current_sha256": "4b66b472b77d9f5bc02ac565ac1aa869134478fdc4a12617e2eece1e3ad09166",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/PROGRESS.md",
+        "git_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+        "historical_sha256": "5336cf111593ade7ff79256b51b1a66295660ec943b165abe823d1b58d29cf88",
+        "current_sha256": "16dcb43ebe81d9db259447d96679f82f5150d679065196e83a41b4a59dfb9c5f",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/STATUS.md",
+        "git_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+        "historical_sha256": "7a1dfb4adc81ffbae1d31f09f38e40d07c6764230f6f46c1036bd5f0d82b828c",
+        "current_sha256": "82a3ad851801cb9e02f6de4f23437771acaf7ee090927ff77333c96d007095a4",
+        "current_matches_historical": false
+      },
+      {
+        "path": "README.md",
+        "git_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+        "historical_sha256": "246c845def03494f3dc8e6e5d3e57115c16dd5ef43e034e89dc57a0faa651d42",
+        "current_sha256": "582766ee5c21b5617d84f3f9c7af6e1bf768f141de723ca33cfd98fd842133b6",
+        "current_matches_historical": false
+      }
+    ],
+    "historical_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+    "mismatches": 0
+  },
+  "work_3_302": {
+    "manifest_sha256": "d0c2ba6204e1dcf7d423dc9572f1c3f0f06402e8dc1e720f134f63af3bdfcf18",
+    "current_immutable_files_rehashed": 27,
+    "prior_document_versions_rehashed": [
+      {
+        "path": "AGENTS.md",
+        "git_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+        "historical_sha256": "fded7dd14628b88ec33e72489e80395c48de23c8074cc64a8e90f1087abcf234",
+        "current_sha256": "4b66b472b77d9f5bc02ac565ac1aa869134478fdc4a12617e2eece1e3ad09166",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/PROGRESS.md",
+        "git_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+        "historical_sha256": "baae5ff76fa52853f3cee00202e18419cc1432efd6e009de8488cfe9cb1f46e7",
+        "current_sha256": "16dcb43ebe81d9db259447d96679f82f5150d679065196e83a41b4a59dfb9c5f",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/STATUS.md",
+        "git_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+        "historical_sha256": "e75bf05fa1d1f9d68a9c25d7e1d81c60e9c2acf206c74bc74b7f18ade968dcb4",
+        "current_sha256": "82a3ad851801cb9e02f6de4f23437771acaf7ee090927ff77333c96d007095a4",
+        "current_matches_historical": false
+      },
+      {
+        "path": "README.md",
+        "git_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+        "historical_sha256": "cb3fe4e76bb7a8ba389c9412eff89d0ea69d118a8ab059ba88e264e22e739f7e",
+        "current_sha256": "582766ee5c21b5617d84f3f9c7af6e1bf768f141de723ca33cfd98fd842133b6",
+        "current_matches_historical": false
+      }
+    ],
+    "historical_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+    "mismatches": 0
+  },
+  "work_3_303": {
+    "manifest_sha256": "10c81355e7087641e711bb68563d21e0801429567e11179bd88667d38e42b400",
+    "current_immutable_files_rehashed": 15,
+    "prior_document_versions_rehashed": [
+      {
+        "path": "AGENTS.md",
+        "git_commit": "c03d6cdae84dca6f293fee28c00732e91edc6758",
+        "historical_sha256": "b7d95ccc271b9178f6b2db81e7bb94dce8d2a2f28c0a7ceba23000cb727aa53a",
+        "current_sha256": "4b66b472b77d9f5bc02ac565ac1aa869134478fdc4a12617e2eece1e3ad09166",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/PROGRESS.md",
+        "git_commit": "c03d6cdae84dca6f293fee28c00732e91edc6758",
+        "historical_sha256": "8151d6793502b4698efe950a636b53c30ce0cbf064ebece2ad1fd91d61e7d78a",
+        "current_sha256": "16dcb43ebe81d9db259447d96679f82f5150d679065196e83a41b4a59dfb9c5f",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/STATUS.md",
+        "git_commit": "c03d6cdae84dca6f293fee28c00732e91edc6758",
+        "historical_sha256": "2d326ff485befe4a60e2d87755e3e81f9bc9e90b8d6811c4d24faf2b27b6c396",
+        "current_sha256": "82a3ad851801cb9e02f6de4f23437771acaf7ee090927ff77333c96d007095a4",
+        "current_matches_historical": false
+      },
+      {
+        "path": "README.md",
+        "git_commit": "c03d6cdae84dca6f293fee28c00732e91edc6758",
+        "historical_sha256": "eb7a7f39aaa8dddead08e3710b63fb6b6439d107dec12db65a49dda7e72bba8f",
+        "current_sha256": "582766ee5c21b5617d84f3f9c7af6e1bf768f141de723ca33cfd98fd842133b6",
+        "current_matches_historical": false
+      }
+    ],
+    "historical_commit": "c03d6cdae84dca6f293fee28c00732e91edc6758",
+    "mismatches": 0
+  },
+  "work_3_304": {
+    "manifest_sha256": "054553317f6181f334732cb466b67bd90d29f4eb9db86210b317c53b5201aa5b",
+    "current_immutable_files_rehashed": 14,
+    "prior_document_versions_rehashed": [
+      {
+        "path": "AGENTS.md",
+        "git_commit": "06ebeb7b870dcad6e73db15562fb9dc760e0e51d",
+        "historical_sha256": "4953a24ef2b2ff9afd38e0ada054992dc117791e74b0058c38b7e21b36b0644d",
+        "current_sha256": "4b66b472b77d9f5bc02ac565ac1aa869134478fdc4a12617e2eece1e3ad09166",
+        "current_matches_historical": false
+      },
+      {
+        "path": "README.md",
+        "git_commit": "06ebeb7b870dcad6e73db15562fb9dc760e0e51d",
+        "historical_sha256": "27b674bdd8416956a2aa2d0ee07316a139dd9f51c02176133cf660d8ae188303",
+        "current_sha256": "582766ee5c21b5617d84f3f9c7af6e1bf768f141de723ca33cfd98fd842133b6",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/PROGRESS.md",
+        "git_commit": "06ebeb7b870dcad6e73db15562fb9dc760e0e51d",
+        "historical_sha256": "035dc6ba17dc28357cab872dbd6fa49ef10c07cb7885f327c87e8a3a327fe056",
+        "current_sha256": "16dcb43ebe81d9db259447d96679f82f5150d679065196e83a41b4a59dfb9c5f",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/STATUS.md",
+        "git_commit": "06ebeb7b870dcad6e73db15562fb9dc760e0e51d",
+        "historical_sha256": "63e430abf7887a05475bbbcc1c235ed57eb22af19052fe6d9046c31df5c60a2d",
+        "current_sha256": "82a3ad851801cb9e02f6de4f23437771acaf7ee090927ff77333c96d007095a4",
+        "current_matches_historical": false
+      }
+    ],
+    "historical_commit": "06ebeb7b870dcad6e73db15562fb9dc760e0e51d",
+    "mismatches": 0
+  },
+  "work_3_305": {
+    "manifest_sha256": "d70ce1ae6019c248f76e740e71c13f5b83cd7e9d07122983f3e6b26c09b9853f",
+    "current_immutable_files_rehashed": 13,
+    "prior_document_versions_rehashed": [
+      {
+        "path": "AGENTS.md",
+        "git_commit": "3c4530084d33912da623686b81a4bf72cc53aea5",
+        "historical_sha256": "a7ee0c0d0f082b4b2864a16bfe5de8f8b6c0546039992e02e5df07566507dd8d",
+        "current_sha256": "4b66b472b77d9f5bc02ac565ac1aa869134478fdc4a12617e2eece1e3ad09166",
+        "current_matches_historical": false
+      },
+      {
+        "path": "README.md",
+        "git_commit": "3c4530084d33912da623686b81a4bf72cc53aea5",
+        "historical_sha256": "c49e3775b6e0cf3f40a56a8357707b8874b6197720c5146106d2b4955f39dbdb",
+        "current_sha256": "582766ee5c21b5617d84f3f9c7af6e1bf768f141de723ca33cfd98fd842133b6",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/PROGRESS.md",
+        "git_commit": "3c4530084d33912da623686b81a4bf72cc53aea5",
+        "historical_sha256": "34aebf0f2f7da56607438e9e045b77f206d3ef29907479a929a9bc7548ca877d",
+        "current_sha256": "16dcb43ebe81d9db259447d96679f82f5150d679065196e83a41b4a59dfb9c5f",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/STATUS.md",
+        "git_commit": "3c4530084d33912da623686b81a4bf72cc53aea5",
+        "historical_sha256": "9c9ded5b51f405a3735c5dbb8423675479a96c7d158c1612a6ab2f86b5a37eb8",
+        "current_sha256": "82a3ad851801cb9e02f6de4f23437771acaf7ee090927ff77333c96d007095a4",
+        "current_matches_historical": false
+      }
+    ],
+    "historical_commit": "3c4530084d33912da623686b81a4bf72cc53aea5",
+    "mismatches": 0
+  },
+  "work_3_306": {
+    "manifest_sha256": "cc220ed681b452bce55e7e3bbba9423f12e287e99283558d1afbab1029390591",
+    "current_immutable_files_rehashed": 11,
+    "prior_document_versions_rehashed": [
+      {
+        "path": "AGENTS.md",
+        "git_commit": "896de0f6d5e9c5664a90c157c2449183d42286cb",
+        "historical_sha256": "a20e50f33343c4ea974c04c1a8f7f837dcdc5fcdcc91618614b420bdf6b3eb59",
+        "current_sha256": "4b66b472b77d9f5bc02ac565ac1aa869134478fdc4a12617e2eece1e3ad09166",
+        "current_matches_historical": false
+      },
+      {
+        "path": "README.md",
+        "git_commit": "896de0f6d5e9c5664a90c157c2449183d42286cb",
+        "historical_sha256": "a627e49181ed1f96d9bb0fb8e7e86057b94014c0e3744d59dfa49b008771f54c",
+        "current_sha256": "582766ee5c21b5617d84f3f9c7af6e1bf768f141de723ca33cfd98fd842133b6",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/PROGRESS.md",
+        "git_commit": "896de0f6d5e9c5664a90c157c2449183d42286cb",
+        "historical_sha256": "e15fecaedefd5354167168093ebccc97bddb0f9ef25b208fc35a63d495380a44",
+        "current_sha256": "16dcb43ebe81d9db259447d96679f82f5150d679065196e83a41b4a59dfb9c5f",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/STATUS.md",
+        "git_commit": "896de0f6d5e9c5664a90c157c2449183d42286cb",
+        "historical_sha256": "f2690480cc63314430d13d4f3dd9b00240cd6847e54b41ef5cb65b3b4f8f59bd",
+        "current_sha256": "82a3ad851801cb9e02f6de4f23437771acaf7ee090927ff77333c96d007095a4",
+        "current_matches_historical": false
+      }
+    ],
+    "historical_commit": "896de0f6d5e9c5664a90c157c2449183d42286cb",
+    "mismatches": 0
+  },
+  "work_3_307": {
+    "manifest_sha256": "dcb8a7c953cc8f84533441af2fe0c2ac135a52b7be68a2d2fee617ad8d93a55e",
+    "current_immutable_files_rehashed": 9,
+    "prior_document_versions_rehashed": [
+      {
+        "path": "AGENTS.md",
+        "git_commit": "14ac49d6bbf54a78c42f27b7e7990781adec7d01",
+        "historical_sha256": "a76f7992b82e1b331e4a2be67eec0d28720bb3bf692736fc501a7d3475622f94",
+        "current_sha256": "4b66b472b77d9f5bc02ac565ac1aa869134478fdc4a12617e2eece1e3ad09166",
+        "current_matches_historical": false
+      },
+      {
+        "path": "README.md",
+        "git_commit": "14ac49d6bbf54a78c42f27b7e7990781adec7d01",
+        "historical_sha256": "15da869235fc066758426f7d7cd15f6088988621e9fa4976a1c960428ccab2c9",
+        "current_sha256": "582766ee5c21b5617d84f3f9c7af6e1bf768f141de723ca33cfd98fd842133b6",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/PROGRESS.md",
+        "git_commit": "14ac49d6bbf54a78c42f27b7e7990781adec7d01",
+        "historical_sha256": "94a53a79deb72923af2bb4b2ce5b738d14ddbe61b69c74f564c1f57b35c30cc5",
+        "current_sha256": "16dcb43ebe81d9db259447d96679f82f5150d679065196e83a41b4a59dfb9c5f",
+        "current_matches_historical": false
+      },
+      {
+        "path": "docs/STATUS.md",
+        "git_commit": "14ac49d6bbf54a78c42f27b7e7990781adec7d01",
+        "historical_sha256": "9bfc1eda75db47e0394c927dcd5dae1eca5cfbb5bb0206363c4bec75436d5e49",
+        "current_sha256": "82a3ad851801cb9e02f6de4f23437771acaf7ee090927ff77333c96d007095a4",
+        "current_matches_historical": false
+      }
+    ],
+    "historical_commit": "14ac49d6bbf54a78c42f27b7e7990781adec7d01",
+    "mismatches": 0
+  }
+}

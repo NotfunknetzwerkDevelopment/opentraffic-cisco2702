@@ -1,0 +1,42 @@
+{
+  "work_milestone": "3.332",
+  "created_utc": "2026-12-01T20:36:57.342Z",
+  "read_only_delegation": true,
+  "reviewer_count": 1,
+  "reviewers": [
+    {
+      "agent": "preservation_docs_review",
+      "result": "passed",
+      "scope": "Repository-Dokumente, kuratierter Beobachtungsumfang und frisch wiederholte Erhaltung",
+      "hardware_access": false,
+      "private_raw_logs_or_access_helpers_read": false,
+      "model_tests_repeated": false,
+      "private_raw_log_authenticity_independently_verified": false
+    }
+  ],
+  "open_findings": [],
+  "resolved_findings": [
+    "DNS-Cancel nur als gesendeter Abbruchversuch bezeichnet; Verarbeitung im AP bleibt unbestaetigt."
+  ],
+  "inventory_completed": false,
+  "serial_observation": {
+    "path": "evidence/serial-observation-3.332.json",
+    "bytes": 5088,
+    "sha256": "30829f974768fa84da8848d1d54b1cb5062951bcd3e8ae36cb5f1bed35fc48a4"
+  },
+  "fresh_preservation": {
+    "path": "evidence/preservation-3.332.json",
+    "bytes": 53227,
+    "sha256": "d930b340d7e77acc08c8e4253e89be618c9a0677291c0e15b914b5cab6e34c7c"
+  },
+  "topic_document": {
+    "path": "docs/SERIAL-INVENTORY.md",
+    "bytes": 2547,
+    "sha256": "5fb13ea96d0dd254ee6441e6817730915697ad791a0258469dddb6713e80131b"
+  },
+  "limits": [
+    "Vier Sitzungen mit0/735/5694/775Zeichen; kein authentifizierterEXEC/keineIOS-Statusabfrage.",
+    "Serielle Bootmeldungen undRadio-up sind keineRF-Empfangs- oder Passivmessung.",
+    "Eigene Portschliessung ist bestaetigt, UserEXEC und vollstaendiger aktuellerOriginalzustand nicht."
+  ]
+}

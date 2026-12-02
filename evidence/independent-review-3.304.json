@@ -1,0 +1,81 @@
+{
+  "work_milestone": "3.304",
+  "created_utc": "2026-11-25T18:11:05.396Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Neue begrenzte A32- und PPC-Modelle, Originalbindung, Erhaltung sowie aktuelle Dokumentation; keine vollständige Prüfung aller Firmwarepfade.",
+  "hardware_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/a32_controls_3_304.mjs": "e8f03c164445a4660e28ebc2581847833e50e39bfe909cba91668807d309ca67",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "src/analysis/check_arm_done_descriptor_3_304.mjs": "7f08edef118e65941b5f03a1be00f2f777bd929e395676444f0dcd7627784ac3",
+    "src/analysis/check_ppc_done_range_3_304.mjs": "ef3aa22b86d15c3fa5cc9f048377d306b8d60df558d7323f59c44b4bd0747b7f",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_304.mjs": "12b4becec01d4243dc915c20deb804d3a673e8ccc41a95d5eb35e067f4a1850c",
+    "AGENTS.md": "4953a24ef2b2ff9afd38e0ada054992dc117791e74b0058c38b7e21b36b0644d",
+    "README.md": "27b674bdd8416956a2aa2d0ee07316a139dd9f51c02176133cf660d8ae188303",
+    "docs/STATUS.md": "63e430abf7887a05475bbbcc1c235ed57eb22af19052fe6d9046c31df5c60a2d",
+    "docs/PROGRESS.md": "035dc6ba17dc28357cab872dbd6fa49ef10c07cb7885f327c87e8a3a327fe056",
+    "docs/ARM-DONE-DESCRIPTOR.md": "13d4763f3e885a6f4ec535d094d6d0b6b7f6984d0d03787191ff35caad4e4d3e"
+  },
+  "reports": {
+    "evidence/ARM-done-descriptor-model-3.304.json": "e850d879616092817d1bae94d195fb9f4bc02f66402b266489a56d1cd120d989",
+    "evidence/PPC-done-range-model-3.304.json": "4a0dd0fc869fe474f894e742fe2c9f0810e46ecfb4f6ddb6bf678965d78b55a9"
+  },
+  "independent_read_only_repeats": {
+    "ARM_constructor_cases": 266,
+    "ARM_source_and_mode_cases": 64,
+    "A32_control_cases": 348,
+    "A32_control_assertions": 671,
+    "ARM_dataflow_assertions": 2969,
+    "ARM_total_assertions": 3640,
+    "ARM_original_model_steps": 14305,
+    "PPC_cases": 16,
+    "PPC_assertions": 64,
+    "PPC_original_model_steps": 378
+  },
+  "separate_ARM_specialist": {
+    "agent": "/root/marvell_rf",
+    "read_only_repeat_passed": true,
+    "scope": "Hohe Konstruktion, PC+8-Literal, getrennter Modus, Quellwort, Callbackgrenzen und unveränderter Done-Ring."
+  },
+  "separate_PPC_specialist": {
+    "agent": "/root/ppc_ios",
+    "read_only_repeat_passed": true,
+    "additional_independent_checks": 84,
+    "scope": "Numerischer Bereich, Slotclear-Reihenfolge, Grenzen und drei Quellbindungen."
+  },
+  "lifetime_review": {
+    "agent": "/root/rx_lifetime",
+    "scope": "B-Callback 1A0AC und Lebensdauer über unbekannte Helfer; keine Quellenstabilität über fremde Funktionen ableiten."
+  },
+  "integration_review": {
+    "agent": "/root/its_opentraffic",
+    "scope": "Vier vorbereitete Quellbytes sind kein MPDU; Modus-1-Marker bleibt vom Normalparser ausgeschlossen."
+  },
+  "independent_preservation": {
+    "base_3_300": 256,
+    "work_3_301_current_immutable": 22,
+    "work_3_302_current_immutable": 27,
+    "work_3_303_current_immutable": 15,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "source_review_findings": [
+    {
+      "finding": "Unzulässige STR/STRB-Writebackform mit Rn==Rd wurde zunächst akzeptiert.",
+      "resolved": true,
+      "regression_controls_added": true
+    }
+  ],
+  "open_concrete_findings": [],
+  "correction_evidence": "evidence/model-corrections-3.304.json",
+  "limits": [
+    "Eigene A32-Teilmenge mit Kontrollen; kein unabhängig validierter vollständiger ARM-Emulator.",
+    "Registerkontexte hinter 3270 und die späteren Callbackeinstiege sind synthetisch. Unbekannte Helfer bleiben unausgeführt.",
+    "Statischer Modusstore ist kein Livewertnachweis. Getrenntes RAM-Mapping ist kein allgemeiner Nichtaliasnachweis.",
+    "Keine MMU-, IRQ-, Cache-, DMA-, RF- oder Zeitsemantik; kein neuer C-Selbsttest oder AP-Test."
+  ]
+}

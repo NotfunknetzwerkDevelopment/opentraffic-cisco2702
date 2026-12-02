@@ -1,0 +1,63 @@
+{
+  "work_milestone": "3.319",
+  "created_utc": "2026-11-26T11:29:07.656Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "files": [
+    {
+      "path": "src/analysis/check_arm_pending_dispatch_3_319.mjs",
+      "bytes": 9146,
+      "sha256": "f871e2ac6b43f6da79a85a35e8d85bea9a1ed84573c176382829c2ee3f51ead8"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_319.mjs",
+      "bytes": 1758,
+      "sha256": "e1452a606f079762e19654fbdc3d9a33a44653830fd4b862b87adf3c95a2c972"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 27620,
+      "sha256": "62452a2cbbf2c49ac4c027cdb6a1321f9d368a10e2ecbcb4961f7298794e9b1e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7321,
+      "sha256": "8218aaf0042688b3d4775a918ccf8cb272825f6284350362ed9d87007e6dc799"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 31291,
+      "sha256": "cc54a2d267d12d2f57e7b907924adaa23b741871047e910906827b49ff288555"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 29670,
+      "sha256": "77e93c20b89da69c21c0caaf76b0520a8de4ebab492f1a5a297b7baef43f080d"
+    },
+    {
+      "path": "docs/COMMAND-NOTIFICATION.md",
+      "bytes": 5896,
+      "sha256": "582bbbd751c04ef2d4ab98bb6efd0c3d59a99bce88545a6cb1199da0d45b7d09"
+    },
+    {
+      "path": "evidence/arm-pending-dispatch-3.319.json",
+      "bytes": 74957,
+      "sha256": "e0ccc8be99870f8b7667f39d19c476f46281a901ab878cc385d84796f10d36ee"
+    },
+    {
+      "path": "evidence/preservation-3.319.json",
+      "bytes": 31197,
+      "sha256": "0de593827b0ab0b37dedbb6ab81e11214e1f746a0cbdd7d46547fd6660751a54"
+    },
+    {
+      "path": "evidence/status-3.319.json",
+      "bytes": 1686,
+      "sha256": "eda2434ce7aa000a050f8defd52651148c167b99d07076ecacf2e8e8e92e8425"
+    },
+    {
+      "path": "evidence/independent-review-3.319.json",
+      "bytes": 4270,
+      "sha256": "bbd8f39741cb7327fb0b7b16d1df2d04d7417b3e9c15fd9de1ab38f0c90ebc21"
+    }
+  ]
+}

@@ -3,7 +3,19 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktueller gesicherter Stand: 3.300
+## Aktuelle Weiterentwicklung: 3.343
+
+Eigener freestanding C-Decoder für exklusive ARM-RX-Statuskopien ergänzt. Windows/PPC bestehen je92 C-CHECKs;41 Original-ARM/C-Paare und14 zusätzliche C-Schutzfälle bestehen795 Assertions. Der unveränderte Cortex-A5-Zielbuild führt in Unicorns Cortex-A7-Softwaremodell16 Fälle mit247 Assertions und2.511 Instruktionsereignissen aus; ein unabhängiger Neubau reproduziert alle Ergebnisse bis auf den Zeitstempel exakt. Das bestätigt Softwareverhalten, keinen A5-/Cisco-/DMA-/Funkempfang. ARM-Statusslot und Hosttokenring bleiben getrennte Schnittstellen. [Code, Testarten und Nachbau](docs/ARM-RX-STATUS-3.343.md).
+
+Der fortlaufende Hostpfad hat 18.102.060 Byte PCAPNG-Eingabe verarbeitet; am lokalen TLS-/MQTT-Testserver wurden 133.665 synthetische Frames geprüft. Queue, Backpressure und korrigierte Partialdeadline sind unabhängig geprüft. Standard ist die Vorschau; es gibt keinen voreingestellten öffentlichen Broker. QoS0-Schreibabschluss ist keine Zustellbestätigung durch OpenTraffic.
+
+Die native Analyse bindet weitere Status-/Ring-/MAC-/PHY-Pfade. Der Snifferstatus beeinflusst ein konkretes MAC-Registeroperandbit; ein anderer ursprünglicher Writer kann es wieder löschen. Bitbedeutung und alle TX-/ACK-/CTS-/Beacon-Sperren sind weiterhin ungeklärt. Getrennte RAM-Modellabschnitte ersetzen weder DMA-Ausführung noch Live-Pufferbesitz.
+
+Es gibt weiterhin keine installierbare funktionsfähige Empfängerfirmware und keinen Nachweis echter Cisco-ITS-G5-Pakete bei 5900 MHz/10 MHz. Kein AP-Zugriff, Firmwaretransfer, Neustart oder Push. Originale und frühere Checkpoints bleiben erhalten. [Umfang, API und native Grenzen](docs/CONTINUOUS-RELAY-3.340.md).
+
+Zusatzstand 3.341 prüft zwei öffentliche CAM-Beispieldateien gegen unveränderte C-Parser. Ihre Ethernetcontainer bleiben unverändert; das enge GN-Profil weist sie korrekt ab. Zehn separate PDU-Headeroperationen sind unter explizitem Aufruferschema geprüft. Die neue statische RF-Aufrufanalyse klärt weitere Grenzen, keinen vollständigen TX-Sperrvertrag. Für den nächsten echten Funknachweis sind Angaben zur verfügbaren Prüfumgebung angefragt. [Fortsetzungsstand und notwendige Nachweise](docs/RESUME-3.341.md).
+
+## Letzter gesicherter Hardwarestand: 3.300
 
 **Das neue eigene Diagnoseimage ist auf dem AP ausgeführt und geprüft.** Beide C-Selbsttests bestehen gemeinsam mit 16.217 CHECKs. Anschließend wurde der Originalbetrieb vollständig nachgewiesen.
 
@@ -42,6 +54,16 @@ Die aktuelle Projektdokumentation und neue Commit-Nachrichten werden auf Deutsch
 
 **OpenTraffic on Cisco Aironet 2702** is a private experimental receive-only project for the Cisco AIR-CAP2702I-E-K9. Milestone **3.300** boots the own combined C diagnostic image on the AP and passes 16,217 synthetic checks: 14,132 snapshot-parser and 2,085 ring-layout checks. The code returns to the boot monitor. Six fresh stock-IOS queries verify both image digests, the original boot path, both radio interfaces up, User EXEC and a closed serial port.
 
-The separate reload-cancellation guard passes 1,817 offline cases and a real negative IOS dialogue. The retired faulty installer remains unchanged. All 59 earlier checkpoints are preserved; 3.300 is checkpoint 60. A new independent review remains outstanding.
+The separate reload-cancellation guard passes 1,817 offline cases and a real negative IOS dialogue. The retired faulty installer remains unchanged. All 59 earlier checkpoints are preserved; 3.300 is checkpoint 60. The independent review of the complete historical firmware remains outstanding.
+
+Offline work **3.301** adds an explicitly profiled MPDU/LLC-SNAP classifier and a repository-native test runner: 17,236 synthetic C checks on Windows and in the bounded PPC model, plus 168 guarded input cases. No AP access or push. The new code has a separate independent review; this does not establish a live Cisco frame ABI or validate GeoNetworking packets.
+
+Offline work **3.302** adds a narrow unsecured GN-SHB/BTP-A/B decoder: 19,483 C checks per execution platform, plus 843 new guarded cases. Secured envelopes are rejected. Positions, freshness, signatures and CAM/DENM remain unvalidated.
+
+Offline work **3.303** studies original PPC release boundaries and ARM Done-slot reservation: 294 path cases, 165 scalar MSR controls and 8,653 record CRCs. A cursor advance does not prove completed publication. No original release callee, ARM/DMA or hardware was executed.
+
+Offline work **3.304** binds the second descriptor to a four-byte source at `Obj+2C`. Bounded ARM models and a separate PPC range check pass; mode 1 follows a special-marker path rejected by the normal parser. DMA completion, live ownership and high-memory readiness remain unproven.
+
+Offline work **3.305** links a type-3 request to the registered callback under separately injected completion inputs. All nonzero modes set the special marker; zero mode preserves existing marker bytes. 2,173 assertions pass. Synthetic alias cases show why source lifetime remains unresolved; no DMA or hardware completion is claimed.
 
 **This is not a working radio receiver.** Live ownership, cache/DMA synchronization, high-memory readiness, RF reception, 5.9 GHz / 10 MHz and physical sampling remain unresolved. German is the primary documentation language; historical evidence is preserved.

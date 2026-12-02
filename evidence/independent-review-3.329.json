@@ -1,0 +1,45 @@
+{
+  "work_milestone": "3.329",
+  "created_utc": "2026-11-26T17:55:23.437Z",
+  "read_only_delegation": true,
+  "open_findings": [],
+  "reviewers": [
+    {
+      "agent": "independent_qa",
+      "result": "passed",
+      "own_RAM_cases": 12,
+      "own_RAM_assertions": 22,
+      "published_API_assertions": 220,
+      "stdout_CLI_cases": 7,
+      "CLI_and_source_checks": 24,
+      "published_vector_objects_equal_to_final_report": true,
+      "file_create_and_exists_CLI_cases_reexecuted": false
+    },
+    {
+      "agent": "its_opentraffic",
+      "result": "passed",
+      "final_source_bindings_verified": 8,
+      "retained_report_source_bindings_verified": 6,
+      "final_vectors_reexecuted": false
+    }
+  ],
+  "reviewed_files": [
+    "src/analysis/pdu_record_replay_3_329.mjs",
+    "src/analysis/replay_snapshot_pdu_3_329.mjs",
+    "src/analysis/check_pdu_record_replay_3_329.mjs",
+    "docs/REPLAY-IMPORT.md"
+  ],
+  "final_report": {
+    "path": "evidence/pdu-record-replay-scoped-3.329.json",
+    "bytes": 69084,
+    "sha256": "91b987ee3903664fba56088241604f91ca9b735ebd4497ddd9a084e82b22573c"
+  },
+  "limits": [
+    "Direct JavaScript API own-property counterexample; ordinary record file bytes alone do not encode hooks.",
+    "Only direct standard Buffer.prototype accepted; changed prototype and subclasses outside contract.",
+    "Unmodified runtime builtins assumed. No DMA, parallel, RF or AP execution.",
+    "Published vector repetitions are not additional independent product cases."
+  ],
+  "hardware_access": false,
+  "network_access": false
+}

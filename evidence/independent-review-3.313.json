@@ -1,0 +1,90 @@
+{
+  "work_milestone": "3.313",
+  "created_utc": "2026-11-26T07:18:10.856Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Neue verbundene Cacheablage/kompletter Cachehit im Original-PPC-RAM-Modell, LIFO, gezielte Grenzen, Erhaltung und Dokumente. Keine historische Gesamtfirmwareprüfung.",
+  "hardware_access": false,
+  "network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_ppc_cache_cycle_3_313.mjs": "ffd120e9a77905f236189cc2044b0333a14ab2fe3e921142504d04448be67bcb",
+    "src/analysis/verify_preservation_3_313.mjs": "35f48d77d11592475ed1348bb9164dd8711bde4bdec494c8bf1b15885d229917",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/ppc32_isel_3_275.mjs": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54",
+    "src/analysis/ppc32_scalar_msr_3_303.mjs": "f50e3019140f644fc843c66ae440c5cbac33183a9691dbcfed60fe03b45af660",
+    "AGENTS.md": "f85e5690bf4326f611f29913992cb408070bc2f47dc3eba12dd76ebf3f527e52",
+    "README.md": "c8f5d0e7dcc6d24dca18a39a7518552c7d94f3c6bb781f0d0c447b7cb0558e1e",
+    "docs/STATUS.md": "dcdad34a5e769654ce8a5804109e578f3cbfc5e67995d14a4c1961a9138dc6fd",
+    "docs/PROGRESS.md": "8394ec1faaf993ff19d651b837b8790d536598922250d6fc39d79c0d8884ba96",
+    "docs/RX-CACHE-CYCLE.md": "b9fd51707e8690b987af5b58a5545612efa2820dd1d5e3bb631d2b3c2991cc65"
+  },
+  "reports": {
+    "evidence/PPC-cache-cycle-model-3.313.json": "d7f2ccd6642b4aa58936c5d15ecd0bdadd5072348f39e473ae0f04248b7edb5b",
+    "evidence/preservation-3.313.json": "a907259f6d457723268fe85b637e12c702b05e2207b855ba1b5e5102141fe4b0",
+    "evidence/status-3.313.json": "c8c58908dd54399c2502b60f17eb0c2d339a3f5f75837333643fd1cbd7008411"
+  },
+  "independent_read_only_repeat": {
+    "source_revision": "b before final fixed-count assertion",
+    "cycles": 168,
+    "complete_LIFO_sequences": 2,
+    "boundaries": 14,
+    "count_prefixes": 3,
+    "corrupt_controls": 4,
+    "assertions": 4499,
+    "original_model_steps": 39283,
+    "final_results_equal_independently_repeated_revision": true,
+    "final_source_bindings_verified": true,
+    "no_additional_final_model_repeat": true
+  },
+  "checked_contracts": [
+    "Zwei getrennte Originalcaller mit erhaltenem RAM, kein Neuinitialisieren von Paket/Count zwischen Phasen.",
+    "H+1058→Obj+16C→Pool ist tatsächlich ausgeführter Datenfluss; Poolgleichheit bleibt synthetische Vorgabe.",
+    "Standardtabelle injiziert, Standardcallback und Stack-/Funktionsrücksprünge tatsächlich ausgeführt.",
+    "Prolog bindet PB8 an tatsächlich gespeicherten Caller-LR; P24/P34 und P17C entstehen nach skalarer MSR-Restaurierung.",
+    "Volle Bytevergleiche getrennt von gezielten Präfixkontrollen; zusätzliche exakte Storewhitelist ausdrücklich nur Pop.",
+    "Fremdowner/Refextreme sind getrennte korrumpierte Vorgaben; Nullslot und ungültige Countpräfixe stoppen vor jeweiligem Load."
+  ],
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "read_only_b_repeat": true,
+      "additional_positive_report_checks": 846,
+      "additional_final_binding_checks": 21,
+      "scope": "Originalbereiche, ABI, echte Rücksprünge, Datenzeigerarithmetik, B8-Prologherkunft, Store-/MSR-Phasen und finale Dokumente."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "read_only_b_repeat": true,
+      "scope": "RAM-Fortsetzung, fehlende lokale Capacity/Owner/Ref0-Prüfungen, Nachlaufmutationen, erhaltene Slots und offene Backing-/Lebensdauer."
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "read_only_model_repeat": false,
+      "scope": "Berichts-/Schrittsumme, getrennte Caller, P24/P34- und B8-Semantik, unveränderte Offline-API und klare Modell-/Protokollgrenzen."
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "read_only_model_repeat": false,
+      "scope": "Quell-/Berichts-/Dokumentbindung ohne Ableitung von Generation, Live-Lease, CPU-Cache, DMA, RF oder neuem ARM-Ergebnis."
+    }
+  ],
+  "independent_preservation": {
+    "base_3_300": 256,
+    "work_3_312_current_immutable": 14,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "open_concrete_findings": [],
+  "limits": [
+    "Modell-RAM und explizite Aufrufervorgaben, keine vollständigen äußeren RX-Funktionen oder neue native Ausführung.",
+    "Gültige Cache-/Slot-/Referenzinvarianten sind Erfolgsbedingungen. Korrumpierte Kontrollvorgaben belegen keinen Originalfehler.",
+    "Referenz1, gleicher Paketzeiger und alter Slot beweisen weder Generation noch unveränderliche Backingbytes.",
+    "MSR ist skalar, Barrieren sind sequenzielle Beobachtungen; keine CPU-Cache-/DMA-/IRQ-/Timing-/RF-Semantik.",
+    "C-API und OTSH benötigen weiterhin exklusive unveränderliche Vollkopien und explizite MPDU-/FCS-Deklarationen."
+  ]
+}

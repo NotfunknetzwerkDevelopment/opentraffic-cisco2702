@@ -1,0 +1,84 @@
+{
+  "repository": "u-boot/u-boot",
+  "commit": "183acb700378a8cfc5d50a01a65de93fb2c24586",
+  "tag": "v2013.10",
+  "primary_files": [
+    {
+      "path": "drivers/net/fm/fm.h",
+      "git_blob_sha1": "38fdbcdc421e5b70779c4e9fbcc776134a04b5eb",
+      "lines": "33..86;137..138",
+      "url": "https://github.com/u-boot/u-boot/blob/183acb700378a8cfc5d50a01a65de93fb2c24586/drivers/net/fm/fm.h#L33-L86"
+    },
+    {
+      "path": "drivers/net/fm/eth.c",
+      "git_blob_sha1": "cb099cd84962fa7ba09da632683c1fd8622466ff",
+      "lines": "101..131;261..317;445..498",
+      "url": "https://github.com/u-boot/u-boot/blob/183acb700378a8cfc5d50a01a65de93fb2c24586/drivers/net/fm/eth.c#L445-L498"
+    },
+    {
+      "path": "arch/powerpc/include/asm/io.h",
+      "git_blob_sha1": "1f12c29ba8351584974052d97d292de57c786cd4",
+      "lines": "110..113",
+      "url": "https://github.com/u-boot/u-boot/blob/183acb700378a8cfc5d50a01a65de93fb2c24586/arch/powerpc/include/asm/io.h#L110-L113"
+    }
+  ],
+  "TX_BD": {
+    "bytes": 16,
+    "endian": "BE",
+    "status_offset": 0,
+    "length_offset": 2,
+    "reserved_offsets": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "address_high_BE16_offset": 10,
+    "address_low_BE32_offset": 12,
+    "READY": "8000",
+    "LAST": "0800",
+    "TX_error_bits_defined_in_pin": false
+  },
+  "QD": {
+    "bytes": 32,
+    "endian": "BE",
+    "gen_BE16": 0,
+    "ring_high_BE16": 2,
+    "ring_low_BE32": 4,
+    "ring_bytes_BE16": 8,
+    "offset_in_BE16": 10,
+    "offset_out_BE16": 12,
+    "reserved_bytes": "14..31",
+    "reference_BDs": 8,
+    "reference_ring_bytes": 128
+  },
+  "PRAM": {
+    "bytes": 256,
+    "alignment": 256,
+    "RX_QD_offset": 32,
+    "TX_QD_offset": 64,
+    "TX_QD_pointer_is_MURAM_relative": true
+  },
+  "reference_publish_order": [
+    "buffer_high=0,buffer_low=u32(buf),length",
+    "sync",
+    "status=READY|LAST",
+    "sync",
+    "QD.offset_in+=16 with ring wrap",
+    "sync",
+    "wait READY clear"
+  ],
+  "prepared_status": "0800",
+  "prepared_READY": false,
+  "prepared_QD_changed": false,
+  "reference_driver_address_subset_bits": 32,
+  "address_field_representation_bits": 48,
+  "actual_Cisco_DMA_address_bits_proven": false,
+  "CPU_to_DMA_mapping_proven": false,
+  "CCSR_base_implies_FMan_or_PHY_identity": false,
+  "source_license": "GPL-2.0+",
+  "source_implementation_copied": false,
+  "vendor_bytes_used": false
+}

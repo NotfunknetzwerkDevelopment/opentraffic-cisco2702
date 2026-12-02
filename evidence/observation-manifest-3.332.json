@@ -1,0 +1,60 @@
+{
+  "work_milestone": "3.332",
+  "created_utc": "2026-12-01T20:36:57.347Z",
+  "inventory_completed": false,
+  "last_completed_development": "3.331",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "files": [
+    {
+      "path": "src/analysis/verify_preservation_3_332.mjs",
+      "bytes": 1760,
+      "sha256": "89e2bcea6717db6d4f970aa3b9ba89733bfee1839fb79b96789f73c9d7588248"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 40624,
+      "sha256": "cc751687ccab26efd528d81827acd410e58d24d9de3b78168e12ce5be8021567"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8579,
+      "sha256": "3482715af57bd127d9a09ecaa5f1aea3c84f81081ff36a7e8da54158a2dd38db"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 49975,
+      "sha256": "d0468cae8dd55976ce0c5558f6f1324bd709fab7c3de413e5660600edf2794df"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 48185,
+      "sha256": "6fe4554424ac9db5943c7316ef4f6a354364c558cc89de68151f418546c614da"
+    },
+    {
+      "path": "docs/SERIAL-INVENTORY.md",
+      "bytes": 2547,
+      "sha256": "5fb13ea96d0dd254ee6441e6817730915697ad791a0258469dddb6713e80131b"
+    },
+    {
+      "path": "evidence/serial-observation-3.332.json",
+      "bytes": 5088,
+      "sha256": "30829f974768fa84da8848d1d54b1cb5062951bcd3e8ae36cb5f1bed35fc48a4"
+    },
+    {
+      "path": "evidence/preservation-3.332.json",
+      "bytes": 53227,
+      "sha256": "d930b340d7e77acc08c8e4253e89be618c9a0677291c0e15b914b5cab6e34c7c"
+    },
+    {
+      "path": "evidence/status-3.332.json",
+      "bytes": 593,
+      "sha256": "8613d7dfdefecb87c735826469adca2bb84590de089457d488ab23b783e182b9"
+    },
+    {
+      "path": "evidence/independent-review-3.332.json",
+      "bytes": 1559,
+      "sha256": "9b013c06265bae781981b30cbce0f3d2c3d27b9e5a95eb05cd6d8fabe2dc906f"
+    }
+  ]
+}

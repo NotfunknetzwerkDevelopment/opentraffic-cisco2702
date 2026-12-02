@@ -1,0 +1,4860 @@
+{
+  "ok": true,
+  "work_milestone": "3.333",
+  "created_utc": "2026-12-02T04:44:49.893Z",
+  "original_ARM_sha256": "961bf05fc0e599bcd61022fd598ed7121b40b7c3fa363fa094b720346e759a89",
+  "source_sha256": {
+    "src/analysis/check_builder_validator_3_333.mjs": "ca55c992da7b5b7ced880572b9a52c70f04ef0947645f92aa2601a37ddcdc72e",
+    "src/analysis/a32_builder_store_3_333.mjs": "bdd037ff17728e93d11e33a566cb1848dfe48a2c14424a6384a9160c70639b35",
+    "src/analysis/radio_validator_cpu_3_330.mjs": "c19f65d178b7b25c2457b6e14179564f44a172dd296dbcddc9780aefe32b57f8",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd"
+  },
+  "ranges": {
+    "prefix": [
+      3540157384,
+      3540157440,
+      "aca65b0bdf43079aff214c39323fd1428b80b3f7d462b9123bbc80683a3ce0f2"
+    ],
+    "builder": [
+      3540157496,
+      3540158236,
+      "363e419f8839eb02ae22589581825bc0503d9cf2b21c1d6d94d6e515990e83c3"
+    ],
+    "copy": [
+      3506456252,
+      3506456448,
+      "59dba79738e976ce57e3640addbd2cc5af22e08f1f26de53c1a90b120f716046"
+    ],
+    "source": [
+      3540632712,
+      3540632718,
+      "6188278802c1243a78e1db82e319137ca3416036ac835118caba00b07cfec62a"
+    ],
+    "pairs": [
+      3506632284,
+      3506632316,
+      "13704813c59ba7ba77138e0df2f3be2de037659c6e12b1f6b690bd950197d219"
+    ],
+    "validator": [
+      3540573180,
+      3540573980,
+      "2ddc5827840ad16503abdc9d5136e5e6ecfd509a1ba95bb76c1de59a3942f393"
+    ],
+    "divide": [
+      159700,
+      159980,
+      "66803077f355077e8d81849da283edbc7c71a7b76458836ab5b8bfbd760097a2"
+    ]
+  },
+  "anchors": [
+    {
+      "address": 3540157764,
+      "word": 3925868622
+    },
+    {
+      "address": 3540158216,
+      "word": 3778019123
+    },
+    {
+      "address": 3540158220,
+      "word": 3785359364
+    },
+    {
+      "address": 3540158232,
+      "word": 3778019123
+    },
+    {
+      "address": 3506456424,
+      "word": 3857793025
+    },
+    {
+      "address": 3506456428,
+      "word": 3838590977
+    },
+    {
+      "address": 3506456444,
+      "word": 3778019102
+    }
+  ],
+  "cases": [
+    {
+      "name": "1/0/0/0",
+      "selection_mode": 1,
+      "pair_index": 0,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 0,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "8d2e5734663f802feb7b1d507aff06298c2309c4cdab430f11094a204130a38e",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "1/0/0/1",
+      "selection_mode": 1,
+      "pair_index": 0,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 1,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002808010000000000a500000000b000020100000000",
+      "complete_T_sha256": "cb6f848a95dac52ea1d92862d5d6115ee8373d5ae8f02f7fd0539161666e1848",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "1/0/0/32",
+      "selection_mode": 1,
+      "pair_index": 0,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 32,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "8d2e5734663f802feb7b1d507aff06298c2309c4cdab430f11094a204130a38e",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "1/0/0/255",
+      "selection_mode": 1,
+      "pair_index": 0,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 255,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d30300000000000028f8010000000000a500000000b000020100000000",
+      "complete_T_sha256": "45ee14ed7878649f52f94a95f7adf2e2c4a64f91459d8555aa70a77d1711bba8",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "1/0/1/0",
+      "selection_mode": 1,
+      "pair_index": 0,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 0,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "8d2e5734663f802feb7b1d507aff06298c2309c4cdab430f11094a204130a38e",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "1/0/1/1",
+      "selection_mode": 1,
+      "pair_index": 0,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 1,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002808010000000000a500000000b000020100000000",
+      "complete_T_sha256": "cb6f848a95dac52ea1d92862d5d6115ee8373d5ae8f02f7fd0539161666e1848",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "1/0/1/32",
+      "selection_mode": 1,
+      "pair_index": 0,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 32,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "8d2e5734663f802feb7b1d507aff06298c2309c4cdab430f11094a204130a38e",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "1/0/1/255",
+      "selection_mode": 1,
+      "pair_index": 0,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 255,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d30300000000000028f8010000000000a500000000b000020100000000",
+      "complete_T_sha256": "45ee14ed7878649f52f94a95f7adf2e2c4a64f91459d8555aa70a77d1711bba8",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "2/0/0/0",
+      "selection_mode": 2,
+      "pair_index": 0,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 0,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 657,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101f4a02400a0252600e8a22400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "7ed900d873c9808b1be24b66335e45c64837901e009a15c2dd66870d19b17d89",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "2/0/0/1",
+      "selection_mode": 2,
+      "pair_index": 0,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 1,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 657,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101f4a02400a0252600e8a22400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002808010000000000a500000000b000020100000000",
+      "complete_T_sha256": "33569c9f85dc21f3168e18bfdb60ba63120f043f3322bf1f7b8935aab25cfcfb",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "2/0/0/32",
+      "selection_mode": 2,
+      "pair_index": 0,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 32,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 657,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101f4a02400a0252600e8a22400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "7ed900d873c9808b1be24b66335e45c64837901e009a15c2dd66870d19b17d89",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "2/0/0/255",
+      "selection_mode": 2,
+      "pair_index": 0,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 255,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 657,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101f4a02400a0252600e8a22400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d30300000000000028f8010000000000a500000000b000020100000000",
+      "complete_T_sha256": "c192466763da735e71532d6564d952fa07b11a1f60724b4e224eb88e0177e55a",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "2/0/1/0",
+      "selection_mode": 2,
+      "pair_index": 0,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 0,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 641,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101009f2400a0252600009f2400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "c75ee0670d2560a87f4c941a53aeb0ba18e9fa060de9acc333e5551f4c8bf002",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "2/0/1/1",
+      "selection_mode": 2,
+      "pair_index": 0,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 1,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 641,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101009f2400a0252600009f2400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002808010000000000a500000000b000020100000000",
+      "complete_T_sha256": "86c45590b69e86fc026858c7ff02ef124fa607a7b2e233662400fabb418e9396",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "2/0/1/32",
+      "selection_mode": 2,
+      "pair_index": 0,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 32,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 641,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101009f2400a0252600009f2400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "c75ee0670d2560a87f4c941a53aeb0ba18e9fa060de9acc333e5551f4c8bf002",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "2/0/1/255",
+      "selection_mode": 2,
+      "pair_index": 0,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 255,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 641,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101009f2400a0252600009f2400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d30300000000000028f8010000000000a500000000b000020100000000",
+      "complete_T_sha256": "ff55016c9c6b3091fdf4fe8c1c9fd1582a9dfbf2bb08fd6f9001c5f799d2c5a1",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/0/0/0",
+      "selection_mode": 3,
+      "pair_index": 0,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 0,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 657,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101f4a02400a0252600e8a22400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "7ed900d873c9808b1be24b66335e45c64837901e009a15c2dd66870d19b17d89",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/0/0/1",
+      "selection_mode": 3,
+      "pair_index": 0,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 1,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 657,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101f4a02400a0252600e8a22400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002808010000000000a500000000b000020100000000",
+      "complete_T_sha256": "33569c9f85dc21f3168e18bfdb60ba63120f043f3322bf1f7b8935aab25cfcfb",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/0/0/32",
+      "selection_mode": 3,
+      "pair_index": 0,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 32,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 657,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101f4a02400a0252600e8a22400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "7ed900d873c9808b1be24b66335e45c64837901e009a15c2dd66870d19b17d89",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/0/0/255",
+      "selection_mode": 3,
+      "pair_index": 0,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 255,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 657,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101f4a02400a0252600e8a22400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d30300000000000028f8010000000000a500000000b000020100000000",
+      "complete_T_sha256": "c192466763da735e71532d6564d952fa07b11a1f60724b4e224eb88e0177e55a",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2401000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/0/1/0",
+      "selection_mode": 3,
+      "pair_index": 0,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 0,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 641,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101009f2400a0252600009f2400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "c75ee0670d2560a87f4c941a53aeb0ba18e9fa060de9acc333e5551f4c8bf002",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/0/1/1",
+      "selection_mode": 3,
+      "pair_index": 0,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 1,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 641,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101009f2400a0252600009f2400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002808010000000000a500000000b000020100000000",
+      "complete_T_sha256": "86c45590b69e86fc026858c7ff02ef124fa607a7b2e233662400fabb418e9396",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/0/1/32",
+      "selection_mode": 3,
+      "pair_index": 0,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 32,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 641,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101009f2400a0252600009f2400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "c75ee0670d2560a87f4c941a53aeb0ba18e9fa060de9acc333e5551f4c8bf002",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/0/1/255",
+      "selection_mode": 3,
+      "pair_index": 0,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 255,
+      "prefix_steps": 14,
+      "early_builder_steps": 72,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 142,
+      "continuous_steps_to_logger": 641,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101009f2400a0252600009f2400a0252600e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d30300000000000028f8010000000000a500000000b000020100000000",
+      "complete_T_sha256": "ff55016c9c6b3091fdf4fe8c1c9fd1582a9dfbf2bb08fd6f9001c5f799d2c5a1",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 2400000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 2500000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/1/0/0",
+      "selection_mode": 3,
+      "pair_index": 1,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 0,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "8d2e5734663f802feb7b1d507aff06298c2309c4cdab430f11094a204130a38e",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/1/0/1",
+      "selection_mode": 3,
+      "pair_index": 1,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 1,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002808010000000000a500000000b000020100000000",
+      "complete_T_sha256": "cb6f848a95dac52ea1d92862d5d6115ee8373d5ae8f02f7fd0539161666e1848",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/1/0/32",
+      "selection_mode": 3,
+      "pair_index": 1,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 32,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "8d2e5734663f802feb7b1d507aff06298c2309c4cdab430f11094a204130a38e",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/1/0/255",
+      "selection_mode": 3,
+      "pair_index": 1,
+      "board_byte": 0,
+      "revision": 176,
+      "runtime_policy_byte": 255,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d30300000000000028f8010000000000a500000000b000020100000000",
+      "complete_T_sha256": "45ee14ed7878649f52f94a95f7adf2e2c4a64f91459d8555aa70a77d1711bba8",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/1/1/0",
+      "selection_mode": 3,
+      "pair_index": 1,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 0,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "8d2e5734663f802feb7b1d507aff06298c2309c4cdab430f11094a204130a38e",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/1/1/1",
+      "selection_mode": 3,
+      "pair_index": 1,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 1,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002808010000000000a500000000b000020100000000",
+      "complete_T_sha256": "cb6f848a95dac52ea1d92862d5d6115ee8373d5ae8f02f7fd0539161666e1848",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/1/1/32",
+      "selection_mode": 3,
+      "pair_index": 1,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 32,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d3030000000000002800010000000000a500000000b000020100000000",
+      "complete_T_sha256": "8d2e5734663f802feb7b1d507aff06298c2309c4cdab430f11094a204130a38e",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    },
+    {
+      "name": "3/1/1/255",
+      "selection_mode": 3,
+      "pair_index": 1,
+      "board_byte": 1,
+      "revision": 176,
+      "runtime_policy_byte": 255,
+      "prefix_steps": 14,
+      "early_builder_steps": 58,
+      "copy_steps": 36,
+      "complete_builder_steps_to_validator": 128,
+      "continuous_steps_to_logger": 643,
+      "actual_copy_source": 3540632712,
+      "actual_copy_destination": 1660948610,
+      "actual_copy_bytes": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "copy_stores": [
+        {
+          "a": 1660948610,
+          "n": 1,
+          "v": 2,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948611,
+          "n": 1,
+          "v": 1,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948612,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948613,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948614,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        },
+        {
+          "a": 1660948615,
+          "n": 1,
+          "v": 0,
+          "pc": 3506456428
+        }
+      ],
+      "complete_T_hex": "a5a5a5a5a5a5a5a5a5a5a5a540010101909d4a00f02d5a00a0c44a00e0065a00e803000000000000d007000002a5a5a544c109d374c109d3a5a5a5a5a4c109d3a5a5a5a5a5a5a5a5a5a5a5a5d4c109d304c209d31a000000d4c209d30300000000000028f8010000000000a500000000b000020100000000",
+      "complete_T_sha256": "45ee14ed7878649f52f94a95f7adf2e2c4a64f91459d8555aa70a77d1711bba8",
+      "real_division_calls": [
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 1,
+          "lr": 3540573584
+        },
+        {
+          "entry": 159700,
+          "n": 2147483647,
+          "d": 80,
+          "lr": 3540573600
+        },
+        {
+          "entry": 159944,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 3540573776
+        },
+        {
+          "entry": 159700,
+          "n": 4900000,
+          "d": 1000,
+          "lr": 159960
+        },
+        {
+          "entry": 159944,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 3540573804
+        },
+        {
+          "entry": 159700,
+          "n": 5900000,
+          "d": 1000,
+          "lr": 159960
+        }
+      ],
+      "external_validator_stores": [
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 4
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 320
+        },
+        {
+          "a": 3545900400,
+          "n": 4,
+          "v": 1
+        },
+        {
+          "a": 3545900404,
+          "n": 4,
+          "v": 80
+        },
+        {
+          "a": 3545900412,
+          "n": 4,
+          "v": 2147483647
+        },
+        {
+          "a": 3545900408,
+          "n": 4,
+          "v": 26843545
+        },
+        {
+          "a": 1660948496,
+          "n": 4,
+          "v": 1895825472
+        },
+        {
+          "a": 3545901504,
+          "n": 4,
+          "v": 1660948496
+        }
+      ],
+      "stop": 3540525512,
+      "published": true,
+      "CPU_contexts_in_builder_validator_chain": 1,
+      "host_mutations_after_builder_start": 0,
+      "complete_original_function_return": false,
+      "RF_apply_executed": false
+    }
+  ],
+  "assertions": 624,
+  "ARM_steps": 21120,
+  "hardware_access": false,
+  "network_access": false,
+  "limits": [
+    "W/Board/30CCC/AllokationsergebnisT/Paariteration/G/Head/Stack sind eigene gueltige RAM-Vorgaben.",
+    "Prefix und Allokationsnachstart getrennt; ab8438 bis Logger nur ein CPU-Kontext ohne eingesetzte Helferrueckkehr.",
+    "Logger/Diagnose/Restfunktion bleiben unbetreten; keine vollstaendige Originalfunktion oder Radioanwendung.",
+    "Rohzahlen und Kopierbytes beweisen keine RF-Wirkung, Sendeunterdrueckung,5900/10MHz,Livebesitz,DMA oder Sampletakt."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "work_milestone": "3.341",
+  "created_utc": "2026-12-02T16:30:48.368Z",
+  "project_completed": false,
+  "working_installable_receiver": false,
+  "actual_Cisco_RF_packets": 0,
+  "physical_AP_access": false,
+  "existing_host_relay": {
+    "PCAPNG_input_bytes": 18102060,
+    "synthetic_broker_frames": 133665,
+    "public_broker_contact": false
+  },
+  "external_public_reference_tests": {
+    "GN_C_calls": 47,
+    "GN_HOPS_errors": 10,
+    "GN_VERSION_errors": 37,
+    "separate_declared_PDU_header_calls": 10,
+    "successful_GN_to_PDU_chains": 0,
+    "TLS_connections": 0,
+    "capture_bytes_exported": false
+  },
+  "passive_TX_suppression_proven": false,
+  "frequency_5900_MHz_proven": false,
+  "bandwidth_10_MHz_proven": false,
+  "live_RX_copy_lease_proven": false,
+  "native_Ethernet_initialization_proven": false,
+  "actual_OpenTraffic_delivery_proven": false,
+  "checkpoints": 60,
+  "export_snapshots": 256,
+  "GitHub_push": false,
+  "hardware_information_requested": "Available shielded RF test environment,802.11p source and RF measurement equipment; information is not device-action authorization",
+  "continuation": "docs/RESUME-3.341.md",
+  "remaining_hardware_contracts": [
+    "Full RX-preserving TX/ACK/CTS/Beacon/Probe suppression",
+    "Confirmed native board/PHY/cache/DMA state",
+    "Physical frequency/bandwidth and actual Cisco-packet forwarding"
+  ]
+}

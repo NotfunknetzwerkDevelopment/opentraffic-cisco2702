@@ -1,0 +1,104 @@
+{
+  "work_milestone": "3.341",
+  "created_utc": "2026-12-02T16:30:48.423Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "project_completed": false,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 45336,
+      "sha256": "82c42a1063ddeaf437141ceaa0843bd53f0d53d69d3555be360915c0ac7ed87d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8106,
+      "sha256": "76c3bc4fa070811adb26fc222dc3558f7d99293625e461f14411e05907ac7d45"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 55113,
+      "sha256": "6e18ee86c19db1c3be4beabb6d9a0ecb884a7b4297cf593bc77d37689bb019d5"
+    },
+    {
+      "path": "docs/PUBLIC-CAM-CONTAINER-3.341.md",
+      "bytes": 6574,
+      "sha256": "96c6f3f83988613117304992d775d88c8fd3b41c48e5d4e006cf676f22a65340"
+    },
+    {
+      "path": "docs/PUBLIC-CAM-INTEROP-3.341.md",
+      "bytes": 4260,
+      "sha256": "f0b57b3a57bcc77d74e509d9da3a5e0b69fc4c5fd5c419925423fc7b45d2226c"
+    },
+    {
+      "path": "docs/RESUME-3.341.md",
+      "bytes": 4361,
+      "sha256": "8b8f3df2f4eb7f72fcf9e6211db2d6e58e4150d495705e01cce74ea75babd5ef"
+    },
+    {
+      "path": "docs/RF-GATE-ORDER-3.341.md",
+      "bytes": 4992,
+      "sha256": "ee63211a12134694119a3038b58464998478119a6910c8506aa3dda5609200f1"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 56377,
+      "sha256": "493af5b91d890a8266d0967a1e08b86bc4c6d2860c0ea70f3663ed305ab02159"
+    },
+    {
+      "path": "evidence/independent-review-3.341.json",
+      "bytes": 2801,
+      "sha256": "f42f4646aacd4704ca9072ad06599882cb7313659a5c80560d5b0e3e6a4c1535"
+    },
+    {
+      "path": "evidence/mac-gate-order-final.3.341.json",
+      "bytes": 7248,
+      "sha256": "12948e7724c098b747092f9a698557b4dfb799e5103af1eed1ddbc2c13034830"
+    },
+    {
+      "path": "evidence/preservation-final.3.341.json",
+      "bytes": 61701,
+      "sha256": "eafe74a46bf9d50eee7215e21136c68ce23d0b8a8debdcac448eb790608d2297"
+    },
+    {
+      "path": "evidence/public-cam-container-final.3.341.json",
+      "bytes": 89179,
+      "sha256": "a0d12b6269adf713e3188de2b73672fe6001be174a1a0ad6a657c3e281ba386e"
+    },
+    {
+      "path": "evidence/public-cam-interop-final.3.341.json",
+      "bytes": 38564,
+      "sha256": "273dbd0bbf0b86ecfbc687801eb97817a2fb1ecee918a56b93a7a74b04ecb535"
+    },
+    {
+      "path": "evidence/status-3.341.json",
+      "bytes": 1378,
+      "sha256": "583d8b0ee95b4f1ab6ca36595b011aab60b5e66b90ae5fcaadb15401bf752451"
+    },
+    {
+      "path": "src/analysis/check_mac_gate_order_3_341.mjs",
+      "bytes": 8330,
+      "sha256": "14222d98eeadc506a83ab9b9238dbb71cbbf9b3e6bbd057a9bbecd5a33ecd89c"
+    },
+    {
+      "path": "src/analysis/check_public_cam_interop_3_341.mjs",
+      "bytes": 7274,
+      "sha256": "2dd6b47a31ea32b2cc9c81fa61e442089df03cf5d02e3cf30b71d725b2168d37"
+    },
+    {
+      "path": "src/analysis/public_cam_interop_3_341.mjs",
+      "bytes": 8314,
+      "sha256": "28a023dabce2ee1af0b06a4eed0d063af7d9d1169701d591ad9e2b6acee7ed41"
+    },
+    {
+      "path": "src/analysis/triage_public_cam_3_341.mjs",
+      "bytes": 17600,
+      "sha256": "40ec8bdf6d2fff42060f688532a7e3c85384f37f59afd1c38d5444898ebcb5df"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_341.mjs",
+      "bytes": 1757,
+      "sha256": "9c2f7a15223a98dc2da464b8f0eda832b612322d516ca2a1ee676fbc19338926"
+    }
+  ]
+}

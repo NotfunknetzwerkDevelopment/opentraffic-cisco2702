@@ -1,0 +1,225 @@
+{
+  "work_milestone": "3.336",
+  "created_utc": "2026-12-02T14:17:19.783Z",
+  "components": [
+    {
+      "name": "C stream sink",
+      "source": "src/export/notfunk_stream_sink.c",
+      "report": "evidence/stream-sink-final.3.334.json",
+      "reviewer": "ppc_ios_review",
+      "validated": "552 C-CHECKs je Windows/PPC;167 Abbruchpraefixe",
+      "source_binding": {
+        "path": "src/export/notfunk_stream_sink.c",
+        "bytes": 1604,
+        "sha256": "696988b233a68ebaecb79c294afb3cb454e24eca3d35e0efef06b76a11e8d607"
+      },
+      "report_binding": {
+        "path": "evidence/stream-sink-final.3.334.json",
+        "bytes": 57820,
+        "sha256": "f1837a6c815eaf9f501101433c6fcf41228e96e5a33752ce52bb98b61f45cb41"
+      }
+    },
+    {
+      "name": "C export and stream composition",
+      "source": "src/analysis/check_stream_export_3_334.mjs",
+      "report": "evidence/stream-export-final.3.334.json",
+      "reviewer": "rx_dma_review",
+      "validated": "7 vollstaendige/42 abgebrochene Transfers,12064 Assertions",
+      "source_binding": {
+        "path": "src/analysis/check_stream_export_3_334.mjs",
+        "bytes": 10196,
+        "sha256": "edd0afe1c80a3c8166736abf3515efdaf3baf737d4c21ca2d5f633e9205462b5"
+      },
+      "report_binding": {
+        "path": "evidence/stream-export-final.3.334.json",
+        "bytes": 732881,
+        "sha256": "6bc750036c7075e23e01c098a628403dd6a8c86782470d299ae04a1bd5027a6b"
+      }
+    },
+    {
+      "name": "Original variable header and handoff",
+      "source": "src/analysis/check_sniffer_handoff_3_334.mjs",
+      "report": "evidence/sniffer-handoff-final.3.334.json",
+      "reviewer": "model_test_review",
+      "validated": "Header233Faelle/2118Assertions; Handoff64/718",
+      "source_binding": {
+        "path": "src/analysis/check_sniffer_handoff_3_334.mjs",
+        "bytes": 10219,
+        "sha256": "9dbe3ebfd9572421594007c67afe64a5ce1297feeb5aac5f687a97a239eb1157"
+      },
+      "report_binding": {
+        "path": "evidence/sniffer-handoff-final.3.334.json",
+        "bytes": 71728,
+        "sha256": "783651c90990e8dfe99804d455c777e530e69ee13125dde9dffae66a8f36167d"
+      }
+    },
+    {
+      "name": "Bounded ARM math and signed64 division",
+      "source": "src/analysis/a32_radio_math_3_335.mjs",
+      "report": "evidence/signed64-div-final.3.335.json",
+      "reviewer": "marvell_radio_review",
+      "validated": "26618 Opcodefaelle/116825Assertions;431 Divisionsfaelle/38248Assertions",
+      "source_binding": {
+        "path": "src/analysis/a32_radio_math_3_335.mjs",
+        "bytes": 4675,
+        "sha256": "ff4752d00339ea5bce825b0342fa67ae5bda442399c21da713f4b11c0d0a4341"
+      },
+      "report_binding": {
+        "path": "evidence/signed64-div-final.3.335.json",
+        "bytes": 1573703,
+        "sha256": "c9e24aad0aa434021aa7cb9528252f6bd9c7ac6493471459bb2de4804630385b"
+      }
+    },
+    {
+      "name": "Original RF numeric caller",
+      "source": "src/analysis/check_rf_numerics_3_335.mjs",
+      "report": "evidence/rf-numerics-final.3.335.json",
+      "reviewer": "model_test_review",
+      "validated": "84 Faelle/2633Assertions/90164Schritte;keineMMIO-Ausfuehrung",
+      "source_binding": {
+        "path": "src/analysis/check_rf_numerics_3_335.mjs",
+        "bytes": 11540,
+        "sha256": "5b909d7888a080a05394069b3020f3984b0435e3c3d2cc7a471db0310be834b7"
+      },
+      "report_binding": {
+        "path": "evidence/rf-numerics-final.3.335.json",
+        "bytes": 128108,
+        "sha256": "53bc5c4b851ef734e3f35d00d33b7aaa95ceafc13cb306fe3fa0b39560db6b3a"
+      }
+    },
+    {
+      "name": "C wrapper and original own UART provider",
+      "source": "src/analysis/check_uart_export_3_335.mjs",
+      "report": "evidence/uart-export-final.3.335.json",
+      "reviewer": "rx_dma_review",
+      "validated": "22 Faelle/45982Assertions;3 virtuelle Register",
+      "source_binding": {
+        "path": "src/analysis/check_uart_export_3_335.mjs",
+        "bytes": 15478,
+        "sha256": "93c7f11087936c66c4ab086fe443d6925bcbe2d03de5c96b03c527e3aa839b3b"
+      },
+      "report_binding": {
+        "path": "evidence/uart-export-final.3.335.json",
+        "bytes": 4163252,
+        "sha256": "5e3d75ddff333d7a3a8b342dca5fc5253cd6f1c3f8a4ae87162e6ff88c455870"
+      }
+    },
+    {
+      "name": "Original headroom and corrected SNAP scope",
+      "source": "src/analysis/check_sniffer_snap_3_335.mjs",
+      "report": "evidence/sniffer-snap-review-corrected-final.3.335.json",
+      "reviewer": "ppc_ios_review",
+      "validated": "Headroom106/656;SNAP20/125;Stationszweig hinter Stopp nicht ausgefuehrt",
+      "source_binding": {
+        "path": "src/analysis/check_sniffer_snap_3_335.mjs",
+        "bytes": 6802,
+        "sha256": "30193929f39635b644f1a94288b4cdb2e8d786cfe9eeb5b2963fbbb9ff4750ed"
+      },
+      "report_binding": {
+        "path": "evidence/sniffer-snap-review-corrected-final.3.335.json",
+        "bytes": 14550,
+        "sha256": "a8909418887cf893f41c84de44a8e7e8f657b64d5d7db3fc10099bf288237f53"
+      }
+    },
+    {
+      "name": "QEF production preflight",
+      "source": "src/platform/notfunk_fman_qef.c",
+      "report": "evidence/fman-qef-final.3.335.json",
+      "reviewer": "model_test_review",
+      "validated": "684 C-CHECKs je Windows/PPC;18/103 Produktionsfaelle;zusaetzlich9/39Reviewpruefungen",
+      "source_binding": {
+        "path": "src/platform/notfunk_fman_qef.c",
+        "bytes": 4325,
+        "sha256": "2a0975c1d85e269f81883fb80ec5f3f34f753c8e8ca6b082dd9392575d1dcd82"
+      },
+      "report_binding": {
+        "path": "evidence/fman-qef-final.3.335.json",
+        "bytes": 99932,
+        "sha256": "f7ee77c434a23b2c7c3719c8dee11df53a20d439133a8c6d591be72cdc4ea950"
+      }
+    },
+    {
+      "name": "FMan TX BD production prepare",
+      "source": "src/platform/notfunk_fman_txbd.c",
+      "report": "evidence/fman-txbd-final.3.336.json",
+      "reviewer": "root",
+      "validated": "Separater reproduzierbarer Neubau464C/88Positive/50Negative/978Assertions",
+      "review_evidence": "evidence/fman-txbd-independent-review.3.336.json",
+      "source_binding": {
+        "path": "src/platform/notfunk_fman_txbd.c",
+        "bytes": 2251,
+        "sha256": "6151029ac0c3479fe988c5b99479a382041899dd3b4b3b9c6e91ed23b88a73bf"
+      },
+      "report_binding": {
+        "path": "evidence/fman-txbd-final.3.336.json",
+        "bytes": 151263,
+        "sha256": "1c113f7e02da9b615231769ce4b85f9dbb070a80ee589e8e26ec25b5ed094662"
+      }
+    },
+    {
+      "name": "MQTT TLS publisher and strict CA correction",
+      "source": "src/bridge/mqtt_frame_publish.mjs",
+      "report": "evidence/mqtt-frame-publish-CA-final.3.336.json",
+      "reviewer": "model_test_review",
+      "validated": "150Assertions/37Loopbackfaelle,zusaetzlich11gezielteAudits",
+      "source_binding": {
+        "path": "src/bridge/mqtt_frame_publish.mjs",
+        "bytes": 12295,
+        "sha256": "cd0141d3225281164478cce99a978befda2b80aa13ee05b0c2835da621c0f453"
+      },
+      "report_binding": {
+        "path": "evidence/mqtt-frame-publish-CA-final.3.336.json",
+        "bytes": 12105,
+        "sha256": "1430e79a2fcae1990d5dc38720ca37d5fbf8be2aaeea30c674b64df607c6c3f9"
+      }
+    },
+    {
+      "name": "Original software bandwidth consumers",
+      "source": "src/analysis/check_rf_bandwidth_consumers_3_336.mjs",
+      "report": "evidence/rf-bandwidth-consumers-final.3.336.json",
+      "reviewer": "ppc_ios_review",
+      "validated": "414Faelle/2836Assertions/9753Schritte;keineMHz-Ableitung",
+      "source_binding": {
+        "path": "src/analysis/check_rf_bandwidth_consumers_3_336.mjs",
+        "bytes": 11929,
+        "sha256": "1e1ba37c675b223b4785be5faecd524c52550191254a31fb1603c7bba7ad30bb"
+      },
+      "report_binding": {
+        "path": "evidence/rf-bandwidth-consumers-final.3.336.json",
+        "bytes": 206457,
+        "sha256": "cae4c5beaddf17ba2ada3271eda71d644d6116de02549da8ad5a2c6b1c6d0ff0"
+      }
+    },
+    {
+      "name": "Original conditional four-byte tail source",
+      "source": "src/analysis/check_sniffer_tail_3_336.mjs",
+      "report": "evidence/sniffer-tail-final.3.336.json",
+      "reviewer": "root",
+      "validated": "252Faelle+2Modellreadabweisungen/3543Assertions/12394Schritte",
+      "review_evidence": "evidence/sniffer-tail-independent-review.3.336.json",
+      "source_binding": {
+        "path": "src/analysis/check_sniffer_tail_3_336.mjs",
+        "bytes": 12320,
+        "sha256": "923f173db3c5b0bdade6e9c35ca9cfd990406414b69c8ace79bc2bad7b03af2c"
+      },
+      "report_binding": {
+        "path": "evidence/sniffer-tail-final.3.336.json",
+        "bytes": 165696,
+        "sha256": "7925a4f9d058e5d6da045ccdd9849e0888f6a8052ef949d034bb390d374725a9"
+      }
+    }
+  ],
+  "current_report_source_bindings_checked": 100,
+  "resolved_findings": [
+    "Strict CA preflight added before TLS connection attempts; rejectUnauthorized was never bypassed",
+    "SNAP limits corrected to stop before metadata30 store and later station branch"
+  ],
+  "initial_sources_and_reports_preserved": true,
+  "integration_reviewer": "preservation_docs_review",
+  "open_findings": [],
+  "hardware_access": false,
+  "native_AP_execution": false,
+  "RF_receiver_working": false,
+  "public_network_test_connections": false,
+  "loopback_TLS_tests": true
+}

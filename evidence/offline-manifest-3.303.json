@@ -1,0 +1,106 @@
+{
+    "work_milestone":  "3.303",
+    "new_full_checkpoint":  false,
+    "last_frozen_checkpoint":  "3.300",
+    "frozen_checkpoint_count":  60,
+    "previous_work_manifest":  "evidence/offline-manifest-3.302.json",
+    "previous_work_manifest_sha256":  "d0c2ba6204e1dcf7d423dc9572f1c3f0f06402e8dc1e720f134f63af3bdfcf18",
+    "files":  [
+                  {
+                      "path":  "AGENTS.md",
+                      "bytes":  15338,
+                      "sha256":  "b7d95ccc271b9178f6b2db81e7bb94dce8d2a2f28c0a7ceba23000cb727aa53a"
+                  },
+                  {
+                      "path":  "docs/PROGRESS.md",
+                      "bytes":  13907,
+                      "sha256":  "8151d6793502b4698efe950a636b53c30ce0cbf064ebece2ad1fd91d61e7d78a"
+                  },
+                  {
+                      "path":  "docs/RX-RELEASE-ENTRY.md",
+                      "bytes":  8341,
+                      "sha256":  "96ed821b8f939f88ef959381203e6041381568ce275bedfc033056d6c596abee"
+                  },
+                  {
+                      "path":  "docs/STATUS.md",
+                      "bytes":  11559,
+                      "sha256":  "2d326ff485befe4a60e2d87755e3e81f9bc9e90b8d6811c4d24faf2b27b6c396"
+                  },
+                  {
+                      "path":  "evidence/ARM-done-reservation-3.303.json",
+                      "bytes":  12015,
+                      "sha256":  "0de7d56e7afeeb6ac73bb3ff84e8e1217586da8f1377cd1d8ccc4f829b25d8c4"
+                  },
+                  {
+                      "path":  "evidence/independent-review-3.303.json",
+                      "bytes":  5474,
+                      "sha256":  "1de0dd7d8a955da99543258227bee06fc448896842f84f41ee67be9dd76b8eca"
+                  },
+                  {
+                      "path":  "evidence/offline-audit-correction-3.303.json",
+                      "bytes":  1069,
+                      "sha256":  "a5df5a61c9f4cebf96e536a76397c81d1f82970dcd159ec355fb5f52137dc90c"
+                  },
+                  {
+                      "path":  "evidence/preservation-3.303.json",
+                      "bytes":  4079,
+                      "sha256":  "cb5eb7ad9b8df065cde77b7cee2803f0a43e1aa80b96af8be5d91d19120e3d72"
+                  },
+                  {
+                      "path":  "evidence/rx-release-entry-model-3.303.json",
+                      "bytes":  217988,
+                      "sha256":  "298632927ffa62f1d56cc7d4084aee187353d1132e950b84aaa2ed093e326409"
+                  },
+                  {
+                      "path":  "evidence/status-3.303.json",
+                      "bytes":  1911,
+                      "sha256":  "23f09a12d0dd344e5ef98acf8fc1c8e37b660b33122743f23affb445824e7792"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  6758,
+                      "sha256":  "eb7a7f39aaa8dddead08e3710b63fb6b6439d107dec12db65a49dda7e72bba8f"
+                  },
+                  {
+                      "path":  "src/analysis/audit_arm_done_reservation_3_303.mjs",
+                      "bytes":  10709,
+                      "sha256":  "8fae11b1665f5baf2baccb36cd7d3510331706d99b6ea32bf4aba2e1e2f3a569"
+                  },
+                  {
+                      "path":  "src/analysis/check_rx_release_entry_3_303.mjs",
+                      "bytes":  11936,
+                      "sha256":  "48b0a139e5d3a026aad018fd6f186c7d02136097ee128f4ee204dcb1aae79bba"
+                  },
+                  {
+                      "path":  "src/analysis/ppc32_integer_model.mjs",
+                      "bytes":  19452,
+                      "sha256":  "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+                  },
+                  {
+                      "path":  "src/analysis/ppc32_isel_3_275.mjs",
+                      "bytes":  1044,
+                      "sha256":  "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54"
+                  },
+                  {
+                      "path":  "src/analysis/ppc32_scalar_msr_3_303.mjs",
+                      "bytes":  1808,
+                      "sha256":  "f50e3019140f644fc843c66ae440c5cbac33183a9691dbcfed60fe03b45af660"
+                  },
+                  {
+                      "path":  "src/analysis/verify_preservation_3_301.mjs",
+                      "bytes":  2447,
+                      "sha256":  "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+                  },
+                  {
+                      "path":  "src/analysis/verify_preservation_3_302.mjs",
+                      "bytes":  1987,
+                      "sha256":  "a07c26d93e530aec0b54bada73c94efc952b12bb5aeedbc4f06e120794128587"
+                  },
+                  {
+                      "path":  "src/analysis/verify_preservation_3_303.mjs",
+                      "bytes":  2012,
+                      "sha256":  "0017b0b5fc3d0bac8eedd51e93bac670ac97c408a9cf9ea895052279bb557d80"
+                  }
+              ],
+    "scope":  "Ergaenzung numerischer Originalanalysen und eigener Modelle; keine vollstaendigen Originalimages enthalten."
+}

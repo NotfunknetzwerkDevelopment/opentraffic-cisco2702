@@ -1,0 +1,53 @@
+{
+  "work_milestone": "3.329",
+  "old_sources_unchanged": true,
+  "initial_success_retained": [
+    {
+      "path": "evidence/pdu-record-replay-initial-3.329.json",
+      "bytes": 68181,
+      "sha256": "fc656f591c0463d92d0254e603ae6a97c811352ae4c539bd7e023061dfdc3b9d"
+    },
+    {
+      "path": "evidence/replay-source-initial-3.329.txt",
+      "bytes": 5351,
+      "sha256": "a04e84ea18e6c34b8f143462c9c051b0359201867f4e60a705c4f959f7b2eda2"
+    },
+    {
+      "path": "evidence/replay-checker-initial-3.329.txt",
+      "bytes": 19867,
+      "sha256": "07713761c7a9eb59cbbc1d1ea1f900d334c12881de781b27a6530665d8a43def"
+    }
+  ],
+  "pre_scope_success_retained": [
+    {
+      "path": "evidence/pdu-record-replay-3.329.json",
+      "bytes": 68820,
+      "sha256": "a79abdffbaacae3fd03690c9d8cb568856de68943f24954b2752aaf9597acdd2"
+    },
+    {
+      "path": "evidence/replay-checker-pre-scope-3.329.txt",
+      "bytes": 21263,
+      "sha256": "1a08ceb696ef354696ab832d504b467a57383c74afbe3d22aa0273aca153e67b"
+    }
+  ],
+  "final_report": {
+    "path": "evidence/pdu-record-replay-scoped-3.329.json",
+    "bytes": 69084,
+    "sha256": "91b987ee3903664fba56088241604f91ca9b735ebd4497ddd9a084e82b22573c"
+  },
+  "findings": [
+    {
+      "finding": "Original Buffer.from(input) can copy input.valueOf() instead of actual input bytes.",
+      "change": "New version uses native Uint8Array brand, intrinsic extent/backing getters and bound TypedArray.set."
+    },
+    {
+      "finding": "Buffer.isBuffer performs instanceof; a genuine byteview with Proxy prototype could trigger traps.",
+      "change": "New version requires direct standard Buffer.prototype and rejects custom prototypes without traversing them."
+    },
+    {
+      "finding": "Successful step totals include imported source cases as well as positives[].",
+      "change": "Final report binds 35 counted chains explicitly: 19 old positives plus 16 accepted imports. Nine rejected imports overlap rejections[]."
+    }
+  ],
+  "no_old_file_overwrite": true
+}

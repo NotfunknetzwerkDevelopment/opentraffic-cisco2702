@@ -1,0 +1,333 @@
+{
+  "ok": true,
+  "work_milestone": "3.341",
+  "component": "static Sniffer-table / RX-gate / default-writer call order",
+  "created_utc": "2026-12-02T16:20:42.388Z",
+  "original_ARM_SHA256": "961bf05fc0e599bcd61022fd598ed7121b40b7c3fa363fa094b720346e759a89",
+  "source_sha256": {
+    "src/analysis/check_mac_gate_order_3_341.mjs": "14222d98eeadc506a83ab9b9238dbb71cbbf9b3e6bbd057a9bbecd5a33ecd89c",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "ranges": {
+    "follow_handler_prefix": [
+      20056,
+      20188,
+      "15c728475199d2b406a8a9400ad0153e08051f092571f132a5c3c5fe436d4c82"
+    ],
+    "selector_tail": [
+      109592,
+      109660,
+      "e51eb5551fdc0d008ddbc7b1e5b33da59a68e1f26fd601a65ff9bc6eb8e4093c"
+    ],
+    "gate_body": [
+      107568,
+      107856,
+      "4ea94b5453c2a0b2be8dcc086f0a1c4c27a89930d25b0fa552cf717b7128cfd4"
+    ],
+    "timer_leaf": [
+      13380,
+      13420,
+      "a6014398d0c7297c2d5e04b951c07b9803324225dfa41236bdd4a7052fc6a87c"
+    ],
+    "cursor_leaf": [
+      103320,
+      103448,
+      "a2d31b98a9497c3ad0fe31817aa26b7fc031c42a17a12ac2ac5b2fbc0e0d71fb"
+    ],
+    "outer_enable": [
+      20948,
+      21168,
+      "a31aaab6ed5c25620b6b36e135819d7ced5fbe3d84b9834aecd4a63aa70df4ff"
+    ],
+    "dispatcher": [
+      10728,
+      10756,
+      "d9bc694e3d15bfbee01a276b49daa3ee1b77dfd9cae8a22426996634c544b533"
+    ],
+    "default_dispatch": [
+      160088,
+      160092,
+      "8fa5d872d973929936232474405214ed14427e8753753efb74d50ddf01be0ae4"
+    ],
+    "follow_high": [
+      20884,
+      20896,
+      "a991da5e93a99aa7a1f8a0264bc915625a8baa93c2375fb750dcd83207080b58"
+    ],
+    "high_gate": [
+      3540175356,
+      3540175388,
+      "d6580756b92734548b1b982e4981f0ba81d0025f50fa19cc150f2c2ad4be5825"
+    ],
+    "high_IO": [
+      3540174492,
+      3540174520,
+      "e0d16d99ebc4ccd7637bd3026ab86c55e153f93d034c4db11d9b5854964bd287"
+    ]
+  },
+  "anchors": [
+    [
+      109600,
+      3850575872
+    ],
+    [
+      109612,
+      3850575872
+    ],
+    [
+      109624,
+      3850575872
+    ],
+    [
+      109652,
+      3800944648
+    ],
+    [
+      109656,
+      3904733680
+    ],
+    [
+      107628,
+      3851657984
+    ],
+    [
+      107632,
+      3821674504
+    ],
+    [
+      107636,
+      3850576640
+    ],
+    [
+      107816,
+      3850609408
+    ],
+    [
+      20972,
+      3813670912
+    ],
+    [
+      20976,
+      167772189
+    ],
+    [
+      21100,
+      3818913792
+    ],
+    [
+      21116,
+      3818913792
+    ],
+    [
+      109672,
+      3818928650
+    ],
+    [
+      109680,
+      3808504678
+    ],
+    [
+      109684,
+      3813416994
+    ],
+    [
+      109688,
+      3850576640
+    ],
+    [
+      20184,
+      3851629312
+    ],
+    [
+      3540175368,
+      3851628628
+    ],
+    [
+      3540175372,
+      3813867520
+    ],
+    [
+      3540175376,
+      146636808
+    ],
+    [
+      3540174508,
+      3818924554
+    ],
+    [
+      3540174512,
+      3813154816
+    ],
+    [
+      3540174516,
+      3851554172
+    ]
+  ],
+  "direct_calls": [
+    {
+      "PC": 109648,
+      "target": 107568,
+      "executed": false
+    },
+    {
+      "PC": 107760,
+      "target": 103320,
+      "executed": false
+    },
+    {
+      "PC": 107772,
+      "target": 103320,
+      "executed": false
+    },
+    {
+      "PC": 107796,
+      "target": 103320,
+      "executed": false
+    },
+    {
+      "PC": 21028,
+      "target": 20056,
+      "executed": false
+    },
+    {
+      "PC": 3540175380,
+      "target": 3540174492,
+      "executed": false
+    }
+  ],
+  "fixed_register_calls": [
+    {
+      "MOVW": 107644,
+      "MOVT": 107648,
+      "PC": 107652,
+      "register": 3,
+      "target": 13380,
+      "executed": false
+    },
+    {
+      "MOVW": 107672,
+      "MOVT": 107676,
+      "PC": 107688,
+      "register": 5,
+      "target": 13380,
+      "executed": false
+    },
+    {
+      "MOVW": 21016,
+      "MOVT": 21020,
+      "PC": 21024,
+      "register": 3,
+      "target": 108520,
+      "executed": false
+    },
+    {
+      "MOVW": 21132,
+      "MOVT": 21136,
+      "PC": 21140,
+      "register": 3,
+      "target": 109672,
+      "executed": false
+    },
+    {
+      "MOVW": 20884,
+      "MOVT": 20888,
+      "PC": 20892,
+      "register": 3,
+      "target": 3540175356,
+      "executed": false
+    }
+  ],
+  "register_audits": [
+    {
+      "name": "gate-inner",
+      "begin": 107628,
+      "end_exclusive": 107820,
+      "original_words_checked": 48,
+      "possible_r10_writers": [
+        107628
+      ],
+      "call_PCs": [
+        107652,
+        107688,
+        107760,
+        107772,
+        107796
+      ],
+      "CPU_execution": false
+    },
+    {
+      "name": "timer-leaf",
+      "begin": 13380,
+      "end_exclusive": 13420,
+      "original_words_checked": 10,
+      "possible_r10_writers": [],
+      "call_PCs": [],
+      "CPU_execution": false
+    },
+    {
+      "name": "cursor-leaf",
+      "begin": 103320,
+      "end_exclusive": 103448,
+      "original_words_checked": 32,
+      "possible_r10_writers": [],
+      "call_PCs": [],
+      "CPU_execution": false
+    }
+  ],
+  "counts": {
+    "assertions": 54,
+    "original_CPU_steps": 0,
+    "MMIO_completed": 0,
+    "register_audit_words": 90
+  },
+  "order": {
+    "table_stores": [
+      109600,
+      109612,
+      109624
+    ],
+    "next_call": {
+      "PC": 109648,
+      "target": 107568
+    },
+    "gate": {
+      "read_into_r10": 107628,
+      "temporary_bit3_clear": 107636,
+      "restore_r10": 107816
+    },
+    "selector_return": [
+      109652,
+      109656
+    ],
+    "outer_next_call": {
+      "PC": 21028,
+      "target": 20056,
+      "first_active_IO_PC": 20184,
+      "address": 2147525376
+    },
+    "independent_disable_branch": {
+      "entry": 20948,
+      "compare": 20972,
+      "zero_branch": 20976,
+      "zero_target": 21100,
+      "default_call": 21140,
+      "default_target": 109672
+    },
+    "independent_command_default": {
+      "table_entry": 160088,
+      "command": 25,
+      "target": 3506455004,
+      "store_from_340": 3506455628,
+      "relative_live_order_unproven": true
+    }
+  },
+  "limits": [
+    "Static source/branch/register bindings only: no CPU instruction, MMIO, timer, IRQ operation, callee return or live request stream is executed.",
+    "The read/temporary-clear/restore shape preserves the read register value in the inspected original call subtree, conditional on normal return and poll completion. It does not prove MMIOreadback equals the prior table store.",
+    "The known fixed default1AC68 belongs to the zero/disable branch of51D4; it is not shown as the immediate next call after the Sniffer-table branch.",
+    "Command19h is independently dispatched. Its actual order relative to enable, subsequent requests and pending work is not established.",
+    "The subsequent4E58 path already encounters IO. Its later519C call can reachD302C69C with first new IO8000AD7C; a durable Bit29 state is not inferred.",
+    "No new ISA or changes to333-340. Bit29 semantics, RX/TX/ACK/CTS/Beacon/Probe, RF/5900MHz/10MHz/clock remain unproven. No hardware/private access/network/push."
+  ]
+}

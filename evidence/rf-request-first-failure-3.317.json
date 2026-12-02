@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "created_utc": "2026-11-26T10:32:39.480Z",
+  "status": 1,
+  "stdout": "",
+  "stderr": "file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/check_cisco_rf_request_3_317.mjs:25\r\n let assertions=0,ppcSteps=0,armSteps=0;const check=(v,m)=>{assertions++;if(!v)throw Error(m);};\r\n                                                                                     ^\r\n\r\nError: Anker PPC 91f678\r\n    at check (file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/check_cisco_rf_request_3_317.mjs:25:86)\r\n    at anchor (file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/check_cisco_rf_request_3_317.mjs:30:28)\r\n    at checkCiscoRF (file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/check_cisco_rf_request_3_317.mjs:32:70)\r\n    at file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/check_cisco_rf_request_3_317.mjs:128:85\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\r\n    at async node:internal/modules/esm/loader:650:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:105:5)\r\n\r\nNode.js v26.13.1\r\n",
+  "hardware_access": false
+}

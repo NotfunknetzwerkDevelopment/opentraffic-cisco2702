@@ -1,0 +1,10 @@
+{
+  "work_milestone": "3.340",
+  "kind": "own stop oracle correction; original and CPU unchanged",
+  "initial_source_sha256": "d5512f9b025c80765b0664478acda9ee1dcb92504fde361a9680e85849ae6ce5",
+  "first_error": "bedingter Defaultstore nur bei synthetischem Bit3",
+  "reason": "Generic run stopped at444C even when its conditional STR was false. The expectation already required the genuine skipped-instruction continuation to4450. Explicitly execute the skipped STR only when the CPU condition is false; active write still stops/fails before IO.",
+  "scope": "runner loop/PC expectation, no ISA change",
+  "original_sources_unchanged": true,
+  "CPU_sources_unchanged": true
+}

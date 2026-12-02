@@ -1,0 +1,828 @@
+{
+  "work_milestone": "3.343",
+  "component": "independent proposed Unicorn A32 production-test scope; no execution claim",
+  "production_ELF": {
+    "path": "build/arm-rx-status-a32-3.342/attempt-b/arm-rx-status.elf",
+    "sha256": "7756756b79b1687ff62b3f1ff727a6f2ca486871134b11a54c482ff714ad5ea3",
+    "entry": 1090519040,
+    "request_bytes": 28,
+    "view_bytes": 20,
+    "request_offsets": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24
+    ],
+    "view_offsets": [
+      0,
+      4,
+      8,
+      12,
+      16
+    ]
+  },
+  "suggested_symbols": {
+    "REQ": 1107296288,
+    "OUT": 1124073504,
+    "SLOT": 1140850705,
+    "COPY": 1157627923,
+    "STACK": 1174405120,
+    "STACK_BYTES": 65536,
+    "SP": 1174470400,
+    "RETURN": 1191182336
+  },
+  "ABI": {
+    "argument_registers": [
+      "r0=Request",
+      "r1=Out",
+      "r2=OutCapacity"
+    ],
+    "return_register": "r0 interpreted as signed32",
+    "seed_and_check_preserved": [
+      "r4",
+      "r5",
+      "r6",
+      "r7",
+      "r8",
+      "r9",
+      "r10",
+      "r11",
+      "r13"
+    ],
+    "seed_LR_to_natural_return": true,
+    "initial_SP_alignment": 8,
+    "NZCV_preservation_claim": false
+  },
+  "memory_oracles": [
+    "Nur eigener produktiver RX-Text; keine Original-Cisco-Instruktionen oder MMIO-Modelle.",
+    "Request/Slot/Kopie und umgebende Guardbytes vor/nach unveraendert; Ausgabe samt ganzem reserviertem Tail und Guards vergleichen.",
+    "Slot- und Kopiedaten byteweise genau einmal an den angegebenen Offsets lesen; Requestzugriffe nur innerhalb der erlaubten4Byte-Felder. Reihenfolge zusaetzlich aufzeichnen, ohne eine allgemeine C-Auswertungsreihenfolge zu behaupten.",
+    "Fehler und NotReady duerfen keine Ausgabe-Stores ausfuehren; Erfolg schreibt nur die20Viewbytes. Stackstores bleiben im eigenen Stackfenster, SP wird wiederhergestellt.",
+    "uc_emu_start normal bis zur natuerlichen LR-Rueckkehr; kein Ergebnispreset, kein Helperersatz und kein vorgezogenes Schreiben vonPC=RETURN. Instruktions- und Zeitbudget sind nur Softwarewaechter.",
+    "Numerischer arm_frame und arm_copy_base sind Metadaten und werden nicht als Engine-Speicher gemappt. Auch das hohe Zweibytefenster nutzt ausschliesslich den niedrigen expliziten CPU-Kopiepuffer.",
+    "Aliasfaelle pruefen unveraenderte Ausgangsbytes nach vollstaendiger Fallvorbereitung; keine nachtraegliche Snapshotannahme ueber absichtlich ueberlappende Initialisierungen.",
+    "Request manuell als sieben LittleEndian32-Woerter packen; native Win64-Pointerstructs sind nicht das28Byte-ARM-Layout.",
+    "SP/LR/PC ueber ihre ausdruecklichen ARM-Registernamen verwenden, nicht UC_ARM_REG_R0+13/+14/+15. Normaler READ-Hook beobachtet Zugriffsversuche vor Protection-/Unmapped-Pruefungen; Read-value-Parameter nicht als gelesenen Wert auslegen."
+  ],
+  "vectors": [
+    {
+      "name": "fields-match-128",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 128,
+        "status_word": 2685405189,
+        "arm_frame": 1627389952,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 1627390048,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0
+      },
+      "expected": {
+        "signed_r0": 0,
+        "view_words_LE": [
+          2685405189,
+          1627389952,
+          128,
+          128,
+          0
+        ],
+        "whole_output_preserved": false,
+        "success_unused_output_tail_preserved": true,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "frame_copy_byte_read_offsets": [
+          0,
+          1
+        ],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "no_output_write_on_error": false
+      },
+      "case_id": 1,
+      "case_key": "U343-01"
+    },
+    {
+      "name": "fields-match-zero",
+      "input": {
+        "descriptor_length": 0,
+        "frame_length": 0,
+        "status_word": 2685403141,
+        "arm_frame": 1627389952,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 1627390048,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0
+      },
+      "expected": {
+        "signed_r0": 0,
+        "view_words_LE": [
+          2685403141,
+          1627389952,
+          0,
+          0,
+          0
+        ],
+        "whole_output_preserved": false,
+        "success_unused_output_tail_preserved": true,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "frame_copy_byte_read_offsets": [
+          0,
+          1
+        ],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "no_output_write_on_error": false
+      },
+      "case_id": 2,
+      "case_key": "U343-02"
+    },
+    {
+      "name": "fields-match-limit-8192-two-byte-copy",
+      "input": {
+        "descriptor_length": 8192,
+        "frame_length": 8192,
+        "status_word": 2685534213,
+        "arm_frame": 1627389952,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 1627390048,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0
+      },
+      "expected": {
+        "signed_r0": 0,
+        "view_words_LE": [
+          2685534213,
+          1627389952,
+          8192,
+          8192,
+          0
+        ],
+        "whole_output_preserved": false,
+        "success_unused_output_tail_preserved": true,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "frame_copy_byte_read_offsets": [
+          0,
+          1
+        ],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "no_output_write_on_error": false
+      },
+      "case_id": 3,
+      "case_key": "U343-03"
+    },
+    {
+      "name": "not-ready-only-four-bytes-ignores-all-frame-fields",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 128,
+        "status_word": 2684356613,
+        "arm_frame": 1627389952,
+        "slot_capacity": 4,
+        "slot_bytes": 4,
+        "frame_capacity": 4294967295,
+        "frame_bytes": 4294967295,
+        "arm_copy_base": 4294967295,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0,
+        "frame_copy_override": 4294967295
+      },
+      "expected": {
+        "signed_r0": 1,
+        "view_words_LE": null,
+        "whole_output_preserved": true,
+        "success_unused_output_tail_preserved": false,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "frame_copy_byte_read_offsets": [],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8
+        ],
+        "no_output_write_on_error": true
+      },
+      "case_id": 4,
+      "case_key": "U343-04"
+    },
+    {
+      "name": "limit-mismatch-8193-after-frame-read",
+      "input": {
+        "descriptor_length": 8193,
+        "frame_length": 8193,
+        "status_word": 2685534229,
+        "arm_frame": 1627389952,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 1627390048,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0
+      },
+      "expected": {
+        "signed_r0": -1008,
+        "view_words_LE": null,
+        "whole_output_preserved": true,
+        "success_unused_output_tail_preserved": false,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "frame_copy_byte_read_offsets": [
+          0,
+          1
+        ],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "no_output_write_on_error": true
+      },
+      "case_id": 5,
+      "case_key": "U343-05"
+    },
+    {
+      "name": "length-mismatch-128-vs129",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 129,
+        "status_word": 2685405189,
+        "arm_frame": 1627389952,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 1627390048,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0
+      },
+      "expected": {
+        "signed_r0": -1008,
+        "view_words_LE": null,
+        "whole_output_preserved": true,
+        "success_unused_output_tail_preserved": false,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "frame_copy_byte_read_offsets": [
+          0,
+          1
+        ],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "no_output_write_on_error": true
+      },
+      "case_id": 6,
+      "case_key": "U343-06"
+    },
+    {
+      "name": "numeric-frame-zero",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 128,
+        "status_word": 2685405189,
+        "arm_frame": 0,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 96,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0
+      },
+      "expected": {
+        "signed_r0": 0,
+        "view_words_LE": [
+          2685405189,
+          0,
+          128,
+          128,
+          0
+        ],
+        "whole_output_preserved": false,
+        "success_unused_output_tail_preserved": true,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "frame_copy_byte_read_offsets": [
+          0,
+          1
+        ],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "no_output_write_on_error": false
+      },
+      "case_id": 7,
+      "case_key": "U343-07"
+    },
+    {
+      "name": "numeric-last-two-byte-window",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 128,
+        "status_word": 2685405189,
+        "arm_frame": 4294967198,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 4294967294,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0
+      },
+      "expected": {
+        "signed_r0": 0,
+        "view_words_LE": [
+          2685405189,
+          4294967198,
+          128,
+          128,
+          0
+        ],
+        "whole_output_preserved": false,
+        "success_unused_output_tail_preserved": true,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "frame_copy_byte_read_offsets": [
+          0,
+          1
+        ],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "no_output_write_on_error": false
+      },
+      "case_id": 8,
+      "case_key": "U343-08"
+    },
+    {
+      "name": "length-copy-offset-one-with-odd-CPU-copy",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 128,
+        "status_word": 2685405189,
+        "arm_frame": 1627389952,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 3,
+        "frame_bytes": 3,
+        "arm_copy_base": 1627390047,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 1
+      },
+      "expected": {
+        "signed_r0": 0,
+        "view_words_LE": [
+          2685405189,
+          1627389952,
+          128,
+          128,
+          1
+        ],
+        "whole_output_preserved": false,
+        "success_unused_output_tail_preserved": true,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "frame_copy_byte_read_offsets": [
+          1,
+          2
+        ],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "no_output_write_on_error": false
+      },
+      "case_id": 9,
+      "case_key": "U343-09"
+    },
+    {
+      "name": "only-one-valid-byte-despite-two-byte-capacity",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 128,
+        "status_word": 2685405189,
+        "arm_frame": 1627389952,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 1,
+        "arm_copy_base": 1627390048,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0
+      },
+      "expected": {
+        "signed_r0": -1007,
+        "view_words_LE": null,
+        "whole_output_preserved": true,
+        "success_unused_output_tail_preserved": false,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "frame_copy_byte_read_offsets": [],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "no_output_write_on_error": true
+      },
+      "case_id": 10,
+      "case_key": "U343-10"
+    },
+    {
+      "name": "numeric-frame-plus60-wrap",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 128,
+        "status_word": 2685405189,
+        "arm_frame": 4294967200,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 1627390048,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0
+      },
+      "expected": {
+        "signed_r0": -1001,
+        "view_words_LE": null,
+        "whole_output_preserved": true,
+        "success_unused_output_tail_preserved": false,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "frame_copy_byte_read_offsets": [],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "no_output_write_on_error": true
+      },
+      "case_id": 11,
+      "case_key": "U343-11"
+    },
+    {
+      "name": "numeric-window-end-wrap",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 128,
+        "status_word": 2685405189,
+        "arm_frame": 1627389952,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 4294967295,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0
+      },
+      "expected": {
+        "signed_r0": -1001,
+        "view_words_LE": null,
+        "whole_output_preserved": true,
+        "success_unused_output_tail_preserved": false,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "frame_copy_byte_read_offsets": [],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "no_output_write_on_error": true
+      },
+      "case_id": 12,
+      "case_key": "U343-12"
+    },
+    {
+      "name": "output-capacity19",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 128,
+        "status_word": 2685405189,
+        "arm_frame": 1627389952,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 1627390048,
+        "out_capacity": 19,
+        "copy_prefix_bytes": 0
+      },
+      "expected": {
+        "signed_r0": -1006,
+        "view_words_LE": null,
+        "whole_output_preserved": true,
+        "success_unused_output_tail_preserved": false,
+        "slot_byte_read_offsets": [],
+        "frame_copy_byte_read_offsets": [],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8
+        ],
+        "no_output_write_on_error": true
+      },
+      "case_id": 13,
+      "case_key": "U343-13"
+    },
+    {
+      "name": "slot-aliases-unused-output-tail",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 128,
+        "status_word": 2685405189,
+        "arm_frame": 1627389952,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 1627390048,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0,
+        "slot_pointer_symbol": "OUT+20"
+      },
+      "expected": {
+        "signed_r0": -1003,
+        "view_words_LE": null,
+        "whole_output_preserved": true,
+        "success_unused_output_tail_preserved": false,
+        "slot_byte_read_offsets": [],
+        "frame_copy_byte_read_offsets": [],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8
+        ],
+        "no_output_write_on_error": true
+      },
+      "case_id": 14,
+      "case_key": "U343-14"
+    },
+    {
+      "name": "null-request",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 128,
+        "status_word": 2685405189,
+        "arm_frame": 1627389952,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 1627390048,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0,
+        "request_pointer_override": 0
+      },
+      "expected": {
+        "signed_r0": -1000,
+        "view_words_LE": null,
+        "whole_output_preserved": true,
+        "success_unused_output_tail_preserved": false,
+        "slot_byte_read_offsets": [],
+        "frame_copy_byte_read_offsets": [],
+        "permitted_request_word_offsets": [],
+        "no_output_write_on_error": true
+      },
+      "case_id": 15,
+      "case_key": "U343-15"
+    },
+    {
+      "name": "frame-copy-aliases-unused-output-tail",
+      "input": {
+        "descriptor_length": 128,
+        "frame_length": 128,
+        "status_word": 2685405189,
+        "arm_frame": 1627389952,
+        "slot_capacity": 8,
+        "slot_bytes": 8,
+        "frame_capacity": 2,
+        "frame_bytes": 2,
+        "arm_copy_base": 1627390048,
+        "out_capacity": 28,
+        "copy_prefix_bytes": 0,
+        "frame_copy_symbol": "OUT+20"
+      },
+      "expected": {
+        "signed_r0": -1003,
+        "view_words_LE": null,
+        "whole_output_preserved": true,
+        "success_unused_output_tail_preserved": false,
+        "slot_byte_read_offsets": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "frame_copy_byte_read_offsets": [],
+        "permitted_request_word_offsets": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "no_output_write_on_error": true
+      },
+      "case_id": 16,
+      "case_key": "U343-16"
+    }
+  ],
+  "hardware_access": false,
+  "third_party_bytes_copied_or_published": false,
+  "ARM_execution_performed_by_this_plan": false,
+  "official_Unicorn_headers": {
+    "root": "private/tools/unicorn-2.1.4/core/include/unicorn",
+    "files": {
+      "unicorn.h": "0414b3948a8bdd3f28451f7f2ae03b5c790d08ea93e6e02b2e4db19a0de49507",
+      "arm.h": "7746a8a6714ddfce7036a3d41c4d26c59b3edaf532458f8a8a35127eb61b0381"
+    },
+    "symbolic_API": [
+      "UC_ARCH_ARM",
+      "UC_MODE_ARM",
+      "UC_MODE_LITTLE_ENDIAN",
+      "UC_CPU_ARM_CORTEX_A7",
+      "uc_ctl_set_cpu_model",
+      "uc_ctl_get_cpu_model",
+      "UC_HOOK_CODE",
+      "UC_HOOK_MEM_READ",
+      "UC_HOOK_MEM_WRITE",
+      "UC_HOOK_MEM_INVALID",
+      "UC_ARM_REG_R0",
+      "UC_ARM_REG_R4",
+      "UC_ARM_REG_R11",
+      "UC_ARM_REG_SP",
+      "UC_ARM_REG_LR",
+      "UC_ARM_REG_PC",
+      "UC_ARM_REG_CPSR"
+    ],
+    "numeric_enum_guesses": false,
+    "A5_model_in_header": false
+  }
+}
