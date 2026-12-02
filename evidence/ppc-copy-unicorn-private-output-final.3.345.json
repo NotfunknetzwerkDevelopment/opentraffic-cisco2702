@@ -1,0 +1,180 @@
+{
+  "work_milestone": "3.345",
+  "ok": true,
+  "kind": "bounded_independent_PPC_instruction_oracle",
+  "source_sha256": {
+    "src/analysis/unicorn_ppc_copy_3_345.c": "97421dfbf8f5647226caa55d734fac2ba6774777e67374d4110d508915d4407a",
+    "src/analysis/run_unicorn_ppc_copy_3_345.mjs": "38462dfbbbdfdf768883c31cd2e6bf2451f5c43f360a8ee387b69169f5e9e1cb"
+  },
+  "original": {
+    "bytes": 44866296,
+    "sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+    "FILE_to_code_VA_addend": 16789504
+  },
+  "dependencies": {
+    "Zig_0_13_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "Unicorn_2_1_4_DLL": {
+      "bytes": 9598976,
+      "sha256": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1"
+    },
+    "private_headers_sha256": {
+      "arm.h": "7746a8a6714ddfce7036a3d41c4d26c59b3edaf532458f8a8a35127eb61b0381",
+      "arm64.h": "a0f19ff95563eb45ec1b78dfd759e1b23ac19ee562ee8554a5270bb53144621c",
+      "m68k.h": "1647203eb80ee34891ff7ec217e3d2b6b1b14532df32d33e75a5738b546050b1",
+      "mips.h": "e3aa91f7c2aeda746abfe1fb44e4de3cbe866517a478f1acc7739b7e6474754d",
+      "platform.h": "a1b9ae7e9384ad18942b7abaaaf62d51d604e3722753d7e20dd1b82b1eb00b9f",
+      "ppc.h": "402f7db37c4a4f8b90c5e2f80b85dee031d814b37aed7c5a671a601f4a42a80c",
+      "riscv.h": "313cf8db927aa8501496ff5c89fffc2a690837fe394a25d7dcbd7d4caafa7e64",
+      "s390x.h": "591db40b7c93b1584da3b93a98ccc01ef2df89c9be3c3d348721b8cccff187c8",
+      "sparc.h": "4f4ffd28c02be0fe1f18695f755b8a5964d07d563c5f32156c716acf69e96bc5",
+      "tricore.h": "4a6baa756c91c2ef74813d95800d556e89b133a860ea6970160332f32aaa3fab",
+      "unicorn.h": "0414b3948a8bdd3f28451f7f2ae03b5c790d08ea93e6e02b2e4db19a0de49507",
+      "x86.h": "dd75a7680a5552717a4abe559c10f5b805f7c68ae6f2be9729387f2300860c0f"
+    },
+    "download_or_install": false
+  },
+  "llvm_roundtrip": {
+    "method": "Eigene Feldhypothesen, unabhaengig durch gepinnten LLVM-Assembler bytegleich geprueft; kein allgemeiner Disassembler.",
+    "ranges": [
+      {
+        "FILE_start": 3150612,
+        "FILE_end": 3150740,
+        "sha256": "8606d077a9aa54e532a22c5f2682436396b3795730206e633d399543efb03efb"
+      },
+      {
+        "FILE_start": 3161516,
+        "FILE_end": 3161644,
+        "sha256": "d90059515a79431b49b1d0d5b68a294f956c9f051a584c122d56d96b08f6b8cb"
+      },
+      {
+        "FILE_start": 3163400,
+        "FILE_end": 3163528,
+        "sha256": "775549703d4018599757476540124c18255a401439d2583849dea36496f4784c"
+      },
+      {
+        "FILE_start": 3167756,
+        "FILE_end": 3168396,
+        "sha256": "eb28ba75c65bf649f4237636ff4631b739870f31bf7e6411ba3343d4510a2fa3"
+      }
+    ],
+    "selected_words": 256,
+    "exact_matches": 256,
+    "mismatches": 0,
+    "assembled_text_sha256": "b2b53f1a31aad8cda4d37a14af2b475903e380da33ac58a67421b981c9e39660",
+    "expected_original_words_sha256": "b2b53f1a31aad8cda4d37a14af2b475903e380da33ac58a67421b981c9e39660",
+    "private_generated_assembly_sha256": "dd1e98e5a4ff8afa47a6d173bff983588d61b30a8ffd672e56047c4aaf437042",
+    "private_object_sha256": "5bdcb943268c350acbf2a35ceafae52b8e698238b6b1c003dcac43b6c97c4c99"
+  },
+  "independent_execution": {
+    "api_version": 33621247,
+    "CPU_enum": 92,
+    "MSR": 0,
+    "branch_cases": [
+      {
+        "case": 0,
+        "same_packet": true,
+        "source_lt_dest": true,
+        "stop_FILE": 3168104,
+        "CR4_nibble": 2,
+        "PCs_FILE": [
+          3168080,
+          3168084,
+          3168088,
+          3168092,
+          3168096,
+          3168100,
+          3168104
+        ]
+      },
+      {
+        "case": 1,
+        "same_packet": true,
+        "source_lt_dest": false,
+        "stop_FILE": 3168124,
+        "CR4_nibble": 2,
+        "PCs_FILE": [
+          3168080,
+          3168084,
+          3168088,
+          3168112,
+          3168116,
+          3168120,
+          3168124
+        ]
+      },
+      {
+        "case": 2,
+        "same_packet": false,
+        "source_lt_dest": true,
+        "stop_FILE": 3168124,
+        "CR4_nibble": 8,
+        "PCs_FILE": [
+          3168080,
+          3168112,
+          3168116,
+          3168120,
+          3168124
+        ]
+      }
+    ],
+    "pointer_cases": [
+      {
+        "case": 0,
+        "steps": 67,
+        "read_bytes": 40,
+        "write_bytes": 40,
+        "pointer_fields": 10,
+        "whole_RAM_oracle": true
+      },
+      {
+        "case": 1,
+        "steps": 67,
+        "read_bytes": 40,
+        "write_bytes": 40,
+        "pointer_fields": 10,
+        "whole_RAM_oracle": true
+      },
+      {
+        "case": 2,
+        "steps": 67,
+        "read_bytes": 40,
+        "write_bytes": 40,
+        "pointer_fields": 10,
+        "whole_RAM_oracle": true
+      }
+    ],
+    "register_API_32bit": true,
+    "assertions": 80,
+    "hardware": false,
+    "copy_helpers_executed": false,
+    "private_page_sha256": "14db623cafccc141b80520b6fde887534cbb16345c77bd0c815ba9acf59e47ea",
+    "own_Windows_host_EXE_sha256": "dda666aab72596bd7c0b91b7a5ebf1c3c3ca9b0fde092d83cb56bf3a4d5b468f"
+  },
+  "limits": [
+    "Original cmpw FILE3056E4 und Auswahl ab305750 sind getrennte Phasen; Helfer dazwischen bleiben unausgefuehrt.",
+    "Vor BL305768 und BL30577C angehalten: Hook-PCs enthalten die nicht ausgefuehrte Aufrufinstruktion. Keine Copyhelper- oder Vollfunktions-/Allocator-Ausfuehrung.",
+    "Pointerphase305780..30588C: je67 tatsaechliche Instruktionen,10Loads/10Stores und ganze synthetische4KiB-Quell-/Zielorakel.",
+    "Unicorn-E500V2_V22/MSR0 ist ein Software-Testprofil. Kein Live-IOS-/MMU-/IRQ-/Cache-/DMA-/Hardware-/RF-Vertrag.",
+    "Dieser eigene Windows-Pruefhost ist kein AP-Bootimage und kein Ersatz fuer eine exklusive native RX-Kopie."
+  ],
+  "reproduction": {
+    "runner": "src/analysis/run_unicorn_ppc_copy_3_345.mjs",
+    "arguments": [
+      "--original",
+      "LOCAL_PINNED_ORIGINAL",
+      "--zig",
+      "LOCAL_PINNED_ZIG",
+      "--unicorn-dir",
+      "PRIVATE_PINNED_UNICORN_STAGE",
+      "--out",
+      "private/work/unicorn-ppc-copy-3.345/NEW_ATTEMPT",
+      "--report",
+      "evidence/NEW_REPORT.3.345.json"
+    ],
+    "private_dependency_staging": "src/analysis/stage_unicorn_3_343.mjs",
+    "native_execution": "nur eigener Windows-Pruefhost und Unicorn-Gastabschnitte",
+    "private_generated_files": true,
+    "output_boundary": "Neue Unterordner unter Projekt/private/work/unicorn-ppc-copy-3.345; physischer Vorfahr unter Projekt/private. In der versionierten.gitignore ist /private/ ausgeschlossen."
+  },
+  "public_original_or_vendor_bytes": false
+}

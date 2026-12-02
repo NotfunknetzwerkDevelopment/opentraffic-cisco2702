@@ -1,0 +1,66 @@
+{
+  "work_milestone": "3.345",
+  "reviewed": true,
+  "kind": "Eigene enge Oraclekorrektur und anschliessende reproducible Promotion, keine Original-/Engineaenderung",
+  "preserved_initial": [
+    {
+      "path": "evidence/packet-copy-before-AC-oracle-fix.3.345.mjs.snapshot",
+      "bytes": 7441,
+      "sha256": "49447542de2c3ba09a8dd393dc56cc72fe69863d1ef2191550ebfcb9fa85bc57"
+    },
+    {
+      "path": "evidence/packet-copy-initial-oracle-failure.3.345.json",
+      "bytes": 1107,
+      "sha256": "a8b5ae706028a85c5e6943977eeee718bd598c12fb58aca7a6389625ac30ab9c"
+    }
+  ],
+  "error": "Die erste eigene WholePacketoracle erhielt irrtuemlich das gesamte Targethalbwort+0xAC. Das Original maskiert es beiFILE304570 aufBit0 und schreibt erst diesen Wert zurueck.",
+  "correction": "Nur erwartete eigene Zielbytes wurden vonC3C3 auf0001 korrigiert. Der erste Originalruecklauf kopierte bereits64 korrekte Bodybytes und hielt ABI sowie Sourcepacket ein.",
+  "numerical_anchor": {
+    "FILE_hex": "304570",
+    "word_hex": "57BD07FE",
+    "meaning": "RLWINM r29,r29,0,31,31"
+  },
+  "later_bounded_quality_changes": [
+    "Ein eigener koharenter Standardcallerpoststate H84/Pool8C44/q4/Headroom16C/ReqAlloc300 statt nur generischer Postallocatorzahlen",
+    "GrenzpointerP04/P0C im bestehenden Destclampfall; kein zusaetzlicher Fall",
+    "DirekteBody-Destargumentpruefung plus8Assertions",
+    "Nichtnullige44/1B4-/Resetfelder im bestehenden Normalfall statt ausschliesslich Nullmetadaten"
+  ],
+  "private_first_stable_scope": {
+    "source_sha256": "b691f04a07eb1fb8610a8c9a038274b63e7c2176cdb9fe7a39372c5cf10d6d60",
+    "report_sha256": "990f9795f76c4f0b15618618ff941cccecfbe81796784238b51e2820c7b076f0",
+    "cases": 10,
+    "assertions": 176,
+    "steps": 6641,
+    "independently_reproduced_byte_identical": true
+  },
+  "final_public_source": {
+    "path": "src/analysis/check_packet_copy_3_345.mjs",
+    "sha256": "c6800f53ac6eedf803f9d391e5a6ff30c55a576d486fe84bf19a0790a5871037"
+  },
+  "final_public_report": {
+    "path": "evidence/packet-copy-final.3.345.json",
+    "sha256": "07f5025081e52c628d8dc65d6f4697e3803ac9968f7fc17b3cef319a303b7da7",
+    "cases": 10,
+    "assertions": 184,
+    "steps": 6641
+  },
+  "final_independent_review": {
+    "reviewer": "model_test_review",
+    "private_report_sha256": "2dd9e5c4995fed06bf18d7c762bfbb12d60bc93e9ae86a5ec0169c613878650a",
+    "identical_except_created_utc": true,
+    "CLI_rejection_checks": 2,
+    "open_findings": []
+  },
+  "limits": [
+    "Enge Softwarecopyfaelle mit eigenen Postallocatorobjekten; Source4A8/4AC=0 und P80=0 als Nutzpfadbedingungen",
+    "KeineAllokatorrueckgabe, globaleHeap-Nichtaliasgarantie, Format/FCS, Quellgeneration, Live-Lease oderCache-/DMA-Sichtbarkeit bewiesen",
+    "Clamps/Poolinkonsistenzen, verschiedenePsmitBackingalias, PastEnd/Wrap sind ausdrueckliche Gegenkontrollen, keinOriginal-Livefehlernachweis"
+  ],
+  "old_C_or_engine_files_changed": false,
+  "private_initial_files_overwritten": false,
+  "original_binary_or_private_capture_bytes_included": false,
+  "hardware_access": false,
+  "network_access": false
+}

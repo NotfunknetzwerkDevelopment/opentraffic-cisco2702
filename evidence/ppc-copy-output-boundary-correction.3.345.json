@@ -1,0 +1,45 @@
+{
+  "work_milestone": "3.345",
+  "kind": "reproduction_output_boundary_correction",
+  "finding": "Der erste neue Runner erlaubte Originalteilseite, erzeugten Assembler, Objekt und Caches unter build. Das aktuelle Arbeitsverzeichnis ignoriert build nur durch lokale .git/info/exclude; die versionierte .gitignore garantiert dies in einem frischen Checkout nicht.",
+  "correction": "Neue Ausgabeordner sind zwingend unter Projekt/private/work/unicorn-ppc-copy-3.345 anzulegen. Auch der reale bestehende Vorfahr muss unter Projekt/private liegen. Diese Grenze wird vor dem Lesen des Originals und vor Dateierzeugung geprueft. Die versionierte .gitignore schliesst /private/ aus.",
+  "before": {
+    "preserved_runner_snapshot": "evidence/ppc-copy-runner-before-private-output.3.345.mjs.snapshot",
+    "runner_sha256": "f635c589ed15cdcdfb224cbefcc464170f8e96747adf381b5357aebf3cb135d9",
+    "preserved_report": "evidence/ppc-copy-unicorn-final.3.345.json",
+    "report_sha256": "9b957ab7bec3bdf523b314375c8332ca4c9a78d267538e41048fc39f69af86bf",
+    "locally_ignored_original_outputs_remain_private": true
+  },
+  "after": {
+    "runner": "src/analysis/run_unicorn_ppc_copy_3_345.mjs",
+    "runner_sha256": "38462dfbbbdfdf768883c31cd2e6bf2451f5c43f360a8ee387b69169f5e9e1cb",
+    "report": "evidence/ppc-copy-unicorn-private-output-final.3.345.json",
+    "report_sha256": "5332e7b16806824c5081804de55e0b315d305f589a03c2538cabd86294db24f8",
+    "fresh_C_assertions": 80,
+    "fresh_C_cases": 6,
+    "fresh_LLVM_exact_original_words": 256
+  },
+  "unchanged": {
+    "own_C_source_sha256": "97421dfbf8f5647226caa55d734fac2ba6774777e67374d4110d508915d4407a",
+    "private_original_page_sha256": "14db623cafccc141b80520b6fde887534cbb16345c77bd0c815ba9acf59e47ea",
+    "all_numeric_C_outputs_and_PC_traces_equal": true,
+    "all_LLVM_word_matches_and_assembled_text_hash_equal": true,
+    "guest_code_or_execution_contract_changed": false,
+    "frozen_gitignore_changed": false
+  },
+  "negative_controls": {
+    "own_assertions": 19,
+    "fresh_minimal_repository_with_versioned_gitignore": true,
+    "global_excludes_replaced_by_empty_test_file": true,
+    "old_build_ASM_not_ignored_in_fresh_repository": true,
+    "old_build_output_rejected_before_missing_Original_path_is_read": true,
+    "all_private_ASM_object_page_cache_temp_classes_ignored": true,
+    "missing_input_creates_no_output": true,
+    "existing_private_output_preserved": true,
+    "private_review_sha256": "52ba40c79c54a1b6b0fe9d5ae0b21f2404423d4f02550d12a091f15294ad779d"
+  },
+  "artifact_hash_scope": "Der erneute Windows-Hostbuild und das LLVM-Objekt haben unterschiedliche Dateihashes; fuer diese Pfadkorrektur wird keine bytegleiche Host-EXE-/Objekt-Reproduzierbarkeit behauptet. C-Gastergebnisse, Gastseite und assemblierte Textbytes stimmen ueberein.",
+  "old_private_probe_sources_and_failure_metadata_preserved": true,
+  "published_original_or_vendor_bytes": false,
+  "hardware_or_network": false
+}

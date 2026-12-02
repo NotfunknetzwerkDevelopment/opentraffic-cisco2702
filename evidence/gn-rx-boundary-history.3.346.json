@@ -1,0 +1,46 @@
+{
+  "kind": "Gezielte Erweiterung des Produktionsorakels; kein C-Fehler",
+  "work_milestone": "3.346",
+  "created_utc": "2026-12-02T19:40:04.573Z",
+  "old_report": {
+    "path": "evidence/gn-shb-rx-final.3.346.json",
+    "sha256": "947bec679d14138197b3c41b8fbe8604eacb6033897fe28ba8c9089d9fbfe27b",
+    "status": "historischer bestandener Erstlauf; damaliger Runner im Snapshot erhalten",
+    "production_cases": 33,
+    "observer_assertions": 173,
+    "production_model_steps": 2422
+  },
+  "preserved_runner": {
+    "path": "evidence/gn-rx-runner-before-boundary.3.346.mjs.snapshot",
+    "sha256": "2b6cfc57d46a547df26f84634d437b2d277dd85696e4ed502854cc8d7e74a813",
+    "matches_old_report": true
+  },
+  "current_report": {
+    "path": "evidence/gn-shb-rx-boundary-final.3.346.json",
+    "sha256": "02250ead7b08b9bf950d0e11445a66449ced90eac91fb6c7d44c98e2c19a5acc",
+    "status": "aktueller Schlusslauf",
+    "production_cases": 35,
+    "observer_assertions": 218,
+    "production_model_steps": 2526
+  },
+  "new_runner": {
+    "path": "src/analysis/run_gn_shb_rx_3_346.mjs",
+    "sha256": "1a64beeea61d6d04919bb6419e9872762a588a56d7e032544dc6f77c959ab02d"
+  },
+  "changes": [
+    "Zusaetzlicher Produktionsfall n12/RHL2/MHL1: HOPS vor SHB-Truncation.",
+    "Bestehender PL3/n43-Fall nun mit explizitem NoRead>=36-Orakel.",
+    "Zusaetzlicher unalignedOut/cap67-Fall: ALIGNMENT vor CAPACITY.",
+    "Alle Produktionsfaelle pruefen jetzt auch fehlende Outputreads."
+  ],
+  "C_or_header_changes": false,
+  "C_or_header_hashes": {
+    "c": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b",
+    "h": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0"
+  },
+  "production_ELF_unchanged": true,
+  "production_ELF_sha256": "43a5dd8dec7357e7febfdb4bd492a025a56d15ad6fcdfb07f57712c9de8400a4",
+  "first_run_failed": false,
+  "engine_changed": false,
+  "hardware_access": false
+}
