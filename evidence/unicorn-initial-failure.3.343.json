@@ -1,0 +1,59 @@
+{
+  "ok": false,
+  "error": "fields-match-128 r4-r11/SP/User-ARM-LE",
+  "source_sha256": {
+    "src/analysis/unicorn_arm_status_3_343.c": "d467ea2bd5c412b43b703fa41d4b27e4214a639549d930830b387474b5ea4d9b",
+    "src/analysis/run_arm_rx_status_unicorn_3_343.mjs": "06da861f30a2130b5d23c5557b2423a3769f73f58ecf52196c85ab86f3ac0678",
+    "src/analysis/arm_rx_status_vectors_3_343.json": "9260785ad6072bedf676bac939c6828df8c34ec0af79bd806d8e2ed2ae724ef2",
+    "src/rx/notfunk_arm_rx_status.c": "f9c8b620aaacb111fa8071cca613da695b8572f0a4df5980891e44211c154ab6",
+    "src/rx/notfunk_arm_rx_status.h": "5500b5105c2dbd25db9fb3cbbd3898daf15acd5c0968aae87f0b9c8d2f77746d"
+  },
+  "commands": [
+    {
+      "program": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-std=c11",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\private\\tools\\unicorn-2.1.4\\core\\include",
+        "$REPO\\src\\analysis\\unicorn_arm_status_3_343.c",
+        "-lbcrypt",
+        "-o",
+        "$OUT\\unicorn-arm-status.exe"
+      ],
+      "exit": 0,
+      "stderr": ""
+    },
+    {
+      "program": "unicorn-arm-status.exe",
+      "arguments": [
+        "$REPO\\private\\tools\\unicorn-2.1.4\\core\\unicorn.dll",
+        "$OUT\\own-a32-page.bin",
+        "1",
+        "1107296288",
+        "1124073504",
+        "28",
+        "1140850705",
+        "8",
+        "8",
+        "1157627923",
+        "2",
+        "2",
+        "1627390048",
+        "2685405189",
+        "1627389952",
+        "128",
+        "1157627923",
+        "2000"
+      ],
+      "exit": 0,
+      "stderr": ""
+    }
+  ]
+}

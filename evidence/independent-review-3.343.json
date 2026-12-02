@@ -1,0 +1,42 @@
+{
+  "work_milestone": "3.343",
+  "created_utc": "2026-12-02T18:31:58.877Z",
+  "review_reports": [
+    {
+      "path": "evidence/arm-rx-status-ppc-review.3.342.json",
+      "bytes": 2907,
+      "sha256": "7a2c795365ef381d00974d4f7b0cb0e1a13d7aed1226524b36bfe67167d94370"
+    },
+    {
+      "path": "evidence/arm-rx-status-rx-review.3.342.json",
+      "bytes": 4787,
+      "sha256": "37dd1cd799e912e9b227ca9e1192d50d1ca7d34d98cd249bff41f9118a0994d6"
+    },
+    {
+      "path": "evidence/arm-rx-status-unicorn-final.3.343.json",
+      "bytes": 176087,
+      "sha256": "36750fbd3dd3f7f13b920351662c787df7e8aa6ceb27337ab84ba423a126595c"
+    },
+    {
+      "path": "evidence/unicorn-independent-review.3.343.json",
+      "bytes": 12204,
+      "sha256": "7bd50848a1ffd681f29f81a6a7cfa9a6ba298048e344786c10f8ca2eac77d30d"
+    },
+    {
+      "path": "evidence/unicorn-radio-scope-review.3.343.json",
+      "bytes": 5828,
+      "sha256": "249e5b26a2ce47ec41b76b2a95a6e9c99516f8fd4601f0a803cac30aac8e4870"
+    },
+    {
+      "path": "evidence/unicorn-staging-review.3.343.json",
+      "bytes": 4802,
+      "sha256": "208575f675e5b55683860cc73eee3cc74b879370fe9f53a0d065e704ae8b5f44"
+    }
+  ],
+  "current_source_bindings_checked": 51,
+  "independent_Unicorn_build_and_run": true,
+  "full_result_equality_except_created_utc": true,
+  "open_findings": [],
+  "hardware_test": false,
+  "radio_receiver_proven": false
+}

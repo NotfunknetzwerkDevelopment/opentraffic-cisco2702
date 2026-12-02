@@ -372,3 +372,10 @@ Es gibt weiterhin keine installierbare funktionsfähige Empfängerfirmware und k
 Zusatzstand 3.341 prüft zwei öffentliche CAM-Beispieldateien gegen unveränderte C-Parser. Ihre Ethernetcontainer bleiben unverändert; das enge GN-Profil weist sie korrekt ab. Zehn separate PDU-Headeroperationen sind unter explizitem Aufruferschema geprüft. Die neue statische RF-Aufrufanalyse klärt weitere Grenzen, keinen vollständigen TX-Sperrvertrag. Für den nächsten echten Funknachweis sind Angaben zur verfügbaren Prüfumgebung angefragt. [Fortsetzungsstand und notwendige Nachweise](RESUME-3.341.md).
 
 47 GN-C-Aufrufe liefern10×HOPS−306 beziehungsweise37×VERSION−302;10 getrennte Headeraufrufe liefern nur freigegebene rohe Headerfelder. Keine GN→PDU-Erfolgskette, keine Capturebyte-/Identitätsausgabe,0TLS-Aufrufe. Weitere RF-Aufrufgrenzen mit54statischenAssertions gebunden. Hardware-, Sendeunterdrückungs-, Frequenz-/Breiten- und Live-DMA-Nachweise bleiben offen.
+
+
+## Eigener nativer ARM-Statusbaustein und unabhängige ISA-Prüfung3.342–3.343
+
+Eigener freestanding C-Decoder für exklusive ARM-RX-Statuskopien ergänzt. Windows/PPC bestehen je92 C-CHECKs;41 Original-ARM/C-Paare und14 zusätzliche C-Schutzfälle bestehen795 Assertions. Der unveränderte Cortex-A5-Zielbuild führt in Unicorns Cortex-A7-Softwaremodell16 Fälle mit247 Assertions und2.511 Instruktionsereignissen aus; ein unabhängiger Neubau reproduziert alle Ergebnisse bis auf den Zeitstempel exakt. Das bestätigt Softwareverhalten, keinen A5-/Cisco-/DMA-/Funkempfang. ARM-Statusslot und Hosttokenring bleiben getrennte Schnittstellen.
+
+258 statische A32-Buildprüfungen; zusätzlicher unabhängiger C-/A32-Review. Das Testwerkzeug wird aus einem gepinnten lokalen offiziellen Wheel ausschließlich in einen neuen privaten Projektordner entpackt:13 identische Dateien,107 unabhängige Stagingassertions einschließlich Abweisungen. Keine Installation oder globale Sicherheitsänderung. Alle60 Gesamtcheckpoints und256 Exporte bleiben erhalten, Originaldateien unverändert. [Vertrag und Belege](ARM-RX-STATUS-3.343.md).

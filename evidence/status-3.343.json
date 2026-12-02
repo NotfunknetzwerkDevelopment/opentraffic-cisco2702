@@ -1,0 +1,35 @@
+{
+  "work_milestone": "3.343",
+  "created_utc": "2026-12-02T18:31:58.877Z",
+  "project_completed": false,
+  "working_installable_receiver": false,
+  "actual_Cisco_RF_packets": 0,
+  "physical_AP_access": false,
+  "ARM_C": {
+    "Windows_PPC_C_checks_each": 92,
+    "parity_pairs": 41,
+    "C_only_guard_cases": 14,
+    "parity_assertions": 795
+  },
+  "Unicorn": {
+    "CPU_model": "Cortex-A7",
+    "production_cases": 16,
+    "harness_controls": 2,
+    "assertions": 247,
+    "guest_instruction_events": 2511,
+    "independent_identical_results_except_timestamp": true,
+    "real_ARM_hardware": false
+  },
+  "passive_TX_suppression_proven": false,
+  "frequency_5900_MHz_proven": false,
+  "bandwidth_10_MHz_proven": false,
+  "live_RX_copy_lease_proven": false,
+  "native_Ethernet_initialization_proven": false,
+  "actual_OpenTraffic_delivery_proven": false,
+  "checkpoints": 60,
+  "export_snapshots": 256,
+  "GitHub_upload_authorized": true,
+  "GitHub_upload_confirmed_here": false,
+  "in_progress_unpublished": "native full-MPDU to PCAPNG and stream C coordinator 3.344",
+  "continuation": "docs/ARM-RX-STATUS-3.343.md"
+}

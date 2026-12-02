@@ -1,0 +1,130 @@
+{
+  "ok": true,
+  "work_milestone": "3.343",
+  "component": "independent review of local pinned Unicorn wheel staging helper",
+  "created_utc": "2026-12-02T18:23:53.173Z",
+  "helper": {
+    "path": "src/analysis/stage_unicorn_3_343.mjs",
+    "sha256": "e3e97e2bd4e5250c1cfc7f3c4f23874f413b8657fb0efeb0e678279852c20845"
+  },
+  "original_extraction_manifest_sha256": "a0edd4db43ffd47b6d9fa0dc6f5455987dad95bc1323020405cfeb3b94674a0c",
+  "wheel_sha256": "c1d53d2416d270cf8a6a6e38c2530ca436494d6c7f4377a03d5eb07b25d8dc27",
+  "assertions": 107,
+  "fresh_staging": {
+    "files_compared": 13,
+    "all_reference_file_bytes_and_hashes_match": true,
+    "files": [
+      {
+        "path": "core/include/unicorn/arm.h",
+        "bytes": 5614,
+        "sha256": "7746a8a6714ddfce7036a3d41c4d26c59b3edaf532458f8a8a35127eb61b0381",
+        "matches_original_bytes_and_hash": true
+      },
+      {
+        "path": "core/include/unicorn/arm64.h",
+        "bytes": 9362,
+        "sha256": "a0f19ff95563eb45ec1b78dfd759e1b23ac19ee562ee8554a5270bb53144621c",
+        "matches_original_bytes_and_hash": true
+      },
+      {
+        "path": "core/include/unicorn/m68k.h",
+        "bytes": 1629,
+        "sha256": "1647203eb80ee34891ff7ec217e3d2b6b1b14532df32d33e75a5738b546050b1",
+        "matches_original_bytes_and_hash": true
+      },
+      {
+        "path": "core/include/unicorn/mips.h",
+        "bytes": 6747,
+        "sha256": "e3aa91f7c2aeda746abfe1fb44e4de3cbe866517a478f1acc7739b7e6474754d",
+        "matches_original_bytes_and_hash": true
+      },
+      {
+        "path": "core/include/unicorn/platform.h",
+        "bytes": 7076,
+        "sha256": "a1b9ae7e9384ad18942b7abaaaf62d51d604e3722753d7e20dd1b82b1eb00b9f",
+        "matches_original_bytes_and_hash": true
+      },
+      {
+        "path": "core/include/unicorn/ppc.h",
+        "bytes": 11225,
+        "sha256": "402f7db37c4a4f8b90c5e2f80b85dee031d814b37aed7c5a671a601f4a42a80c",
+        "matches_original_bytes_and_hash": true
+      },
+      {
+        "path": "core/include/unicorn/riscv.h",
+        "bytes": 9919,
+        "sha256": "313cf8db927aa8501496ff5c89fffc2a690837fe394a25d7dcbd7d4caafa7e64",
+        "matches_original_bytes_and_hash": true
+      },
+      {
+        "path": "core/include/unicorn/s390x.h",
+        "bytes": 4518,
+        "sha256": "591db40b7c93b1584da3b93a98ccc01ef2df89c9be3c3d348721b8cccff187c8",
+        "matches_original_bytes_and_hash": true
+      },
+      {
+        "path": "core/include/unicorn/sparc.h",
+        "bytes": 4227,
+        "sha256": "4f4ffd28c02be0fe1f18695f755b8a5964d07d563c5f32156c716acf69e96bc5",
+        "matches_original_bytes_and_hash": true
+      },
+      {
+        "path": "core/include/unicorn/tricore.h",
+        "bytes": 4146,
+        "sha256": "4a6baa756c91c2ef74813d95800d556e89b133a860ea6970160332f32aaa3fab",
+        "matches_original_bytes_and_hash": true
+      },
+      {
+        "path": "core/include/unicorn/unicorn.h",
+        "bytes": 54032,
+        "sha256": "0414b3948a8bdd3f28451f7f2ae03b5c790d08ea93e6e02b2e4db19a0de49507",
+        "matches_original_bytes_and_hash": true
+      },
+      {
+        "path": "core/include/unicorn/x86.h",
+        "bytes": 41722,
+        "sha256": "dd75a7680a5552717a4abe559c10f5b805f7c68ae6f2be9729387f2300860c0f",
+        "matches_original_bytes_and_hash": true
+      },
+      {
+        "path": "core/unicorn.dll",
+        "bytes": 9598976,
+        "sha256": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1",
+        "matches_original_bytes_and_hash": true
+      }
+    ]
+  },
+  "negative_controls": [
+    {
+      "case": "wrong_archive_SHA",
+      "process_exit": 1,
+      "destination_created": false
+    },
+    {
+      "case": "existing_destination",
+      "process_exit": 1,
+      "existing_files_checked": 14,
+      "contents_and_mtimes_preserved": true
+    },
+    {
+      "case": "destination_outside_private",
+      "process_exit": 1,
+      "destination_created": false
+    }
+  ],
+  "original_private_files_unchanged": true,
+  "helper_source_unchanged": true,
+  "all_test_outputs_inside_project_private": true,
+  "review_scratch_prefix": "private/work/unicorn-staging-independent-3.343-*",
+  "download_or_network": false,
+  "installer_or_global_truststore_change": false,
+  "third_party_native_library_loaded": false,
+  "ARM_emulation_or_AP_access": false,
+  "vendor_file_contents_in_report": false,
+  "review_findings": [],
+  "limits": [
+    "Only the pinned local wheel was positively staged. Malformed ZIP handling is not claimed as a general untrusted archive parser; the SHA gate fixes the input archive.",
+    "Filesystem path checks do not provide a sandbox against concurrent hostile directory replacement.",
+    "Existing destinations are refused; no overwrite, cleanup or recovery installation was performed."
+  ]
+}

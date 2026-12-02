@@ -1,0 +1,94 @@
+{
+  "ok": true,
+  "work_milestone": "3.342",
+  "reviewer": "rx_dma_review",
+  "review_date": "2026-12-02",
+  "record_kind": "Kuratierter numerischer Beleg des bereits abgeschlossenen eigenen Reviews; kein neuer Testlauf",
+  "scope": "Unabhaengiger lesender C-/PPC-Modellreview und statischer A32-Crossbuildreview des eigenen ARM-Statusslotdecoders",
+  "source_sha256": {
+    "src/rx/notfunk_arm_rx_status.c": "f9c8b620aaacb111fa8071cca613da695b8572f0a4df5980891e44211c154ab6",
+    "src/rx/notfunk_arm_rx_status.h": "5500b5105c2dbd25db9fb3cbbd3898daf15acd5c0968aae87f0b9c8d2f77746d",
+    "src/analysis/run_arm_rx_status_a32_3_342.mjs": "9c573091dc6e0c0bbbd9c551a3e5b3afb209a90558def3bc4bc09b6a266c3572",
+    "docs/ARM-RX-STATUS-A32-3.342.md": "5eef0c68b6f10d23e94aaf2f4071d7bf4c43424d62526017d4ebbab119f58eb9"
+  },
+  "pinned_artifacts": [
+    {
+      "path": "build/arm-rx-status-3.342/run-checked/status-production.elf",
+      "bytes": 67076,
+      "sha256": "8850ec162eb7c65dcf0501fd34d45ebdb36b0afef400306c6af0fce94bf3b77a",
+      "entry_symbol": "nf_arm_rx_status_decode",
+      "entry_hex": "40000000"
+    },
+    {
+      "path": "build/arm-rx-status-a32-3.342/attempt-b/arm-rx-status.elf",
+      "bytes": 66948,
+      "sha256": "7756756b79b1687ff62b3f1ff727a6f2ca486871134b11a54c482ff714ad5ea3",
+      "entry_symbol": "nf_arm_rx_status_decode",
+      "entry_hex": "41000000"
+    }
+  ],
+  "author_reports_bound_after_review": [
+    {
+      "path": "evidence/arm-rx-status-final.3.342.json",
+      "bytes": 83099,
+      "sha256": "30224c182dc2bf210e9c5eb6a70d9ef79a03af1dba2cde89d28b7073e2b0d91b"
+    },
+    {
+      "path": "build/arm-rx-status-a32-3.342/attempt-b/a32-build-report.json",
+      "bytes": 27134,
+      "sha256": "f2b1dee0d4db4e52028b32ce74fd9bb0ce3b14badcd642a970f5eeca69f78665"
+    }
+  ],
+  "own_PPC_model_review": {
+    "production_calls": 5,
+    "assertions": 25,
+    "steps": 1025,
+    "case_scope": [
+      "NOT_READY mit vier Slotbytes und absichtlich ungueltigen, ungelesenen Frame-Requestfeldern",
+      "Numerischer Framewert null mit separat gemapptem Laengenfenster bei ARM-Adresse 0x60",
+      "Ungerader numerischer Framewert und ungerade CPU-Bytekopien; nur C-Metadatenvertrag, keine native ARM-LDRH-Aussage",
+      "Numerischer Framewert 0xffffff9e und dreibyte Laengenfenster ab 0xfffffffd, gelesene Bytes bei Offset eins bis einschliesslich 0xffffffff",
+      "Laenge 8193: beide Laengenbytes gelesen, danach Fehler ohne Outputmutation"
+    ],
+    "observed_contracts": [
+      "Ready liest nur die zwei gueltigen Laengenfeldbytes der expliziten CPU-Kopie",
+      "NOT_READY liest keine Frame-Requestfelder und keine Framekopie",
+      "Fuenf numerische Outputwoerter werden nur bei FIELDS_MATCH geschrieben",
+      "Keine Outputveroeffentlichungsreihenfolge und keine atomare Publikation zugesagt"
+    ]
+  },
+  "own_A32_static_review": {
+    "assertions": 978,
+    "builds_or_emulator_runs_performed_by_this_review": 0,
+    "ELF_class": 32,
+    "ELF_endian": "little",
+    "ELF_machine": 40,
+    "ELF_flags_hex": "05000200",
+    "text_bytes": 864,
+    "assembly_instructions": 216,
+    "direct_branches_checked": 42,
+    "all_direct_branches_internal": true,
+    "object_ELF_reassembled_text_identical": true,
+    "text_sha256": "8fb8c82a9366018a6c7fe1857aaa1ad1c32dd12b314cb3479588f485c281bc97",
+    "compiler": "Zig 0.13.0",
+    "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "verified_static_properties": [
+      "A32-Code fuer cortex_a5 mit soft_float und strict_align; gepruefte Flags und Praeprozessormakros",
+      "ELF32-A32/EABI5-Attribute und 32-Bit-C-ABI; Thumb-Faehigkeitsmetadatum ist kein Thumb-Code",
+      "Keine BL/BLX-Aufrufe, undefinierten Bibliothekssymbole, FPU- oder NEON-Instruktionen",
+      "Keine schreibbare LOAD-Spanne; eigene Funktion als C-Einstieg, kein Boot- oder Startupimage",
+      "Oeffentlicher ABI-Einstieg braucht vorbereiteten RAM, Stack und gueltige eigene C-Objekte"
+    ]
+  },
+  "review_boundaries": [
+    "FIELDS_MATCH belegt Feldgleichheit und obere Laengengrenze, keine Frame- oder MPDU-Gueltigkeit",
+    "Ein Zweibyte-Laengenfenster belegt keine vollstaendige Framekopie, auch nicht bei Laenge 8192",
+    "Der C-Metadatenparser ist kein Host-4B-Tokenparser und kein Adapter fuer D+62/D+80",
+    "Eigene Kapazitaets-, Wrap- und Ganzspannenaliaspruefungen werden von Originalpraefixsemantik getrennt",
+    "Keine Hardware-, MMIO-, Cache-, DMA-, Live-Lease-, RF- oder Firmwareausfuehrung durch diesen Review",
+    "Der spaetere Unicorn-Lauf 3.343 ist ein separater Beleg und nicht Teil der 978 statischen Pruefungen"
+  ],
+  "open_findings": [],
+  "source_or_historical_artifacts_modified_by_review": false,
+  "private_or_original_firmware_bytes_included": false
+}

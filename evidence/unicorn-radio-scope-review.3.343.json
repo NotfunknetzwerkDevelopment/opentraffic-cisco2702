@@ -1,0 +1,140 @@
+{
+  "work_milestone": "3.343",
+  "status": "passed_source_review",
+  "reviewer": "marvell_radio_review",
+  "created_utc": "2026-12-02T18:19:24.571Z",
+  "source_sha256": {
+    "src/analysis/unicorn_arm_status_3_343.c": "107fcffc9344c20502e2de1d7df36b6506cabe4bb70e89e8958543986198670d",
+    "src/analysis/run_arm_rx_status_unicorn_3_343.mjs": "81ee6843169053615e10e9a5ee10a89b68f544eaf3aea548e9e0d47065c860d3",
+    "src/analysis/arm_rx_status_vectors_3_343.json": "9260785ad6072bedf676bac939c6828df8c34ec0af79bd806d8e2ed2ae724ef2"
+  },
+  "QA_vectors_equal": true,
+  "own_harness_execution": false,
+  "source_edits_by_reviewer": false,
+  "findings": [
+    {
+      "issue": "JSON final-SP key was G_SP while runner expected SP",
+      "location": "unicorn_arm_status_3_343.c:134 / runner:42",
+      "status": "fixed in current source by author"
+    }
+  ],
+  "confirmed": [
+    "absolute BCrypt-hash-pinned DLL, locked shared-read-only handle through FreeLibrary",
+    "uc_open then first-engine-API CPU_A7 setter and checked getter, official model14",
+    "CPSR set to ARM little-endian user mode before banked SP/LR",
+    "fixed own guest RAM/code/return pages; final RX/R/RW permissions, no RWX",
+    "no device/system/TX mappings or uc_mmio_map function; invalid access callback always false",
+    "host initializes and reads snapshots outside active emulation-hook interval",
+    "request packed as seven LE32 guest words, no native Win64 pointerstruct copied",
+    "JS pins own ELF, ELF32LE/EABI profile, bounded LOAD segments and text SHA"
+  ],
+  "limits": [
+    "This is a read-only source review, not a duplicate runtime pass.",
+    "The own-ELF guarantee is the supported JS runner path. The C executable alone checks its supplied code page length rather than its hash.",
+    "Cortex-A5 is absent from official2.1.4 model enum. SelectedA7 emulation does not establish A5/AP hardware behavior, MMIO, RF or TX suppression."
+  ],
+  "public_review_artifact": true,
+  "independent_review_kind": "read-only source and security-scope review, no reviewer execution",
+  "vendor_bytes_included": false,
+  "authoritative_API": {
+    "distribution": "Unicorn2.1.4 official PyPI Windows amd64 wheel",
+    "wheel_SHA256": "c1d53d2416d270cf8a6a6e38c2530ca436494d6c7f4377a03d5eb07b25d8dc27",
+    "DLL_SHA256": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1",
+    "unicorn_h_SHA256": "0414b3948a8bdd3f28451f7f2ae03b5c790d08ea93e6e02b2e4db19a0de49507",
+    "arm_h_SHA256": "7746a8a6714ddfce7036a3d41c4d26c59b3edaf532458f8a8a35127eb61b0381",
+    "header_version": [
+      2,
+      1,
+      4,
+      255
+    ],
+    "Cortex_A5_enum_available": false,
+    "selected_model": "UC_CPU_ARM_CORTEX_A7",
+    "selected_model_enum": 14,
+    "set_control": 1140850695,
+    "get_control": 2214592519,
+    "set_first_after_uc_open": true,
+    "readback_and_error_checked": true
+  },
+  "guest_scope": {
+    "source": "only pinned own ARM32LE C production ELF through reviewed JS runner",
+    "ELF_SHA256": "7756756b79b1687ff62b3f1ff727a6f2ca486871134b11a54c482ff714ad5ea3",
+    "text_bytes": 864,
+    "text_SHA256": "8fb8c82a9366018a6c7fe1857aaa1ad1c32dd12b314cb3479588f485c281bc97",
+    "initial_CPSR": 2684354576,
+    "CPSR_before_banked_SP_LR": true,
+    "request_wire_words": 7,
+    "request_bytes": 28,
+    "MMIO_mapped": false,
+    "system_device_model": false,
+    "TX_device_model": false,
+    "IRQ_cache_DMA_or_timing_claimed": false,
+    "regions": [
+      {
+        "base": 1090519040,
+        "bytes": 4096,
+        "final_permissions": "RX",
+        "purpose": "ownCpage"
+      },
+      {
+        "base": 1107296256,
+        "bytes": 4096,
+        "final_permissions": "R",
+        "purpose": "ownRequest"
+      },
+      {
+        "base": 1124073472,
+        "bytes": 65536,
+        "final_permissions": "RW",
+        "purpose": "ownOutput"
+      },
+      {
+        "base": 1140850688,
+        "bytes": 65536,
+        "final_permissions": "R",
+        "purpose": "ownSlot"
+      },
+      {
+        "base": 1157627904,
+        "bytes": 65536,
+        "final_permissions": "R",
+        "purpose": "ownCopy"
+      },
+      {
+        "base": 1174405120,
+        "bytes": 65536,
+        "final_permissions": "RW",
+        "purpose": "ownStack"
+      },
+      {
+        "base": 1191182336,
+        "bytes": 4096,
+        "final_permissions": "RX",
+        "purpose": "ownUnexecutedReturnTrap"
+      }
+    ]
+  },
+  "loader_and_events": {
+    "DLL_path_absolute": true,
+    "DLL_BCrypt_SHA256_checked_under_locked_shared_read_handle": true,
+    "lock_held_until_FreeLibrary": true,
+    "LoadLibraryEx_search": "DLL_LOAD_DIR|SYSTEM32",
+    "invalid_hook_always_false": true,
+    "host_setup_and_snapshot_reads_excluded_by_active_flag": true,
+    "guest_code_and_data_hooks_active_only_during_uc_emu_start": true,
+    "read_hook_value_not_interpreted_as_loaded_data": true
+  },
+  "current_runner_refinements_source_reviewed": [
+    "case_id identity checked for16 production cases",
+    "separate harness controls17 and18",
+    "unmapped control requires exactUC_ERR_READ_UNMAPPED6 andUC_MEM_READ_UNMAPPED19 at8000A300",
+    "UC_OK budget stop is not treated as natural return"
+  ],
+  "boundaries": [
+    "No reviewer harness run, no C/JS source edits, no hardware/COM/private access script/network/RF action.",
+    "Cortex-A7 is the configured software emulator; a Cortex-A5-targeted build is not Cortex-A5 or AP hardware execution.",
+    "No original firmware, MMIO, SoC SYS, TX/ACK/CTS/Beacon/Probe device, native cache/DMA or radio model is mapped.",
+    "Own-ELF provenance applies to the pinned JS runner path. The C executable alone checks supplied code-page length, not its hash.",
+    "Header/byte-shape and field results do not establish frame identity, temporal coherence, lease, physical RF origin,5900MHz or10MHz."
+  ]
+}

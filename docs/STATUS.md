@@ -1,3 +1,11 @@
+# Integrierter Softwarestand 3.342–3.343
+
+Eigener freestanding C-Decoder für exklusive ARM-RX-Statuskopien ergänzt. Windows/PPC bestehen je92 C-CHECKs;41 Original-ARM/C-Paare und14 zusätzliche C-Schutzfälle bestehen795 Assertions. Der unveränderte Cortex-A5-Zielbuild führt in Unicorns Cortex-A7-Softwaremodell16 Fälle mit247 Assertions und2.511 Instruktionsereignissen aus; ein unabhängiger Neubau reproduziert alle Ergebnisse bis auf den Zeitstempel exakt. Das bestätigt Softwareverhalten, keinen A5-/Cisco-/DMA-/Funkempfang. ARM-Statusslot und Hosttokenring bleiben getrennte Schnittstellen.
+
+Zwei eigene Produktions-ELFs und reproduzierbare Build-/Emulatorwerkzeuge sind kuratiert. Drittanbieter-DLL, Wheel und Header bleiben privat; der lokale Staginghelfer installiert nichts. Frühere fehlerhafte Teststände bleiben erhalten, die Produktions-C-Datei und das A32-ELF wurden für diese Harnesskorrekturen nicht geändert. [Details](ARM-RX-STATUS-3.343.md).
+
+Der native C-Koordinator für MPDU-Analyse, PCAPNG und Streamausgabe ist als3.344 noch in Entwicklung und hier nicht als geprüft oder veröffentlicht enthalten. Vollständige Sendeunterdrückung, Livekopie/Cache/DMA,5900MHz/10MHz und echte OpenTraffic-Zustellung bleiben offen. Kein neuer AP-/COM15-Zugriff, Transfer oder Neustart. Der Benutzer hat den Upload der geprüften Fortschritte in das bestehende private GitHub-Projekt ausdrücklich beauftragt; Uploadbestätigung folgt separat.
+
 # Integrierter Arbeitsstand 3.341
 
 Zusatzstand 3.341 prüft zwei öffentliche CAM-Beispieldateien gegen unveränderte C-Parser. Ihre Ethernetcontainer bleiben unverändert; das enge GN-Profil weist sie korrekt ab. Zehn separate PDU-Headeroperationen sind unter explizitem Aufruferschema geprüft. Die neue statische RF-Aufrufanalyse klärt weitere Grenzen, keinen vollständigen TX-Sperrvertrag. Für den nächsten echten Funknachweis sind Angaben zur verfügbaren Prüfumgebung angefragt. [Fortsetzungsstand und notwendige Nachweise](RESUME-3.341.md).
