@@ -3,7 +3,9 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.343
+## Aktuelle Weiterentwicklung: 3.344
+
+Der neue freestanding C-Koordinator verbindet eine ausdrücklich vollständige, exklusive MPDU-Kopie mit optionaler ITS-/GN-Analyse, PCAPNG und dem typisierten Stream-Sink. Analysefehler filtern keine Rohframes. Ganze Kapazitäten und Aliase werden vor Schreibzugriffen geprüft; bei Sinkfehler bleibt der bestätigte Prefix getrennt vom vollständig vorbereiteten Record. 126 C-CHECKs je Windows/PPC sowie zehn unabhängige Produktionsfälle bestehen. Drei tatsächliche synthetische C-Ausgaben erreichen im getrennten Hosttest bytegleich einen lokalen TLS-/MQTT-Testserver; das ist kein Funk- oder OpenTraffic-Nachweis. [Nativer Datenpfad und Grenzen](docs/NATIVE-MPDU-INGRESS-3.344.md).
 
 Eigener freestanding C-Decoder für exklusive ARM-RX-Statuskopien ergänzt. Windows/PPC bestehen je92 C-CHECKs;41 Original-ARM/C-Paare und14 zusätzliche C-Schutzfälle bestehen795 Assertions. Der unveränderte Cortex-A5-Zielbuild führt in Unicorns Cortex-A7-Softwaremodell16 Fälle mit247 Assertions und2.511 Instruktionsereignissen aus; ein unabhängiger Neubau reproduziert alle Ergebnisse bis auf den Zeitstempel exakt. Das bestätigt Softwareverhalten, keinen A5-/Cisco-/DMA-/Funkempfang. ARM-Statusslot und Hosttokenring bleiben getrennte Schnittstellen. [Code, Testarten und Nachbau](docs/ARM-RX-STATUS-3.343.md).
 

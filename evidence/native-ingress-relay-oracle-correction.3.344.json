@@ -1,0 +1,18 @@
+{
+  "work_milestone": "3.344",
+  "failure": {
+    "exit": 1,
+    "error": "Existing relay completes two local sessions",
+    "source_sha256": "bb4af716922760273f9ba325100e1009018eed728037c5d2a1b2795b0379d379",
+    "report_created": false
+  },
+  "correction": {
+    "scope": "own host integration test oracle only",
+    "reason": "The unchanged relay flushes its queue after each source quantum. With11-byte source chunks each complete record arrives in a separate pull, so3 complete records produce3 sessions; batchFrames2 is a maximum, not a required aggregation.",
+    "source_sha256": "27e07655b7a85c3f18a1cf3e53ba179a5062ebee225221c15b2e6dee94903821",
+    "final_report": "evidence/native-ingress-relay-final.3.344.json",
+    "final_report_sha256": "3e5ce16b9688bc0f0ae57958f09cc7c990d001142a64d217895868db29cec198"
+  },
+  "production_or_existing_bridge_changed": false,
+  "hardware_access": false
+}

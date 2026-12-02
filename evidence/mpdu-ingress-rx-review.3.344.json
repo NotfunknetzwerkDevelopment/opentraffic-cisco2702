@@ -1,0 +1,107 @@
+{
+  "ok": true,
+  "work_milestone": "3.344",
+  "reviewer": "rx_dma_review",
+  "review_date": "2026-12-02",
+  "scope": "Unabhaengiger lesender API-/C-/Kapazitaets-/Sinkreview sowie gezielte Auswertung vorhandener Produktionsereignisse und tatsaechlicher C-Callbackbytes",
+  "source_sha256": {
+    "src/rx/notfunk_mpdu_ingress.c": "e68c8500b6152ebd2346efb6dcc9b6dfd720e9a233055ae37b281c9934ee0b09",
+    "src/rx/notfunk_mpdu_ingress.h": "d61748dbcaafb19b3f57e5c5724940db0540623ecbec05bff614241401d53495",
+    "src/rx/test_mpdu_ingress.c": "0dea0c2719a151dadb3dd74a2da6ba2c91fb61c30422480ffa9c56e5668ec22a",
+    "src/analysis/run_mpdu_ingress_3_344.mjs": "9878ccd918563f49cb94a7c9368ce22623a8231ca3471de717508e8a0a46e37b",
+    "src/bridge/pcapng_frames.mjs": "2bd771a6d8dcfec06078bd7b98464adccfe8435294e7ed0bc066ca53f234a4cd",
+    "src/bridge/pcapng_stream.mjs": "6c025c48e47066e77114571f392ebd002f7c282dedff1f1d576ff7f37375f9b5"
+  },
+  "pinned_reports": [
+    {
+      "path": "evidence/mpdu-ingress-final.3.344.json",
+      "sha256": "8633dbea6932bd087bb8266d9cb39e9a2e388ab3ba120f413248dbc8fd0bd65b"
+    },
+    {
+      "path": "evidence/mpdu-ingress-store-audit.3.344.json",
+      "sha256": "14f881f9d04a52faf372d3d855547a2b62b93462345fb61714f8ede5ef9bfc4f"
+    }
+  ],
+  "pinned_ELFs": [
+    {
+      "path": "build/mpdu-ingress-3.344/final/ingress-production.elf",
+      "bytes": 74700,
+      "sha256": "f8b0a049aff28576b631ed04025a73ac03cfb851e7a1adac8e71c781514e390c",
+      "role": "Eigener Produktionskoordinator mit vorhandenen eigenen C-Abhaengigkeiten; kein Testcallback oder Hardwareprovider"
+    },
+    {
+      "path": "build/mpdu-ingress-3.344/final/capture-callback.elf",
+      "bytes": 66116,
+      "sha256": "acf49d383473f3a47d2bc3c4c451bbf5ccf307ec45c1c5e7d584f47ba0972e75",
+      "role": "Separat gelinkter eigener typisierter C-Speichersink fuer synthetische Tests"
+    }
+  ],
+  "author_run_reviewed_without_reexecution": {
+    "C_checks_per_Windows_and_PPC": 126,
+    "production_cases": 40,
+    "observer_assertions": 278,
+    "production_model_steps": 54453,
+    "source_bindings_independently_rehashed": 19,
+    "production_and_callback_ELF_and_fixture_index_rehashed": true
+  },
+  "own_static_contract_review": {
+    "whole_capacity_span_and_alias_guards": "Record/Result/Kontext paarweise getrennt und von Request, ganzer MPDUkapazitaet und Sinkdescriptor getrennt; lesende Eingaben duerfen ueberlappen",
+    "preflight_mutation_boundary": "Endwrap, Typalignment, Profile, Laengen, Kapazitaeten und Bytebudget vor Analyse/Record-/Resultstores und Callback",
+    "analysis": "Lokale genullte Views; NOT_RUN=1; GN nur nach LinkOK und erneuter Offsetbindung; Linkview bleibt bei GNfehler erhalten; Analyse ist kein Exportfilter",
+    "serialization": "Exakt eine vollstaendige Section mit 60Byteprefix und SPB; Recordgesamtlaenge=76+pad4(n), MPDUbeginn=72, SnapLen=n, FCSenum1->32Bit/2->0Bit",
+    "sink": "Echter typisierter synchroner C-Callback; sent zaehlt nur Rueckgaben0. Erster Fehler beendet ohne Wiederholung. Fehlerbyte kann externe Wirkung gehabt haben",
+    "outputs": "112 Ergebnisbytes erst nach Transfer, auch bei Sinkfehler; Record bleibt vollstaendig vorbereitet; unbenutzte Record-/Resulttails bleiben erhalten",
+    "recovery": "Teilblockfehler braucht Streamabbruch/Decoderreset durch Caller; ein 60Byte-Sectionprefix ohne Frame kann legal sein",
+    "budget": "Bytezahlobergrenze, kein Zeitlimit und keine garantierte Callbackrueckkehr"
+  },
+  "own_event_audit_of_pinned_author_report": {
+    "transferred_or_prepared_cases": 6,
+    "unique_result_word_addresses_each": 28,
+    "result_word_width": 4,
+    "exact_address_set_hex": "48000020 + 4*i, i=0..27",
+    "includes_sink_error": true,
+    "preflight_rejection_cases": 34,
+    "preflight_has_no_observed_mutable_store_or_MPDU_read": true,
+    "production_CPU_reruns_for_audit": 0
+  },
+  "own_host_checks": {
+    "prior_synthetic_records_repeated_sections": {
+      "records": 2,
+      "input_bytes_and_one_byte_chunks": 252,
+      "sections": 2,
+      "FCS_bits": [32, 0],
+      "MPDU_bytes_identical": true
+    },
+    "actual_344_C_callback_records": {
+      "complete_records": 3,
+      "input_bytes_and_one_byte_chunks": 476,
+      "sections": 3,
+      "MPDU_and_FCS_identical_to_pinned_C_fixture_index": true,
+      "source": "Nur gespeicherte tatsaechliche C-Callbackbytes; keine Neuerzeugung des Records durch Hostcode"
+    },
+    "partial_record": {
+      "prepared_record_bytes": 160,
+      "confirmed_prefix_bytes": 79,
+      "callback_attempts": 80,
+      "host_EOF_error": "truncated_block",
+      "complete_frame_success_claimed": false
+    }
+  },
+  "review_resolutions": [
+    "Header vor finalem Build auf vollstaendige Serialisierung statt pauschal vollstaendigen Export praezisiert",
+    "Die zunaechst nur auf Anzahl/Bereich beschraenkte Resultstoreassertion durch hashgebundenen Zusatzbeleg und eigenen Ereignisaudit auf alle28 eindeutigen Wortadressen ergaenzt"
+  ],
+  "limits": [
+    "Eingang ist eine ausdruecklich deklarierte vollstaendige exklusive immutable CPU-MPDUkopie; Speicherbesitz und Formatprovenienz bleiben Aufruferpflicht",
+    "Falsch deklarierte Token-/Metadatenbytes werden nicht automatisch erkannt; keine implizite Konvertierung interner ARM-Statusslots oder Hosttokens",
+    "Kein Zusammenbau aus originalem D+62/D+80, kein Original-Sniffer-FCS-Vertrag oder Live-Leasebeweis",
+    "Vorhandene enge Link-/GN-Parser liefern keine universelle MAC-/GN-/CAM-/DENM-/802.11bd-Validierung",
+    "Eigene Test-/Buildpfade werden nicht als nativer AP-, Hardware-, MMIO-, DMA-, IRQ-, Cache- oder RF-Lauf ausgelegt",
+    "Keine physische Zustellung oder OpenTraffic-Brokerbestaetigung durch den synchronen Testcallback"
+  ],
+  "open_findings": [],
+  "production_or_historical_sources_modified_by_reviewer": false,
+  "hardware_access": false,
+  "network_access": false,
+  "original_or_private_capture_bytes_included": false
+}

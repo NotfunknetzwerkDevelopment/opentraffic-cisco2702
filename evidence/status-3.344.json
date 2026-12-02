@@ -1,0 +1,43 @@
+{
+  "work_milestone": "3.344",
+  "created_utc": "2026-12-02T19:09:45.055Z",
+  "project_completed": false,
+  "working_installable_receiver": false,
+  "actual_Cisco_RF_packets": 0,
+  "physical_AP_access": false,
+  "native_C_ingress": {
+    "C_checks_per_Windows_and_PPC": 126,
+    "production_cases": 40,
+    "observer_assertions": 278,
+    "PPC_steps": 54453,
+    "independent_production_calls": 10,
+    "independent_assertions": 293,
+    "independent_PPC_steps": 51034
+  },
+  "new_C_to_host_integration": {
+    "assertions": 56,
+    "C_PCAPNG_records": 3,
+    "PCAPNG_input_bytes": 476,
+    "MPDU_payload_bytes": 242,
+    "localhost_TLS_MQTT_sessions": 3,
+    "localhost_synthetic_received_frames": 3,
+    "independent_identical_except_timestamp": true,
+    "actual_OpenTraffic_delivery": false
+  },
+  "passive_TX_suppression_proven": false,
+  "frequency_5900_MHz_proven": false,
+  "bandwidth_10_MHz_proven": false,
+  "live_RX_copy_lease_proven": false,
+  "native_Ethernet_initialization_proven": false,
+  "actual_OpenTraffic_delivery_proven": false,
+  "checkpoints": 60,
+  "export_snapshots": 256,
+  "GitHub_current_progress_upload_authorized": true,
+  "GitHub_predecessor_verified": "3.343",
+  "next_requirements": [
+    "Actual complete MPDU/FCS provider with exclusive lease and cache/DMA visibility",
+    "88W8864 RX-preserving total transmission suppression contract and physical verification",
+    "Native5900MHz/10MHz configuration and real RF receive evidence",
+    "Confirmed OpenTraffic target and successful real-data delivery"
+  ]
+}
