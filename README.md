@@ -3,7 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.347
+## Aktuelle Weiterentwicklung: 3.348
+
+Der neue eigene C-Koordinator verbindet vollständige exklusive MPDU-Kopien mit der GN-/PDU-Empfangsdiagnostik und der bestehenden PCAPNG-/Stream-Ausgabe. Analysefehler filtern keine Rohdaten. Volle äußere Kapazitäten werden vor Analyse, Stores und Callbacks geprüft; 140 Ergebnisbytes werden erst nach der beendeten Transferstufe geschrieben. Je 52 C-CHECKs unter Windows und im PPC-Modell sowie 25 Produktionsfälle mit 277 Assertions bestehen. Elf unabhängige Aufrufe bestehen 333 Assertions. Der direkte Vergleich mit 3.344 liefert beim gleichen synthetischen RHL1/MHL10-Frame exakt dieselben 164 Callbackbytes und ergänzt die neue GN-/PDU-Diagnostik. Drei Produktionsbuilds sind bytegleich. [Native Empfangsdiagnostik und Nachbau](docs/NATIVE-MPDU-RX-PDU-3.348.md).
+
+### Vorheriger Stand 3.347
 
 Neue eigene C-Bausteine verarbeiten GN-SHB-Beobachtungen und den ausdrücklich gewählten ITS-PDU-Header. Die native Komposition ruft beide Decoder im selben CPU-Kontext auf und schreibt ihre92 Ergebnisbytes erst nach beiden Erfolgen. Rohe Hop-Felder bleiben erhalten; Abweichungen vom bisherigen1/1-Senderprofil werden gekennzeichnet. Alte Parser und Transportmodule bleiben unverändert. Zehn unveränderte öffentliche GN-Referenzen durchlaufen die native Komposition bis zum PDU-Header;37 Altversionspakete bleiben abgewiesen. Die unabhängigen Tests bestätigen336 Corpusassertions und die nativen C-Aufrufgrenzen. Das ist keine Cisco-Funkmessung, CAM-Bodyvalidierung oder tatsächliche OpenTraffic-Zustellung. [Native GN-/PDU-Komposition](docs/NATIVE-GN-PDU-3.347.md), [Decoder-/Kopierverträge](docs/NATIVE-RX-CONTRACT-3.346.md).
 

@@ -1,0 +1,151 @@
+{
+  "ok": true,
+  "work_milestone": "3.348",
+  "created_utc": "2026-12-02T20:31:05.951Z",
+  "method": "Begrenzte statische Lesung lokal vorhandener oeffentlicher Primaerquellen mit unabhaengiger Gegenpruefung; keine Treiber-, Firmware- oder Hardwareausfuehrung.",
+  "public_reference_commit": "d87a75953857f809d5cd80ed3acd14bf9ebc39c0",
+  "public_reference_sources": [
+    {
+      "path": "mrvl_wlan_v7drv-master/Makefile.pub",
+      "bytes": 299,
+      "sha256": "0b0aa62edc82250c32d57c53c348057713af57d6ca95fe91e5df7b32fe9b0e28",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/Makefile.pub"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/Makefile",
+      "bytes": 9393,
+      "sha256": "c0fe6c63799ed4349e7318a8dc862ce2dfc0f13ea8ae12e63df6caa9c3d93306",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/Makefile"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/incl/hostcmd.h",
+      "bytes": 100712,
+      "sha256": "061b58a08d9cc11abfd1b1f290c907561cc6f4972764ce8cec85abc68b68af66",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/core/incl/hostcmd.h"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/mgt/AP/dfsSM.c",
+      "bytes": 26846,
+      "sha256": "2eaf697f6c680f08feb609143770aa7df80bdb4a1fa21e60f5ede7f9dec2e9d3",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/core/mgt/AP/dfsSM.c"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/mgt/AP/macMgmtMlme.c",
+      "bytes": 209933,
+      "sha256": "530e46d860653c74d89f464c4c723371e9d02027ef529c6d9305847062647aa3",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/core/mgt/AP/macMgmtMlme.c"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/mgt/STA/SyncSta_srv.c",
+      "bytes": 116960,
+      "sha256": "558608978138b53583a7cae4dbcf438c1cf2ef2e448b4a975cae3ccaf9da3ef4",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/core/mgt/STA/SyncSta_srv.c"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/mgt/STA/mlmeApiSta.c",
+      "bytes": 85570,
+      "sha256": "2e961ec5a463cb62b55a0fd1702fa09af4bdf91e57d3dcd65c32f27f1a8574a1",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/core/mgt/STA/mlmeApiSta.c"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxXmit.c",
+      "bytes": 54358,
+      "sha256": "a76156483f5ba8d391231e506897d31e8db145ee76e5dcead8be5b6c2ad06841",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/driver/linux/ap8xLnxXmit.c"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxFwcmd.c",
+      "bytes": 218682,
+      "sha256": "71263a9037d910b2069f5b77a621c2eeef40014871e54a112acdf132c004c961",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/driver/linux/ap8xLnxFwcmd.c"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxApi.c",
+      "bytes": 255629,
+      "sha256": "cb7031c4350e974c02ccaf3e6fe718d5373e6b0d45e7f5750cb2c813a0e0e2f4",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/driver/linux/ap8xLnxApi.c"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/driver/linux/ap8xLnxFwdl.c",
+      "bytes": 9675,
+      "sha256": "6fc6d811cbe4cc8e2bc32c914d68114a022689bd0e812ef580101cc97df7ebc8",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/driver/linux/ap8xLnxFwdl.c"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/wlsys/packet.c",
+      "bytes": 143231,
+      "sha256": "09fd0bdf706dc66aad004da11c323afad0d212abcc5ebaca3cfd00bb61bed0c9",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/core/wlsys/packet.c"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/qos/qos_back.c",
+      "bytes": 5383,
+      "sha256": "87fce88cc98f87f5f1dfaed144b0972f6b8d67e40a15eefa175bbad75d18a64f",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/core/qos/qos_back.c"
+    },
+    {
+      "path": "mrvl_wlan_v7drv-master/wlan-v7/core/mgt/AP/macmgmtap.c",
+      "bytes": 25214,
+      "sha256": "bfe73a6cb3efd240885ce1b41a9eccf952b4067d0531b1bfb9515320099a5811",
+      "primary_url": "https://github.com/DrakiaXYZ/mrvl_wlan_v7drv/blob/d87a75953857f809d5cd80ed3acd14bf9ebc39c0/wlan-v7/core/mgt/AP/macmgmtap.c"
+    }
+  ],
+  "findings": [
+    {
+      "alternative": "Passiver STA-Scan",
+      "result": "Der untersuchte Scanpfad setzt ChnlWidth auf20MHz und NO_EXT. Daraus folgt kein10MHz-Steuervertrag.",
+      "implementation": "wlan-v7/core/mgt/STA/mlmeApiSta.c",
+      "lines": [
+        874,
+        877
+      ]
+    },
+    {
+      "alternative": "CAC mit RadarAction1",
+      "result": "StopDataTraffic stoppt die Hostqueue und setzt Softwarestatus. Der folgende Firmwarevertrag fuer Empfang und autonome Antworten ist unbekannt; der Timerpfad startet Verkehr neu und setzt zurueck. Kein RX-erhaltender globaler TX-off-Vertrag.",
+      "implementation": "wlan-v7/core/mgt/AP/dfsSM.c"
+    },
+    {
+      "alternative": "StopDataTraffic und Managementverkehr",
+      "result": "Die bedingte DELBA-Kette kann Management-TX anfordern. Jeder Stream benutzt sein eigenes vmac/dev. wlMgmtTx prueft IFF_RUNNING bei busyScanning0; der gleiche gestoppte dev wird dann abgewiesen. Andere Scan-/dev-Zustaende liefern keinen allgemeinen Sperrbeweis. Eine Anforderung oder SUCCESS/0-Rueckgabe beweist keine tatsaechliche Funkuebertragung.",
+      "implementations": [
+        "wlan-v7/core/mgt/AP/macMgmtMlme.c",
+        "wlan-v7/core/qos/qos_back.c",
+        "wlan-v7/core/wlsys/packet.c",
+        "wlan-v7/driver/linux/ap8xLnxXmit.c"
+      ]
+    },
+    {
+      "alternative": "TX-Antennenwert0",
+      "result": "Im untersuchten W8864-Buildzweig mit SOC_W8764 bedeutet0 die automatische Auswahl0Fh; daraus folgt keine Sendesperre.",
+      "implementations": [
+        "wlan-v7/Makefile",
+        "wlan-v7/driver/linux/ap8xLnxApi.c",
+        "wlan-v7/driver/linux/ap8xLnxFwcmd.c"
+      ]
+    },
+    {
+      "alternative": "Fertigungsbefehl0040h",
+      "result": "0040 reicht undekodierte Payloads weiter. Ein separater mfgfw-Zweig laedt externe Firmware und kann Reset anfordern; das ist keine vorgelagerte Bedingung des direkten mfg-Befehlszweigs. Keine belegte RX-only-/5900MHz-/10MHz-Semantik."
+    }
+  ],
+  "independent_review": {
+    "assertions": 112,
+    "source_files_rehashed": 14,
+    "source_ranges_rehashed": 32,
+    "open_findings": [],
+    "private_analysis_sha256": "97710acc2eda61cb12a9da8343b7e1c52936b705c22cf6b5be9e5df1b65bb3de",
+    "private_peer_review_sha256": "b2a3091183785ee2229757f09a9ba2e489bd1ee2700cf34513c3781dbc5ad37e"
+  },
+  "necessary_missing_contract": "Fuer genau88W8864/Cisco fehlt weiterhin ein belegter RX-erhaltender Steuervertrag fuer5900MHz/10MHz sowie saemtliche autonomen TX-/ACK-/CTS-/Beaconpfade. Benannt sind die untersuchten Alternativen, keine globale Hardware-Unmoeglichkeit.",
+  "physical_gate": "Spaetere Hardwarearbeiten erfordern gesonderte Freigabe und geeignete HF-isolierte Testbedingungen mit unabhaengiger Frequenz-/Bandbreitenreferenz sowie gezielten Autoantwort-/Beacon-Ausloesern und Emissionsbeobachtung.",
+  "hardware_access": false,
+  "RF_changes": false,
+  "CPU_model_execution": false,
+  "network_access": false,
+  "original_or_vendor_bytes_exported": false,
+  "actual_transmissions_observed": false,
+  "TX_suppression_proven": false,
+  "frequency_5900_MHz_proven": false,
+  "bandwidth_10_MHz_proven": false
+}

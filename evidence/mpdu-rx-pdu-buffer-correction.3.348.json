@@ -1,0 +1,40 @@
+{
+  "kind": "Weitere eigene Harnesskorrektur, Produktionscode unveraendert",
+  "work_milestone": "3.348",
+  "created_utc": "2026-12-02T20:26:22.882Z",
+  "previous_corrections": {
+    "path": "evidence/mpdu-rx-pdu-harness-corrections.3.348.json",
+    "sha256": "2433139adb37013ea30ee7a34f0cbb2083a4c2f3cdd41a6eeca02a1887b75a3a"
+  },
+  "failed_attempt": "build/mpdu-rx-pdu-ingress-3.348/attempt-b",
+  "failure_sha256": "133f0ef4785998f945bfd3e14c79ebe790317146d3839eeffc7e4a0ca0b408a8",
+  "preserved_runner": {
+    "path": "evidence/mpdu-rx-pdu-runner-before-buffer-fix.3.348.mjs.snapshot",
+    "sha256": "971ea24dee4168e2de298371783764b0b4f71d510649114941166b941632b16b"
+  },
+  "actual_error": "Hostdecoder importChunk requires direct Buffer.prototype, got Uint8Array; all previous C/production assertions had passed before this host probe.",
+  "fix": "PcapngStream.push(Buffer.from([byte]))",
+  "isolated_actual_callback_host_probe": {
+    "bytes": 500,
+    "frames": 3,
+    "status": {
+      "state": "finished",
+      "fatal_code": null,
+      "buffered_bytes": 0,
+      "retained_header_bytes": 0,
+      "block_capacity_bytes": 0,
+      "bytes_accepted": 500,
+      "bytes_consumed": 500,
+      "callbacks_started": 3,
+      "callbacks_completed": 3,
+      "sections_validated": 3,
+      "partial_deadline_active": false,
+      "maximum_chunk_bytes": 65536,
+      "maximum_block_bytes": 131072
+    },
+    "partial_error": "truncated_block"
+  },
+  "production_C_or_header_modified": false,
+  "engine_modified": false,
+  "old_host_import_guard_modified": false
+}

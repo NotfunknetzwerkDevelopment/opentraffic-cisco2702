@@ -1,0 +1,62 @@
+{
+  "kind": "Eigene Harnesskorrektur, keine Produktions-C-Aenderung",
+  "work_milestone": "3.348",
+  "created_utc": "2026-12-02T20:25:22.496Z",
+  "initial_attempt": "build/mpdu-rx-pdu-ingress-3.348/attempt-a",
+  "initial_failure": {
+    "path": "build/mpdu-rx-pdu-ingress-3.348/attempt-a/failure.json",
+    "sha256": "5fa0523c64e8ed8cd4d405ca7c50dc0255026ebff7c4f2f804cee9eec8c7b40d",
+    "actual_error": "readonly-request-in-MPDU-capacity-tail main return"
+  },
+  "preserved_runner": {
+    "path": "evidence/mpdu-rx-pdu-runner-before-harness-fix.3.348.mjs.snapshot",
+    "sha256": "91d9ebb43ee9f88af0b25b79c5f94c837f02e6098462e7b6b67fc09d66e35e64"
+  },
+  "fixes": [
+    {
+      "actual_failed_case": true,
+      "reason": "MPDU starts at46000011; request atMPDU+128 was46000091, not4-aligned. C correctly returns ALIGNMENT?1102 before struct field reads.",
+      "new_request_offset": 131,
+      "probe": {
+        "result": -1102,
+        "steps": 58,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "actual_failed_case": false,
+      "reason": "Root static review found trailing host test used old constructor object/.write. Actual failure occurred earlier, so this host error was not reached.",
+      "fix": "new PcapngStream(onFrameFunction); .push(chunk)"
+    }
+  ],
+  "production_C_or_header_modified": false,
+  "engine_modified": false
+}
