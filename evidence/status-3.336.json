@@ -1,0 +1,36 @@
+{
+  "work_milestone": "3.336",
+  "created_utc": "2026-12-02T14:17:19.816Z",
+  "project_completed": false,
+  "working_installable_receiver": false,
+  "native_AP_execution": false,
+  "last_native_diagnostic": "3.298",
+  "last_complete_original_recovery": "3.299b",
+  "serial_observation": "3.332 incomplete",
+  "actual_RF_packets": 0,
+  "passive_TX_suppression_proven": false,
+  "frequency_5900_MHz_proven": false,
+  "bandwidth_10_MHz_proven": false,
+  "live_RX_copy_lease_proven": false,
+  "native_FMan_initialization_proven": false,
+  "actual_OpenTraffic_delivery_proven": false,
+  "current_offline_progress": [
+    "Own C export and byte sink",
+    "Virtual UART provider path",
+    "Generic explicit MQTT/TLS host export",
+    "Own QEF format/CRC and TX-BD preflight",
+    "Conditional original header/SNAP/tail/RF software paths"
+  ],
+  "checkpoints": 60,
+  "export_snapshots": 256,
+  "source_bindings_checked": 100,
+  "GitHub_push": false,
+  "physical_AP_access": false,
+  "next_work": [
+    "Incremental bounded host stream decoder",
+    "Original 80/index division and consumers without physical-unit inference",
+    "Original ARM RX status routes",
+    "Native platform/port/PHY binding"
+  ],
+  "work_files_root": "project directory"
+}

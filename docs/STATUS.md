@@ -1,3 +1,13 @@
+# Integrierter Offline-Arbeitsstand 3.336
+
+Eigener C-Export und Stream-Sink sind bis durch den vorhandenen eigenen UART-Assembler im PPC-Modell verbunden. Ein generischer Hostexport verarbeitet vollständige PCAPNG-Frames und kann sie per MQTT 3.1.1/TLS an ein ausdrücklich konfiguriertes Ziel senden. Standard ist die lokale Vorschau. Alle MQTT-Verbindungstests verwenden ausschließlich lokale Testserver; die korrigierte CA-Vorprüfung besteht 150 Assertions mit 37 Loopbackfällen. QoS0-Schreibabschluss bestätigt keine Brokerzustellung.
+
+Für den nativen Ethernetpfad liegen ein eigener QEF-Format-/CRC-Prüfer und ein FMan-TX-Deskriptorformatter vor: 684 beziehungsweise 464 C-CHECKs je Windows/PPC, zusätzlich gezielte Produktionsfälle. Der Formatter schreibt ausschließlich Offline-RAM und setzt READY nicht. Die archivierten Produktions-ELFs enthalten eigene Implementierungen; QEF-Testbinaries mit öffentlicher NXP-Referenz bleiben im privaten Buildbereich. Sniffer- und RF-Analysen grenzen ursprüngliche Daten- und Softwarecodepfade weiter ein, einschließlich eines bedingten Vierbyte-Copys vom bisherigen Paketende.
+
+Echter Empfang, vollständige Sendeunterdrückung, 5900 MHz bei 10 MHz, RX-Pufferbesitz/Cache/DMA, native Ethernetinitialisierung und Zustellung echter Pakete an OpenTraffic bleiben offen. Die neuen ELFs sind keine installierbaren AP-Bootimages. Es gab keinen AP-Zugriff, Firmwaretransfer, Neustart, öffentlichen Brokerkontakt oder Push. Originale und alte Checkpoints werden bytegenau erhalten. [Umfang, Nachbau und Grenzen](OFFLINE-TRANSPORT-3.336.md).
+
+Die folgenden Abschnitte bewahren die historischen Aussagen ihrer jeweiligen Arbeitsstände.
+
 # Aktueller Entwicklungsstand3.333
 
 Eigene C-Exporter erzeugen jetzt das bestehende OTSH-v1 und standardisierte PCAPNG-Dateien aus explizit exklusiven Kopien. Eine echte C-Komposition verbindet OTSH-Ausgabe, unveränderten Reader, Snapshotparse/Vollkopie und PCAPNG; ein neuer Hostreader übernimmt daraus vollständige MAC-Frames. Als gesichert deklarierte GN-Daten, Managementframes und absichtlich schlechte FCS werden unverändert exportiert. Das ist ein funktionsfähiger Offline-Datenpfad, noch keine Gewinnung echter Funkframes.

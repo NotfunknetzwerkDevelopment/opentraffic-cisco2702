@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "created_utc": "2026-12-02T14:13:37.507Z",
+  "reviewer": "root",
+  "method": [
+    "Independent manual runner/oracle/limits review",
+    "Fresh complete bounded PPC run",
+    "Separately loaded hash/CRC-pinned ARM source and checked both documented ranges"
+  ],
+  "source_sha256": {
+    "src/analysis/check_sniffer_tail_3_336.mjs": "923f173db3c5b0bdade6e9c35ca9cfd990406414b69c8ace79bc2bad7b03af2c",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/ppc32_isel_3_275.mjs": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54"
+  },
+  "report_sha256": "7925a4f9d058e5d6da045ccdd9849e0888f6a8052ef949d034bb390d374725a9",
+  "document_sha256": "20b1aaefb4e7c5cdc44d3ca22e2c060e9b0976dfd24d340da45fada1865ab827",
+  "cases": 252,
+  "refusal_cases": 2,
+  "assertions": 3543,
+  "original_model_steps": 12394,
+  "ARM_original_sha256": "961bf05fc0e599bcd61022fd598ed7121b40b7c3fa363fa094b720346e759a89",
+  "ARM_ranges": [
+    [
+      110848,
+      111128,
+      "7fbcd63ff64d7014bb93f8dfda43dc443244f6472149a70fd9c5c532ca3f9e21"
+    ],
+    [
+      115960,
+      116004,
+      "b26760e7605d94a6ba6568541081ba04e4f38d3fae8b5088eabbff0e4ac12494"
+    ]
+  ],
+  "ARM_selected_anchors": [
+    {
+      "address": "0x1b118",
+      "word": "0xe59213f0"
+    },
+    {
+      "address": "0x1b16c",
+      "word": "0xe5946004"
+    },
+    {
+      "address": "0x1b170",
+      "word": "0xe1d636b0"
+    },
+    {
+      "address": "0x1b20c",
+      "word": "0xe59d7004"
+    },
+    {
+      "address": "0x1b210",
+      "word": "0xe6ef3077"
+    },
+    {
+      "address": "0x1b214",
+      "word": "0xe5863054"
+    },
+    {
+      "address": "0x1c504",
+      "word": "0xe1d676b2"
+    }
+  ],
+  "findings": [],
+  "four_byte_tail_copy_is_not_full_frame_copy": true,
+  "FCS_validated": false,
+  "hardware_access": false
+}

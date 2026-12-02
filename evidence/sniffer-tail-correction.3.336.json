@@ -1,0 +1,12 @@
+{
+  "work_milestone": "3.336",
+  "type": "own_fixture_correction",
+  "initial_source_sha256": "0764bc91ec7d674b2a86becc54cd37140b7cac2bbf488087f9ff0f694081610f",
+  "corrected_source_sha256": "923f173db3c5b0bdade6e9c35ca9cfd990406414b69c8ace79bc2bad7b03af2c",
+  "initial_error": "0/8/0/0/4/0 r14..28 erhalten",
+  "cause": "Fixture setze r23=Context+B0000, aber r24 blieb Sentinel. Original92A558 bildet r23 tatsaechlich erneut aus r24+B0000. Fixture setzt nun auch r24=Context.",
+  "original_or_hardware_failure": false,
+  "engine_changed": false,
+  "initial_source": "private/work/sniffer-tail-3.336/initial-source.mjs.txt",
+  "initial_failure": "private/work/sniffer-tail-3.336/initial-failure.json"
+}
