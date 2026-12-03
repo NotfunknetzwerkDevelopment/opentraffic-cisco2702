@@ -3,7 +3,17 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.353
+## Aktuelle Weiterentwicklung: 3.354
+
+COM15 ist erneut als bekannter ATEN-Anschluss und in der aktuellen seriellen Geräteliste bestätigt. Zwei neue begrenzte Sitzungen liefern zuerst ein isoliertes IPv4-Fragment und danach frische Cisco-CAPWAP-Meldungen, aber keinen vollständigen Bedienprompt: null abgeschlossene IOS-Abfragen. Der einmalige Abbruch-/Neuzeichnenversuch sendete XON, Ctrl-C und Ctrl-R ohne Return. Beide Sitzungen sind beendet; eine manuelle Beobachtung der Tastaturbedienbarkeit ist angefragt.
+
+Zwei neue reine JS-Auswerter unterscheiden Konsolenzustände und den 75-Byte-Diagnoseframe des unveränderten Images 3.353. Konsolen-Tests: 88 Fälle/846 Assertions, unabhängig 25.182 Assertions. Frame-Tests: 127 benannte Fälle/922 Assertions, unabhängig 384 Fälle/2.598 Assertions. Beide portablen eigenen Testaufrufe sind tatsächlich bestanden. Die gespeicherten echten Negativaufnahmen ergeben weder Promptkandidat noch Diagnoseframe; die Replayläufe öffnen keinen Port. [Schnittstellen, Nachbau und Hardwaregrenzen](docs/CONSOLE-DIAG-3.354.md).
+
+Die umfassende Hardwarefreigabe gilt weiter. Ein frischer Originalzustands-/Backupnachweis und ein nutzbarer Konsolenprompt fehlen. Es gab keinen Firmwaretransfer, Neustart oder neuen nativen Diagnoseboot. Das bestehende 241-Check-Image 3.353 bleibt bytegleich und ist kein funktionsfähiger Funkempfänger. Vollständige Sendeunterdrückung bei erhaltenem RX, geeignete HF-Testbedingungen, physischer 5900-MHz-/10-MHz-Empfang und tatsächliche OpenTraffic-Zustellung bleiben unbewiesen.
+
+Nachfolgende Abschnitte beschreiben frühere Arbeitsstände.
+
+### Vorheriger Stand 3.353
 
 Der neue freestanding C-Pfad verarbeitet eine vollständige exklusive MPDU über GN-SHB und den rohen 24-Byte-LPV bis zum OpenTraffic-v2-JSON-Punkt. Quellzuordnung, Unixzeit, Positionsverfügbarkeit und Genauigkeit müssen ausdrücklich vom Aufrufer vorliegen. Fehlende Angaben erzeugen keinen Punkt. Die Rohdatenweiterleitung 3.348 bleibt erhalten.
 

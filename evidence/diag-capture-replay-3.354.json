@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "work_milestone": "3.354",
+  "created_utc": "2026-12-03T12:59:53.197Z",
+  "kind": "Tatsächliche gespeicherte Negativaufnahmen im neuen reinen JS-Diagnoseframeparser; kein neuer AP-Aufruf",
+  "source": {
+    "path": "src/analysis/diag_frame_3_354.mjs",
+    "sha256": "0f6946188996171697ed1f198f254d6857d22b74037073b0375590668a679a9e"
+  },
+  "independent_review": {
+    "path": "private/work/diag-frame-qa-3.354/independent-review.json",
+    "bytes": 191760,
+    "sha256": "c3784f1136cd54f1a092ee386677f3bed77d6b64e0b97c58c4a84d615e238828"
+  },
+  "capture_encoding_and_scope_reference": {
+    "path": "evidence/console-capture-replay-3.354.json",
+    "bytes": 2261,
+    "sha256": "232d7fe4c37e96800c704f4609eb1956e29e616e0236a016310bf2953bc0acf8"
+  },
+  "captures": [
+    {
+      "kind": "passive_raw_received_bytes",
+      "input_source_binding": {
+        "bytes": 14,
+        "sha256": "1bfdd0cd721dbe1f709c0f531f9479662560c7c088a2354adcea555dbb4d6815"
+      },
+      "replay_input_bytes": 14,
+      "result": {
+        "ok": false,
+        "outcome": "no_frame",
+        "complete_frames": 0,
+        "fields_present": false,
+        "native_execution_proven": false
+      },
+      "input_is_recorded_log_not_live_session": true
+    },
+    {
+      "kind": "resync_private_text_log",
+      "input_source_binding": {
+        "bytes": 170,
+        "sha256": "67b45c7ed20d4dfd4a6fa678b9936f80b32625ef13f9d1625a836b8b72fe3706"
+      },
+      "replay_input_bytes": 167,
+      "result": {
+        "ok": false,
+        "outcome": "no_frame",
+        "complete_frames": 0,
+        "fields_present": false,
+        "native_execution_proven": false
+      },
+      "input_is_recorded_log_not_live_session": true
+    }
+  ],
+  "operations": 2,
+  "all_no_frame": true,
+  "serial_access_during_replay": false,
+  "hardware_access_during_replay": false,
+  "native_AP_execution_proven": false,
+  "firmware_transfer": false,
+  "RF_or_OpenTraffic_delivery_proven": false,
+  "raw_console_addresses_or_values_exported": false
+}

@@ -1,0 +1,66 @@
+{
+  "ok": true,
+  "work_milestone": "3.354",
+  "created_utc": "2026-12-03T12:55:38.479Z",
+  "kind": "Neue reine JS-Auswertung tatsächlicher gespeicherter negativer Konsolenbeobachtungen; kein neuer AP-Aufruf",
+  "source_binding": {
+    "path": "src/analysis/console_state_3_354.mjs",
+    "sha256": "a2c0e02387b20fae5bb48d23edcfbb6ae86b97261762f2a253d331e64baedf83"
+  },
+  "private_independent_review_binding": {
+    "path": "private/work/console-state-qa-3.354/independent-review.json",
+    "bytes": 3035,
+    "sha256": "4861f325e0ed383d92f0528bcd73648a0b1a2e1e0d1bfcf9a6d15625e717b3b1"
+  },
+  "captures": [
+    {
+      "kind": "passive_raw_received_bytes",
+      "input_source_binding": {
+        "bytes": 14,
+        "sha256": "1bfdd0cd721dbe1f709c0f531f9479662560c7c088a2354adcea555dbb4d6815"
+      },
+      "replay_input_bytes": 14,
+      "source_encoding_note": false,
+      "result": {
+        "state": "unknown",
+        "candidate_present": false,
+        "stable": false,
+        "matchesExpectation": false,
+        "reason": "no_terminal_state",
+        "returnPermitted": false,
+        "actions": 0
+      },
+      "live_quiet_attestation": false,
+      "settle_called": false
+    },
+    {
+      "kind": "resync_private_text_log",
+      "input_source_binding": {
+        "bytes": 170,
+        "sha256": "67b45c7ed20d4dfd4a6fa678b9936f80b32625ef13f9d1625a836b8b72fe3706"
+      },
+      "replay_input_bytes": 167,
+      "source_encoding_note": "Only UTF8 file BOM removed; original console characters ASCII; this is log text replay, no raw-wire bytecount inference",
+      "result": {
+        "state": "unknown",
+        "candidate_present": false,
+        "stable": false,
+        "matchesExpectation": false,
+        "reason": "no_terminal_state",
+        "returnPermitted": false,
+        "actions": 0
+      },
+      "live_quiet_attestation": false,
+      "settle_called": false
+    }
+  ],
+  "operations": 2,
+  "all_candidate_null": true,
+  "no_live_quiet_attestation_or_authentication": true,
+  "hardware_access_during_replay": false,
+  "serial_access_during_replay": false,
+  "serial_bytes_sent": 0,
+  "native_AP_execution_proven": false,
+  "RF_or_OpenTraffic_delivery_proven": false,
+  "raw_log_values_addresses_or_hostnames_exported": false
+}

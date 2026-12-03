@@ -1,3 +1,13 @@
+# Konsolenzugang und begrenzte Diagnoseauswertung 3.354
+
+COM15 ist erneut als bekannter ATEN-Anschluss und in der aktuellen seriellen Geräteliste bestätigt. Zwei neue begrenzte Sitzungen liefern zuerst ein isoliertes IPv4-Fragment und danach frische Cisco-CAPWAP-Meldungen, aber keinen vollständigen Bedienprompt: null abgeschlossene IOS-Abfragen. Der einmalige Abbruch-/Neuzeichnenversuch sendete XON, Ctrl-C und Ctrl-R ohne Return. Beide Sitzungen sind beendet; eine manuelle Beobachtung der Tastaturbedienbarkeit ist angefragt.
+
+Zwei neue reine JS-Auswerter unterscheiden Konsolenzustände und den 75-Byte-Diagnoseframe des unveränderten Images 3.353. Konsolen-Tests: 88 Fälle/846 Assertions, unabhängig 25.182 Assertions. Frame-Tests: 127 benannte Fälle/922 Assertions, unabhängig 384 Fälle/2.598 Assertions. Beide portablen eigenen Testaufrufe sind tatsächlich bestanden. Die gespeicherten echten Negativaufnahmen ergeben weder Promptkandidat noch Diagnoseframe; die Replayläufe öffnen keinen Port. [Verträge und reproduzierbare Tests](CONSOLE-DIAG-3.354.md).
+
+Die umfassende Hardwarefreigabe gilt weiter. Ein frischer Originalzustands-/Backupnachweis und ein nutzbarer Konsolenprompt fehlen. Es gab keinen Firmwaretransfer, Neustart oder neuen nativen Diagnoseboot. Das bestehende 241-Check-Image 3.353 bleibt bytegleich und ist kein funktionsfähiger Funkempfänger. Vollständige Sendeunterdrückung bei erhaltenem RX, geeignete HF-Testbedingungen, physischer 5900-MHz-/10-MHz-Empfang und tatsächliche OpenTraffic-Zustellung bleiben unbewiesen.
+
+Stand 3.353 ist im bestehenden privaten Entwurfs-PR mit 1128 identischen Dateiblobs bestätigt; Server-main blieb unverändert. [Uploadbeleg](../evidence/github-publication-3.353.json). Alle 60 Gesamtcheckpoints und 256 Export-Snapshots sowie die historischen Statusdokumente bleiben erhalten. Nachfolgende Abschnitte beschreiben frühere Arbeitsstände.
+
 # Nativer OpenTraffic-Punktpfad und Diagnoseimage 3.349–3.353
 
 Der neue freestanding C-Pfad verarbeitet eine vollständige exklusive MPDU über GN-SHB und den rohen 24-Byte-LPV bis zum OpenTraffic-v2-JSON-Punkt. Quellzuordnung, Unixzeit, Positionsverfügbarkeit und Genauigkeit müssen ausdrücklich vom Aufrufer vorliegen. Fehlende Angaben erzeugen keinen Punkt. Die Rohdatenweiterleitung 3.348 bleibt erhalten.
