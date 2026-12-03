@@ -2,7 +2,21 @@
 
 Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-Firmware für den Cisco AIR-CAP2702I-E-K9. Ein funktionsfähiger RF-Empfänger, die Nutzung von 5,9 GHz bei 10 MHz Kanalbreite und ein physischer Sampletakt sind noch nicht nachgewiesen.
 
-## Aktueller Fortsetzungsstand 3.355
+## Aktueller Fortsetzungsstand 3.356
+
+Produktiver PCAPNG→unverändertes C/WASM→NDJSON-Hostpfad und eigener CLI-Integrationslauf bestanden. Neue eigene Cacheprobe896 Byte / 7 CRC16-Blöcke / 43-Byte-Frame tatsächlich auf AP ausgeführt, Monitorreturn und getrennte vollständige Original-Recovery samt22.165-Byte-Konfigurationssemantik bestätigt. Öffentlicher eigener Nachbau ist in Image cb120be5… und ELF 1200068… bytegleich; Original-/355-Quellen bleiben erhalten. Neue Statuskommentare in kopierten Cache-S/Main-Quellen ändern keine Code-Tokens. Kein Hardware-/RF-Nachweis aus synthetischen Modellregistern ableiten.
+
+Letzter bestätigter AP-Zustand nach der 3.356-Recovery: Original-IOS JK8b, ursprüngliche Radios up, alle 6 BOOT-Werte, ursprüngliche Debugflags, CLI-Sperre und Terminal 24/80, User EXEC, COM15 geschlossen. Nur root benutzt COM15 und private Zugriffsmittel; keine zweite Instanz. Keine konsumierten3.355-Handoffs oder den stillgelegten3.280-Installer ausführen. Vor neuer Hardwareaktion frischen Zustand/Backup und konkrete begrenzte Rückkehr herstellen. Unbekannte Dialoge/Timeouts erlauben keinen Return-Fallback.
+
+Native Treiberverträge weiterhin offen: Runtime-Rückgabe 1 bei 920B70 ist kein universeller Geräte-ACK. BootROM-8006 kann vor A5 bei BLOCKS_DONE/PENDING_MODE halten; Ready folgt nach A5, Upload ohne A5 ist nicht nachweislich RF-wirkungslos. Frische Completion/Session/CPU↔Bus/WIMG/Cache/Staging/FutureFetch und Reclaim sind nicht gebunden. BMEoff+Pending0 vor jedem Reuse und beobachtetes Busy→Done für gleiche Folgelänge 16 sind eigene konservative Zusatzbedingungen, keine aus dem Original bewiesenen Freigaben. Keine neue Providerhülle/Hardwarefreigabe aus statischen Modellen.
+
+RX: QoS D58/59→Meta28→desc30 ist getrennt; P48+8 bleibt eine ungeklärte Enderweiterung. Der H+B>S-Fallback kann die Scattergeometrie ändern. S>=24 allein reicht nicht; echter Headercount und ausgeschlossener Fallback sowie gefüllte exklusive Quellen sind zusätzliche Voraussetzungen. Original-Bytegeometrie, Livelease, sichere IOS-Installation und vollständiger MPDU-/FCS-Vertrag bleiben offen.
+
+Vollständige TX-Unterdrückung mit erhaltenem RX, geeignete HF-Testbedingungen,5900 MHz/10 MHz und echte ITS-G5/OpenTraffic-Zustellung bleiben unbewiesen. Benutzerfreigaben für AP/COM15/Transfer/Neustart und geprüften privaten GitHubupload gelten weiter; keine neue Routinefreigabe verlangen. Keine experimentellen RF-Änderungen ohne die genannten Nachweise, kein Merge/Force-Push/Sichtbarkeitswechsel. Alle neuen Dateien im Projekt. Original-Firmware, private Zugangshelfer/Rohlogs/Konfigurationen und Kennungen bleiben ausgeschlossen.
+
+Erhaltung 3.356 pinnt 3.355-Manifest bc120dfe… im Commit 0ac738723e7e9490b9f045c6674bf1f62843d548:12 unveränderliche Dateien und 4 historische Dokumentstände; 60 Checkpoints / 256 Exporte. Neue Belege: docs/NATIVE-CACHE-STATUS-3.356.md, docs/PCAPNG-OTV2-CLI.md und docs/RADIO-DRIVER-GAPS-3.356.md. Lokale Fortsetzung mit privaten Arbeitsgrenzen: private/work/continuation-3.356.json.
+
+## Früherer Fortsetzungsstand 3.355
 
 Das unveränderte eigene Diagnoseimage 3.353 wurde jetzt tatsächlich auf dem Cisco AIR-CAP2702I-E-K9 ausgeführt: 241 synthetische C-Prüfungen mit Statuswerten 0 und Zählern 52/69/97/23, ein vollständiger eigener 75-Byte-Frame und frische Rückkehr zum Bootmonitor. Die 20.480-Byte-Datei wurde über 160 CRC16-XMODEM-Blöcke übertragen und im Original-IOS mit MD5 604997f2bc0b735386a324b6b48d21dd bestätigt. Der vollständige Reset zum Original-IOS JK8b ist abgeschlossen. Nach der zusätzlichen nurlesenden Funkstatusaufnahme bestätigen zwölf neue Befehlsantworten nochmals Originalidentität, alle sechs BOOT-Werte, die drei eigenen Image-MD5s, leere config.txt, fehlende Startup-Konfiguration, beide Funkinterfaces up/up, ursprüngliche Debugflags, ausgeschaltete lokale CLI-Freigabe und Terminal 24/80. User EXEC und geschlossener Port sind bestätigt. Die 22.165-Byte-Running-Konfiguration blieb semantisch erhalten: nur Kopfzeitstempel und fünf nachweislich gleichwertige Kennwortkodierungen unterscheiden sich; keine Konfigurationsrückspielung oder Startup-Speicherung war nötig.
 

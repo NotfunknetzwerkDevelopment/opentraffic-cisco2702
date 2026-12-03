@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "work_milestone": "3.356",
+  "created_utc": "2026-12-03T19:08:56.267Z",
+  "kind": "Statische Treibergrenzen aus unveraenderten Originalstroemen; keine aktive Providerfreigabe",
+  "original_PPC_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "BootROM": {
+    "runtime_sender_920B70_is_not_BootROM_uploader": true,
+    "runtime_return1_does_not_prove_device_execution": true,
+    "selected_8006_block_path_can_stop_before_A5": true,
+    "maximum_software_stop": "BLOCKS_DONE/PENDING_MODE",
+    "A5_precedes_known_ready_signature": true,
+    "A5_free_upload_not_proven_RF_inactive": true,
+    "null_body_terminal_header_requires_fresh_transfer_acceptance": true,
+    "no_extra_terminal_Scratch0_or_NFcookie_assumed": true,
+    "original_CRC_uses_remaining_poll_counter": true,
+    "max3retry_even_wholebody512_and_fresh_Same16_are_own_additional_profile_rules": true,
+    "ACK_does_not_prove_DMA_reclaim": true,
+    "active_native_provider_implemented": false,
+    "open_live_contracts": [
+      "BootROM-Einstieg und exklusive Sitzung statt laufender Runtimefirmware",
+      "Frische Geraetequittung pro Publish, besonders bei gleicher Folgelaenge16",
+      "Exklusives Staging und aktuelle CPU-/Bus-/WIMG-/Cacheabbildung",
+      "Future-Fetch-/Wiederverwendungsregeln; BMEoff+Pending0 ist eigene notwendige Zusatzbedingung, kein alleiniger Reclaimbeweis"
+    ]
+  },
+  "RX_geometry": {
+    "normal_queue_copy_site": "A37510 vor A37520",
+    "data_copy_limit_bytes": 256,
+    "QoS_route": "D58/D59 -> Meta28 -> desc30 -> bedingte Zweibyte-Einfuegung",
+    "P48_plus8_not_explained_by_known_front_or_trailer_stripping": true,
+    "filled_8_extra_bytes_FCS_MIC_LLC_meaning_unproven": true,
+    "queue_fallback_changes_scatter_layout": true,
+    "S_at_least24_alone_is_insufficient": true,
+    "restricted_noQoS_header24_profile_requires": [
+      "Hdesc entspricht echtem Header24",
+      "H+Breq<=S; kein Nullword-/desc6-Fallback",
+      "Header/Body passen in tatsaechlich gefuellte und exklusiv gueltige Quellen",
+      "Keine Arithmetikumschlaege; Copycount reicht fuer vollstaendiges GN",
+      "Gueltige Quellenlease, Cachebindung, Serialisierung und sichere Laufzeitinstallation"
+    ],
+    "normal_and_sniffer_release_obligations_differ": true,
+    "full_MPDU_provider_proven": false
+  },
+  "review_bindings": {
+    "transfer_author_sha256": "9aeed0389901cf8c7d8e4abe62e02712103b0a9bd91c33a8bb42cc0cb282faee",
+    "transfer_author_static_checks": 127,
+    "transfer_peer_sha256": "70e58db727c6b0995f6b982b9437ea30606d0f19553cfdf866d01dc6e5c6d934",
+    "transfer_peer_static_checks": 1695,
+    "provider_boundary_sha256": "aadcef6ded8ffc4adf827a8596114e7f496d78329b17be65c0fbf10b7caab962",
+    "geometry_author_sha256": "50c8bf08746bbc5c550b94898cfe0f16b35470c131153d876f1962a6f490fef5",
+    "geometry_author_static_checks": 118,
+    "geometry_peer_sha256": "c6f9705468ad9661d3b0e25dee6084f77e28c75e84c7e06a2ba01d3ddf1fa526",
+    "geometry_peer_static_checks": 134
+  },
+  "new_C_driver_files": 0,
+  "new_CPU_models_or_builds_for_these_contracts": 0,
+  "hardware_access": false,
+  "RF_commands_issued": false,
+  "original_images_raw_packet_bytes_credentials_or_logs_embedded": false,
+  "complete_firmware": false
+}

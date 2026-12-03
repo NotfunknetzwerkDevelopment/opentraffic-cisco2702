@@ -1,0 +1,216 @@
+{
+  "ok": true,
+  "work_milestone": "3.356",
+  "created_utc": "2026-12-03T18:45:43.242Z",
+  "component": "Lokaler Hostpfad PCAPNG → unveraendertes Produktions-C 3.352 unter importfreiem WASM → kopierte C-JSONbytes mit LF",
+  "curation_scope": "Eigene Quellen, Artefaktpins und tatsaechlich bestandene numerische Softwarepruefungen; keine Hardwarewerte, privaten Captures, Konfigurationen oder Vendorbytes.",
+  "source_sha256": {
+    "src/analysis/build_otv2_wasm_3_356.mjs": "ee5c5b75d02c56ac3747a17a6534b439a275d26e763f83c5775343fbcb06ae14",
+    "src/analysis/check_pcapng_otv2_points_3_356.mjs": "59fc02e9f422ce8d1d4654e7a63d3364a8c129639b543c90262eb3beb814de36",
+    "src/analysis/pcapng_to_otv2_json_3_356.mjs": "c3bdd00c68fca1f908084d37127400bed40377ca88d3bd128584252aaa3421bb",
+    "src/bridge/otv2_wasm_point.mjs": "c9e87d3c7d0d3eb9090934b97ec51f368a5f19f1949cce4e5498ba939ce59616",
+    "src/bridge/pcapng_otv2_points.mjs": "28861ceedad897defc7e51b6b9616181c8146fef75eb32866216e792e02ca1c2"
+  },
+  "unchanged_import_sha256": {
+    "src/bridge/pcapng_stream.mjs": "6c025c48e47066e77114571f392ebd002f7c282dedff1f1d576ff7f37375f9b5",
+    "src/bridge/pcapng_frames.mjs": "2bd771a6d8dcfec06078bd7b98464adccfe8435294e7ed0bc066ca53f234a4cd"
+  },
+  "unchanged_C_and_header_sha256": {
+    "src/its/notfunk_its_g5_otv2_json.c": "7901b6766d8cb1dd58c935a7f458f2d3d37e28d75572a5dc013280df07f0c6a1",
+    "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+    "src/its/notfunk_gn_shb_rx.c": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b",
+    "src/its/notfunk_otv2_location_json.c": "960818c30a6ccabbbf5b646a48276bf074908fd15b08f43129fd595eba8e46ec",
+    "src/its/notfunk_gn_lpv_raw.c": "a4a60dce6e5aa524878d9adea40d42f0a2e63c2f7d7168cc048c471e50988bf1",
+    "src/its/notfunk_its_g5_otv2_json.h": "ebf02d211f92956b172c4ad53785f82dfdf4836532c7d65ef0149418d91a885d",
+    "src/its/notfunk_its_g5.h": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+    "src/its/notfunk_gn_shb_rx.h": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/its/notfunk_otv2_location_json.h": "b527f2e9b7915c7a336581cb65a516967c94319c46f34ea2507e764e94b84e8c",
+    "src/its/notfunk_gn_lpv_raw.h": "20169244aa7615a267a26eae2bcc87520aa32634157b955cbe55215afa85e38d"
+  },
+  "reference": {
+    "path": "evidence/its-g5-otv2-json-final.3.352.json",
+    "sha256": "857833e764e9676c280d056a1a815743d7b54dd613eed1ee99e75f2cb363445d"
+  },
+  "artifact": {
+    "path": "artifacts/offline/its-g5-otv2-json-3.356.wasm",
+    "bytes": 5212,
+    "sha256": "8dea166115fd8e14c35b9e03c907dc5fa3fd2a3e34388ae7d0082ec4a53f6295",
+    "imports": 0,
+    "fixed_memory_bytes": 262144,
+    "stack_reserved_bytes": 65536,
+    "stack_initial": 65536,
+    "data_end": 65576,
+    "heap_base": 65584,
+    "pointer_bits": 32,
+    "little_endian": true,
+    "no_C_wrapper": true,
+    "no_testfixture_linked": true,
+    "no_WASI_or_host_imports": true
+  },
+  "compiler": {
+    "version": "0.13.0",
+    "sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "target": "wasm32-freestanding-none"
+  },
+  "validation": {
+    "author": {
+      "cases": 16,
+      "assertions": 70,
+      "actual_C_WASM_executed": true,
+      "report_key": "author_test"
+    },
+    "independent_runtime": {
+      "groups": 11,
+      "assertions": 169,
+      "direct_or_stream_observed_C_WASM_calls": 48,
+      "CLI_child_process_checks_separate": true,
+      "report_key": "peer_runtime"
+    },
+    "independent_header_preflight": {
+      "fresh_minimal_clone_cases": 6,
+      "assertions": 26,
+      "compiler_invocations": 0,
+      "all_rejected_before_build_directory_or_cache_creation": true,
+      "report_key": "peer_builder"
+    },
+    "root_integration": {
+      "actual_file_CLI": true,
+      "own_synthetic_frames": 2,
+      "actual_C_WASM_calls": 2,
+      "completed_points": 2,
+      "exact_independent_ASCII_oracle": true,
+      "NDJSON_bytes": 178,
+      "NDJSON_sha256": "7bf25007d0acc8ae30b0083c02fa0e8ed6eead3da4caf9ee25d28203ea0a626d",
+      "report_key": "root_integration"
+    },
+    "open_product_findings": 0,
+    "scopes_not_summed": true
+  },
+  "local_report_bindings": {
+    "author_final": {
+      "path": "private/work/pipeline-next-3.356/final.json",
+      "bytes": 7141,
+      "sha256": "6f33b1130b3a12755f944d77c38d0f8bd32db892388af624964ae621e6f2f72a",
+      "availability": "local_only_own_numeric_report"
+    },
+    "author_test": {
+      "path": "build/otv2-points-3.356/attempt-b/report.json",
+      "bytes": 4354,
+      "sha256": "b7b65cabe20af979175e7c9b1084d30054ce0540734d4aee5d086edc40940dac",
+      "availability": "local_only_own_numeric_report"
+    },
+    "build": {
+      "path": "build/otv2-wasm-3.356/attempt-b/manifest.json",
+      "bytes": 3883,
+      "sha256": "221fde87bc4348c9f7821166b516f6556d3dc511fec355db9b3bb6827767d9f2",
+      "availability": "local_only_own_numeric_report"
+    },
+    "peer_runtime": {
+      "path": "private/work/quality-next-3.356/wasm-point-independent.json",
+      "bytes": 3455,
+      "sha256": "6591e9f550a8c5a34a365b5e5d6f8d17d08eca42e47356b5632cf3ab32c2f295",
+      "availability": "local_only_own_numeric_report"
+    },
+    "peer_builder": {
+      "path": "private/work/quality-next-3.356/builder-independent.json",
+      "bytes": 1766,
+      "sha256": "ddcc2c7520ddab1f944853896cb1c21ad4cbfd1046faac0845f083b4e30d38e8",
+      "availability": "local_only_own_numeric_report"
+    },
+    "root_integration": {
+      "path": "private/work/root-integration-3.356/report.json",
+      "bytes": 515,
+      "sha256": "a985976cfb5863d39e5918c216558419555ac285dc75bcc261dda1f7d8055545",
+      "availability": "local_only_own_numeric_report"
+    },
+    "history": {
+      "path": "private/work/pipeline-next-3.356/development-history.json",
+      "bytes": 3249,
+      "sha256": "3b95af223b890ea3a67c5a7053b00cf624502a49675766154c50fa9834ec9086",
+      "availability": "local_only_own_numeric_report"
+    }
+  },
+  "development_history": {
+    "preserved": true,
+    "snapshots": [
+      {
+        "path": "private/work/pipeline-next-3.356/probe_wasm.mjs",
+        "bytes": 4850,
+        "sha256": "e90addf6cd978123c152983f86c99bed2f2cb36d63c14a680c53df0033d233aa",
+        "availability": "local_only_own_development_history"
+      },
+      {
+        "path": "private/work/pipeline-next-3.356/wasm-feasibility-a/failure.json",
+        "bytes": 1546,
+        "sha256": "2c5709392008e9bba33c13a5c4aa112234e1f107863004c800ac49074a5317ad",
+        "availability": "local_only_own_development_history"
+      },
+      {
+        "path": "private/work/pipeline-next-3.356/probe_wasm_c.mjs",
+        "bytes": 5101,
+        "sha256": "d4a79ca40480bec763971dfbf9b126def87f50cc93a8c3af311cbd24690c155f",
+        "availability": "local_only_own_development_history"
+      },
+      {
+        "path": "private/work/pipeline-next-3.356/wasm-feasibility-d/report.json",
+        "bytes": 3205,
+        "sha256": "44bbba3971a02bd0f3e277615576eb411f2e2694b6c9b7b6c4092b4bbc633e67",
+        "availability": "local_only_own_development_history"
+      },
+      {
+        "path": "private/work/pipeline-next-3.356/pcapng-points-before-callback-isolation.mjs.snapshot",
+        "bytes": 12012,
+        "sha256": "104823aa18bd3f03f471f0305b3c5406e968ea62ccef2a8d7df39703ad6561d0",
+        "availability": "local_only_own_development_history"
+      },
+      {
+        "path": "private/work/pipeline-next-3.356/build-before-header-pins.mjs.snapshot",
+        "bytes": 6132,
+        "sha256": "dadcf04f2ee15c14d013393a626e4feafba56760b0bbe70ca80cf42e7b495bbc",
+        "availability": "local_only_own_development_history"
+      },
+      {
+        "path": "private/work/pipeline-next-3.356/header-pin-negative.json",
+        "bytes": 638,
+        "sha256": "ebd2cfc9d477a4864ea31c3b62649a0f4e371082a76fddb64583552726cfac83",
+        "availability": "local_only_own_development_history"
+      }
+    ],
+    "corrections": [
+      "Erster Linkerflagversuch und falsche SP==heap-Harnessannahme separat erhalten; aktueller SP-Restore wird gegen den echten Voraufrufwert geprueft.",
+      "Frueher Streamdraft verwendete Callbackbytes erneut fuer private Hashes/Zaehler und band internes Optionsrecord als this. Korrigiert mit eigener kanonischer Bytebasis, separater Callbackkopie, eingefrorenem Optionssnapshot und Reflect.apply(undefined).",
+      "Frueher Builder erfasste sechs Headerhashes ohne Referenzabweisung. Aktueller Builder prueft alle fuenf C- und sechs Headerpins vor mkdir/Compiler; Nachbau-WASM blieb bytegleich."
+    ]
+  },
+  "runtime_contract": {
+    "PCAPNG_profile": "SHB1.0/IDB LinkType105/if_fcslen 0 or32 BIT/SPB; LE andBE; unchanged337/333 validation",
+    "frame_bytes_preserved": true,
+    "FCS_mapping": "32 bits → C WITH_FCS; 0 → C WITHOUT_FCS; no stripping",
+    "policy": "0-based frameIndex plus actual full MPDU SHA256; sourceUUID/unixSeconds/accuracyMetres/knownMask all explicit; null means host skip",
+    "no_identity_time_accuracy_defaults": true,
+    "source_chunk_max_bytes": 65536,
+    "own_selected_frame_queue_max": 1,
+    "own_selected_frame_max_bytes": 65535,
+    "unchanged_decoder_block_capacity_bytes": 131072,
+    "output": "Actual unchanged C JSONbytes plus exactly one LF; private canonical hash isolated from mutable callback copy",
+    "late_error_prefix_possible": true,
+    "CLI_whole_input_hash_and_extra_rows_confirmed_at_EOF": true,
+    "output_callback_in_flight_effect_may_be_unknown": true,
+    "trusted_source_and_callbacks_not_sandboxed": true
+  },
+  "limits": [
+    "Nur selbst konstruierte synthetische Testdaten; deren Koordinaten/Identitaeten sind keine Messdaten und werden hier nicht ausgegeben.",
+    "Keine Ausfuehrung des Java-Reporters oder Zielservers, kein Netzwerkendpunkt und keine Zustellbestaetigung.",
+    "UUID, Unixzeit, Genauigkeit und Positionsverfuegbarkeit bleiben ausdrueckliche externe Callerangaben; keine GN_ADDR-/TAI-/PAI-Ableitung.",
+    "Kein echter AP-MPDU-Provider, DMA-/Cache-/Backinglease, RF-/5900MHz-/10MHz-/TXunterdrueckungsnachweis.",
+    "Begrenzter eigener Speicher; Callerretention und synchron blockierender Callbackcode sind nicht begrenzt oder praemptiert.",
+    "Die CLI kann bei spaetem Hash-/Policy-/Container-/Ausgabefehler bereits ein NDJSON-Praefix geschrieben haben; keine Ganzstromatomizitaet, Ruecknahme, Wiederholung oder Zustellgarantie."
+  ],
+  "old_C_selftests_executed": 0,
+  "ad_hoc_CPU_models_executed": 0,
+  "hardware": false,
+  "network": false,
+  "private_rawlogs_or_configs_read": false,
+  "old_sources_changed": false
+}
