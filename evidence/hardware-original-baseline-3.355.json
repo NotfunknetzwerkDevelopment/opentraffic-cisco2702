@@ -1,0 +1,137 @@
+{
+  "ok": true,
+  "work_milestone": "3.355",
+  "created_utc": "2026-12-03T15:27:08.593Z",
+  "kind": "Kuratierte tatsächliche Original-IOS-Bestandsaufnahme und verifizierte private Konfigurationssicherung; kein RF-/Empfängererfolg",
+  "hardware_access": true,
+  "baseline_capture_created_utc": "2026-12-03T14:27:20.8984969Z",
+  "completed_original_IOS_queries": 9,
+  "command_responses": [
+    {
+      "command": "show version | include Cisco IOS|System image|AIR-CAP|uptime",
+      "complete": true,
+      "accepted": true,
+      "private_response_file_bytes": 472,
+      "private_response_sha256": "1c27580b7742de67526b4984550b3f9274c8c422d33744a316894f3a0cb2ff2a"
+    },
+    {
+      "command": "show boot",
+      "complete": true,
+      "accepted": true,
+      "private_response_file_bytes": 389,
+      "private_response_sha256": "569a8d454e121fb397638defcb1d8b252c032733fce46823de0eb3aad8230bd3"
+    },
+    {
+      "command": "verify /md5 flash:/notfunk-rx-snapshot-3.248.mzip",
+      "complete": true,
+      "accepted": true,
+      "private_response_file_bytes": 217,
+      "private_response_sha256": "60df98abfa9b3f2e753d2c45b3118e32217ee5df5d1e9ca42fc6afce65c44466"
+    },
+    {
+      "command": "verify /md5 flash:/notfunk-rx-combined-3.277.mzip",
+      "complete": true,
+      "accepted": true,
+      "private_response_file_bytes": 217,
+      "private_response_sha256": "98687403f9ca48833f24255a213f42ec6801602a49da5d181498db98cb77f83e"
+    },
+    {
+      "command": "dir flash:/config.txt",
+      "complete": true,
+      "accepted": true,
+      "private_response_file_bytes": 189,
+      "private_response_sha256": "3ce6a99e95a794418b0c90fc9b48229715cd936be1cd330d3eadd6a188839a77"
+    },
+    {
+      "command": "show running-config",
+      "complete": true,
+      "accepted": true,
+      "private_response_file_bytes": 23422,
+      "private_response_sha256": "8ff14a8f7a246d017f849ad2a37bbaf192b1cb69f69961151148b157764c7bbe"
+    },
+    {
+      "command": "show startup-config",
+      "complete": true,
+      "accepted": true,
+      "private_response_file_bytes": 72,
+      "private_response_sha256": "1c321d6120425db69b80cc576972e16a1b983be3ef733b60aefa7b2d78b33197"
+    },
+    {
+      "command": "show interfaces dot11Radio 0 | include ^Dot11Radio",
+      "complete": true,
+      "accepted": true,
+      "private_response_file_bytes": 113,
+      "private_response_sha256": "14d2c453064059a4ea1c6f8ff872ac1b3a6a39dc10562b95a8cb8d0a1ba7834f"
+    },
+    {
+      "command": "show interfaces dot11Radio 1 | include ^Dot11Radio",
+      "complete": true,
+      "accepted": true,
+      "private_response_file_bytes": 113,
+      "private_response_sha256": "e8e9f36cf495189a5d838e6d9359ddecbcfbc7a34ae91943765eed65df384889"
+    }
+  ],
+  "private_baseline_binding": {
+    "path": "private/hardware/3.355/ios-rf-inventory-3.355-baseline-20261203T142720893Z.json",
+    "bytes": 5021,
+    "sha256": "a579d75c51ab03597ccc9826b7a4986b8ec4a91f8f0df69a82f641ec579d6245"
+  },
+  "expected_AP_model_verified": true,
+  "original_BOOT_path_verified": true,
+  "manual_boot_disabled": true,
+  "boot_interrupt_enabled": true,
+  "old_own_image_MD5_verified": {
+    "snapshot3248": "eaad5b934119c791e1b1729b8f578999",
+    "combined3277": "078a4e6da80ba9fcdab7ff07891724b1"
+  },
+  "original_config_txt_bytes": 0,
+  "startup_config_absent": true,
+  "original_radio_interfaces_up": [
+    0,
+    1
+  ],
+  "baseline_finished_in_user_EXEC": true,
+  "baseline_serial_port_closed": true,
+  "private_backup": {
+    "device_file_bytes": 22165,
+    "device_MD5_matches_exact_local_file": true,
+    "local_file_SHA256": "4931be54d765ca5ed378e697fd0b3a22f89b9734324659f33209bb0b58f8a7cb",
+    "complete_offset_rows": 1386,
+    "conflicting_rows": 0,
+    "values_or_config_exported": false,
+    "verification_receipt": {
+      "path": "private/work/private-config-verified-3.355.json",
+      "bytes": 1548,
+      "sha256": "a53c21aeb12bdb4c8dd7b4336c2d92bfd1e9a0f56326d6bdf251c36669b00469"
+    }
+  },
+  "temporary_console_access_gate": {
+    "enabled_for_new_private_backup": true,
+    "specific_undebug_accepted": true,
+    "restricted_CLI_and_prior_debug_flags_restored": true,
+    "terminal_length_and_width_restored": true,
+    "device_record": {
+      "path": "private/hardware/3.355/ios-config-unlocked-backup-3.355-20261203T144342980Z.json",
+      "bytes": 9308,
+      "sha256": "e621f99e5c91df9a54eb32659b2076d21a936e5fdc368b394e1b0f393a8269bc"
+    }
+  },
+  "fresh_native_attempt_preflight": {
+    "completed_original_state_checks": true,
+    "owned_commands_completed_before_DNS_tail": true,
+    "attempt_stopped_before_reload": true,
+    "firmware_transfer": false,
+    "private_record": {
+      "path": "private/hardware/3.355/native353-execute-3.355-20261203T151605823Z.json",
+      "bytes": 5911,
+      "sha256": "b3e4bc69b411fb53edc2d3018a164e6e843ae30e5a225d5d56b5af1a1486e507"
+    }
+  },
+  "native353_execution_proven": false,
+  "physical_5900MHz_10MHz_proven": false,
+  "complete_RX_preserving_TX_suppression_proven": false,
+  "actual_Cisco_ITS_G5_packets_proven": 0,
+  "OpenTraffic_delivery_proven": false,
+  "original_or_private_firmware_configuration_log_bytes_exported": false,
+  "project_completed": false
+}

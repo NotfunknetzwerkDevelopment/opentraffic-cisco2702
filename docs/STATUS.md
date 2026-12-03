@@ -1,3 +1,17 @@
+# Native C-Pipeline auf dem AP und vollständige Original-Recovery 3.355
+
+Das unveränderte eigene Diagnoseimage 3.353 wurde jetzt tatsächlich auf dem Cisco AIR-CAP2702I-E-K9 ausgeführt: 241 synthetische C-Prüfungen mit Statuswerten 0 und Zählern 52/69/97/23, ein vollständiger eigener 75-Byte-Frame und frische Rückkehr zum Bootmonitor. Die 20.480-Byte-Datei wurde über 160 CRC16-XMODEM-Blöcke übertragen und im Original-IOS mit MD5 604997f2bc0b735386a324b6b48d21dd bestätigt.
+
+Der vollständige Reset zum Original-IOS JK8b ist abgeschlossen. Nach der zusätzlichen nurlesenden Funkstatusaufnahme bestätigen zwölf neue Befehlsantworten nochmals Originalidentität, alle sechs BOOT-Werte, die drei eigenen Image-MD5s, leere config.txt, fehlende Startup-Konfiguration, beide Funkinterfaces up/up, ursprüngliche Debugflags, ausgeschaltete lokale CLI-Freigabe und Terminal 24/80. User EXEC und geschlossener Port sind bestätigt. Die 22.165-Byte-Running-Konfiguration blieb semantisch erhalten: nur Kopfzeitstempel und fünf nachweislich gleichwertige Kennwortkodierungen unterscheiden sich; keine Konfigurationsrückspielung oder Startup-Speicherung war nötig.
+
+Der neue reine XMODEM-Paketencoder besteht 1.390 Autoren- und 1.381 unabhängige Assertions mit je 335 Paketen; er führt keine Übertragung oder Hardwareaktion aus. Der echte eigene Frame und die numerische Hardwarekette sind unabhängig geprüft. Private Konfigurationsinhalte und Rohaufnahmen blieben beim Hauptagenten; andere Agenten prüften diese Dateien nur über Größe/Hashes sowie das Vergleichsverfahren mit öffentlichen synthetischen Beispielen. Fehlgeschlagene serielle Automationsphasen behalten ihren Fehlerstatus; die abschließende Original-Recovery ist separat belegt. [Nachweise und Wiederholung](NATIVE-HARDWARE-3.355.md).
+
+Das Image ist eine auf dem AP geprüfte Softwarediagnose. Ein einsatzfähiger Funkempfänger ist noch nicht vorhanden. Vollständiger echter MPDU-Provider mit Pufferbesitz und Cache/DMA, RX-erhaltende vollständige Sendeunterdrückung, geeignete HF-Testbedingungen, physischer 5900-MHz-/10-MHz-Empfang und tatsächliche OpenTraffic-Zustellung bleiben unbewiesen. Die nurlesenden IOS-Anzeigen 2412 MHz/20 MHz und 5300 MHz/40 MHz sind keine HF-Messung; die zweite große Controllerantwort ist ausdrücklich unvollständig.
+
+Stand 3.354 ist im bestehenden privaten Entwurfs-PR mit 1.142 identischen Dateiblobs bestätigt; main blieb unverändert. [Uploadbeleg](../evidence/github-publication-3.354.json). Alle 60 Gesamtcheckpoints, 256 Exporte und historischen Dokumentstände bleiben erhalten.
+
+Die umfassende Hardwarefreigabe und der Auftrag zum Upload geprüfter Fortschritte gelten weiter. Neue RF-Parameter bleiben an nachgewiesene TX-Unterdrückung und geeignete HF-Testbedingungen gebunden. Keine weitere Routinefreigabe für bereits autorisierte Arbeit verlangen. Nachfolgende Abschnitte beschreiben frühere Stände.
+
 # Konsolenzugang und begrenzte Diagnoseauswertung 3.354
 
 COM15 ist erneut als bekannter ATEN-Anschluss und in der aktuellen seriellen Geräteliste bestätigt. Zwei neue begrenzte Sitzungen liefern zuerst ein isoliertes IPv4-Fragment und danach frische Cisco-CAPWAP-Meldungen, aber keinen vollständigen Bedienprompt: null abgeschlossene IOS-Abfragen. Der einmalige Abbruch-/Neuzeichnenversuch sendete XON, Ctrl-C und Ctrl-R ohne Return. Beide Sitzungen sind beendet; eine manuelle Beobachtung der Tastaturbedienbarkeit ist angefragt.
