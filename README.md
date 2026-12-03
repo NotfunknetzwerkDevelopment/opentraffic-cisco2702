@@ -3,7 +3,17 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.348
+## Aktuelle Weiterentwicklung: 3.353
+
+Der neue freestanding C-Pfad verarbeitet eine vollständige exklusive MPDU über GN-SHB und den rohen 24-Byte-LPV bis zum OpenTraffic-v2-JSON-Punkt. Quellzuordnung, Unixzeit, Positionsverfügbarkeit und Genauigkeit müssen ausdrücklich vom Aufrufer vorliegen. Fehlende Angaben erzeugen keinen Punkt. Die Rohdatenweiterleitung 3.348 bleibt erhalten.
+
+Die neuen Bausteine bestehen je 69, 97 und 23 C-CHECKs unter Windows und im PPC-Modell. Drei unabhängige Prüfungen mit jeweils zwölf Produktionsaufrufen bestehen 227, 447 und 229 Assertions. Das reproduzierbare eigene Diagnosebootimage umfasst insgesamt 241 synthetische C-CHECKs; neun Bootmodellfälle bestehen. Es wurde noch nicht auf dem AP ausgeführt. [Code, Nachbau und Grenzen](docs/NATIVE-OPENTRAFFIC-3.353.md).
+
+Die umfassende Benutzerfreigabe für COM15, Firmwareübertragung, Neustarts und sämtliche AP-Hardwareänderungen liegt vor. Drei begrenzte Konsolenversuche empfangen Cisco-Meldungen, erreichen aber keinen vollständigen authentifizierten Bedienprompt; keine IOS-Abfrage wurde abgeschlossen. COM15 ist geschlossen und für die angefragte persönliche Konsolenaktivierung frei. Kein Transfer, Neustart oder neuer nativer Boot fand statt; der aktuelle Originalzustand ist nicht frisch bestätigt. Echter Cisco-MPDU-Provider, stabile Pufferlebensdauer und Cache/DMA, vollständige RX-erhaltende TX-/ACK-/CTS-/Beacon-Unterdrückung sowie physischer Empfang bei 5900 MHz/10 MHz bleiben unbewiesen. AP und Konsole sind vorhanden; geeignete HF-Isolation und Messeinrichtung sind nicht bestätigt. Der OpenTraffic-Reporter-Quellvertrag ist gebunden, eine laufende Zielinstanz und tatsächliche Zustellung sind nicht verifiziert. Das Projekt ist kein funktionsfähiger Funkempfänger.
+
+Nachfolgende Abschnitte dokumentieren frühere Arbeitsstände mit ihren damaligen Beschränkungen und Testergebnissen. Die aktuelle Hardwarefreigabe und die oben beschriebenen Grenzen haben Vorrang.
+
+### Vorheriger Stand 3.348
 
 Der neue eigene C-Koordinator verbindet vollständige exklusive MPDU-Kopien mit der GN-/PDU-Empfangsdiagnostik und der bestehenden PCAPNG-/Stream-Ausgabe. Analysefehler filtern keine Rohdaten. Volle äußere Kapazitäten werden vor Analyse, Stores und Callbacks geprüft; 140 Ergebnisbytes werden erst nach der beendeten Transferstufe geschrieben. Je 52 C-CHECKs unter Windows und im PPC-Modell sowie 25 Produktionsfälle mit 277 Assertions bestehen. Elf unabhängige Aufrufe bestehen 333 Assertions. Der direkte Vergleich mit 3.344 liefert beim gleichen synthetischen RHL1/MHL10-Frame exakt dieselben 164 Callbackbytes und ergänzt die neue GN-/PDU-Diagnostik. Drei Produktionsbuilds sind bytegleich. [Native Empfangsdiagnostik und Nachbau](docs/NATIVE-MPDU-RX-PDU-3.348.md).
 
@@ -23,7 +33,7 @@ Es gibt weiterhin keine installierbare funktionsfähige Empfängerfirmware und k
 
 Zusatzstand 3.341 prüft zwei öffentliche CAM-Beispieldateien gegen unveränderte C-Parser. Ihre Ethernetcontainer bleiben unverändert; das enge GN-Profil weist sie korrekt ab. Zehn separate PDU-Headeroperationen sind unter explizitem Aufruferschema geprüft. Die neue statische RF-Aufrufanalyse klärt weitere Grenzen, keinen vollständigen TX-Sperrvertrag. Für den nächsten echten Funknachweis sind Angaben zur verfügbaren Prüfumgebung angefragt. [Fortsetzungsstand und notwendige Nachweise](docs/RESUME-3.341.md).
 
-## Letzter gesicherter Hardwarestand: 3.300
+## Letzter vollständig bestätigter Original-Recoverystand: 3.300
 
 **Das neue eigene Diagnoseimage ist auf dem AP ausgeführt und geprüft.** Beide C-Selbsttests bestehen gemeinsam mit 16.217 CHECKs. Anschließend wurde der Originalbetrieb vollständig nachgewiesen.
 

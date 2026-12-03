@@ -1,3 +1,19 @@
+# Nativer OpenTraffic-Punktpfad und Diagnoseimage 3.349–3.353
+
+Der neue freestanding C-Pfad verarbeitet eine vollständige exklusive MPDU über GN-SHB und den rohen 24-Byte-LPV bis zum OpenTraffic-v2-JSON-Punkt. Quellzuordnung, Unixzeit, Positionsverfügbarkeit und Genauigkeit müssen ausdrücklich vom Aufrufer vorliegen. Fehlende Angaben erzeugen keinen Punkt. Die Rohdatenweiterleitung 3.348 bleibt erhalten.
+
+Die neuen Bausteine bestehen je 69, 97 und 23 C-CHECKs unter Windows und im PPC-Modell. Drei unabhängige Prüfungen mit jeweils zwölf Produktionsaufrufen bestehen 227, 447 und 229 Assertions. Das reproduzierbare eigene Diagnosebootimage umfasst insgesamt 241 synthetische C-CHECKs; neun Bootmodellfälle bestehen. Es wurde noch nicht auf dem AP ausgeführt. [Nachbau, Quellvertrag und Testbelege](NATIVE-OPENTRAFFIC-3.353.md).
+
+Die umfassende Benutzerfreigabe für COM15, Firmwareübertragung, Neustarts und sämtliche AP-Hardwareänderungen liegt vor. Drei begrenzte Konsolenversuche empfangen Cisco-Meldungen, erreichen aber keinen vollständigen authentifizierten Bedienprompt; keine IOS-Abfrage wurde abgeschlossen. COM15 ist geschlossen und für die angefragte persönliche Konsolenaktivierung frei. Kein Transfer, Neustart oder neuer nativer Boot fand statt; der aktuelle Originalzustand ist nicht frisch bestätigt.
+
+Echter Cisco-MPDU-Provider, stabile Pufferlebensdauer und Cache/DMA, vollständige RX-erhaltende TX-/ACK-/CTS-/Beacon-Unterdrückung sowie physischer Empfang bei 5900 MHz/10 MHz bleiben unbewiesen. AP und Konsole sind vorhanden; geeignete HF-Isolation und Messeinrichtung sind nicht bestätigt. Der OpenTraffic-Reporter-Quellvertrag ist gebunden, eine laufende Zielinstanz und tatsächliche Zustellung sind nicht verifiziert. Das Projekt ist kein funktionsfähiger Funkempfänger.
+
+Zehn unveränderte öffentliche GN-Referenzen durchlaufen den LPV-Decoder; ohne externe Policy bleiben alle zehn Punktausgaben gesperrt. Dieser Test verwendet getrennte CPU-Kontexte und belegt keine native MPDU-Gesamtkette. Der unabhängige Wiederholungslauf bestätigt 288 Assertions. Die synthetische native Gesamtkette ist separat geprüft.
+
+Der vorherige Stand 3.348 ist im bestehenden privaten Entwurfs-PR mit 1065 identischen Dateiblobs bestätigt. [Uploadbeleg](../evidence/github-publication-3.348.json). Alle 60 Gesamtcheckpoints und 256 Export-Snapshots bleiben erhalten.
+
+Nachfolgende Abschnitte dokumentieren frühere Arbeitsstände mit ihren damaligen Beschränkungen und Testergebnissen. Die aktuelle Hardwarefreigabe und die oben beschriebenen Grenzen haben Vorrang.
+
 # Integrierte MPDU-/GN-/PDU-Empfangsdiagnostik 3.348
 
 Der neue eigene C-Koordinator verbindet vollständige exklusive MPDU-Kopien mit der GN-/PDU-Empfangsdiagnostik und der bestehenden PCAPNG-/Stream-Ausgabe. Analysefehler filtern keine Rohdaten. Volle äußere Kapazitäten werden vor Analyse, Stores und Callbacks geprüft; 140 Ergebnisbytes werden erst nach der beendeten Transferstufe geschrieben.
