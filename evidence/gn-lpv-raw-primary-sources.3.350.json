@@ -1,0 +1,65 @@
+{
+  "work_milestone": "3.350",
+  "kind": "Primary raw LPV field contract, not a Reporter policy",
+  "primary_document": {
+    "url": "https://www.etsi.org/deliver/etsi_en/302600_302699/3026360401/01.04.01_60/en_3026360401v010401p.pdf",
+    "title": "ETSI EN302636-4-1 V1.4.1 (2020-01)",
+    "sections": [
+      "9.5.2/Table2",
+      "8.2.3",
+      "6.3/Table1"
+    ],
+    "read_utc": "2026-12-02T21:39:07.569Z"
+  },
+  "independent_normative_crosscheck": "/root/marvell_radio_review",
+  "ABI": {
+    "bytes": 44,
+    "alignment": 4,
+    "fields": [
+      "gn_addr_hi",
+      "gn_addr_lo",
+      "tst_tai_ms_mod32",
+      "latitude_1e7",
+      "longitude_1e7",
+      "pai",
+      "speed_raw15",
+      "speed_signed_cms",
+      "heading_raw_deci_degrees",
+      "observations",
+      "sentinel_policy"
+    ]
+  },
+  "field_facts": [
+    "LPV24: GN_ADDR8,TST4,Lat4,Lon4,PAI/S2,H2; multibyte fields decoded bigendian.",
+    "S is signed15 in0.01m/s, PAI is the separate mostsignificant bit, H unsigned16 in0.1degree.",
+    "TST is raw TAI milliseconds since the defined2004 epoch modulo2^32; no conversion to UTC/era.",
+    "Table2 does not supply a unique wire unavailable-code table; local EPV startupzero in8.2.3 and stationary speed/headingzero overlap."
+  ],
+  "own_policy": [
+    "No CDD sentinel substitution. All raw fields preserved including addressreserved bits.",
+    "Range flags are own geographic/canonical observations only, not normalization, rejection or a normconformance verdict.",
+    "No accuracy-metres, vehicleUUID, CAMbody, security, freshness, RF or Reporterpayload is derived."
+  ],
+  "bindings": {
+    "header": {
+      "path": "src/its/notfunk_gn_lpv_raw.h",
+      "bytes": 3111,
+      "sha256": "20169244aa7615a267a26eae2bcc87520aa32634157b955cbe55215afa85e38d"
+    },
+    "source": {
+      "path": "src/its/notfunk_gn_lpv_raw.c",
+      "bytes": 2878,
+      "sha256": "a4a60dce6e5aa524878d9adea40d42f0a2e63c2f7d7168cc048c471e50988bf1"
+    },
+    "final_report": {
+      "path": "evidence/gn-lpv-raw-final.3.350.json",
+      "bytes": 253772,
+      "sha256": "0a6956ec0f3ff56c0a9b9e14d6804355ba1291949274713abc70a4237e4f2ce7"
+    },
+    "curated_own_production_ELF": {
+      "path": "artifacts/offline/gn-lpv-raw-production-3.350.elf",
+      "bytes": 66724,
+      "sha256": "27af95dff06a4868a192aab7f96f1b1f696c975bfd341c79dcf09e908d794d5c"
+    }
+  }
+}

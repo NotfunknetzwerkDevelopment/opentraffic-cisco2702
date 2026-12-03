@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "work_milestone": "3.349",
+  "created_utc": "2026-12-02T21:32:33.431Z",
+  "review_kind": "same-author clean-project-directory reproducibility, not independent hardware/CPU validation",
+  "first_report": {
+    "path": "evidence/mpdu-rx-pdu-diag-final.3.349.json",
+    "sha256": "7e0bd7f9095387f7850bbe5d689b8d14a9b10cfc1dd1f0c7c4e17580d0f25c1a"
+  },
+  "repro_report": {
+    "path": "build/mpdu-rx-pdu-diag-3.349/repro-b/report.json",
+    "sha256": "6a1b5dbce6bad000e2ccea81d0bbb56ee57b30bdfb757e20ba42127e36177268"
+  },
+  "image_byte_identical": true,
+  "ELF_byte_identical": true,
+  "payload_byte_identical": true,
+  "all_model_cases_exact": true,
+  "full_report_equal_except": [
+    "created_utc",
+    "image.path",
+    "production_diag_ELF.path",
+    "payload.path"
+  ],
+  "image_sha256": "95dc2d0bfa44d18ba4092c053a43139ccfb00a62f44ea2e4a91ba7f0674ecd3e",
+  "image_MD5": "6abaa26a1446d502966f56342c6b00cc",
+  "ELF_sha256": "bf9077d8da1b614d83977dd4705db9047ce9617e668f75f036627950e454c350",
+  "payload_sha256": "32720474c21a44eddf2a9118b0eed55e947000c4a63376b4bcb78a4a9b3164c3",
+  "source_sha256": {
+    "src/host/notfunk_rx_combined.S": "88441af6d7db8ce41c069dd489b4a95edf5e3b55a6328e013775a2be2519036d",
+    "src/host/notfunk_mpdu_rx_pdu_diag_3_349.c": "24d15aeda52f7b891a63ed0c7cccef779ab6665dd0b42b1d817787bcf529e0ea",
+    "src/rx/notfunk_mpdu_rx_pdu_ingress.c": "06a26b9c549d98bc3de6708708891ba0fb6c7b1123cd01fec038957ae7bd6881",
+    "src/its/notfunk_gn_rx_pdu.c": "2f20e3e216e4eab9c7e746958656ed108c8852655b2034fb898219682194a352",
+    "src/its/notfunk_gn_shb_rx.c": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b",
+    "src/its/notfunk_its_pdu_header.c": "5b42419f596d913860cef1018279473f16f1198b449ef98db63ef5175b164651",
+    "src/rx/notfunk_mpdu_ingress.c": "e68c8500b6152ebd2346efb6dcc9b6dfd720e9a233055ae37b281c9934ee0b09",
+    "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+    "src/its/notfunk_gn_shb.c": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+    "src/export/notfunk_pcapng.c": "28b9fda4616ee5ab8da5d5420bb1ba32e9e2598ac601b1d3fd65e614821c18f6",
+    "src/export/notfunk_stream_sink.c": "696988b233a68ebaecb79c294afb3cb454e24eca3d35e0efef06b76a11e8d607",
+    "src/rx/test_mpdu_rx_pdu_ingress.c": "21a64a3f3ada5f95a66cca6475d7b439718d6d21341753df128a8be6a4ead36f",
+    "src/rx/notfunk_mpdu_rx_pdu_ingress.h": "18e17567dae317f27705f143b58ec4a6d7b83af10b584b4dfa5d1ca0d96d2d80",
+    "src/rx/notfunk_mpdu_ingress.h": "d61748dbcaafb19b3f57e5c5724940db0540623ecbec05bff614241401d53495",
+    "src/its/notfunk_gn_rx_pdu.h": "deb31a048c6077ba7a0b240e805126a0e2874d3dc317c972305e3c4aa3b0f324",
+    "src/its/notfunk_gn_shb_rx.h": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0",
+    "src/its/notfunk_its_pdu_header.h": "6c2af53886e0c8c4e64b43181c4b2c325660a67a7f8dc3c7b27c1b04f0bf40bd",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/its/notfunk_its_g5.h": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+    "src/export/notfunk_pcapng.h": "792b695a75c0b2755e9478b8bc8321bc56c5427a6b527effe0a875371ae2235e",
+    "src/export/notfunk_stream_sink.h": "1f69f7b76dbb7c2e311d3621fc3a71a856661c2a38ab6a16f53ad589d881304d",
+    "src/host/notfunk_rx_combined.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea",
+    "evidence/mpdu-rx-pdu-ingress-final.3.348.json": "4c6c637aff5c67f561fb9db4426bfb63ceb4c725be36c65342e6718a650d40e4",
+    "evidence/boot-build-3.277.json": "4736f0dfe8770e0ac65acb2ebdc22a14d11146ae7afdf51be641f5fb36111c42",
+    "evidence/combined-native-C-and-recovery-3.300.json": "00860d855bf834d99bdc3cc28105d27d3a04b8e172af268efb7da74822f0d401",
+    "src/analysis/build_mpdu_rx_pdu_diag_3_349.mjs": "a5185e81d962d860a226bbe7af774023f8fcc07e38e6ec3abde3f89caff2b83f",
+    "src/analysis/ppc_boot_diag_model_3_349.mjs": "2397e8b9d1dcf0b0cc4e60784ede2b51d69aa4de7d6768c8f374d2eea55b95da",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "hardware_access": false,
+  "network_access": false
+}

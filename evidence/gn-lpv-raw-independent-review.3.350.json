@@ -1,0 +1,331 @@
+{
+  "ok": true,
+  "work_milestone": "3.350",
+  "reviewer": "rx_dma_review",
+  "created_utc": "2026-12-03T05:00:16.918Z",
+  "method": "Read-only C/header/runner/final-event review plus12 independent calls of pinned production ELF in unchanged own PPC model; no rebuild",
+  "source_pins": {
+    "evidence/gn-lpv-raw-final.3.350.json": {
+      "bytes": 253772,
+      "sha256": "0a6956ec0f3ff56c0a9b9e14d6804355ba1291949274713abc70a4237e4f2ce7"
+    },
+    "src/its/notfunk_gn_lpv_raw.c": {
+      "bytes": 2878,
+      "sha256": "a4a60dce6e5aa524878d9adea40d42f0a2e63c2f7d7168cc048c471e50988bf1"
+    },
+    "src/its/notfunk_gn_lpv_raw.h": {
+      "bytes": 3111,
+      "sha256": "20169244aa7615a267a26eae2bcc87520aa32634157b955cbe55215afa85e38d"
+    },
+    "src/its/test_gn_lpv_raw.c": {
+      "bytes": 5053,
+      "sha256": "d82a79f19a3dbb6a5d745a1837cb4519413b29f9fbc93b6c607c19f2e994f3f0"
+    },
+    "src/analysis/run_gn_lpv_raw_3_350.mjs": {
+      "bytes": 16897,
+      "sha256": "726c489cb7d87462b3d8477e387bd88641983048215e2bb713db947aef4df277"
+    },
+    "src/analysis/ppc32_integer_model.mjs": {
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    "src/analysis/read_ppc_build_3_310.mjs": {
+      "bytes": 1552,
+      "sha256": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e"
+    },
+    "artifacts/offline/gn-lpv-raw-production-3.350.elf": {
+      "bytes": 66724,
+      "sha256": "27af95dff06a4868a192aab7f96f1b1f696c975bfd341c79dcf09e908d794d5c"
+    },
+    "private/work/lpv-qa-3.350/independent.mjs": {
+      "bytes": 11405,
+      "sha256": "994338aae191f9c7e11b6b7359468b115cb2b8149229827b2472aadfc5810252"
+    }
+  },
+  "all_current_bindings_checked": 24,
+  "private_detailed_evidence": {
+    "path": "private/work/lpv-qa-3.350/independent-result.json",
+    "bytes": 191562,
+    "sha256": "d1689df715a9ad7514ec61318170cd39a7b9852a80794af80c0b1aefdb6c61d7"
+  },
+  "review_assertions": 227,
+  "author_event_audit": {
+    "cases": 24,
+    "source_read_bytes": 264,
+    "output_word_stores": 121,
+    "all_successes_exact24_reads_and11_stores": true,
+    "all_rejections_no_input_read_or_output_mutation": true
+  },
+  "independent_production_calls": 12,
+  "independent_production_steps": 1776,
+  "independent_cases": [
+    {
+      "name": "signed15-min-PAI0-negative-geography-heading3600",
+      "expected_return": 0,
+      "result": 0,
+      "steps": 164,
+      "input_read_count": 24,
+      "input_read_widths": [
+        1
+      ],
+      "distinct_input_addresses": 24,
+      "output_word_store_count": 11,
+      "distinct_output_addresses": 11,
+      "output_44B_sha256": "14dc401a5e9075a22d1276a788f273da94627dafe970a5628080813717b2ad1e",
+      "whole_memory_oracles": true,
+      "output_capacity": 80,
+      "input_bytes": 24,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "observed_stack_bytes": 64,
+      "host_services": 0
+    },
+    {
+      "name": "signed15-min-PAI1-signed32-minima",
+      "expected_return": 0,
+      "result": 0,
+      "steps": 163,
+      "input_read_count": 24,
+      "input_read_widths": [
+        1
+      ],
+      "distinct_input_addresses": 24,
+      "output_word_store_count": 11,
+      "distinct_output_addresses": 11,
+      "output_44B_sha256": "5684d221ed74a48c3784f212828fb217847fefa6a319f5421870818caab0546e",
+      "whole_memory_oracles": true,
+      "output_capacity": 80,
+      "input_bytes": 24,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "observed_stack_bytes": 64,
+      "host_services": 0
+    },
+    {
+      "name": "signed15-near-min-PAI0-negative-endpoints",
+      "expected_return": 0,
+      "result": 0,
+      "steps": 165,
+      "input_read_count": 24,
+      "input_read_widths": [
+        1
+      ],
+      "distinct_input_addresses": 24,
+      "output_word_store_count": 11,
+      "distinct_output_addresses": 11,
+      "output_44B_sha256": "ea7a9abebed64be9100b4da6a81ee5fdf15e4c69424f8f2d2bf6014e7f3bd5e1",
+      "whole_memory_oracles": true,
+      "output_capacity": 80,
+      "input_bytes": 24,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "observed_stack_bytes": 64,
+      "host_services": 0
+    },
+    {
+      "name": "signed15-near-min-PAI1-minus1-coordinates",
+      "expected_return": 0,
+      "result": 0,
+      "steps": 164,
+      "input_read_count": 24,
+      "input_read_widths": [
+        1
+      ],
+      "distinct_input_addresses": 24,
+      "output_word_store_count": 11,
+      "distinct_output_addresses": 11,
+      "output_44B_sha256": "638fec0af8e3ff288fbab3ee77bc7de90698d35dcdd00e68c20483977edab6ab",
+      "whole_memory_oracles": true,
+      "output_capacity": 80,
+      "input_bytes": 24,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "observed_stack_bytes": 64,
+      "host_services": 0
+    },
+    {
+      "name": "signed15-minus1-PAI0-unusual-raw-fields",
+      "expected_return": 0,
+      "result": 0,
+      "steps": 162,
+      "input_read_count": 24,
+      "input_read_widths": [
+        1
+      ],
+      "distinct_input_addresses": 24,
+      "output_word_store_count": 11,
+      "distinct_output_addresses": 11,
+      "output_44B_sha256": "7eb17a362a320b232d4537f5489c628b36b1a42e43e388e3703659c90bf247c9",
+      "whole_memory_oracles": true,
+      "output_capacity": 80,
+      "input_bytes": 24,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "observed_stack_bytes": 64,
+      "host_services": 0
+    },
+    {
+      "name": "signed15-minus1-PAI1",
+      "expected_return": 0,
+      "result": 0,
+      "steps": 165,
+      "input_read_count": 24,
+      "input_read_widths": [
+        1
+      ],
+      "distinct_input_addresses": 24,
+      "output_word_store_count": 11,
+      "distinct_output_addresses": 11,
+      "output_44B_sha256": "aeaa6c81ef4b0e0d9f2cc4e38819f97d998a75795754ae20d5ab6eaae799d5d5",
+      "whole_memory_oracles": true,
+      "output_capacity": 80,
+      "input_bytes": 24,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "observed_stack_bytes": 64,
+      "host_services": 0
+    },
+    {
+      "name": "signed15-positive-max-PAI0",
+      "expected_return": 0,
+      "result": 0,
+      "steps": 164,
+      "input_read_count": 24,
+      "input_read_widths": [
+        1
+      ],
+      "distinct_input_addresses": 24,
+      "output_word_store_count": 11,
+      "distinct_output_addresses": 11,
+      "output_44B_sha256": "9340bb28196b1bef1630eaaaaa5ceb6fa8eb1bf3fc0094d4e0fc0dd8e943dbac",
+      "whole_memory_oracles": true,
+      "output_capacity": 80,
+      "input_bytes": 24,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "observed_stack_bytes": 64,
+      "host_services": 0
+    },
+    {
+      "name": "signed15-positive-max-PAI1-signed32-maxima",
+      "expected_return": 0,
+      "result": 0,
+      "steps": 161,
+      "input_read_count": 24,
+      "input_read_widths": [
+        1
+      ],
+      "distinct_input_addresses": 24,
+      "output_word_store_count": 11,
+      "distinct_output_addresses": 11,
+      "output_44B_sha256": "5f5e68543a33d89b4d6535329b422a9aebce5c58899dd38edee345fecfbcea2f",
+      "whole_memory_oracles": true,
+      "output_capacity": 80,
+      "input_bytes": 24,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "observed_stack_bytes": 64,
+      "host_services": 0
+    },
+    {
+      "name": "zero-speed-PAI1-is-raw-not-unavailable",
+      "expected_return": 0,
+      "result": 0,
+      "steps": 164,
+      "input_read_count": 24,
+      "input_read_widths": [
+        1
+      ],
+      "distinct_input_addresses": 24,
+      "output_word_store_count": 11,
+      "distinct_output_addresses": 11,
+      "output_44B_sha256": "7aac39da6bf24c7821d40b904e553780edd6c5d64738f636765c69604c59ec4c",
+      "whole_memory_oracles": true,
+      "output_capacity": 80,
+      "input_bytes": 24,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "observed_stack_bytes": 64,
+      "host_services": 0
+    },
+    {
+      "name": "profile-before-short-length-no-input-read",
+      "expected_return": -1506,
+      "result": -1506,
+      "steps": 75,
+      "input_read_count": 0,
+      "input_read_widths": [],
+      "distinct_input_addresses": 0,
+      "output_word_store_count": 0,
+      "distinct_output_addresses": 0,
+      "output_44B_sha256": null,
+      "whole_memory_oracles": true,
+      "output_capacity": 80,
+      "input_bytes": 23,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "observed_stack_bytes": 64,
+      "host_services": 0
+    },
+    {
+      "name": "whole-outtail-alias-no-input-read",
+      "expected_return": -1503,
+      "result": -1503,
+      "steps": 65,
+      "input_read_count": 0,
+      "input_read_widths": [],
+      "distinct_input_addresses": 0,
+      "output_word_store_count": 0,
+      "distinct_output_addresses": 0,
+      "output_44B_sha256": null,
+      "whole_memory_oracles": true,
+      "output_capacity": 80,
+      "input_bytes": 24,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "observed_stack_bytes": 64,
+      "host_services": 0
+    },
+    {
+      "name": "input-adjacent-to-full44B-output",
+      "expected_return": 0,
+      "result": 0,
+      "steps": 164,
+      "input_read_count": 24,
+      "input_read_widths": [
+        1
+      ],
+      "distinct_input_addresses": 24,
+      "output_word_store_count": 11,
+      "distinct_output_addresses": 11,
+      "output_44B_sha256": "3088f5361559384217e3610387c0f296c897a4394f5820f3209c6149e3d53fbf",
+      "whole_memory_oracles": true,
+      "output_capacity": 44,
+      "input_bytes": 24,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "observed_stack_bytes": 64,
+      "host_services": 0
+    }
+  ],
+  "findings": [],
+  "confirmed_contract": [
+    "Signed32 conversion avoids out-of-range unsigned-to-signed casts and signed overflow.",
+    "PAI and signed15 speed are independent; negative extrema and neighbouring values preserved for both PAI values.",
+    "Exactly24 input bytes, exactly11 distinct aligned output words/44bytes, no previous output reads, whole capacities and outtails guarded.",
+    "Raw GN-address words, timestamp modulo32, signed coordinates and raw heading preserved. Heading3600 is an own observation bit, not normalization or an unavailable sentinel.",
+    "Full-capacity alias rejected before every input read/store; exact adjacent spans are allowed.",
+    "Null/range/alignment/alias/budget/capacity/profile/length source precedence is consistent with actual saved and fresh production events."
+  ],
+  "limitations": [
+    "Own synthetic input bytes only; no capture, Cisco RX, identity, UTC/era, accuracy-metres, senderUUID, sentinel substitution, GPS/CAM/security/Reporter or hardware inference.",
+    "PPC software model is unchanged and is not independent hardware validation. Normative interpretation is handled by separate primary-source review.",
+    "Standalone decoder requires an explicitly declared immutable24B LPV; it is not automatically attached to348 or to a live frame provider."
+  ],
+  "hardware_access": false,
+  "serial_access": false,
+  "network_access": false,
+  "git_access": false,
+  "old_sources_changed": false,
+  "build_executed": false
+}
