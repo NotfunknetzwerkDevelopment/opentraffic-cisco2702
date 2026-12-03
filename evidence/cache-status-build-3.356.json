@@ -1,0 +1,176 @@
+{
+  "ok": true,
+  "work_milestone": "3.356",
+  "created_utc": "2026-12-03T18:58:09.536Z",
+  "component": "Eigene reproduzierbare CPU-Cache-Lesediagnose; kein Funkempfaenger",
+  "source_sha256": {
+    "src/analysis/ppc_boot_cache_model_3_356.mjs": "8815cae011cac1be82674a697d5211fc97e89f830ba0e4df34694b79953a2186",
+    "src/host/notfunk_rx_combined.S": "88441af6d7db8ce41c069dd489b4a95edf5e3b55a6328e013775a2be2519036d",
+    "src/host/notfunk_rx_combined.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea",
+    "src/host/notfunk_boot_cache_probe.S": "c0b7d44183bd7ba3092590ca48037f38cc60a7f3d9c2ecaf982bd66f0eadae72",
+    "src/host/notfunk_boot_cache_probe.h": "77a42f583dae64692408f2d4dbee3374778d666c7949a73444c29c97059898bd",
+    "src/host/notfunk_boot_cache_main.c": "2971f6ab736329ee4acb3267acd2d50e678a9765abc1b2ddb29cc8e5917a4288",
+    "src/analysis/ppc_boot_diag_model_3_349.mjs": "2397e8b9d1dcf0b0cc4e60784ede2b51d69aa4de7d6768c8f374d2eea55b95da",
+    "src/analysis/build_cache_status_3_356.mjs": "4b2fecade165205577156aaa5652bb208a7c8eb2f38509984d32486ecd720da4",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+  "compiler_version": "0.13.0",
+  "node_version": "v26.13.1",
+  "zlib_version": "1.3.2.1-motley-456ae73",
+  "production_diag_ELF": {
+    "bytes": 17188,
+    "sha256": "1200068f20af1f0e3f2cdcdc0e8cf839eab47540f53555c26531b898c88455b4",
+    "entry": 33566720,
+    "undefined_symbols": []
+  },
+  "image": {
+    "path": "firmware/notfunk-cache-status-3.356.mzip",
+    "bytes": 896,
+    "sha256": "cb120be5ed3ea2078a59aa98c259e019323a190068699d8247fd50502b544f01",
+    "MD5": "305fe84b18357fbab4deca2616f0a6af",
+    "transfer_blocks_128": 7
+  },
+  "payload": {
+    "path": "build/cache-status3.356/public-rebuild/cache-status-3.356.ppc-fixture",
+    "sha256": "8e60cb3c6dc60d476df96c696b44ea49e9dd068f093218f5248d884f3cf9a214",
+    "bytes": 4168
+  },
+  "memory_extent": 73728,
+  "stack_bytes": 65536,
+  "container": {
+    "magic": "MZIP",
+    "header_bytes": 112,
+    "segment_count": 1,
+    "compression_kind": 1,
+    "output_bytes": 4168,
+    "header_CRC_residue": 58096,
+    "segment_CRC16": 61248,
+    "trailing_bytes": 0
+  },
+  "independent_dotnet_container_readback": {
+    "ok": true,
+    "image_bytes": 896,
+    "payload_bytes": 4168,
+    "extent": 73728,
+    "payload_sha256": "8e60cb3c6dc60d476df96c696b44ea49e9dd068f093218f5248d884f3cf9a214",
+    "ZIP_members": 1
+  },
+  "public_rebuild_image_byte_identical_to_hardware_image": true,
+  "public_rebuild_ELF_byte_identical_to_reviewed_ELF": true,
+  "source_promotion": {
+    "src/host/notfunk_boot_cache_probe.S": {
+      "sha256": "c0b7d44183bd7ba3092590ca48037f38cc60a7f3d9c2ecaf982bd66f0eadae72",
+      "bytes": 1141,
+      "original_sha256": "94fdf57bda7de96222217ae1e22994b87777be622b212758dbb51d96d0a47c05",
+      "code_tokens_unchanged": true
+    },
+    "src/host/notfunk_boot_cache_probe.h": {
+      "sha256": "77a42f583dae64692408f2d4dbee3374778d666c7949a73444c29c97059898bd",
+      "bytes": 1252,
+      "original_sha256": "77a42f583dae64692408f2d4dbee3374778d666c7949a73444c29c97059898bd",
+      "code_tokens_unchanged": true
+    },
+    "src/host/notfunk_boot_cache_main.c": {
+      "sha256": "2971f6ab736329ee4acb3267acd2d50e678a9765abc1b2ddb29cc8e5917a4288",
+      "bytes": 1116,
+      "original_sha256": "157908121cf6032f270142b5b7c330139359c2d455214af9f34927faf079bc7f",
+      "code_tokens_unchanged": true
+    },
+    "src/analysis/ppc_boot_cache_model_3_356.mjs": {
+      "sha256": "8815cae011cac1be82674a697d5211fc97e89f830ba0e4df34694b79953a2186",
+      "bytes": 1125,
+      "only_import_path_changed": true
+    },
+    "src/analysis/build_cache_status_3_356.mjs": {
+      "sha256": "4b2fecade165205577156aaa5652bb208a7c8eb2f38509984d32486ecd720da4",
+      "bytes": 22074
+    },
+    "firmware/notfunk-cache-status-3.356.mzip": {
+      "sha256": "cb120be5ed3ea2078a59aa98c259e019323a190068699d8247fd50502b544f01",
+      "bytes": 896
+    },
+    "evidence/cache-status-frame-3.356.bin": {
+      "sha256": "91f3cc5bc7d5b240f7f45af78e1e68185a6a6836cd0d04516f22df476d88402d",
+      "bytes": 43
+    }
+  },
+  "assertions": 120,
+  "boot_model_cases": 12,
+  "leaf_model_cases": 13,
+  "opcode_controls": 5,
+  "all_model_register_and_UART_inputs_synthetic": true,
+  "model_is_not_hardware_measurement": true,
+  "instructions": 202,
+  "control_SPR_writes": 0,
+  "SPR_reads": [
+    {
+      "PC": 33566732,
+      "word": 2099200678,
+      "SPR": 287
+    },
+    {
+      "PC": 33566760,
+      "word": 2097676966,
+      "SPR": 8
+    },
+    {
+      "PC": 33566988,
+      "word": 2097103526,
+      "SPR": 287
+    },
+    {
+      "PC": 33567004,
+      "word": 2100492966,
+      "SPR": 1010
+    },
+    {
+      "PC": 33567008,
+      "word": 2102655654,
+      "SPR": 1011
+    },
+    {
+      "PC": 33567052,
+      "word": 2080899750,
+      "SPR": 8
+    }
+  ],
+  "SPR_writes": [
+    {
+      "PC": 33566844,
+      "word": 2097677222,
+      "SPR": 8
+    },
+    {
+      "PC": 33567300,
+      "word": 2080900006,
+      "SPR": 8
+    }
+  ],
+  "frame_contract": {
+    "prefix": "NFCSR356:",
+    "words": [
+      "PVR",
+      "MSR",
+      "L1CSR0",
+      "L1CSR1"
+    ],
+    "bytes": 43,
+    "encoding": "8uppercaseASCIIhex per raw uint32 plusCRLF"
+  },
+  "hardware_access_during_this_rebuild": false,
+  "RF_PCI_ARM_DMA_start": false,
+  "old_files_changed": false,
+  "new_builder_output_directory_only": "build/cache-status3.356/<new>",
+  "source_comments_updated_without_code_token_change": true,
+  "full_build_report_sha256": "a85062d4a5138d77d75a20340a20164c56f5077bbe1676de8c963107ba908a94",
+  "limits": [
+    "MFSpr values are explicitly injected synthetic model inputs, not new cache readings.",
+    "PR/IS/DS/reserved-LSB guard models a supervisor-side software predicate, not exception-safe usermode execution. Real exceptions and partial store faults are not trapped.",
+    "L1CSR reads are sequential raw samples, not a DMA/WIMG/TLB/cache-coherence proof or IOS runtime profile.",
+    "UART putc0 has no separate final-byte drain/host-reception guarantee; only actual full later frame receipt is data evidence.",
+    "Stack observations cover executed model cases, not a universal bound. Hardware CPU/cache/timing/ordering remain unmodelled."
+  ]
+}

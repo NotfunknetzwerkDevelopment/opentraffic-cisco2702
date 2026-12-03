@@ -1,0 +1,154 @@
+{
+  "work_milestone": "3.356",
+  "created_utc": "2026-12-03T19:41:03.090Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "project_completed": false,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 61061,
+      "sha256": "9eed6a96d03642f9dfd87a074eced12c9a887f800a71b55e8c6eaa79ef644874"
+    },
+    {
+      "path": "README.md",
+      "bytes": 20091,
+      "sha256": "6a97a0901f1cdff2818690fe549f0a446b98534a22b49192813cd96d50c9e7b5"
+    },
+    {
+      "path": "artifacts/offline/its-g5-otv2-json-3.356.wasm",
+      "bytes": 5212,
+      "sha256": "8dea166115fd8e14c35b9e03c907dc5fa3fd2a3e34388ae7d0082ec4a53f6295"
+    },
+    {
+      "path": "docs/NATIVE-CACHE-STATUS-3.356.md",
+      "bytes": 4532,
+      "sha256": "5af31959a408a0ddc432535ea79af40fe426ca4ef2eac3c0266542710505ab36"
+    },
+    {
+      "path": "docs/PCAPNG-OTV2-CLI.md",
+      "bytes": 5556,
+      "sha256": "388028efd5a2fc8d3a8f1c494178cc3c7a88b8dc3f5ab35313adabca88ad2b0a"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 70210,
+      "sha256": "97b08ba546260a4ba36bd257b8bdd99d3c07c57d88dfdb301e5361eb373f7556"
+    },
+    {
+      "path": "docs/RADIO-DRIVER-GAPS-3.356.md",
+      "bytes": 3271,
+      "sha256": "0c3e70adf821414e59629395e57177075f795b3830b0befdb4e2ae9215e521d3"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 75018,
+      "sha256": "d6cd761c6e532075f44e01a17da5efafc30dcb37120860f0990e712de01117ad"
+    },
+    {
+      "path": "evidence/cache-status-build-3.356.json",
+      "bytes": 6625,
+      "sha256": "25d0d2ace00a8eb1988c2b5f2d93750f0ecebf2ad5cd003dafbf79a046f7d962"
+    },
+    {
+      "path": "evidence/cache-status-frame-3.356.bin",
+      "bytes": 43,
+      "sha256": "91f3cc5bc7d5b240f7f45af78e1e68185a6a6836cd0d04516f22df476d88402d"
+    },
+    {
+      "path": "evidence/cache-status-hardware-3.356.json",
+      "bytes": 11610,
+      "sha256": "cb2963f396446f61f5ca8ba356bb9e296d5de42ed2c8706112c3fe6dd9d0ac21"
+    },
+    {
+      "path": "evidence/github-publication-3.355.json",
+      "bytes": 1711,
+      "sha256": "2a0c13b7f40d34871144b4b095721e2129f90a0a000cc8107f1e846e63edbbf2"
+    },
+    {
+      "path": "evidence/independent-review-3.356.json",
+      "bytes": 16287,
+      "sha256": "d5773bcdf6db34deb3b00f88bd152e45d6e33bc44e7c90a2854cce22024161f6"
+    },
+    {
+      "path": "evidence/pcapng-otv2-host-3.356.json",
+      "bytes": 10739,
+      "sha256": "27a945f894de74b330754bf5e77a89d335a1b8c6aab32f5e0ba697047e4ca1c8"
+    },
+    {
+      "path": "evidence/preservation-3.356.json",
+      "bytes": 75747,
+      "sha256": "915713b7a6112c7151127964b0dfd9089602e3fc5e9bfdbab81ec49664cfb3dd"
+    },
+    {
+      "path": "evidence/radio-driver-contract-3.356.json",
+      "bytes": 3265,
+      "sha256": "ccc62b603a427592e3bdd1587915761e6560e9eda2cd54a1e7cf26354b45a3af"
+    },
+    {
+      "path": "evidence/status-3.356.json",
+      "bytes": 2540,
+      "sha256": "53a9d6b7a9c46c6c8cd105621dd1f191c524cf923163d20ba38056731998ffda"
+    },
+    {
+      "path": "firmware/notfunk-cache-status-3.356.mzip",
+      "bytes": 896,
+      "sha256": "cb120be5ed3ea2078a59aa98c259e019323a190068699d8247fd50502b544f01"
+    },
+    {
+      "path": "src/analysis/build_cache_status_3_356.mjs",
+      "bytes": 22074,
+      "sha256": "4b2fecade165205577156aaa5652bb208a7c8eb2f38509984d32486ecd720da4"
+    },
+    {
+      "path": "src/analysis/build_otv2_wasm_3_356.mjs",
+      "bytes": 6271,
+      "sha256": "ee5c5b75d02c56ac3747a17a6534b439a275d26e763f83c5775343fbcb06ae14"
+    },
+    {
+      "path": "src/analysis/check_pcapng_otv2_points_3_356.mjs",
+      "bytes": 15669,
+      "sha256": "59fc02e9f422ce8d1d4654e7a63d3364a8c129639b543c90262eb3beb814de36"
+    },
+    {
+      "path": "src/analysis/pcapng_to_otv2_json_3_356.mjs",
+      "bytes": 6154,
+      "sha256": "c3bdd00c68fca1f908084d37127400bed40377ca88d3bd128584252aaa3421bb"
+    },
+    {
+      "path": "src/analysis/ppc_boot_cache_model_3_356.mjs",
+      "bytes": 1125,
+      "sha256": "8815cae011cac1be82674a697d5211fc97e89f830ba0e4df34694b79953a2186"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_356.mjs",
+      "bytes": 2215,
+      "sha256": "21f77ef477f7e5f6f7c079dbbcb5acdfce4c07640965d91b0b9e5fef94fa9985"
+    },
+    {
+      "path": "src/bridge/otv2_wasm_point.mjs",
+      "bytes": 6630,
+      "sha256": "c9e87d3c7d0d3eb9090934b97ec51f368a5f19f1949cce4e5498ba939ce59616"
+    },
+    {
+      "path": "src/bridge/pcapng_otv2_points.mjs",
+      "bytes": 12377,
+      "sha256": "28861ceedad897defc7e51b6b9616181c8146fef75eb32866216e792e02ca1c2"
+    },
+    {
+      "path": "src/host/notfunk_boot_cache_main.c",
+      "bytes": 1116,
+      "sha256": "2971f6ab736329ee4acb3267acd2d50e678a9765abc1b2ddb29cc8e5917a4288"
+    },
+    {
+      "path": "src/host/notfunk_boot_cache_probe.S",
+      "bytes": 1141,
+      "sha256": "c0b7d44183bd7ba3092590ca48037f38cc60a7f3d9c2ecaf982bd66f0eadae72"
+    },
+    {
+      "path": "src/host/notfunk_boot_cache_probe.h",
+      "bytes": 1252,
+      "sha256": "77a42f583dae64692408f2d4dbee3374778d666c7949a73444c29c97059898bd"
+    }
+  ]
+}
