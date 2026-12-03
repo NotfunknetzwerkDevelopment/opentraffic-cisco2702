@@ -1,0 +1,234 @@
+{
+  "schema": "notfunk.independent-package-review.3.357",
+  "ok": true,
+  "created_utc": "2026-12-03T22:50:08.333Z",
+  "language": "de",
+  "kind": "Freigegebene eigene Source-/Metadaten-Paketpruefung; kein erneuter Build/Test/CPUlauf und keine zweite Hardwarebeobachtung",
+  "authorized_plan_sha256": "dbed8eec93282c9acf1898d12f0136c4a3c3408ad86a4db4ddaf19cf29a24925",
+  "planned_manifest_members": 25,
+  "candidate_members_rehashed": 24,
+  "reserved_review_member": "evidence/independent-review-3.357.json",
+  "self_hash_intentionally_omitted": true,
+  "checks": 240,
+  "candidate_files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 64002,
+      "sha256": "4b18321676627c88c23e7c875b5f14a3f6ff7d875dbe78eccbcd93af204dfb61"
+    },
+    {
+      "path": "README.md",
+      "bytes": 23206,
+      "sha256": "1464c9206bdff97bb52d782880da0cffbfe7f5a93619ed4bdf2677a26a200ef8"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 78161,
+      "sha256": "b11b56d21ee8d23c321614e2863e9f28ac3d19dd1fea9fcb9b6b35583890bb18"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 73321,
+      "sha256": "449eb9483fefd87b5c984ff5ae467fd54ae82cd05f6d6dcc847d41f7b10ac033"
+    },
+    {
+      "path": "docs/BOOTROM-OWNED-3.357.md",
+      "bytes": 12215,
+      "sha256": "e9b7445a109b89cf99dd3097f1b2619dc34dbde84729137b88a8cc02b0501a45"
+    },
+    {
+      "path": "evidence/bootrom-owned-public-source-review-3.357.json",
+      "bytes": 6273,
+      "sha256": "d871228ec1ba6209a1607622502864075fc218f23aa9f2eebbeff45dc1f58b72"
+    },
+    {
+      "path": "evidence/bootrom-owned-tests-3.357.json",
+      "bytes": 12563,
+      "sha256": "ecbab53b14b6f3e1732f2e6c79a0955b84ca9e70ab891783742ad86b46bb0255"
+    },
+    {
+      "path": "evidence/radio-cpu-identity-3.357.json",
+      "bytes": 6492,
+      "sha256": "65b4dbf3581abc2b64c9795f4c54fa1cedae5e0d454ad6d6cce5a3540fdb52aa"
+    },
+    {
+      "path": "evidence/owned-arm-generator-independent-review.3.357.json",
+      "bytes": 13401,
+      "sha256": "23ea0fd6c4b0d338517e0db5708c14951f02da5115663ec9018e477eca97d59c"
+    },
+    {
+      "path": "evidence/owned-arm-8006-3.357.json",
+      "bytes": 10696,
+      "sha256": "90fc207a76ecfe4cb06472cced443f2b3340a2a38ece5113a19e9dc0a1932a67"
+    },
+    {
+      "path": "evidence/ios-cpu-rx-observer-3.357.json",
+      "bytes": 11518,
+      "sha256": "ad6a8f4be10373b304a2058d4848e195811a6de992ee43f2fea2e81940dc92cf"
+    },
+    {
+      "path": "src/analysis/owned_arm_8006_3_357.mjs",
+      "bytes": 10187,
+      "sha256": "8399b19c61af6c2a1ccea6247d3abc24dc74c35fafdb90f50a53c65e7367202e"
+    },
+    {
+      "path": "src/analysis/owned_arm_context_golden_3_357.json",
+      "bytes": 1384,
+      "sha256": "fed1cc79d41233cc24774b2dbcc0084ac037a2023a9df2cee545f0af5083a6a4"
+    },
+    {
+      "path": "src/analysis/pack_owned_arm_8006_3_357.mjs",
+      "bytes": 7777,
+      "sha256": "c757c13b307b612b725de58b793d75de52f5ae60ac2dd10082da7f78f62f7ae6"
+    },
+    {
+      "path": "src/analysis/run_bootrom_owned_3_357.mjs",
+      "bytes": 12606,
+      "sha256": "4e2a1af442e4dd5a203bf315e035038b321234125aafc78cd6a332dc9b7bf19e"
+    },
+    {
+      "path": "src/analysis/test_bootrom_owned_3_357.c",
+      "bytes": 7507,
+      "sha256": "a8e4461c016fc7290b31f1185a439a18d95ce792015736d3b1aa15e2c74ce02a"
+    },
+    {
+      "path": "src/analysis/test_owned_arm_8006_3_357.mjs",
+      "bytes": 11760,
+      "sha256": "5cde19bf90f8b36cfc974b36c9578c70068df8fff0710a535fe1a05e5b021604"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_357.mjs",
+      "bytes": 2215,
+      "sha256": "42ce6d85c1460e10ce82ed3a6527966880e46795ce0496d834376e545ff6d70d"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357.c",
+      "bytes": 5487,
+      "sha256": "99defbee15082d4b5247f84235ea188ece527721c7f19a8da014c12727f27cd7"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357.h",
+      "bytes": 5253,
+      "sha256": "71759479470b160a2b97876c54b9c9b2369f70a09665084018a1760deee9b5e8"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357_BUILD.json",
+      "bytes": 6081,
+      "sha256": "9da783b7a4aff3c8466dbd3c9fe41821116d942ad669b0c63ca6386f734e9913"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357_ppc.c",
+      "bytes": 6296,
+      "sha256": "da4c9f5ced52595cc89bd0da5dd5ccc57237ba5eeedab9088efcc00783c64636"
+    },
+    {
+      "path": "evidence/preservation-3.357.json",
+      "bytes": 2679,
+      "sha256": "0d276af27261e6a5d8e5dbc47ee50030f62cc5d9f0d5189df5c2681cf3e01ffe"
+    },
+    {
+      "path": "evidence/status-3.357.json",
+      "bytes": 3125,
+      "sha256": "86aeefaeec19048261d70d66999609f0e1bffbb3a94cd62524da66415fc4a95b"
+    }
+  ],
+  "previous_review_reused": {
+    "initial_public_files": 17,
+    "public_metadata_bindings": 55,
+    "local_document_links": 12,
+    "helper_import_control_sha256": "cee12ca63b699f54ba98b1282731265e077e439bc9f703e6307166d06d01eb43",
+    "explicit_module_level_input_reads": 0,
+    "model_or_build_calls": 0,
+    "rerun": false
+  },
+  "final_delta": {
+    "central_documents": [
+      "AGENTS.md",
+      "README.md",
+      "docs/STATUS.md",
+      "docs/PROGRESS.md"
+    ],
+    "final_integration_document_sha256": "e9b7445a109b89cf99dd3097f1b2619dc34dbde84729137b88a8cc02b0501a45",
+    "final_local_document_links": 13,
+    "CPU_hardware_curation_sha256": "ad6a8f4be10373b304a2058d4848e195811a6de992ee43f2fea2e81940dc92cf",
+    "root_physical_cycle": {
+      "completed_replies": 74,
+      "word_queries": 48,
+      "bytes_per_query": 4,
+      "source_byte_observations": 192,
+      "selective_mask_effect": "Radio1 0->2->0 / print0; Radio0 stays0",
+      "physical_observer": "root",
+      "independent_reobservation": false,
+      "packet_contents_read": false,
+      "RX_trace_progress_proved": false,
+      "RF_change_or_boot_or_transfer": false
+    }
+  },
+  "preservation": {
+    "public_receipt_sha256": "0d276af27261e6a5d8e5dbc47ee50030f62cc5d9f0d5189df5c2681cf3e01ffe",
+    "previous_manifest_sha256": "d8d2c2c460f97e87f8fa88d16191ea85f05983835542ac24df532f2f94e1ebf5",
+    "historical_commit": "cbe63b5ca44c5a24c55ae3bdcfe65d825e24cda1",
+    "independently_rehashed_latest_immutable": 25,
+    "independently_rehashed_historical_docs": 4,
+    "root_fresh_full_checkpoints": 60,
+    "root_fresh_full_exports": 256,
+    "root_full_result_sha256": "7c4b4eba37a9549bc18067e8a8298d70f30fb61de7f30440d2733ca0830d8aee",
+    "all256_exports_or_old_suites_replayed_by_this_review": false,
+    "mismatches": 0,
+    "ignore_and_gitattributes_unchanged": true,
+    "mutable_current_document_hash_refresh": {
+      "path": "docs/PROGRESS.md",
+      "before_sha256": "c8e2f9b64516f17d28a17777dc13a02c96f6d0ab8433103f18c2fd8be1650598",
+      "after_sha256": "449eb9483fefd87b5c984ff5ae467fd54ae82cd05f6d6dcc847d41f7b10ac033",
+      "reason": "Only the new blank EOF line was removed after whitespace review. Historical Git document and all immutable/export/archive bytes unchanged.",
+      "archive_or_test_replay": false
+    }
+  },
+  "privacy_and_dependencies": {
+    "all_candidates_regular_project_text_files": true,
+    "Original_firmware_binary_or_vendor_arrays_in_new_files": false,
+    "private_access_helpers_rawlogs_configs_credentials_packet_contents": false,
+    "absolute_user_paths_or_tokens": false,
+    "BUILD_historical_relative_private_provenance_only": 4,
+    "BUILD_is_not_a_runtime_import": true,
+    "public_reproduction_inputs": "Repository own sources plus explicitly supplied pinned local Zig0.13.0; Golden source S/LD public. Historical Git objects needed only for the preservation function, never for helper import or new build execution.",
+    "PPC_frozen_fwdl_O0_required": true,
+    "new_core_adapter_O2_only_under_bound_recipe": true,
+    "core_input_budget_bytes": 4194304,
+    "restricted_generated_container_max_bytes": 16640
+  },
+  "resolved_findings": [
+    {
+      "kind": "integration documentation temporal ambiguity",
+      "resolution": "Former no-repeat sentence now explicitly applies to the earlier pure curation correction; later complete74/48/192 cycle stated separately. Old doc snapshots retained by author."
+    },
+    {
+      "kind": "curated hardware JSON matched historical ios ignore pattern",
+      "resolution": "Exactly one named allowlist force-add exception; broad ignore rule unchanged."
+    }
+  ],
+  "execution_and_publication": {
+    "builds": 0,
+    "tests_replayed": 0,
+    "CPU_model_calls": 0,
+    "active_adapter_calls": 0,
+    "ARM_execution": 0,
+    "hardware_or_COM": 0,
+    "network": 0,
+    "Git_mutations": 0,
+    "new_MZIP": 0,
+    "manifest_creation_by_root_pending": true,
+    "staging_commit_and_private_PR_upload_by_root_not_yet_observed": true,
+    "only_force_add": [
+      "evidence/ios-cpu-rx-observer-3.357.json"
+    ]
+  },
+  "ready_for_root_manifest_creation": true,
+  "open_findings": [],
+  "limits": [
+    "Publikationspaket und numerische Metadaten geprueft, keine neuen physischen Beobachtungen.",
+    "Softwaretests/Goldenhashes/CRCs/CPU-ID beweisen keinen BootROM-ACK, ColdROMsession, DMA-/Cache-/Reclaim-/RX-/RF-/TXsafe-Vertrag.",
+    "Kein installierbarer nachgewiesener5900MHz/10MHz-ITS-G5-Empfaenger oder tatsaechliche OpenTraffic-Zustellung.",
+    "Manifestmitglied25 ist dieser neue Bericht; dessen Hash wird ausschliesslich im anschliessenden Rootmanifest gespeichert, keine Selbsthashrekursion."
+  ]
+}

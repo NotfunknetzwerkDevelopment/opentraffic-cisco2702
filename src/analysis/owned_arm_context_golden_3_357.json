@@ -1,0 +1,23 @@
+{
+  "schema": "notfunk.own-arm-context-golden.3.357",
+  "kind": "Existing OWN diagnostic code, not Cisco radio firmware, not executed by this generator",
+  "source": "src/arm/notfunk_radio_context.S",
+  "source_sha256": "28423a886d96b7e5e4149a50c50e912ea8197ee1417e2bdee0d300a126d0f5c2",
+  "linker": "src/arm/notfunk_radio_context.ld",
+  "linker_sha256": "a069afbdb53452ee5d5a896203990e6675e04b362d24d7663e0e2d5a1c65ddde",
+  "historical_public_binding": "evidence/context-ARM-build-3.164.json",
+  "historical_public_binding_sha256": "ee500197b7e24b445a0378836f2eb0b9e096bc9b3bc26afbf6421399c7c1e995",
+  "ELF_sha256": "a23113b701ecb987df9582b413acf3491c80da1599cf1755550cbaeda989715a",
+  "payload_bytes": 1252,
+  "payload_sha256": "aa10f62f151bfd503f1fcaf7334633daeb6ff21ace6994e5ac62360ec9821ed7",
+  "container_bytes": 1624,
+  "container_sha256": "be3968503dd67267c9772c200a31aa3cc974c69b3927ae402893e8c1d69b3272",
+  "data_bytes_per_record": 252,
+  "body_bytes": [256, 256, 256, 256, 248],
+  "target_addresses": [0, 252, 504, 756, 1008],
+  "limits": [
+    "Own diagnostic changes CP15/exception context, reads MMIO and waits for mailbox ACKs. No RF-effect-freedom is claimed.",
+    "Golden hash reproduction is byte provenance, not a BootROM ACK, execution, RX, security or RF proof.",
+    "No monolithic legacy host main, old cookie transfer, MZIP or hardware action is used."
+  ]
+}

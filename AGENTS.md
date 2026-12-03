@@ -2,7 +2,21 @@
 
 Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-Firmware für den Cisco AIR-CAP2702I-E-K9. Ein funktionsfähiger RF-Empfänger, die Nutzung von 5,9 GHz bei 10 MHz Kanalbreite und ein physischer Sampletakt sind noch nicht nachgewiesen.
 
-## Aktueller Fortsetzungsstand 3.356
+## Aktueller Fortsetzungsstand3.357
+
+Eigener restricted BootROM-Core mit vorgefüllten16896B-Slots/18272B-Kontext und konkretem standardmäßig gesperrtem PPC-Adapter; kein Startup/Main/MZIP oder echter Transfer. Frisches TerminalBusy2→Done0 nach Commit zwingend, sonstPending; keine Retries/kein Uploadmodus0xA5/READY. Ab Commit resident bis physischemReset, keinMonitorreturn/Reclaim. Pflichtbuild: unverändertes fwdl-PPC-O0, neueCore/AdapterO2 mitvolatileBytes. Rootnachbau230Cchecks jeWin/PPC/27Observer/10201456Steps/0unaligned; Peer90NativeC+107statisch getrennt.
+
+Neuer eigener ARM-ELF→8006/Daten-C-Generator ausöffentlichenOwnquellen; Golden1624B/be396850… bytegleich.199/29Rejects/9C-PlanStageCalls und Peer476/46Rejects/7Win-C-Kompositionen getrennt, keinealteSuitewiederholen. KeinARM-/Adapter-/Hardwarestart. Vollständige technische Regeln in docs/BOOTROM-OWNED-3.357.md.
+
+Original-IOS-CPU-RAM-Reader mitje4B-Scopephysischbenutzt; Count4 ist vierBytes, keinatomarerPointer. BeideRadioUnit0/1/Driverfelder undMasks+AA96C/+AA970 beobachtet. R1Store2/Print0 undR0nullphysischgesehen; ersteAutomationfehlgeschlagenbeimCAPWAP-prefixOffEcho, separatevollständigeRückstellungPASS. AlleMasken/globalenGates0,OriginalMX/XXMD5/6BOOT/radiosup/debug/TTY24_80/CLIoff/UserEXEC/COMclosed; Evidenz ios-cpu-rx-observer-3.357.json. KeinRXTracefortschritt/Paketcapturebeweis,keineRFänderung/Transfer/Neustart. IdentischeEndpointproben sindkeinABA-/Referenzhalte-/Leasebeweis; Type3undRingheadkeinCommit. PositiveoffMode1 istselektivAND~2; negativeSense0löschtalleMaskenundistkeinRestoreersatz. Controllerhintergrund kannPrompt/Echo unterbrechen; keineTimeout-Returnfallbacks. NurrootbenutztCOM15/privateAccess/Rawkonsole/Configs, andereAgentenOriginalstatik/eigeneSources/ausdrücklichkuratierteMetadaten.
+
+GemessenehistorischeRadioCPU: MIDR413FC090=Cortex-A9r3p0, keineAbleitungausA5-Compilerziel/A7-Softwaremodell. KernspezifischneueA9-/ARMv7-A-Primärdefinitionenverwenden; Uploadmodus0xA5sprachlichtrennen. KeinMMU/IRQ/cache/RF-PassausCPU-ID.
+
+Hardware-/privateGitHubfreigabengeltenweiter,keineRoutinefreigabeerneutverlangen. KeinMerge/Force/Publictoggle, nurgeprüfterbestehenderprivaterDraftPR. KeinexperimentellerRFwriteohnevollständigenRX-erhaltendenTX-SperrnachweisundgeeigneteHF-Bedingungen; NutzerantwortzurTestausrüstungfehlt. VollständigerMPDUprovider/gefüllteSpannen/P48+8/FCS/cache/DMA/5900/10undrealeOpenTrafficzustellungweiteroffen. NeueFiles/Builds/TempnurProjekt. DieFortsetzungwirdprivatunterprivate/workgehalten; ZwischenmeilensteinistkeinProjektabschluss.
+
+Preserver3.357pinnt3.356Manifestd8d2c2c460f97e87f8fa88d16191ea85f05983835542ac24df532f2f94e1ebf5 inCommitcbe63b5ca44c5a24c55ae3bdcfe65d825e24cda1:25immutable/4historischeDocs,60Checkpoints/256Exporte,.gitignore/.gitattributesunverändert. BestehendeOriginale/Reports/Fehlerbelegeerhalten,keinekonsumiertenBoot-/Reload-/Transferhandoffswiederverwenden.
+
+## Früherer Fortsetzungsstand3.356
 
 Produktiver PCAPNG→unverändertes C/WASM→NDJSON-Hostpfad und eigener CLI-Integrationslauf bestanden. Neue eigene Cacheprobe896 Byte / 7 CRC16-Blöcke / 43-Byte-Frame tatsächlich auf AP ausgeführt, Monitorreturn und getrennte vollständige Original-Recovery samt22.165-Byte-Konfigurationssemantik bestätigt. Öffentlicher eigener Nachbau ist in Image cb120be5… und ELF 1200068… bytegleich; Original-/355-Quellen bleiben erhalten. Neue Statuskommentare in kopierten Cache-S/Main-Quellen ändern keine Code-Tokens. Kein Hardware-/RF-Nachweis aus synthetischen Modellregistern ableiten.
 

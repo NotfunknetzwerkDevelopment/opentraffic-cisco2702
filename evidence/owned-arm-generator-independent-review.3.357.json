@@ -1,0 +1,515 @@
+{
+  "schema": "notfunk.owned-arm-generator-independent-review.3.357",
+  "ok": true,
+  "created_utc": "2026-12-03T22:06:36.219Z",
+  "scope": "Eigene kleine ELFfixtures, unabhaengige polynomiale CRC-/Byteoracles, sieben neue echte Windows-C-Parser/Coreplan-Kompositionen und lesender CLIreview. Keine Autoren-/230-Suitereplays.",
+  "source_pins": {
+    "src/analysis/owned_arm_8006_3_357.mjs": {
+      "sha256": "8399b19c61af6c2a1ccea6247d3abc24dc74c35fafdb90f50a53c65e7367202e",
+      "bytes": 10187
+    },
+    "src/analysis/pack_owned_arm_8006_3_357.mjs": {
+      "sha256": "c757c13b307b612b725de58b793d75de52f5ae60ac2dd10082da7f78f62f7ae6",
+      "bytes": 7777
+    },
+    "src/analysis/owned_arm_context_golden_3_357.json": {
+      "sha256": "fed1cc79d41233cc24774b2dbcc0084ac037a2023a9df2cee545f0af5083a6a4",
+      "bytes": 1384
+    },
+    "src/host/notfunk_bootrom_owned_357.c": {
+      "sha256": "99defbee15082d4b5247f84235ea188ece527721c7f19a8da014c12727f27cd7",
+      "bytes": 5487
+    },
+    "src/host/notfunk_bootrom_owned_357.h": {
+      "sha256": "71759479470b160a2b97876c54b9c9b2369f70a09665084018a1760deee9b5e8",
+      "bytes": 5253
+    },
+    "src/host/notfunk_radio_fwdl.c": {
+      "sha256": "9a99481e1d4440252cfa744620bbca2a80d6d887f97222d2523f1afa4d22baf2",
+      "bytes": 3894
+    },
+    "src/host/notfunk_radio_fwdl.h": {
+      "sha256": "e8d3611b2d1982a82ece75135b3d314c30255f36f01085923bd5cbd8b1c46ffd",
+      "bytes": 1161
+    },
+    "src/host/notfunk_radio_context_host.c": {
+      "sha256": "4d91112505edb71fc884997465a67e580ee8ec80db0d194c6ee7f2899985a84d",
+      "bytes": 19251
+    },
+    "src/analysis/test_owned_arm_8006_3_357.mjs": {
+      "sha256": "5cde19bf90f8b36cfc974b36c9578c70068df8fff0710a535fe1a05e5b021604",
+      "bytes": 11760
+    },
+    "src/arm/notfunk_radio_context.S": {
+      "sha256": "28423a886d96b7e5e4149a50c50e912ea8197ee1417e2bdee0d300a126d0f5c2",
+      "bytes": 5598
+    },
+    "src/arm/notfunk_radio_context.ld": {
+      "sha256": "a069afbdb53452ee5d5a896203990e6675e04b362d24d7663e0e2d5a1c65ddde",
+      "bytes": 131
+    }
+  },
+  "checks": 476,
+  "main_checks": 474,
+  "supplementary_checks": 2,
+  "positive_ELF_profiles": 8,
+  "negative_cases": 46,
+  "C_composition_calls": 7,
+  "positive_profiles": [
+    {
+      "name": "golden",
+      "input_bytes": 67860,
+      "container_bytes": 1624,
+      "container_sha256": "be3968503dd67267c9772c200a31aa3cc974c69b3927ae402893e8c1d69b3272",
+      "records": 6,
+      "body_bytes": [
+        256,
+        256,
+        256,
+        256,
+        248
+      ]
+    },
+    {
+      "name": "single28",
+      "input_bytes": 560,
+      "container_bytes": 320,
+      "container_sha256": "e15689bb4a019380fd4af774ecfc72de797b7fea5c776b83f912a2beeb58fb1a",
+      "records": 2,
+      "body_bytes": [
+        32
+      ]
+    },
+    {
+      "name": "singleton12",
+      "input_bytes": 544,
+      "container_bytes": 324,
+      "container_sha256": "dbf7cf8de6ec538d78991cf944310019b24ae701a0f11499fa1a7ff068c6deb7",
+      "records": 3,
+      "body_bytes": [
+        8,
+        12
+      ]
+    },
+    {
+      "name": "tail12_252",
+      "input_bytes": 796,
+      "container_bytes": 576,
+      "container_sha256": "8074992b2f8f4a658fcd7e4b43e9b2563b431493c78f184e5daf0a2f5dac638d",
+      "records": 3,
+      "body_bytes": [
+        252,
+        20
+      ]
+    },
+    {
+      "name": "tail12_508",
+      "input_bytes": 1052,
+      "container_bytes": 832,
+      "container_sha256": "b7d6a2590a4a2f82a88f436514f56504db2c1defa0a38793558f6a1ac19fac76",
+      "records": 3,
+      "body_bytes": [
+        508,
+        20
+      ]
+    },
+    {
+      "name": "gap",
+      "input_bytes": 592,
+      "container_bytes": 320,
+      "container_sha256": "d261d29e1b9d25d9ffee2ba061a81dfca12fb93121042f35aa0170bc4f28e4da",
+      "records": 3,
+      "body_bytes": [
+        8,
+        8
+      ]
+    },
+    {
+      "name": "target_end",
+      "input_bytes": 592,
+      "container_bytes": 320,
+      "container_sha256": "e99ca5f9e6f97f0cf7c628e5c4d0be572559429a772293a37f5d375ea108d396",
+      "records": 3,
+      "body_bytes": [
+        8,
+        8
+      ]
+    },
+    {
+      "name": "max31",
+      "input_bytes": 16280,
+      "container_bytes": 16640,
+      "container_sha256": "d1b51961af1c6093b8e4265850209b56544e2f22083754c9a66b51bf97dbd193",
+      "records": 32,
+      "body_bytes": [
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512
+      ]
+    }
+  ],
+  "negative_profiles": [
+    {
+      "name": "magic",
+      "code": "elf32le_required"
+    },
+    {
+      "name": "class",
+      "code": "elf32le_required"
+    },
+    {
+      "name": "endian",
+      "code": "elf32le_required"
+    },
+    {
+      "name": "machine",
+      "code": "arm_exec_required"
+    },
+    {
+      "name": "elf_type",
+      "code": "arm_exec_required"
+    },
+    {
+      "name": "entry",
+      "code": "entry_zero_required"
+    },
+    {
+      "name": "hardfloat",
+      "code": "eabi5_soft_profile"
+    },
+    {
+      "name": "ph_span",
+      "code": "elf_file_span"
+    },
+    {
+      "name": "load_file_span",
+      "code": "elf_file_span"
+    },
+    {
+      "name": "paddr",
+      "code": "load_target_span"
+    },
+    {
+      "name": "bss",
+      "code": "file_backed_load_required"
+    },
+    {
+      "name": "odd",
+      "code": "file_backed_load_required"
+    },
+    {
+      "name": "alignment",
+      "code": "load_alignment"
+    },
+    {
+      "name": "wx",
+      "code": "load_permissions"
+    },
+    {
+      "name": "missing_symtab",
+      "code": "defined_symbol_audit_required"
+    },
+    {
+      "name": "null_only_symtab",
+      "code": "defined_symbol_audit_required"
+    },
+    {
+      "name": "undefined",
+      "code": "undefined_symbol"
+    },
+    {
+      "name": "common",
+      "code": "common_symbol"
+    },
+    {
+      "name": "symbol_section_oob",
+      "code": "symbol_section_span"
+    },
+    {
+      "name": "reserved_section",
+      "code": "reserved_symbol_section"
+    },
+    {
+      "name": "thumb_func",
+      "code": "thumb_function_profile"
+    },
+    {
+      "name": "thumb_kind",
+      "code": "thumb_function_profile"
+    },
+    {
+      "name": "entry_nonalloc",
+      "code": "entry_exec_section_required"
+    },
+    {
+      "name": "relocation",
+      "code": "reloc_dynamic_symbols_forbidden"
+    },
+    {
+      "name": "dynamic_segment",
+      "code": "unsupported_program_type"
+    },
+    {
+      "name": "empty",
+      "code": "file_backed_load_required"
+    },
+    {
+      "name": "target_overlap",
+      "code": "load_target_overlap"
+    },
+    {
+      "name": "target_overflow",
+      "code": "load_target_span"
+    },
+    {
+      "name": "symbol_name129",
+      "code": "symbol_name_budget"
+    },
+    {
+      "name": "thumb_mapping",
+      "code": "thumb_mapping_profile"
+    },
+    {
+      "name": "record_budget",
+      "code": "load_profile"
+    },
+    {
+      "name": "odd_word_span",
+      "code": "word_load_span"
+    },
+    {
+      "name": "file_overlap",
+      "code": "load_file_overlap"
+    },
+    {
+      "name": "exec_stack",
+      "code": "gnu_stack_profile"
+    },
+    {
+      "name": "own_missing",
+      "code": "explicit_own_input_required"
+    },
+    {
+      "name": "own_false",
+      "code": "explicit_own_input_required"
+    },
+    {
+      "name": "chunk16",
+      "code": "chunk_profile"
+    },
+    {
+      "name": "chunk_string",
+      "code": "chunk_profile"
+    },
+    {
+      "name": "unknown_option",
+      "code": "options"
+    },
+    {
+      "name": "accessor_option",
+      "code": "options"
+    },
+    {
+      "name": "proxy_option",
+      "code": "options"
+    },
+    {
+      "name": "shared_input",
+      "code": "shared_input"
+    },
+    {
+      "name": "proxy_input",
+      "code": "real_uint8_required"
+    },
+    {
+      "name": "global_symbol_budget",
+      "code": "symbol_budget"
+    },
+    {
+      "name": "detached",
+      "code": "detached_input"
+    },
+    {
+      "name": "split_induced_record_budget",
+      "code": "record_budget"
+    }
+  ],
+  "actual_C_results": [
+    {
+      "name": "embedded_generated_data_C",
+      "parser": 0,
+      "plan": 0,
+      "input_bytes": 1624,
+      "selected": 6,
+      "blocks": 11,
+      "state": 1,
+      "publication_commits": 0,
+      "arena_zero": 1,
+      "status": 0
+    },
+    {
+      "name": "singleton12",
+      "parser": 0,
+      "plan": 0,
+      "input_bytes": 324,
+      "selected": 3,
+      "blocks": 5,
+      "state": 1,
+      "publication_commits": 0,
+      "arena_zero": 1,
+      "status": 0
+    },
+    {
+      "name": "tail12_508",
+      "parser": 0,
+      "plan": 0,
+      "input_bytes": 832,
+      "selected": 3,
+      "blocks": 5,
+      "state": 1,
+      "publication_commits": 0,
+      "arena_zero": 1,
+      "status": 0
+    },
+    {
+      "name": "gap",
+      "parser": 0,
+      "plan": 0,
+      "input_bytes": 320,
+      "selected": 3,
+      "blocks": 5,
+      "state": 1,
+      "publication_commits": 0,
+      "arena_zero": 1,
+      "status": 0
+    },
+    {
+      "name": "target_end",
+      "parser": 0,
+      "plan": 0,
+      "input_bytes": 320,
+      "selected": 3,
+      "blocks": 5,
+      "state": 1,
+      "publication_commits": 0,
+      "arena_zero": 1,
+      "status": 0
+    },
+    {
+      "name": "max31",
+      "parser": 0,
+      "plan": 0,
+      "input_bytes": 16640,
+      "selected": 32,
+      "blocks": 63,
+      "state": 1,
+      "publication_commits": 0,
+      "arena_zero": 1,
+      "status": 0
+    },
+    {
+      "name": "CRC_corrupt_reject",
+      "parser": -603,
+      "plan": -603,
+      "input_bytes": 1624,
+      "selected": 5,
+      "blocks": 0,
+      "state": 5,
+      "publication_commits": 0,
+      "arena_zero": 1,
+      "status": 2
+    }
+  ],
+  "compiler": {
+    "sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "target": "x86_64-windows-gnu",
+    "optimization": "O2; kein PPC-Alignmentnachweis"
+  },
+  "native_consumer": {
+    "sha256": "965da084a16defb1e1c08f66684f984b13abeb94c138e8bfe9746ad2dbab3e9c",
+    "bytes": 154112,
+    "includes": [
+      "generated data-only C",
+      "unchanged nf_radio_fwdl_init",
+      "unchanged nf_bootrom_owned_357_plan"
+    ],
+    "typed_entry": "int main(int,char **)",
+    "unaligned_input_copy": true,
+    "Stage_calls": 0,
+    "commit_calls": 0
+  },
+  "golden": {
+    "ELF_sha256": "a23113b701ecb987df9582b413acf3491c80da1599cf1755550cbaeda989715a",
+    "payload_bytes": 1252,
+    "container_bytes": 1624,
+    "container_sha256": "be3968503dd67267c9772c200a31aa3cc974c69b3927ae402893e8c1d69b3272",
+    "bytewise_equal_to_existing_OWN_context_array": true
+  },
+  "memory_and_shape": [
+    "Input bytes preserved; returned container independent of subsequent input mutation; metadata/records frozen.",
+    "No BSS/stack/gap bytes synthesized; exactly once source-to-target byte coverage, header/data CRCs and generated data-C array independently checked.",
+    "12B singleton and252/508+12B tails repartition without padding or forbidden16B body.",
+    "Targetend40000 and exact32selected/63blocks/16640B positive boundary; malformed span/overlap/odd/empty/control/ELF/symbol/name/global-budget cases rejected.",
+    "All seven C calls leave publication_commits0 and staging arena zero; corruptCRC returns-603 from parser and planner."
+  ],
+  "symbol_budget_contract": {
+    "global_symbols_including_null": 4096,
+    "max_name_bytes": 128
+  },
+  "GNU_STACK_contract": "RW6 metadata only; memsz/alignment ignored and not used for allocation or loaded bytes. No stack-semantics proof.",
+  "CLI_review": "Project regular-file input, explicit own declaration, fresh build subtree, symlink/ancestor/race checks, pinned optional Golden compiler; no private or Original imports. This reviewer did not invoke CLI or recompile Golden.",
+  "development_history": {
+    "own_helper_failure_preserved": true,
+    "history_sha256": "40da80ebba97ec4941353deadc69795545bde0a367079ddff6caee127d878862",
+    "production_fix_required": false
+  },
+  "detail_sha256": "500899bbc7ebd162932c5b538e60ba7cbbf2c73c10330f450b2d37c7dfb5bc72",
+  "own_review_sources_sha256": {
+    "review.mjs": "528ebc10b25fa82c064596e8061b6d73f3ae3ea482919c06f6aa32ad66f90086",
+    "elf_fixture.mjs": "95886d1106db2794d3dd8bfca0b63138f4a4a43f61f19750d4719b3fbcab957f",
+    "consumer.c": "1b77f87f26242c0124280fb44111622d20191db5e406e91acbb92884399b0289",
+    "prepared-scope.json": "52ce7e7f52875e516dfe9cdd0bea056cc7a84ac59a6bd9e84d5fa1995e67cf52"
+  },
+  "hardware": false,
+  "COM": false,
+  "network": false,
+  "ARM_executed": false,
+  "adapter_calls": 0,
+  "new_MZIP": false,
+  "old_sources_changed": false,
+  "findings": [],
+  "limits": [
+    "OWN-Erklaerung, ELF-/CRCstruktur und Goldenbytes beweisen keine Herkunftsauthentizitaet, semantische Firmwarekorrektheit oder sicheren Betrieb.",
+    "Nur neue Windows-C-Init/Plan-Aufrufe; keine Stage/Commit/Observe/Ready/BootROM-Hardwarequittung.",
+    "GNU_STACK-Metadaten werden nicht allokiert; keine BSS-/Gap-/Stackbytes erfunden.",
+    "Feste Generatorrestriktionen sind ein eigenes Profil, keine allgemeine ARM-ELF-Unterstuetzung."
+  ]
+}
