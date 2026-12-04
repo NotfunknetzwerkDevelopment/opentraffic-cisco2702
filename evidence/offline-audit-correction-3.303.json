@@ -1,0 +1,18 @@
+{
+    "work_milestone":  "3.303",
+    "hardware_access":  false,
+    "kind":  "Arbeitskorrektur eines neuen Offline-Pruefankers",
+    "first_preflight":  {
+                            "FILE":  "30205c",
+                            "mistyped_expected_word":  "48139285",
+                            "actual_bound_original_word":  "48239c85",
+                            "original_guard_rejected":  true,
+                            "model_execution_started":  false,
+                            "original_modified":  false
+                        },
+    "resolution":  "Anker an das gehashte Originalwort gebunden. Der direkte Aufruf zeigt nach 53BCE0; die Routine bleibt unausgefuehrt.",
+    "final_PPC_report":  "evidence/rx-release-entry-model-3.303.json",
+    "final_PPC_report_sha256":  "298632927ffa62f1d56cc7d4084aee187353d1132e950b84aaa2ed093e326409",
+    "metadata_only_revision":  "Ruecklauffeld fuer Nichtnullfaelle auf explizites false praezisiert; 294 Faelle und 3585 Assertions erneut erfolgreich.",
+    "old_checkpoints_or_evidence_overwritten":  false
+}

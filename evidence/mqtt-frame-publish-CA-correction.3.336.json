@@ -1,0 +1,63 @@
+{
+  "work_milestone": "3.336",
+  "created_utc": "2026-12-02T14:10:53.751Z",
+  "finding": "Malformed explicit CA text could pass the old BEGIN-marker gate because tls.createSecureContext can ignore malformed certificates, causing an unwanted connection attempt.",
+  "security_scope": "Peer certificate verification remained enabled. This is a preflight-validation failure, not a demonstrated TLS verification bypass.",
+  "preserved_before_correction": [
+    {
+      "path": "evidence/mqtt-frame-publish-source-before-CA.3.336.txt",
+      "bytes": 11300,
+      "sha256": "79c95bd675c7e6e52ff478b2b0f89b2055109575a3a7f38dc0fd33b487c997ba"
+    },
+    {
+      "path": "evidence/mqtt-frame-publish-test-before-CA.3.336.txt",
+      "bytes": 17736,
+      "sha256": "78aef127efa4bee611bff63c1c5e22bd159d3cd3f4b946e68a84a24883c65f30"
+    },
+    {
+      "path": "evidence/mqtt-frame-publish-before-CA.3.336.json",
+      "bytes": 11390,
+      "sha256": "e847a682e34f8bb5043240e01ae31cac35f69b81005518fffc535d820a96c197"
+    }
+  ],
+  "correction": [
+    "Require a gap-free sequence of complete PEM CERTIFICATE blocks with only ASCII whitespace outside.",
+    "Validate body alphabet, padding, canonical base64 re-encoding and every full DER certificate using X509Certificate.raw.equals(DER).",
+    "Normalize only fully validated certificate blocks before passing them to TLS.",
+    "Do not require CA:true: valid explicit pinned-leaf trust inputs are not excluded."
+  ],
+  "new_tests": {
+    "malformed_CA_classes": 8,
+    "each_rejected_before_connect": true,
+    "valid_multiple_certificate_bundle": true,
+    "full_scope_assertions": 150,
+    "loopback_broker_cases": 37
+  },
+  "independent_review": {
+    "agent": "model_test_review",
+    "full_loopback_run_assertions": 150,
+    "loopback_cases": 37,
+    "additional_audit_cases": 11,
+    "open_findings": []
+  },
+  "corrected_sources": [
+    {
+      "path": "src/bridge/mqtt_frame_publish.mjs",
+      "bytes": 12295,
+      "sha256": "cd0141d3225281164478cce99a978befda2b80aa13ee05b0c2835da621c0f453"
+    },
+    {
+      "path": "src/analysis/check_mqtt_frame_publish_3_336.mjs",
+      "bytes": 19065,
+      "sha256": "051a1bb54206ac67482abc2ec697c0acde31cb8112a1b5e009c7726a12132271"
+    }
+  ],
+  "final_report": {
+    "path": "evidence/mqtt-frame-publish-CA-final.3.336.json",
+    "bytes": 12105,
+    "sha256": "1430e79a2fcae1990d5dc38720ca37d5fbf8be2aaeea30c674b64df607c6c3f9"
+  },
+  "rejectUnauthorized_still_true": true,
+  "public_broker_connections": 0,
+  "CA_key_or_certificate_material_exported": false
+}

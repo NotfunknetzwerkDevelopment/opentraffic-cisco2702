@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T04:45:37.277521+00:00",
+  "reviewer": "notfunk_pruefer",
+  "hardware_access": false,
+  "private_receipts_or_logs_read": false,
+  "reviewed_sha256": {
+    "audit_rx_ownership_3_257.py": "c1140e98f4b75db7d90bbc79ab75bd33517e719d9b6feba6ac18df96ca3e5f38",
+    "firmware-draft-3.257/original-rx-ownership-3.257.json": "ac782e949e11ec4d656f39251578e7da98f9cb23456f8716a9e82542b64e4e7d",
+    "audit_rx_inventory_3_260.py": "8ca8e984467e18189a9ddd976c98ecc8e349e06f91785961fe0615303378e429",
+    "firmware-draft-3.260/actual-RX-inventory-3.260.json": "6a2f1e2533f0649656f82bef55173f64b9274354d2bd02e8fa4e68f79b3d8c70",
+    "firmware-draft-3.260/rx_snapshot_lifetime_model_3_260.py": "d9d8151de9a0352976ae215683538733b6098a2317301b5da3c48fe920b00556",
+    "firmware-draft-3.260/rx-snapshot-lifetime-model-3.260.json": "3af151f77665424249642f3f43e13e0e942db8201a3f6c0a981914fc35be587e"
+  },
+  "new_substantiated_program_defects": [],
+  "resolved_text_precisions": [
+    "T wird zunaechst gelesen;P-Allokation924A7C liegt vor Freilisten-Unlink924A8C.",
+    "Ordervergleich erwartet letzte konsumierte Kennung plus1 modulo2^32."
+  ],
+  "confirmed": [
+    "39 Originalanker,drei Scan-Hashes,Barrieren und Zuordnung der gedruckten Statistik stimmen.",
+    "Trackingreuse wird ausdruecklich von alter P/D-Wiederverwendung getrennt.",
+    "Alle5 abstrakten Faelle unabhaengig im Speicher bestaetigt;kein realer Timing-/CPU-/DMA-Nachweis.",
+    "Inventar512 und Fehlerzaehler0/0/0 werden nicht als RX-Aktivitaets-/RF-Beweis dargestellt.",
+    "Fehlgeschlagene Pager-/Echo-Abfragen bleiben getrennt vom vollstaendigen Inventar ausgewiesen."
+  ],
+  "independent_in_memory_model_cases": 5,
+  "limits": [
+    "Private Messdaten nicht vom Agenten erneut gelesen;oeffentlicher Audit validiert deren Hashbindung lokal.",
+    "Keine Builds oder nativen Hardwaretests durch den Pruefer."
+  ]
+}

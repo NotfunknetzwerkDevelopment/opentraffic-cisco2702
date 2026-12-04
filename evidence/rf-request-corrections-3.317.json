@@ -1,0 +1,52 @@
+{
+  "work_milestone": "3.317",
+  "created_utc": "2026-11-26T10:37:51.587Z",
+  "hardware_access": false,
+  "failures_preserved": [
+    {
+      "source": "evidence/rf-request-first-run-3.317.mjs.snapshot",
+      "failure": "evidence/rf-request-first-failure-3.317.json",
+      "cause": "Eigener STH-Testanker bei PPC91F678 enthielt r9 statt des originalen r11.",
+      "correction": "Originalwort B17B0002 frisch gelesen und gebunden. Der Headerstore bleibt statischer Anker; Headerbytes werden im Packfixture explizit injiziert."
+    },
+    {
+      "source": "evidence/rf-request-second-run-3.317.mjs.snapshot",
+      "failure": "evidence/rf-request-second-failure-3.317.json",
+      "cause": "Ein bewusst breiter r27-Wert1234000B widersprach dem 16-Bit-Oracle für das ursprüngliche Swapblatt. Das Blatt maskiert beliebige obere Kanalbits nicht allgemein weg.",
+      "correction": "Kanal und Selektor sind ausdrückliche 16-Bit-Packvorgaben, Fixture prüft diese Bedingung. Trunkierung bleibt für Flags/A/E sowie AB03 zu Lowbyte03 getrennt geprüft; keine allgemeine 32-Bit-Kanalunterstützung behauptet."
+    }
+  ],
+  "review_corrections": [
+    {
+      "reviewer": "/root/ppc_ios",
+      "finding": "Invalidkontrollen akzeptierten beliebige Errors; ein versehentlicher ungemappter Datenzugriff hätte denselben Test bestehen können.",
+      "correction": "Jetzt muss exakt A32-Registerhalfword-Form geworfen werden. Zusätzlich asymmetrische Byteoracles und prädizierte Stores geprüft.",
+      "resolved": true
+    }
+  ],
+  "documentation_encoding_correction": "Neue AGENTS-Zeile und Korrekturtexte vor dem Einfrieren als UTF-8 berichtigt. Der erste erfolgreiche Lauf und seine damalige Erhaltungsaufnahme bleiben erhalten; ein neuer Schlusslauf bindet die korrigierten Dokumentbytes.",
+  "exploratory_manual_address_corrections": {
+    "helper": "11478 statt1478 durch MOVW/MOVT",
+    "state": "30370 statt33370 durch MOVW/MOVT",
+    "MMIO_base": "C0000000 statt30000000 durch rotierte A32-Immediate",
+    "final_addresses_verified_by_original_instruction_model": true
+  },
+  "final": {
+    "main_assertions": 2254,
+    "complete_cases": 192,
+    "boundary_cases": 8,
+    "extension_controls": {
+      "cases": 18,
+      "assertions": 32,
+      "synthetic_own_instructions": true
+    },
+    "PPC_steps": 6988,
+    "ARM_steps": 14985
+  },
+  "preserved_sha256": {
+    "evidence/rf-request-first-run-3.317.mjs.snapshot": "311a219321e17f01fcd7c5aff306b9faec996bafbc16f326e938bf0b87ab3211",
+    "evidence/rf-request-first-failure-3.317.json": "5dfb03ac04a3f30542d1075798f6c1257475e5bab3ec489cce5113413d14735c",
+    "evidence/rf-request-second-run-3.317.mjs.snapshot": "cc29253b6d069f03e6b1c7e22d7ac57a3b9baa67c5da4b4e321957c96c4bf54f",
+    "evidence/rf-request-second-failure-3.317.json": "62b5c4a7522ca09bb876ba6419fb5c6db072b5db9347b99393132b69dd2bd0e3"
+  }
+}

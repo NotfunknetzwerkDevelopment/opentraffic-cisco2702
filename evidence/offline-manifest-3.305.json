@@ -1,0 +1,96 @@
+{
+  "work_milestone": "3.305",
+  "created_utc": "2026-11-25T18:21:44.654Z",
+  "new_full_checkpoint": false,
+  "hardware_access": false,
+  "previous_manifest": "evidence/offline-manifest-3.304.json",
+  "previous_manifest_sha256": "054553317f6181f334732cb466b67bd90d29f4eb9db86210b317c53b5201aa5b",
+  "scope": "Eigene neue Quellen, unmittelbar importierte unveränderte ARM-Modelle, aktuelle Dokumentation und kuratierte Belege. Kein vollständiges Originalimage. Manifest enthält sich nicht selbst.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 16798,
+      "sha256": "a7ee0c0d0f082b4b2864a16bfe5de8f8b6c0546039992e02e5df07566507dd8d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7381,
+      "sha256": "c49e3775b6e0cf3f40a56a8357707b8874b6197720c5146106d2b4955f39dbdb"
+    },
+    {
+      "path": "docs/ARM-COMPLETION.md",
+      "bytes": 8492,
+      "sha256": "abe39a02cb7b70c36c33715f8053bca1b46339d9f8191363bed8be72de6c5f9e"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 16065,
+      "sha256": "34aebf0f2f7da56607438e9e045b77f206d3ef29907479a929a9bc7548ca877d"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 13968,
+      "sha256": "9c9ded5b51f405a3735c5dbb8423675479a96c7d158c1612a6ab2f86b5a37eb8"
+    },
+    {
+      "path": "evidence/ARM-completion-model-3.305.json",
+      "bytes": 80759,
+      "sha256": "ce6680f5c70acdd7445facd0f4a4b260283adde738e5172c615bb0611462b144"
+    },
+    {
+      "path": "evidence/independent-review-3.305.json",
+      "bytes": 4583,
+      "sha256": "d3db6379774a7444e631c77ce8fc3ed23a6bcb2fab7584d4c61e9344cdbb057c"
+    },
+    {
+      "path": "evidence/model-corrections-3.305.json",
+      "bytes": 2241,
+      "sha256": "ecacc1af2fb83a094a31db63d8cfb68ebff9d4a5e9b2be918d96ec235ba25c0c"
+    },
+    {
+      "path": "evidence/preservation-3.305.json",
+      "bytes": 7469,
+      "sha256": "d34e0a1f007036b55ac84538ad30ab84de8d41b2b14d971d64ef612d437ff25a"
+    },
+    {
+      "path": "evidence/status-3.305.json",
+      "bytes": 2906,
+      "sha256": "6bcc2a16191d8abf3b240ef08cf440f2bd28cfa3fbfa13963bdd2b6ad4ec9de1"
+    },
+    {
+      "path": "src/analysis/a32_controls_3_304.mjs",
+      "bytes": 5539,
+      "sha256": "e8f03c164445a4660e28ebc2581847833e50e39bfe909cba91668807d309ca67"
+    },
+    {
+      "path": "src/analysis/a32_rsb_3_305.mjs",
+      "bytes": 755,
+      "sha256": "8bc35e28ebc358fc4b07f0fddcf10cbbf22d7cd786b0fca33a3071136adf920e"
+    },
+    {
+      "path": "src/analysis/a32_rsb_controls_3_305.mjs",
+      "bytes": 2172,
+      "sha256": "84cc910e257875f9036fe386d559542451277849162396d671baf8154aa45821"
+    },
+    {
+      "path": "src/analysis/a32_subset_3_304.mjs",
+      "bytes": 6662,
+      "sha256": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc"
+    },
+    {
+      "path": "src/analysis/arm_records_3_304.mjs",
+      "bytes": 2372,
+      "sha256": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd"
+    },
+    {
+      "path": "src/analysis/check_arm_completion_3_305.mjs",
+      "bytes": 15995,
+      "sha256": "b9136156f8be6be382683e323fda88192e2f81a306bceb0ef6a5bad816973ebe"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_305.mjs",
+      "bytes": 1865,
+      "sha256": "f7a200e05e822a243b1dcceba878d9e2e4a1a26fb1d2bf2c5a7755300b9ae261"
+    }
+  ]
+}

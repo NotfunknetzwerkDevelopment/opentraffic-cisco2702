@@ -1,0 +1,86 @@
+{
+  "work_milestone": "3.306",
+  "created_utc": "2026-11-25T19:27:52.822Z",
+  "new_full_checkpoint": false,
+  "hardware_access": false,
+  "previous_manifest": "evidence/offline-manifest-3.305.json",
+  "previous_manifest_sha256": "d70ce1ae6019c248f76e740e71c13f5b83cd7e9d07122983f3e6b26c09b9853f",
+  "scope": "Eigene Quellen, unveränderte unmittelbare PPC-Engineimporte, aktuelle Dokumentation und kuratierte Belege; kein Originalimage. Manifest enthält sich nicht selbst.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 17568,
+      "sha256": "a20e50f33343c4ea974c04c1a8f7f837dcdc5fcdcc91618614b420bdf6b3eb59"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7315,
+      "sha256": "a627e49181ed1f96d9bb0fb8e7e86057b94014c0e3744d59dfa49b008771f54c"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 16999,
+      "sha256": "e15fecaedefd5354167168093ebccc97bddb0f9ef25b208fc35a63d495380a44"
+    },
+    {
+      "path": "docs/RX-REFERENCE-BODY.md",
+      "bytes": 7036,
+      "sha256": "f2c29f2901144b8985d4ada95bef015af35c7f189ecca07df734104dfcc6c723"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 15278,
+      "sha256": "f2690480cc63314430d13d4f3dd9b00240cd6847e54b41ef5cb65b3b4f8f59bd"
+    },
+    {
+      "path": "evidence/PPC-release-body-model-3.306.json",
+      "bytes": 209939,
+      "sha256": "8160347e400b460daa969714f17c4eba93fed52d16fbb3916a16004b70cddd65"
+    },
+    {
+      "path": "evidence/independent-review-3.306.json",
+      "bytes": 4003,
+      "sha256": "211d6ea47df2db1c8dd445151a6c1d5304bb552fe5ecd933f1758d681c063fdd"
+    },
+    {
+      "path": "evidence/model-corrections-3.306.json",
+      "bytes": 1347,
+      "sha256": "f14058f37cf8b5ed6d7d876501ef575695fa0c9ea640d60d154a5bacd466f7b9"
+    },
+    {
+      "path": "evidence/preservation-3.306.json",
+      "bytes": 9164,
+      "sha256": "a1ce1929add321c4dc45ae5a39516bd2884406564266fd8d531448783916f9bb"
+    },
+    {
+      "path": "evidence/status-3.306.json",
+      "bytes": 2066,
+      "sha256": "6cfeb6a425a541b62d51c59e69b6f3b7d5cf9d77940f86de8d83d9d6fd21990f"
+    },
+    {
+      "path": "src/analysis/check_ppc_release_body_3_306.mjs",
+      "bytes": 13045,
+      "sha256": "741fe211d83b2207f447665d66871d551e5daa9e63cc5e6dc45dece37bcd85fd"
+    },
+    {
+      "path": "src/analysis/ppc32_integer_model.mjs",
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    {
+      "path": "src/analysis/ppc32_isel_3_275.mjs",
+      "bytes": 1044,
+      "sha256": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54"
+    },
+    {
+      "path": "src/analysis/ppc32_scalar_msr_3_303.mjs",
+      "bytes": 1808,
+      "sha256": "f50e3019140f644fc843c66ae440c5cbac33183a9691dbcfed60fe03b45af660"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_306.mjs",
+      "bytes": 1865,
+      "sha256": "7c6209bfa2d1d50384adb6d0a4284f8a0c4b6b8e2951db54f0efd540d378c659"
+    }
+  ]
+}

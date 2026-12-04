@@ -398,6 +398,27 @@
       "summary": "Eigener lesender RX-Snapshotadapter;14.132C-Prüfungen nativ,Auswertungskorrektur offengelegt,Originalbetrieb vollständig nachgeprüft.",
       "manifest_sha256": "effbcddb1e3b63c48abffd4ed02c3d6dd72580bd24b4441d472267ade7acf99c",
       "verified_file_count": 49
+    },
+    {
+      "version": "3.265",
+      "created_utc": "2026-11-24T04:46:09.749894+00:00",
+      "summary": "RX-Publikation/Tracking statisch eingegrenzt;lesendes Original-IOS-Inventar und abstrakte Lebensdauergrenzen,kein neuer Firmwareboot.",
+      "manifest_sha256": "fdf516e8a071b8151e7f82489fabf3cd85c2c989c751f3685be3b32decd0446e",
+      "verified_file_count": 23
+    },
+    {
+      "version": "3.272",
+      "created_utc": "2026-11-24T15:56:17.978940+00:00",
+      "summary": "Eigener C-Decoder für gebundene RX-Ringparameter;Windows/PPC-Modell geprüft,keine neue AP-Ausführung.",
+      "manifest_sha256": "034d570b334429e63c4330b12150ae19678ffee1384a75dd96c9d03691638326",
+      "verified_file_count": 45
+    },
+    {
+      "version": "3.300",
+      "created_utc": "2026-11-25T05:18:17.672729+00:00",
+      "summary": "Kombiniertes eigenes C-Diagnoseimage nativ mit16217CHECKs bestanden;vollständige Original-Recovery3.299b,kein RF-Empfänger.",
+      "manifest_sha256": "8ea6babd6ae363682545441d1fd09c3399576d2c62dce6e902a4dc9da431c3b9",
+      "verified_file_count": 48
     }
   ]
 }

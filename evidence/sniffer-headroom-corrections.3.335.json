@@ -1,0 +1,7 @@
+{
+  "work_milestone": "3.335",
+  "initial_source_sha256": "90753cba1f600d3f2b711d6ad7b6b9eee73ddf25b82d0629c7c28ee323b0b894",
+  "initial_error": "Zwei handtranskribierte Instruktionsanker bei9E9084/9E9088 waren vertauscht.",
+  "correction": "Original9E9084 bildet Typ6;9E9088 schreibt Headergroesse55. Bereichshash und alle Originalbytes bleiben unveraendert.",
+  "hardware_access": false
+}

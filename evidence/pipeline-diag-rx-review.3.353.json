@@ -1,0 +1,307 @@
+{
+  "ok": true,
+  "work_milestone": "3.353",
+  "reviewer": "rx_dma_review",
+  "created_utc": "2026-12-03T05:54:46.888Z",
+  "method": "Read-only new C/assembly/linker/builder review plus actual ELF/MZIP/payload byte and saved-model/repro audit; no build, CPU rerun or hardware",
+  "assertions": 106,
+  "source_and_artifact_bindings": {
+    "evidence/pipeline-diag-abi-final.3.353.json": {
+      "bytes": 40142,
+      "sha256": "a2265d99ba1bc5abdeb6fa77ac05492e722710ce0ad11a037581a00e010a0df8"
+    },
+    "src/host/notfunk_rx_combined.S": {
+      "bytes": 1721,
+      "sha256": "88441af6d7db8ce41c069dd489b4a95edf5e3b55a6328e013775a2be2519036d"
+    },
+    "src/host/notfunk_pipeline_diag_3_353.c": {
+      "bytes": 1358,
+      "sha256": "d2d47e0979d69b62a444004e5c1eb66172cfc78933ab5bfd8f0a3f8272a83198"
+    },
+    "src/rx/notfunk_mpdu_rx_pdu_ingress.c": {
+      "bytes": 5407,
+      "sha256": "06a26b9c549d98bc3de6708708891ba0fb6c7b1123cd01fec038957ae7bd6881"
+    },
+    "src/its/notfunk_gn_rx_pdu.c": {
+      "bytes": 2542,
+      "sha256": "2f20e3e216e4eab9c7e746958656ed108c8852655b2034fb898219682194a352"
+    },
+    "src/its/notfunk_gn_shb_rx.c": {
+      "bytes": 2729,
+      "sha256": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b"
+    },
+    "src/its/notfunk_its_pdu_header.c": {
+      "bytes": 997,
+      "sha256": "5b42419f596d913860cef1018279473f16f1198b449ef98db63ef5175b164651"
+    },
+    "src/rx/notfunk_mpdu_ingress.c": {
+      "bytes": 5160,
+      "sha256": "e68c8500b6152ebd2346efb6dcc9b6dfd720e9a233055ae37b281c9934ee0b09"
+    },
+    "src/its/notfunk_its_g5.c": {
+      "bytes": 2440,
+      "sha256": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746"
+    },
+    "src/its/notfunk_gn_shb.c": {
+      "bytes": 3639,
+      "sha256": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9"
+    },
+    "src/export/notfunk_pcapng.c": {
+      "bytes": 2860,
+      "sha256": "28b9fda4616ee5ab8da5d5420bb1ba32e9e2598ac601b1d3fd65e614821c18f6"
+    },
+    "src/export/notfunk_stream_sink.c": {
+      "bytes": 1604,
+      "sha256": "696988b233a68ebaecb79c294afb3cb454e24eca3d35e0efef06b76a11e8d607"
+    },
+    "src/its/notfunk_gn_lpv_raw.c": {
+      "bytes": 2878,
+      "sha256": "a4a60dce6e5aa524878d9adea40d42f0a2e63c2f7d7168cc048c471e50988bf1"
+    },
+    "src/its/notfunk_otv2_location_json.c": {
+      "bytes": 4970,
+      "sha256": "960818c30a6ccabbbf5b646a48276bf074908fd15b08f43129fd595eba8e46ec"
+    },
+    "src/its/notfunk_its_g5_otv2_json.c": {
+      "bytes": 2464,
+      "sha256": "7901b6766d8cb1dd58c935a7f458f2d3d37e28d75572a5dc013280df07f0c6a1"
+    },
+    "src/rx/test_mpdu_rx_pdu_ingress.c": {
+      "bytes": 6319,
+      "sha256": "21a64a3f3ada5f95a66cca6475d7b439718d6d21341753df128a8be6a4ead36f"
+    },
+    "src/its/test_gn_lpv_raw.c": {
+      "bytes": 5053,
+      "sha256": "d82a79f19a3dbb6a5d745a1837cb4519413b29f9fbc93b6c607c19f2e994f3f0"
+    },
+    "src/its/test_otv2_location_json.c": {
+      "bytes": 5509,
+      "sha256": "942d15f1a63c0b09fd45dbb7ec400c6154de6807a6c64485205381cd770f18d5"
+    },
+    "src/its/test_its_g5_otv2_json.c": {
+      "bytes": 6833,
+      "sha256": "11306b23077855d8f69db5cfa46b38b39e75083a0625d3842cf67dda7b120578"
+    },
+    "src/its/notfunk_gn_lpv_raw.h": {
+      "bytes": 3111,
+      "sha256": "20169244aa7615a267a26eae2bcc87520aa32634157b955cbe55215afa85e38d"
+    },
+    "src/its/notfunk_otv2_location_json.h": {
+      "bytes": 3986,
+      "sha256": "b527f2e9b7915c7a336581cb65a516967c94319c46f34ea2507e764e94b84e8c"
+    },
+    "src/its/notfunk_its_g5_otv2_json.h": {
+      "bytes": 2926,
+      "sha256": "ebf02d211f92956b172c4ad53785f82dfdf4836532c7d65ef0149418d91a885d"
+    },
+    "src/rx/notfunk_mpdu_rx_pdu_ingress.h": {
+      "bytes": 3505,
+      "sha256": "18e17567dae317f27705f143b58ec4a6d7b83af10b584b4dfa5d1ca0d96d2d80"
+    },
+    "src/rx/notfunk_mpdu_ingress.h": {
+      "bytes": 4849,
+      "sha256": "d61748dbcaafb19b3f57e5c5724940db0540623ecbec05bff614241401d53495"
+    },
+    "src/its/notfunk_gn_rx_pdu.h": {
+      "bytes": 2269,
+      "sha256": "deb31a048c6077ba7a0b240e805126a0e2874d3dc317c972305e3c4aa3b0f324"
+    },
+    "src/its/notfunk_gn_shb_rx.h": {
+      "bytes": 2545,
+      "sha256": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0"
+    },
+    "src/its/notfunk_its_pdu_header.h": {
+      "bytes": 1671,
+      "sha256": "6c2af53886e0c8c4e64b43181c4b2c325660a67a7f8dc3c7b27c1b04f0bf40bd"
+    },
+    "src/its/notfunk_gn_shb.h": {
+      "bytes": 1868,
+      "sha256": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c"
+    },
+    "src/its/notfunk_its_g5.h": {
+      "bytes": 1260,
+      "sha256": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954"
+    },
+    "src/export/notfunk_pcapng.h": {
+      "bytes": 2077,
+      "sha256": "792b695a75c0b2755e9478b8bc8321bc56c5427a6b527effe0a875371ae2235e"
+    },
+    "src/export/notfunk_stream_sink.h": {
+      "bytes": 2310,
+      "sha256": "1f69f7b76dbb7c2e311d3621fc3a71a856661c2a38ab6a16f53ad589d881304d"
+    },
+    "src/host/notfunk_rx_combined.ld": {
+      "bytes": 439,
+      "sha256": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea"
+    },
+    "evidence/mpdu-rx-pdu-ingress-final.3.348.json": {
+      "bytes": 3193570,
+      "sha256": "4c6c637aff5c67f561fb9db4426bfb63ceb4c725be36c65342e6718a650d40e4"
+    },
+    "evidence/gn-lpv-raw-final.3.350.json": {
+      "bytes": 253772,
+      "sha256": "0a6956ec0f3ff56c0a9b9e14d6804355ba1291949274713abc70a4237e4f2ce7"
+    },
+    "evidence/otv2-location-json-final.3.351.json": {
+      "bytes": 1378572,
+      "sha256": "87b3c7717a0b20f871383bd0927f4085a01f506fa8b7d3a01dd584c410405db8"
+    },
+    "evidence/its-g5-otv2-json-final.3.352.json": {
+      "bytes": 1681579,
+      "sha256": "857833e764e9676c280d056a1a815743d7b54dd613eed1ee99e75f2cb363445d"
+    },
+    "evidence/its-g5-otv2-independent-review.3.352.json": {
+      "bytes": 23712,
+      "sha256": "4549b4fbb5ad9b8509b56c8d4fb847de5950dcf2fe8dd8bc9cd3f4fa14e4319a"
+    },
+    "src/analysis/ppc_boot_diag_model_3_349.mjs": {
+      "bytes": 1067,
+      "sha256": "2397e8b9d1dcf0b0cc4e60784ede2b51d69aa4de7d6768c8f374d2eea55b95da"
+    },
+    "src/host/notfunk_mpdu_rx_pdu_diag_3_349.c": {
+      "bytes": 1294,
+      "sha256": "24d15aeda52f7b891a63ed0c7cccef779ab6665dd0b42b1d817787bcf529e0ea"
+    },
+    "src/analysis/build_mpdu_rx_pdu_diag_3_349.mjs": {
+      "bytes": 21377,
+      "sha256": "a5185e81d962d860a226bbe7af774023f8fcc07e38e6ec3abde3f89caff2b83f"
+    },
+    "firmware/notfunk-mpdu-rx-pdu-diag-3.349.mzip": {
+      "bytes": 9088,
+      "sha256": "95dc2d0bfa44d18ba4092c053a43139ccfb00a62f44ea2e4a91ba7f0674ecd3e"
+    },
+    "evidence/boot-build-3.277.json": {
+      "bytes": 7594,
+      "sha256": "4736f0dfe8770e0ac65acb2ebdc22a14d11146ae7afdf51be641f5fb36111c42"
+    },
+    "evidence/combined-native-C-and-recovery-3.300.json": {
+      "bytes": 4610,
+      "sha256": "00860d855bf834d99bdc3cc28105d27d3a04b8e172af268efb7da74822f0d401"
+    },
+    "src/analysis/build_pipeline_diag_3_353.mjs": {
+      "bytes": 23100,
+      "sha256": "fcba3088344ab75a9f1d3fedca603aef2ea2617ac976150a6e33a8fe403bfdd5"
+    },
+    "src/analysis/read_ppc_build_3_310.mjs": {
+      "bytes": 1552,
+      "sha256": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e"
+    },
+    "src/analysis/ppc32_integer_model.mjs": {
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    "src/analysis/verify_preservation_3_301.mjs": {
+      "bytes": 2447,
+      "sha256": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+    },
+    "evidence/pipeline-diag-abi-correction.3.353.json": {
+      "bytes": 1726,
+      "sha256": "cee4c28e314f7bffa4453e344253d7c36474e3ae4be621bf12ae9f90364bbf8c"
+    },
+    "evidence/pipeline-diag-main-before-abi-correction.3.353.c.snapshot": {
+      "bytes": 1358,
+      "sha256": "5c1d86269afa616fa02ab6a81cf7c90607443d31c36e2ff89bc5121af85be8d1"
+    },
+    "evidence/pipeline-diag-before-abi-correction.3.353.json.snapshot": {
+      "bytes": 40124,
+      "sha256": "8e4f411faf23b8bbe666d2b73150064bdde2a4b1c48a09ccc3f7fe8a148a4821"
+    },
+    "evidence/pipeline-diag-final.3.353.json": {
+      "bytes": 40124,
+      "sha256": "8e4f411faf23b8bbe666d2b73150064bdde2a4b1c48a09ccc3f7fe8a148a4821"
+    },
+    "evidence/pipeline-diag-abi-repro.3.353.json": {
+      "bytes": 6010,
+      "sha256": "f505c45f7ddc1736e9e4f5f30b31d30b447755b855a6e23536d169c7941bf575"
+    },
+    "build/pipeline-diag-3.353/abi-repro-d/report.json": {
+      "bytes": 40130,
+      "sha256": "db1276c45688bac73c8bfdff7ed51134bc75ca7b82cba3bf94d392a83698dcf1"
+    },
+    "firmware/notfunk-pipeline-diag-3.353.mzip": {
+      "bytes": 20480,
+      "sha256": "dcce8cd98821f7a98ebf4454f18d5b4d0224f625286fd85b7a006b65c2c81975"
+    },
+    "artifacts/offline/pipeline-diag-3.353.elf": {
+      "bytes": 56688,
+      "sha256": "eb44594ab69c0f8e1dc8a54988efe32087f0af6d019936cde4e975837c748715"
+    },
+    "build/pipeline-diag-3.353/abi-corrected-c/pipeline-diag-3.353.ppc-fixture": {
+      "bytes": 41992,
+      "sha256": "46e2fb8163d1d75ecbceb558ac506ce96638651e047d4b5678b1d2e8b4e94640"
+    },
+    "private/work/review_diag353.mjs": {
+      "bytes": 11000,
+      "sha256": "e0c9a70f089ce69e858e3faad87797ba4b98f045927c3faeff3d6f06866f42ca"
+    }
+  },
+  "findings": [],
+  "resolved_finding": {
+    "kind": "Incompatible selftest return prototypes in first new353 Main",
+    "before_main_sha256": "5c1d86269afa616fa02ab6a81cf7c90607443d31c36e2ff89bc5121af85be8d1",
+    "after_main_sha256": "d2d47e0979d69b62a444004e5c1eb66172cfc78933ab5bfd8f0a3f8272a83198",
+    "resolution": "int declarations and locals for the actual350/351 int definitions; explicit uint32 casts only for diagnostic hex words",
+    "current_report": {
+      "path": "evidence/pipeline-diag-abi-final.3.353.json",
+      "sha256": "a2265d99ba1bc5abdeb6fa77ac05492e722710ce0ad11a037581a00e010a0df8"
+    },
+    "historical_report_is_not_current_source": "evidence/pipeline-diag-final.3.353.json",
+    "old_artifacts_and_old_sources_preserved": true,
+    "corrected_image_and_ELF_byte_identical_to_old_artifacts": true
+  },
+  "confirmed": {
+    "image_bytes": 20480,
+    "transfer_blocks_128": 160,
+    "image_MD5": "604997f2bc0b735386a324b6b48d21dd",
+    "payload_bytes": 41992,
+    "memory_extent": 110592,
+    "entry": 33566720,
+    "code_instructions": 9530,
+    "stack_base": 33608768,
+    "stack_capacity": 65536,
+    "stack_top": 33674304,
+    "observed_stack_bytes": 2224,
+    "observed_stack_stores": {
+      "begin": 33672080,
+      "end_exclusive": 33674296
+    },
+    "empty_BSS": true,
+    "actual_RAM_callback": 33581032,
+    "selftest_entries": {
+      "nf_mpdu_rx_pdu_ingress_selftest": 33582120,
+      "nf_gn_lpv_raw_selftest": 33584964,
+      "nf_otv2_location_json_selftest": 33589620,
+      "nf_its_g5_otv2_json_selftest": 33601848
+    },
+    "expected_suite_checks": [
+      52,
+      69,
+      97,
+      23
+    ],
+    "expected_total_C_checks": 241,
+    "expected_UART_frame": "NFALL353:0000000000000034000000000000004500000000000000610000000000000017\r\n",
+    "normal_whole_image_steps": 422626,
+    "model_cases": 9,
+    "builder_assertions": 83,
+    "SPR_write_destinations": [
+      8,
+      9
+    ]
+  },
+  "limitations": [
+    "The same-author clean-directory repro and saved whole-image models are inspected here; no additional model run or physical boot was performed by this reviewer.",
+    "System-register and UART states are synthetic and do not prove native trap/privilege/cache/IRQ/DMA behavior. SYNC remains a sequential model operation.",
+    "BSS is empty in this artifact; retained startup zero-loop is source-reviewed but no nonempty BSS is dynamically exercised.",
+    "2224 bytes is an observed execution depth, not a universal stack/compiler/interrupt bound. Successful native diagnostics would establish own synthetic software checks and boot return only.",
+    "The mismatch return -853 is source-reviewed, without fabricated selftest returns or skipped callees.",
+    "No real Cisco RX provider, complete physical MPDU/FCS provenance, stable live lease, DMA/cache coherence, global TX safety, RF reception or OpenTraffic delivery follows."
+  ],
+  "hardware_access": false,
+  "serial_access": false,
+  "network_access": false,
+  "git_access": false,
+  "old_source_edits": false,
+  "build_executed": false,
+  "CPU_rerun": false
+}

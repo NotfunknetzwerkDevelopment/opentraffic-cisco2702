@@ -1,0 +1,60 @@
+{
+  "work_milestone": "3.312",
+  "created_utc": "2026-11-26T07:03:38.237Z",
+  "hardware_access": false,
+  "original_or_hardware_failure": false,
+  "initial_own_test_failure": {
+    "error": "Originalanker 61d548",
+    "phase": "Ankerprüfung vor Modellstart",
+    "incorrect_assumption": "BLR bei61D548",
+    "actual_word": "4bfffe84",
+    "actual_BLR_FILE": "61d444",
+    "actual_BLR_word": "4e800020",
+    "second_attempt_same_cause": "Nach Korrektur des Ankerworts prüfte die Rücksprungassertion noch61D548; ebenfalls auf61D444 korrigiert.",
+    "retained_source": "evidence/ppc-cache-return-initial-3.312.mjs.snapshot",
+    "retained_source_sha256": "b7b47aad700b47d450031f997dfa74f4629319a1ce93f5cc74e368d0ccc7d676",
+    "retained_failure": "evidence/model-failure-initial-3.312.json",
+    "retained_failure_sha256": "9aac3c2254f48e7dd120c9435647c2fe20fbd4f147a33bdf5e2f848a2ee5ea93",
+    "original_bytes_changed": false,
+    "engine_changed": false
+  },
+  "review_correction": {
+    "reviewer": "/root/rx_lifetime",
+    "scope": "Numerische FILE-Zielangaben des neuen Modellberichts",
+    "prior_report_sha256": "bf55b3fda43ca1ceeb5d79d5ce73c99ef2eb7a64b0c25ee5d920bc223146ccf2",
+    "prior_source_sha256": "c7679b3a7f6574b671ff78e51f74ffce4c93d14b2b83f8d275296603bd7024f1",
+    "observation": "Subtraktion des Codebias erzeugte für nullige und fremde synthetische Callbackziele erfundene FILE-Offsets.",
+    "prior_zero_target_FILE": 4278177792,
+    "correction": "stop_FILE=null für0/FOREIGN, stop_VA unverändert. Keine Umdeutung in Originalcode."
+  },
+  "review_reinforcements": [
+    {
+      "reviewer": "/root/rx_lifetime",
+      "change": "18 explizite Prüfungen von Fallbackargumenten r3=Pool,r4=P,CTR=Callback."
+    },
+    {
+      "reviewer": "/root/independent_qa",
+      "change": "Nichtstackstores mit exakter Adresse und Breite prüfen; unabhängige Kontrolle fand im Vorbericht keine tatsächliche Breitenabweichung."
+    },
+    {
+      "reviewer": "/root/independent_qa",
+      "change": "Finalen Fall-/Assertions-/Schrittumfang vor Berichtsrückgabe fest binden."
+    },
+    {
+      "reviewer": "/root/ppc_ios",
+      "change": "Reihenfolge Referenz/Array/Count samt Breiten2/4/4 ausdrücklich prüfen."
+    }
+  ],
+  "added_count_reload_controls": {
+    "cases": 3,
+    "explicit_synthetic_RAM_changes": true,
+    "stop_before_FILE": "61d2a8",
+    "array_store_executed": false,
+    "concurrent_CPU_or_DMA_emulated": false,
+    "original_bug_proven": false
+  },
+  "final_source_sha256": "4aa8cda808eab20ad3ccb232ea658fed369a71721f8b8934c09ff03f6dfae1a1",
+  "final_report_sha256": "50182f3e8a64ad721131a7857aa99cbaba3e38f9530eeef1aa5e04f7790b2912",
+  "final_assertions": 2503,
+  "final_original_model_steps": 19046
+}

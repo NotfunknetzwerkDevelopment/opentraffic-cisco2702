@@ -1,0 +1,23 @@
+{
+  "work_milestone": "3.308",
+  "hardware_access": false,
+  "created_utc": "2026-11-25T20:31:42.866Z",
+  "first_draft_report_sha256": "593107fbba8d0b4e9d83b139b041ce87f5afb09a658279181a70ae2815ff2b26",
+  "corrections": [
+    {
+      "finding": "Der erste eigene Testentwurf änderte nach Copy stets B; in A-Kopierfällen wurde damit die Unabhängigkeit vom tatsächlichen Quellarray nicht geprüft.",
+      "correction": "Nach vollständig beendeter Rückkehr wird jetzt das jeweils gewählte Quellarray A oder B verändert; Quell-/Zielbyte werden protokolliert und Zielerhaltung geprüft.",
+      "C_implementation_changed": false,
+      "resolved": true
+    },
+    {
+      "finding": "Der Aliasfall destination==copied hatte ursprünglich nur vier gemappte Bytes bei deklarierter Zielkapazität16.",
+      "reviewer": "/root/independent_qa",
+      "correction": "Die gemeinsame Region umfasst jetzt volle16Byte und wird nach dem erwarteten Aliasfehler vollständig auf Erhaltung geprüft. Der reine Zähler bleibt sonst exakt4Byte.",
+      "resolved": true
+    }
+  ],
+  "final_report_sha256": "f2a0e4b6cd9b337b9c0cf9233869daec51534dcc3ba2a2ec293b422ee1cc703c",
+  "historical_checkpoints_unchanged": true,
+  "scope": "Korrekturen ausschließlich eigener neuer Tests; kein Parserfehler, keine gleichzeitige Mutation und keine Hardwarebeobachtung."
+}

@@ -1,0 +1,38 @@
+{
+  "work_milestone": "3.316",
+  "created_utc": "2026-11-26T08:59:08.449Z",
+  "hardware_or_driver_failure": false,
+  "external_sources_changed": false,
+  "initial_source": "evidence/v7-audit-initial-3.316.mjs.snapshot",
+  "initial_source_sha256": "0a7c8000de564056ea6963d320076db2700be35db8458e49fb5afd9ef05c10ae",
+  "first_failure": "evidence/v7-audit-first-failure-3.316.json",
+  "own_audit_anchor_corrections": [
+    {
+      "observation": "Getteranker erwartete value=1, tatsächliche Quelle verwendet *param=1.",
+      "correction": "An tatsächlichen Getterbezeichner gebunden."
+    },
+    {
+      "observation": "Radiofeldanker suchte Preamble, tatsächliche Zuweisung lautet Control=ENDIAN_SWAP16(preamble).",
+      "correction": "An Feld und Argument der tatsächlichen Zuweisung gebunden."
+    },
+    {
+      "observation": "Unbegrenzte DOMAIN_CODE_ETSI-Suche erfasste Leistungs- und Kanaltabellen.",
+      "correction": "Parser auf IEEERegionChannel-Zeilen184..350 begrenzt."
+    }
+  ],
+  "phase": "Eigener statischer Audit, keine Firmware-/Kernel-/Hardwareausführung",
+  "final_source_sha256": "7713159a8cf7e43459ec2380e7767241927ad66711a15cc94f9e5437b4ddd6f4",
+  "final_assertions": 419,
+  "negative_input_review_correction": {
+    "reviewer": "/root/independent_qa",
+    "observation": "Der erste1Byte-ZIP-Fall erreichte wegen Längenkurzschluss nicht die Hash-Mismatch-Prüfung.",
+    "correction": "Gleichlanges ZIP mit1056305Nullbytes; beide tatsächlichen Hashabweisungen neu ausgeführt.",
+    "retained_initial_report": "evidence/v7-input-first-rejections-3.316.json",
+    "retained_initial_report_sha256": "2dcd40f5f0c3d294e02f24f200ee46416e858fd2470c9364a620373264697152",
+    "retained_initial_checker": "evidence/v7-input-checker-initial-3.316.mjs.snapshot",
+    "retained_initial_checker_sha256": "ad03ab7ca99d8bf10e512b233deca9a1398abcb9b36a37ba721b300ad266a1d5",
+    "final_checker_sha256": "c686d98103a0b2f2f504d82059dd7a329c40eb52c3437be9c637275613196c8a",
+    "final_report_sha256": "3fa084641639a46fd8a1bdb84a4ae96e68101a53332382159500acb77bbea441",
+    "driver_or_hardware_executed": false
+  }
+}

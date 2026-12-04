@@ -1,0 +1,114 @@
+{
+  "work_milestone": "3.331",
+  "created_utc": "2026-12-01T20:13:17.350Z",
+  "read_only_delegation": true,
+  "reviewer_count": 5,
+  "open_findings": [],
+  "final_report": {
+    "path": "evidence/profile-to-radio-final-3.331.json",
+    "bytes": 294748,
+    "sha256": "815b982a78aac1eefb8039ca10f0c19dfea2716a5fe6fcf0c495b42d924319b0"
+  },
+  "fresh_preservation": {
+    "path": "evidence/preservation-3.331.json",
+    "bytes": 51532,
+    "sha256": "6fa5dc6240dbe483cf970727dee95808fb45aa6687eabe4ce0c0819b03a1fbd0"
+  },
+  "topic_document": {
+    "path": "docs/PROFILE-TO-RADIO.md",
+    "bytes": 6335,
+    "sha256": "3fe5527b81beec010651037a00dba744201d3b9e21dafaa66c979e51646a90fa"
+  },
+  "final_runner_source": {
+    "path": "src/analysis/check_profile_to_radio_3_331.mjs",
+    "bytes": 14873,
+    "sha256": "fde44ce4d7681fee3164d1d3eb162c6e7a0b73319d09129c7fc7e237d79a03de"
+  },
+  "reviewers": [
+    {
+      "agent": "ppc_ios_review",
+      "result": "passed",
+      "scope": "Originalbereiche/Anker, echter Caller, PPC-/IOS-Grenzen",
+      "read_only_model_run": {
+        "cases": 32,
+        "published": 8,
+        "assertions": 901,
+        "ARM_steps": 13184
+      },
+      "files_written": false,
+      "hardware_access": false,
+      "network_access": false
+    },
+    {
+      "agent": "marvell_radio_review",
+      "result": "passed",
+      "scope": "Durchgehender B0-Builder, Pointerarithmetik, Rate/Gain, Originalzweige",
+      "read_only_model_run": {
+        "cases": 32,
+        "published": 8,
+        "assertions": 901,
+        "ARM_steps": 13184
+      },
+      "files_written": false,
+      "hardware_access": false,
+      "network_access": false
+    },
+    {
+      "agent": "rx_dma_review",
+      "result": "passed",
+      "scope": "Gemeinsamer RAM, tatsaechliche Reads, Ganzbyteoracles, Validatorstores und Ownershipgrenzen",
+      "read_only_model_run": {
+        "cases": 32,
+        "published": 8,
+        "assertions": 901,
+        "ARM_steps": 13184
+      },
+      "files_written": false,
+      "hardware_access": false,
+      "network_access": false
+    },
+    {
+      "agent": "model_test_review",
+      "result": "passed",
+      "scope": "32 Modellfaelle, Helperoperanden, Fehlerkontrollen, Quellen- und Mutationsmetadaten",
+      "read_only_model_run": {
+        "cases": 32,
+        "published": 8,
+        "assertions": 901,
+        "ARM_steps": 13184
+      },
+      "files_written": false,
+      "hardware_access": false,
+      "network_access": false
+    },
+    {
+      "agent": "preservation_docs_review",
+      "result": "passed",
+      "scope": "Dokumente, Schlussbelegvergleich und separate Erhaltung von256Snapshots/60Checkpoints",
+      "read_only_model_run": {
+        "cases": 32,
+        "published": 8,
+        "assertions": 901,
+        "ARM_steps": 13184
+      },
+      "files_written": false,
+      "hardware_access": false,
+      "network_access": false
+    }
+  ],
+  "resolved_findings": [
+    "Alter Entwurf konsumierte keine Builderbytes; neuer echter Caller verwendet denselben RAM.",
+    "Fehlende Originalpaarmap, Nullrevision, falsche Register und doppeltes Gainmapping behoben.",
+    "Falsche Hexumrechnung der zwei zusaetzlichen Pointer nur in der eigenen Oracle korrigiert.",
+    "Hostmutationsmetadaten fuer16Kontrollen praezisiert und abschliessend lesend bestaetigt.",
+    "Dokumentation trennt ganze Builderbyteoracle von der nur teilweise unabhaengig geprueften Builderstoresequenz."
+  ],
+  "limits": [
+    "Alle Modellwiederholungen verwenden dieselbe begrenzte CPU-Implementierung; kein separater ISA-Beweis.",
+    "Unbekannter Helper8694..870C bleibt unbetreten; keine vollstaendige Originalaufrufkette.",
+    "W/Board/Allokationsziel/Paariteration/G/Head/Stack bleiben eigene Vorgaben.",
+    "Keine RF-/Einheiten-/DMA-/Livebesitz-/Sampletaktfreigabe."
+  ],
+  "hardware_access": false,
+  "network_access": false
+}

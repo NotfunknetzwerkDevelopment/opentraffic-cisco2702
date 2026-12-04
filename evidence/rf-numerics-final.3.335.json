@@ -1,0 +1,5229 @@
+{
+  "ok": true,
+  "work_milestone": "3.335",
+  "created_utc": "2026-12-02T13:38:50.161Z",
+  "original_ARM_sha256": "961bf05fc0e599bcd61022fd598ed7121b40b7c3fa363fa094b720346e759a89",
+  "source_sha256": {
+    "src/analysis/check_rf_numerics_3_335.mjs": "5b909d7888a080a05394069b3020f3984b0435e3c3d2cc7a471db0310be834b7",
+    "src/analysis/a32_radio_math_3_335.mjs": "ff4752d00339ea5bce825b0342fa67ae5bda442399c21da713f4b11c0d0a4341",
+    "src/analysis/a32_builder_store_3_333.mjs": "bdd037ff17728e93d11e33a566cb1848dfe48a2c14424a6384a9160c70639b35",
+    "src/analysis/radio_validator_cpu_3_330.mjs": "c19f65d178b7b25c2457b6e14179564f44a172dd296dbcddc9780aefe32b57f8",
+    "src/analysis/a32_divide_ops_3_326.mjs": "8491e93704f7dfa3188632b94af15570ee36333ed6d315ecf09df817608633ee",
+    "src/analysis/a32_apply_ops_3_321.mjs": "9ab65a663ac04db9b974b21f20fff9869b26169656210eebb6d4746d84d57c52",
+    "src/analysis/a32_rsb_3_305.mjs": "8bc35e28ebc358fc4b07f0fddcf10cbbf22d7cd786b0fca33a3071136adf920e",
+    "src/analysis/a32_register_halfword_3_317.mjs": "7adbec9c4c9fc432bc56bb89288c4e1ef8adff5e25b38ee8f242db1683d4229e",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "ranges": {
+    "caller": {
+      "start": 127296,
+      "end_exclusive": 127768,
+      "sha256": "6ff8a2f327cef3b70c87d25102fff241cfe350df7f6a9c99631192b00b748119"
+    },
+    "write_routes": {
+      "start": 121728,
+      "end_exclusive": 123904,
+      "sha256": "c9ef1f1c0f40abc0c1640b18291b09c86ffd447881bfdf9866d381278576de05"
+    },
+    "signed64": {
+      "start": 3506561416,
+      "end_exclusive": 3506564096,
+      "sha256": "8c20e4d66dadfa38c9d56eb430e6bee203a5548cf1aa7c5741ecbfe5f02ba3e8"
+    },
+    "veneers": {
+      "start": 3506569848,
+      "end_exclusive": 3506569960,
+      "sha256": "0dd53bda46e8502e8d6e0b8dd90c3524b77b3f904e2388ee8c23f49062c9705f"
+    },
+    "divide32": {
+      "start": 159700,
+      "end_exclusive": 159980,
+      "sha256": "66803077f355077e8d81849da283edbc7c71a7b76458836ab5b8bfbd760097a2"
+    },
+    "coefficients": {
+      "start": 182824,
+      "end_exclusive": 182832,
+      "sha256": "0ed6f6e1e2f827fe986309dbfb680909e2e11e87d39459498b9b566b9a808853"
+    },
+    "io_base_table": {
+      "start": 182784,
+      "end_exclusive": 182816,
+      "sha256": "e447bb6c9230dfe6f4728dd700f978ac4c3d6fc5c3cf3fbea351bb964b56f11e"
+    },
+    "route_flag_writer": {
+      "start": 134156,
+      "end_exclusive": 134744,
+      "sha256": "d51b347eb025b30eec3250fec121c550ae2e857f99fd3e816d0aebea23e5c5a6"
+    }
+  },
+  "anchors": [
+    {
+      "address": 127300,
+      "word": 3851432124
+    },
+    {
+      "address": 127308,
+      "word": 385859699
+    },
+    {
+      "address": 127464,
+      "word": 3784536242
+    },
+    {
+      "address": 127532,
+      "word": 3778019126
+    },
+    {
+      "address": 127544,
+      "word": 3778019126
+    },
+    {
+      "address": 127648,
+      "word": 3778019132
+    },
+    {
+      "address": 127748,
+      "word": 3808430633
+    },
+    {
+      "address": 127764,
+      "word": 3778019123
+    },
+    {
+      "address": 122864,
+      "word": 3851628580
+    },
+    {
+      "address": 123240,
+      "word": 3851628560
+    },
+    {
+      "address": 123244,
+      "word": 3884126471
+    },
+    {
+      "address": 121824,
+      "word": 3778019123
+    },
+    {
+      "address": 127412,
+      "word": 3851624448
+    },
+    {
+      "address": 134192,
+      "word": 3850584064
+    },
+    {
+      "address": 134728,
+      "word": 3850575872
+    }
+  ],
+  "cases": [
+    {
+      "raw_input": 1,
+      "low16": 1,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 879,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        6992,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "64",
+          "denominator": "400",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "64"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "134217728",
+          "denominator": "1200",
+          "return_step": 843,
+          "quotient": "111848",
+          "remainder": "128"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 1,
+      "low16": 1,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 904,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        6992,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "64",
+          "denominator": "400",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "64"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "134217728",
+          "denominator": "1200",
+          "return_step": 843,
+          "quotient": "111848",
+          "remainder": "128"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 1,
+      "low16": 1,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 879,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        6992,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "64",
+          "denominator": "400",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "64"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "134217728",
+          "denominator": "1200",
+          "return_step": 843,
+          "quotient": "111848",
+          "remainder": "128"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 1,
+      "low16": 1,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 904,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        6992,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "64",
+          "denominator": "400",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "64"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "134217728",
+          "denominator": "1200",
+          "return_step": 843,
+          "quotient": "111848",
+          "remainder": "128"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 1,
+      "low16": 1,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 773,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        1749,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "32",
+          "denominator": "800",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "32"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "67108864",
+          "denominator": "2400",
+          "return_step": 737,
+          "quotient": "27962",
+          "remainder": "64"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 1,
+      "low16": 1,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 798,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        1749,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "32",
+          "denominator": "800",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "32"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "67108864",
+          "denominator": "2400",
+          "return_step": 737,
+          "quotient": "27962",
+          "remainder": "64"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 1,
+      "low16": 1,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 773,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        1749,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "32",
+          "denominator": "800",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "32"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "67108864",
+          "denominator": "2400",
+          "return_step": 737,
+          "quotient": "27962",
+          "remainder": "64"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 1,
+      "low16": 1,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 798,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        1749,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "32",
+          "denominator": "800",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "32"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "67108864",
+          "denominator": "2400",
+          "return_step": 737,
+          "quotient": "27962",
+          "remainder": "64"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 50,
+      "low16": 50,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1007,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3200",
+          "denominator": "400",
+          "return_step": 260,
+          "quotient": "8",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 263,
+          "SP": 1644173288,
+          "numerator": "8",
+          "denominator": "3",
+          "return_step": 488,
+          "quotient": "2",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 514,
+          "SP": 1644173288,
+          "numerator": "6710886400",
+          "denominator": "1200",
+          "return_step": 971,
+          "quotient": "5592405",
+          "remainder": "400"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 50,
+      "low16": 50,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1032,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3200",
+          "denominator": "400",
+          "return_step": 260,
+          "quotient": "8",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 263,
+          "SP": 1644173288,
+          "numerator": "8",
+          "denominator": "3",
+          "return_step": 488,
+          "quotient": "2",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 514,
+          "SP": 1644173288,
+          "numerator": "6710886400",
+          "denominator": "1200",
+          "return_step": 971,
+          "quotient": "5592405",
+          "remainder": "400"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 50,
+      "low16": 50,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1007,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3200",
+          "denominator": "400",
+          "return_step": 260,
+          "quotient": "8",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 263,
+          "SP": 1644173288,
+          "numerator": "8",
+          "denominator": "3",
+          "return_step": 488,
+          "quotient": "2",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 514,
+          "SP": 1644173288,
+          "numerator": "6710886400",
+          "denominator": "1200",
+          "return_step": 971,
+          "quotient": "5592405",
+          "remainder": "400"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 50,
+      "low16": 50,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1032,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3200",
+          "denominator": "400",
+          "return_step": 260,
+          "quotient": "8",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 263,
+          "SP": 1644173288,
+          "numerator": "8",
+          "denominator": "3",
+          "return_step": 488,
+          "quotient": "2",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 514,
+          "SP": 1644173288,
+          "numerator": "6710886400",
+          "denominator": "1200",
+          "return_step": 971,
+          "quotient": "5592405",
+          "remainder": "400"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 50,
+      "low16": 50,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 943,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        87382,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1600",
+          "denominator": "800",
+          "return_step": 260,
+          "quotient": "2",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 263,
+          "SP": 1644173288,
+          "numerator": "2",
+          "denominator": "3",
+          "return_step": 424,
+          "quotient": "0",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 450,
+          "SP": 1644173288,
+          "numerator": "3355443200",
+          "denominator": "2400",
+          "return_step": 907,
+          "quotient": "1398101",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 50,
+      "low16": 50,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 968,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        87382,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1600",
+          "denominator": "800",
+          "return_step": 260,
+          "quotient": "2",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 263,
+          "SP": 1644173288,
+          "numerator": "2",
+          "denominator": "3",
+          "return_step": 424,
+          "quotient": "0",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 450,
+          "SP": 1644173288,
+          "numerator": "3355443200",
+          "denominator": "2400",
+          "return_step": 907,
+          "quotient": "1398101",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 50,
+      "low16": 50,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 943,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        87382,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1600",
+          "denominator": "800",
+          "return_step": 260,
+          "quotient": "2",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 263,
+          "SP": 1644173288,
+          "numerator": "2",
+          "denominator": "3",
+          "return_step": 424,
+          "quotient": "0",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 450,
+          "SP": 1644173288,
+          "numerator": "3355443200",
+          "denominator": "2400",
+          "return_step": 907,
+          "quotient": "1398101",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 50,
+      "low16": 50,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 968,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        87382,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1600",
+          "denominator": "800",
+          "return_step": 260,
+          "quotient": "2",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 263,
+          "SP": 1644173288,
+          "numerator": "2",
+          "denominator": "3",
+          "return_step": 424,
+          "quotient": "0",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 450,
+          "SP": 1644173288,
+          "numerator": "3355443200",
+          "denominator": "2400",
+          "return_step": 907,
+          "quotient": "1398101",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 49000,
+      "low16": 49000,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1311,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 163,
+      "fractional_intermediate": [
+        699052,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        163
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3136000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "7840",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "7840",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "2613",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "1200",
+          "return_step": 1275,
+          "quotient": "11184810",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 49000,
+      "low16": 49000,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1336,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 163,
+      "fractional_intermediate": [
+        699052,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        163
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3136000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "7840",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "7840",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "2613",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "1200",
+          "return_step": 1275,
+          "quotient": "11184810",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 163,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 49000,
+      "low16": 49000,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1311,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 163,
+      "fractional_intermediate": [
+        699052,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        163
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3136000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "7840",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "7840",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "2613",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "1200",
+          "return_step": 1275,
+          "quotient": "11184810",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 49000,
+      "low16": 49000,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1336,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 163,
+      "fractional_intermediate": [
+        699052,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        163
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3136000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "7840",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "7840",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "2613",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "1200",
+          "return_step": 1275,
+          "quotient": "11184810",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 163,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 49000,
+      "low16": 49000,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1181,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 41,
+      "fractional_intermediate": [
+        4294617772,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        41
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1568000",
+          "denominator": "800",
+          "return_step": 344,
+          "quotient": "1960",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 347,
+          "SP": 1644173288,
+          "numerator": "1960",
+          "denominator": "3",
+          "return_step": 656,
+          "quotient": "653",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 682,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "2400",
+          "return_step": 1145,
+          "quotient": "-5592405",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 49000,
+      "low16": 49000,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1206,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 41,
+      "fractional_intermediate": [
+        4294617772,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        41
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1568000",
+          "denominator": "800",
+          "return_step": 344,
+          "quotient": "1960",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 347,
+          "SP": 1644173288,
+          "numerator": "1960",
+          "denominator": "3",
+          "return_step": 656,
+          "quotient": "653",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 682,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "2400",
+          "return_step": 1145,
+          "quotient": "-5592405",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 41,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 49000,
+      "low16": 49000,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1181,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 41,
+      "fractional_intermediate": [
+        4294617772,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        41
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1568000",
+          "denominator": "800",
+          "return_step": 344,
+          "quotient": "1960",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 347,
+          "SP": 1644173288,
+          "numerator": "1960",
+          "denominator": "3",
+          "return_step": 656,
+          "quotient": "653",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 682,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "2400",
+          "return_step": 1145,
+          "quotient": "-5592405",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 49000,
+      "low16": 49000,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1206,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 41,
+      "fractional_intermediate": [
+        4294617772,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        41
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1568000",
+          "denominator": "800",
+          "return_step": 344,
+          "quotient": "1960",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 347,
+          "SP": 1644173288,
+          "numerator": "1960",
+          "denominator": "3",
+          "return_step": 656,
+          "quotient": "653",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 682,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "2400",
+          "return_step": 1145,
+          "quotient": "-5592405",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 41,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59000,
+      "low16": 59000,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1317,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294268246,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3776000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "9440",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "9440",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "3146",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "1200",
+          "return_step": 1281,
+          "quotient": "-11184810",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59000,
+      "low16": 59000,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1342,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294268246,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3776000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "9440",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "9440",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "3146",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "1200",
+          "return_step": 1281,
+          "quotient": "-11184810",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 197,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59000,
+      "low16": 59000,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1317,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294268246,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3776000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "9440",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "9440",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "3146",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "1200",
+          "return_step": 1281,
+          "quotient": "-11184810",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59000,
+      "low16": 59000,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1342,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294268246,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3776000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "9440",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "9440",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "3146",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "1200",
+          "return_step": 1281,
+          "quotient": "-11184810",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 197,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59000,
+      "low16": 59000,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1217,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1888000",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2360",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2360",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "786",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "2400",
+          "return_step": 1181,
+          "quotient": "5592405",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59000,
+      "low16": 59000,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1242,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1888000",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2360",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2360",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "786",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "2400",
+          "return_step": 1181,
+          "quotient": "5592405",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 49,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59000,
+      "low16": 59000,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1217,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1888000",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2360",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2360",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "786",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "2400",
+          "return_step": 1181,
+          "quotient": "5592405",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59000,
+      "low16": 59000,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1242,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1888000",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2360",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2360",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "786",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "2400",
+          "return_step": 1181,
+          "quotient": "5592405",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 49,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59050,
+      "low16": 59050,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1265,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294617772,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3779200",
+          "denominator": "400",
+          "return_step": 386,
+          "quotient": "9448",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "9448",
+          "denominator": "3",
+          "return_step": 740,
+          "quotient": "3149",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 766,
+          "SP": 1644173288,
+          "numerator": "-6710886400",
+          "denominator": "1200",
+          "return_step": 1229,
+          "quotient": "-5592405",
+          "remainder": "-400"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59050,
+      "low16": 59050,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1290,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294617772,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3779200",
+          "denominator": "400",
+          "return_step": 386,
+          "quotient": "9448",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "9448",
+          "denominator": "3",
+          "return_step": 740,
+          "quotient": "3149",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 766,
+          "SP": 1644173288,
+          "numerator": "-6710886400",
+          "denominator": "1200",
+          "return_step": 1229,
+          "quotient": "-5592405",
+          "remainder": "-400"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 197,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59050,
+      "low16": 59050,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1265,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294617772,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3779200",
+          "denominator": "400",
+          "return_step": 386,
+          "quotient": "9448",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "9448",
+          "denominator": "3",
+          "return_step": 740,
+          "quotient": "3149",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 766,
+          "SP": 1644173288,
+          "numerator": "-6710886400",
+          "denominator": "1200",
+          "return_step": 1229,
+          "quotient": "-5592405",
+          "remainder": "-400"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59050,
+      "low16": 59050,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1290,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294617772,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3779200",
+          "denominator": "400",
+          "return_step": 386,
+          "quotient": "9448",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "9448",
+          "denominator": "3",
+          "return_step": 740,
+          "quotient": "3149",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 766,
+          "SP": 1644173288,
+          "numerator": "-6710886400",
+          "denominator": "1200",
+          "return_step": 1229,
+          "quotient": "-5592405",
+          "remainder": "-400"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 197,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59050,
+      "low16": 59050,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1259,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        436908,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1889600",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2362",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2362",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "787",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "16777216000",
+          "denominator": "2400",
+          "return_step": 1223,
+          "quotient": "6990506",
+          "remainder": "1600"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59050,
+      "low16": 59050,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1284,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        436908,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1889600",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2362",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2362",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "787",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "16777216000",
+          "denominator": "2400",
+          "return_step": 1223,
+          "quotient": "6990506",
+          "remainder": "1600"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 49,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59050,
+      "low16": 59050,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1259,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        436908,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1889600",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2362",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2362",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "787",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "16777216000",
+          "denominator": "2400",
+          "return_step": 1223,
+          "quotient": "6990506",
+          "remainder": "1600"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59050,
+      "low16": 59050,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1284,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        436908,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1889600",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2362",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2362",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "787",
+          "remainder": "1"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "16777216000",
+          "denominator": "2400",
+          "return_step": 1223,
+          "quotient": "6990506",
+          "remainder": "1600"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 49,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65535,
+      "low16": 65535,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1301,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 218,
+      "fractional_intermediate": [
+        943719,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        218
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "4194240",
+          "denominator": "400",
+          "return_step": 386,
+          "quotient": "10485",
+          "remainder": "240"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "10485",
+          "denominator": "3",
+          "return_step": 740,
+          "quotient": "3495",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 766,
+          "SP": 1644173288,
+          "numerator": "18119393280",
+          "denominator": "1200",
+          "return_step": 1265,
+          "quotient": "15099494",
+          "remainder": "480"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65535,
+      "low16": 65535,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1326,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 218,
+      "fractional_intermediate": [
+        943719,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        218
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "4194240",
+          "denominator": "400",
+          "return_step": 386,
+          "quotient": "10485",
+          "remainder": "240"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "10485",
+          "denominator": "3",
+          "return_step": 740,
+          "quotient": "3495",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 766,
+          "SP": 1644173288,
+          "numerator": "18119393280",
+          "denominator": "1200",
+          "return_step": 1265,
+          "quotient": "15099494",
+          "remainder": "480"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 218,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65535,
+      "low16": 65535,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1301,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 218,
+      "fractional_intermediate": [
+        943719,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        218
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "4194240",
+          "denominator": "400",
+          "return_step": 386,
+          "quotient": "10485",
+          "remainder": "240"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "10485",
+          "denominator": "3",
+          "return_step": 740,
+          "quotient": "3495",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 766,
+          "SP": 1644173288,
+          "numerator": "18119393280",
+          "denominator": "1200",
+          "return_step": 1265,
+          "quotient": "15099494",
+          "remainder": "480"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65535,
+      "low16": 65535,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1326,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 218,
+      "fractional_intermediate": [
+        943719,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        218
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "4194240",
+          "denominator": "400",
+          "return_step": 386,
+          "quotient": "10485",
+          "remainder": "240"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "10485",
+          "denominator": "3",
+          "return_step": 740,
+          "quotient": "3495",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 766,
+          "SP": 1644173288,
+          "numerator": "18119393280",
+          "denominator": "1200",
+          "return_step": 1265,
+          "quotient": "15099494",
+          "remainder": "480"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 218,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65535,
+      "low16": 65535,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1265,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 55,
+      "fractional_intermediate": [
+        4294154651,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        55
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "2097120",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2621",
+          "remainder": "320"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2621",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "873",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "-31205621760",
+          "denominator": "2400",
+          "return_step": 1229,
+          "quotient": "-13002342",
+          "remainder": "-960"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65535,
+      "low16": 65535,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1290,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 55,
+      "fractional_intermediate": [
+        4294154651,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        55
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "2097120",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2621",
+          "remainder": "320"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2621",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "873",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "-31205621760",
+          "denominator": "2400",
+          "return_step": 1229,
+          "quotient": "-13002342",
+          "remainder": "-960"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 55,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65535,
+      "low16": 65535,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1265,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 55,
+      "fractional_intermediate": [
+        4294154651,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        55
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "2097120",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2621",
+          "remainder": "320"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2621",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "873",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "-31205621760",
+          "denominator": "2400",
+          "return_step": 1229,
+          "quotient": "-13002342",
+          "remainder": "-960"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65535,
+      "low16": 65535,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1290,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 55,
+      "fractional_intermediate": [
+        4294154651,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        55
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "2097120",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2621",
+          "remainder": "320"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2621",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "873",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "-31205621760",
+          "denominator": "2400",
+          "return_step": 1229,
+          "quotient": "-13002342",
+          "remainder": "-960"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 55,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65536,
+      "low16": 0,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 581,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        0,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "400",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "1200",
+          "return_step": 547,
+          "quotient": "0",
+          "remainder": "0"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65536,
+      "low16": 0,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 606,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        0,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "400",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "1200",
+          "return_step": 547,
+          "quotient": "0",
+          "remainder": "0"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65536,
+      "low16": 0,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 581,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        0,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "400",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "1200",
+          "return_step": 547,
+          "quotient": "0",
+          "remainder": "0"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65536,
+      "low16": 0,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 606,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        0,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "400",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "1200",
+          "return_step": 547,
+          "quotient": "0",
+          "remainder": "0"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65536,
+      "low16": 0,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 581,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        0,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "800",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "2400",
+          "return_step": 547,
+          "quotient": "0",
+          "remainder": "0"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65536,
+      "low16": 0,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 606,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        0,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "800",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "2400",
+          "return_step": 547,
+          "quotient": "0",
+          "remainder": "0"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65536,
+      "low16": 0,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 581,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        0,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "800",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "2400",
+          "return_step": 547,
+          "quotient": "0",
+          "remainder": "0"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65536,
+      "low16": 0,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 606,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        0,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "800",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "2400",
+          "return_step": 547,
+          "quotient": "0",
+          "remainder": "0"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65537,
+      "low16": 1,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 879,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        6992,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "64",
+          "denominator": "400",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "64"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "134217728",
+          "denominator": "1200",
+          "return_step": 843,
+          "quotient": "111848",
+          "remainder": "128"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65537,
+      "low16": 1,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 904,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        6992,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "64",
+          "denominator": "400",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "64"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "134217728",
+          "denominator": "1200",
+          "return_step": 843,
+          "quotient": "111848",
+          "remainder": "128"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65537,
+      "low16": 1,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 879,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        6992,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "64",
+          "denominator": "400",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "64"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "134217728",
+          "denominator": "1200",
+          "return_step": 843,
+          "quotient": "111848",
+          "remainder": "128"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65537,
+      "low16": 1,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 904,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        6992,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "64",
+          "denominator": "400",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "64"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "134217728",
+          "denominator": "1200",
+          "return_step": 843,
+          "quotient": "111848",
+          "remainder": "128"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65537,
+      "low16": 1,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 773,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        1749,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "32",
+          "denominator": "800",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "32"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "67108864",
+          "denominator": "2400",
+          "return_step": 737,
+          "quotient": "27962",
+          "remainder": "64"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65537,
+      "low16": 1,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 798,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        1749,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "32",
+          "denominator": "800",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "32"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "67108864",
+          "denominator": "2400",
+          "return_step": 737,
+          "quotient": "27962",
+          "remainder": "64"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65537,
+      "low16": 1,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 773,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        1749,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "32",
+          "denominator": "800",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "32"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "67108864",
+          "denominator": "2400",
+          "return_step": 737,
+          "quotient": "27962",
+          "remainder": "64"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 65537,
+      "low16": 1,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 798,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 0,
+      "fractional_intermediate": [
+        1749,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        0
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "32",
+          "denominator": "800",
+          "return_step": 196,
+          "quotient": "0",
+          "remainder": "32"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 199,
+          "SP": 1644173288,
+          "numerator": "0",
+          "denominator": "3",
+          "return_step": 360,
+          "quotient": "0",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 386,
+          "SP": 1644173288,
+          "numerator": "67108864",
+          "denominator": "2400",
+          "return_step": 737,
+          "quotient": "27962",
+          "remainder": "64"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 0,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 124536,
+      "low16": 59000,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1317,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294268246,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3776000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "9440",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "9440",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "3146",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "1200",
+          "return_step": 1281,
+          "quotient": "-11184810",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 124536,
+      "low16": 59000,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1342,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294268246,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3776000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "9440",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "9440",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "3146",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "1200",
+          "return_step": 1281,
+          "quotient": "-11184810",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 197,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 124536,
+      "low16": 59000,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1317,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294268246,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3776000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "9440",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "9440",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "3146",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "1200",
+          "return_step": 1281,
+          "quotient": "-11184810",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 124536,
+      "low16": 59000,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1342,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294268246,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3776000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "9440",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "9440",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "3146",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "1200",
+          "return_step": 1281,
+          "quotient": "-11184810",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 197,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 124536,
+      "low16": 59000,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1217,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1888000",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2360",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2360",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "786",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "2400",
+          "return_step": 1181,
+          "quotient": "5592405",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 124536,
+      "low16": 59000,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1242,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1888000",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2360",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2360",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "786",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "2400",
+          "return_step": 1181,
+          "quotient": "5592405",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 49,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 124536,
+      "low16": 59000,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1217,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1888000",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2360",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2360",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "786",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "2400",
+          "return_step": 1181,
+          "quotient": "5592405",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 124536,
+      "low16": 59000,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1242,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1888000",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2360",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2360",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "786",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "2400",
+          "return_step": 1181,
+          "quotient": "5592405",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 49,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 4294967295,
+      "low16": 65535,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1301,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 218,
+      "fractional_intermediate": [
+        943719,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        218
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "4194240",
+          "denominator": "400",
+          "return_step": 386,
+          "quotient": "10485",
+          "remainder": "240"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "10485",
+          "denominator": "3",
+          "return_step": 740,
+          "quotient": "3495",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 766,
+          "SP": 1644173288,
+          "numerator": "18119393280",
+          "denominator": "1200",
+          "return_step": 1265,
+          "quotient": "15099494",
+          "remainder": "480"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 4294967295,
+      "low16": 65535,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1326,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 218,
+      "fractional_intermediate": [
+        943719,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        218
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "4194240",
+          "denominator": "400",
+          "return_step": 386,
+          "quotient": "10485",
+          "remainder": "240"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "10485",
+          "denominator": "3",
+          "return_step": 740,
+          "quotient": "3495",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 766,
+          "SP": 1644173288,
+          "numerator": "18119393280",
+          "denominator": "1200",
+          "return_step": 1265,
+          "quotient": "15099494",
+          "remainder": "480"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 218,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 4294967295,
+      "low16": 65535,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1301,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 218,
+      "fractional_intermediate": [
+        943719,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        218
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "4194240",
+          "denominator": "400",
+          "return_step": 386,
+          "quotient": "10485",
+          "remainder": "240"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "10485",
+          "denominator": "3",
+          "return_step": 740,
+          "quotient": "3495",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 766,
+          "SP": 1644173288,
+          "numerator": "18119393280",
+          "denominator": "1200",
+          "return_step": 1265,
+          "quotient": "15099494",
+          "remainder": "480"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 4294967295,
+      "low16": 65535,
+      "band_input": 0,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1326,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 218,
+      "fractional_intermediate": [
+        943719,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        218
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "4194240",
+          "denominator": "400",
+          "return_step": 386,
+          "quotient": "10485",
+          "remainder": "240"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "10485",
+          "denominator": "3",
+          "return_step": 740,
+          "quotient": "3495",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 766,
+          "SP": 1644173288,
+          "numerator": "18119393280",
+          "denominator": "1200",
+          "return_step": 1265,
+          "quotient": "15099494",
+          "remainder": "480"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 218,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 4294967295,
+      "low16": 65535,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1265,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 55,
+      "fractional_intermediate": [
+        4294154651,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        55
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "2097120",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2621",
+          "remainder": "320"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2621",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "873",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "-31205621760",
+          "denominator": "2400",
+          "return_step": 1229,
+          "quotient": "-13002342",
+          "remainder": "-960"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 4294967295,
+      "low16": 65535,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1290,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 55,
+      "fractional_intermediate": [
+        4294154651,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        55
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "2097120",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2621",
+          "remainder": "320"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2621",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "873",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "-31205621760",
+          "denominator": "2400",
+          "return_step": 1229,
+          "quotient": "-13002342",
+          "remainder": "-960"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 55,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 4294967295,
+      "low16": 65535,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": null,
+      "steps": 1265,
+      "stop_PC": 122864,
+      "stop_word": 3851628580,
+      "stopped_error": "Unmapped/forbidden r4 at 0x0002f070",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 55,
+      "fractional_intermediate": [
+        4294154651,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        55
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "2097120",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2621",
+          "remainder": "320"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2621",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "873",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "-31205621760",
+          "denominator": "2400",
+          "return_step": 1229,
+          "quotient": "-13002342",
+          "remainder": "-960"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 4294967295,
+      "low16": 65535,
+      "band_input": 1,
+      "clock_index": 1,
+      "clock_valid": true,
+      "own_route_flag": 1,
+      "steps": 1290,
+      "stop_PC": 123244,
+      "stop_word": 3884126471,
+      "stopped_error": "Unmapped/forbidden w4 at 0xa00100a4",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 55,
+      "fractional_intermediate": [
+        4294154651,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        55
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "2097120",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2621",
+          "remainder": "320"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2621",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "873",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "-31205621760",
+          "denominator": "2400",
+          "return_step": 1229,
+          "quotient": "-13002342",
+          "remainder": "-960"
+        }
+      ],
+      "blocked_IO": {
+        "operation": "store32",
+        "address": 2684420260,
+        "value": 55,
+        "completed": false
+      },
+      "stack_stores": 93
+    },
+    {
+      "raw_input": 59000,
+      "low16": 59000,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 0,
+      "steps": 1355,
+      "stop_PC": 121824,
+      "stop_word": 3778019123,
+      "stopped_error": "Thumb/ungerades Sprungziel nicht unterstuetzt",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 197,
+      "fractional_intermediate": [
+        4294268246,
+        4294967295
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        197
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "3776000",
+          "denominator": "400",
+          "return_step": 354,
+          "quotient": "9440",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 357,
+          "SP": 1644173288,
+          "numerator": "9440",
+          "denominator": "3",
+          "return_step": 708,
+          "quotient": "3146",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 734,
+          "SP": 1644173288,
+          "numerator": "-13421772800",
+          "denominator": "1200",
+          "return_step": 1281,
+          "quotient": "-11184810",
+          "remainder": "-800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 101
+    },
+    {
+      "raw_input": 59000,
+      "low16": 59000,
+      "band_input": 0,
+      "clock_index": 0,
+      "clock_valid": false,
+      "own_route_flag": null,
+      "steps": 13,
+      "stop_PC": 127412,
+      "stop_word": 3851624448,
+      "stopped_error": "Unmapped/forbidden r4 at 0x80002000",
+      "minimum_SP": 1644173288,
+      "integer_intermediate": null,
+      "fractional_intermediate": null,
+      "actual_write_helper_arguments": null,
+      "actual_calls": [],
+      "blocked_IO": {
+        "operation": "read32",
+        "address": 2147491840,
+        "completed": false
+      },
+      "stack_stores": 6
+    },
+    {
+      "raw_input": 59000,
+      "low16": 59000,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": true,
+      "own_route_flag": 0,
+      "steps": 1255,
+      "stop_PC": 121824,
+      "stop_word": 3778019123,
+      "stopped_error": "Thumb/ungerades Sprungziel nicht unterstuetzt",
+      "minimum_SP": 1644173180,
+      "integer_intermediate": 49,
+      "fractional_intermediate": [
+        349526,
+        0
+      ],
+      "actual_write_helper_arguments": [
+        2601,
+        49
+      ],
+      "actual_calls": [
+        {
+          "entry": 3506561416,
+          "LR": 127536,
+          "step": 35,
+          "SP": 1644173288,
+          "numerator": "1888000",
+          "denominator": "800",
+          "return_step": 386,
+          "quotient": "2360",
+          "remainder": "0"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127548,
+          "step": 389,
+          "SP": 1644173288,
+          "numerator": "2360",
+          "denominator": "3",
+          "return_step": 698,
+          "quotient": "786",
+          "remainder": "2"
+        },
+        {
+          "entry": 3506561416,
+          "LR": 127652,
+          "step": 724,
+          "SP": 1644173288,
+          "numerator": "13421772800",
+          "denominator": "2400",
+          "return_step": 1181,
+          "quotient": "5592405",
+          "remainder": "800"
+        }
+      ],
+      "blocked_IO": null,
+      "stack_stores": 101
+    },
+    {
+      "raw_input": 59000,
+      "low16": 59000,
+      "band_input": 1,
+      "clock_index": 0,
+      "clock_valid": false,
+      "own_route_flag": null,
+      "steps": 13,
+      "stop_PC": 127412,
+      "stop_word": 3851624448,
+      "stopped_error": "Unmapped/forbidden r4 at 0x80002000",
+      "minimum_SP": 1644173288,
+      "integer_intermediate": null,
+      "fractional_intermediate": null,
+      "actual_write_helper_arguments": null,
+      "actual_calls": [],
+      "blocked_IO": {
+        "operation": "read32",
+        "address": 2147491840,
+        "completed": false
+      },
+      "stack_stores": 6
+    }
+  ],
+  "assertions": 2633,
+  "ARM_steps": 90164,
+  "synthetic_inputs": [
+    "State including nonzero BC, C0 and zero F4",
+    "clockcache valid/index",
+    "optional route flag",
+    "stack and initial registers"
+  ],
+  "injected_helper_returns": false,
+  "host_CPU_restarts_inside_case": 0,
+  "hardware_access": false,
+  "network_access": false,
+  "MMIO_mapped": false,
+  "MMIO_operations_completed": 0,
+  "complete_function_return": false,
+  "frequency_unit_proven": false,
+  "physical_LO_proven": false,
+  "channel_10MHz_proven": false,
+  "all_TX_suppressed_proven": false
+}

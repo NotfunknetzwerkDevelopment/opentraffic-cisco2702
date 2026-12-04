@@ -1,0 +1,95 @@
+{
+  "work_milestone": "3.328",
+  "created_utc": "2026-11-26T17:34:10.116Z",
+  "source_report_sha256": "5c8a92087d247a51ee53894e88d30ba7ecc6166da6ba011754a901d454164df6",
+  "calculation": "SP %16 ===0",
+  "assertions": 29,
+  "observed_boundaries": [
+    {
+      "pass": 1,
+      "suite": "nf_rx_snapshot_selftest",
+      "entry_SP": 1140915936,
+      "return_SP_equals_entry": true,
+      "entry_alignment": 16
+    },
+    {
+      "pass": 1,
+      "suite": "nf_rx_layout_selftest",
+      "entry_SP": 1140915936,
+      "return_SP_equals_entry": true,
+      "entry_alignment": 16
+    },
+    {
+      "pass": 1,
+      "suite": "nf_its_g5_selftest",
+      "entry_SP": 1140915936,
+      "return_SP_equals_entry": true,
+      "entry_alignment": 16
+    },
+    {
+      "pass": 1,
+      "suite": "nf_gn_shb_selftest",
+      "entry_SP": 1140915936,
+      "return_SP_equals_entry": true,
+      "entry_alignment": 16
+    },
+    {
+      "pass": 1,
+      "suite": "nf_snapshot_shb_selftest",
+      "entry_SP": 1140915936,
+      "return_SP_equals_entry": true,
+      "entry_alignment": 16
+    },
+    {
+      "pass": 1,
+      "suite": "nf_its_pdu_header_selftest",
+      "entry_SP": 1140915936,
+      "return_SP_equals_entry": true,
+      "entry_alignment": 16
+    },
+    {
+      "pass": 2,
+      "suite": "nf_rx_snapshot_selftest",
+      "entry_SP": 1140915936,
+      "return_SP_equals_entry": true,
+      "entry_alignment": 16
+    },
+    {
+      "pass": 2,
+      "suite": "nf_rx_layout_selftest",
+      "entry_SP": 1140915936,
+      "return_SP_equals_entry": true,
+      "entry_alignment": 16
+    },
+    {
+      "pass": 2,
+      "suite": "nf_its_g5_selftest",
+      "entry_SP": 1140915936,
+      "return_SP_equals_entry": true,
+      "entry_alignment": 16
+    },
+    {
+      "pass": 2,
+      "suite": "nf_gn_shb_selftest",
+      "entry_SP": 1140915936,
+      "return_SP_equals_entry": true,
+      "entry_alignment": 16
+    },
+    {
+      "pass": 2,
+      "suite": "nf_snapshot_shb_selftest",
+      "entry_SP": 1140915936,
+      "return_SP_equals_entry": true,
+      "entry_alignment": 16
+    },
+    {
+      "pass": 2,
+      "suite": "nf_its_pdu_header_selftest",
+      "entry_SP": 1140915936,
+      "return_SP_equals_entry": true,
+      "entry_alignment": 16
+    }
+  ],
+  "scope": "Nur erfasste Anfangs-,Minimum- undSuiteentry-/gleichrestaurierteReturnSP-Werte;keine16Byte-AussagefueralleZwischenschritte.",
+  "hardware_access": false
+}

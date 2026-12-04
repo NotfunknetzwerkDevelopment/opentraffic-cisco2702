@@ -1,0 +1,89 @@
+{
+  "work_milestone": "3.324",
+  "created_utc": "2026-11-26T16:11:10.200Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "hardware_access": false,
+  "network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_profile_sources_3_324.mjs": "900b3ced0bca034163c666c43ba946cd5358d0f05707dd59b46fe23cf204fa21",
+    "src/analysis/verify_preservation_3_324.mjs": "4c35b3444224bd68565fce69e21d68ad1201c45ad62dd900b2a13aa6c6b8174d",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/a32_block_ia_3_320.mjs": "4fe3804d5e2aeaa37df5383994b329d91f7089cc89cf9f3907515cbf97e34576",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "AGENTS.md": "3ffe156d107197221c4bc1102110a4e9b91aa8a5bb1019b63154a3ddbde5b221",
+    "README.md": "f8ace60365eb4b121fd95a54b712d97e898747637f7f10aace715829f0d59319",
+    "docs/STATUS.md": "a700d126cf59f7e0c58e677eb7b4e4fc83d4ad7278b6149ff9ea9a86eec292e9",
+    "docs/PROGRESS.md": "3686905b80060d76c33fe6d6e3059439d4728b69618246d55ebdd18acfdafe6d",
+    "docs/PROFILE-SOURCES.md": "3d6715672e84fcf7eb790156c337675da50a9f4ba9fea470786aeed7028157be"
+  },
+  "reports": {
+    "evidence/profile-sources-3.324.json": "4ce810f971fb2acdabc8c412a5f5e05bace0c76a97053c99aa9d3035ba6538c4",
+    "evidence/preservation-3.324.json": "7921512fb65349dc7edcf6b428467d862da0b19ebe40a7d056bcb4c303583f25",
+    "evidence/status-3.324.json": "1943ede311942941cee7bbe59479bb001e630cfb063cc4bbec710d4ab1925974"
+  },
+  "independent_read_only_repeat": {
+    "final_source_executed": true,
+    "final_source_bound_before_and_after": true,
+    "selection_cases": 24,
+    "copies": 12,
+    "prefixes": 12,
+    "builders": 32,
+    "publishes": 32,
+    "publication_controls": 6,
+    "assertions": 570,
+    "original_ARM_steps": 3272,
+    "exact_14_read_and_14_write_guard_executed": true,
+    "source_bindings_checked": 5,
+    "report_preservation_equals_standalone_and_fresh": true
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "read_only_initial_model_repeat": true
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "read_only_initial_model_repeat": true
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "read_only_initial_model_repeat": true
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "read_only_initial_model_repeat": false
+    }
+  ],
+  "resolved_review_precisions": [
+    {
+      "finding": "Quellreadgrenze war dynamisch noch nicht explizit geprueft.",
+      "resolution": "Bestehende Storecountassertion durch exakt14Read-/14Write-Adressfolgen ersetzt, Gesamt570unveraendert; Schlussfassung unabhaengig ausgefuehrt."
+    },
+    {
+      "finding": "Labelhash allein belegt keine Zuordnung von Stringrollen zu T-Offsets.",
+      "resolution": "Source und Dokumentation beschreiben ausschliesslich gehashte Stringanwesenheit. Keine Validator- oder Einheitenbehauptung."
+    },
+    {
+      "finding": "Prefixwerte stammen nur aus gebundenen Counts1/2.",
+      "resolution": "Dokumentation begrenzt Countscope; keine allgemeine Allocator-/Fehlerpfadfreigabe."
+    }
+  ],
+  "independent_preservation": {
+    "base_exports_3_300": 256,
+    "full_checkpoints_preserved": 60,
+    "work_3_323_current_immutable": 9,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "limits": [
+    "Getrennte synthetische Kontexte hinter unbekannten Helfern; kein durchgehend ausgefuehrter Allokator/Validator/Loop.",
+    "Rohzahlen und Q+C ohne belegte Einheit oder RF-Wirkung.",
+    "Nullnode/Selbstlink nur Modellkontrollen, keine gemessenen Geraetefehler oder Leasefreigabe."
+  ]
+}

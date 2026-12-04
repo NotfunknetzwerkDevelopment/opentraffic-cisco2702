@@ -1,0 +1,370 @@
+{
+  "kind": "independent bounded original allocator/copy review",
+  "status": "passed_with_explicit_scope",
+  "work_milestone": "3.345",
+  "created_utc": "2026-12-02T19:37:38.455Z",
+  "reviewer": "/root/model_test_review",
+  "bindings": [
+    {
+      "path": "src/analysis/check_packet_copy_3_345.mjs",
+      "bytes": 16400,
+      "sha256": "c6800f53ac6eedf803f9d391e5a6ff30c55a576d486fe84bf19a0790a5871037"
+    },
+    {
+      "path": "evidence/packet-copy-final.3.345.json",
+      "bytes": 800794,
+      "sha256": "07f5025081e52c628d8dc65d6f4697e3803ac9968f7fc17b3cef319a303b7da7"
+    },
+    {
+      "path": "src/analysis/check_allocator_contract_3_345.mjs",
+      "bytes": 13721,
+      "sha256": "d5b00760d9be26280ebe3f9888ebe0df001595156342a9bf2b88b7e2f932e32a"
+    },
+    {
+      "path": "evidence/allocator-contract-final.3.345.json",
+      "bytes": 11860,
+      "sha256": "e5bbe31eeb672c10ca348641a2269d957d9c6b9df791af0a6b76eb99baf485e2"
+    },
+    {
+      "path": "private/work/copy-3.345/probe_copy_3_345.mjs",
+      "bytes": 12656,
+      "sha256": "b691f04a07eb1fb8610a8c9a038274b63e7c2176cdb9fe7a39372c5cf10d6d60"
+    },
+    {
+      "path": "private/work/copy-3.345/ten-checked.json",
+      "bytes": 796901,
+      "sha256": "990f9795f76c4f0b15618618ff941cccecfbe81796784238b51e2820c7b076f0"
+    },
+    {
+      "path": "private/work/copy-qa-3.345/ten-independent.json",
+      "bytes": 796901,
+      "sha256": "990f9795f76c4f0b15618618ff941cccecfbe81796784238b51e2820c7b076f0"
+    },
+    {
+      "path": "private/work/copy-qa-3.345/promoted-copy-independent.json",
+      "bytes": 800794,
+      "sha256": "2dd9e5c4995fed06bf18d7c762bfbb12d60bc93e9ae86a5ec0169c613878650a"
+    },
+    {
+      "path": "private/work/copy-qa-3.345/guard_review.mjs",
+      "bytes": 5953,
+      "sha256": "8ddff76dbc1076995923cecd18b8ee5e6ee3fb5037d3df00ea0c0949149f90df"
+    },
+    {
+      "path": "private/work/copy-qa-3.345/guard-review.json",
+      "bytes": 5701,
+      "sha256": "3130be4decf42b04db648217782a36119d7a2be9f6b621abe2097216d78d3364"
+    },
+    {
+      "path": "private/work/copy-qa-3.345/guard_review-before-region-fix.mjs.snapshot",
+      "bytes": 5936,
+      "sha256": "6a8f7d84811ac78ef7b543813647cba54a9029f80c0662a41068d0910e02e4c4"
+    },
+    {
+      "path": "private/work/copy-qa-3.345/guard-first-failure.json",
+      "bytes": 376,
+      "sha256": "bae90b829147165c32cb58465afa7d1bc371e48bf8ccb5b71005b86a8f7a9ba3"
+    },
+    {
+      "path": "private/work/allocator-3.345/audit_contract.mjs",
+      "bytes": 8720,
+      "sha256": "81a8f8a0e4f2b101ca564fcaceeab2d5eff898519fef3337b7c2cd7c5e07519f"
+    },
+    {
+      "path": "private/work/allocator-3.345/allocator-contract-static.json",
+      "bytes": 14931,
+      "sha256": "aa02c67b9cf379a736656a00642f8349c69df954d749bfd50645cb2de33b3db5"
+    },
+    {
+      "path": "private/work/allocator-3.345/allocator-author-summary.json",
+      "bytes": 6084,
+      "sha256": "9cd15ed08650fae5610130363ee5ac9c86d107608041f4e9fd3368712de22831"
+    }
+  ],
+  "copy": {
+    "private_antecedent_reproduced": {
+      "cases": 10,
+      "assertions": 176,
+      "original_model_steps": 6641,
+      "entire_report_byte_identical": true
+    },
+    "public_promotion": {
+      "cases": 10,
+      "full_copy_returns": 8,
+      "isolated_numeric_returns": 2,
+      "assertions": 184,
+      "original_model_steps": 6641,
+      "exact_report_match": true,
+      "excluded_fields": [
+        "created_utc"
+      ],
+      "normalized_report_sha256": "d04f811554df424a674d348e077ba5ca15ce0f08d29f2cd1031ed1ea46165a27",
+      "CLI_preinput_rejects": 2
+    },
+    "verified": [
+      "Ganze Zielobjektbytes, Sourceobjekterhaltung bei verschiedenen Ps, ganze Backingbytes und Randguards.",
+      "Tatsaechlicher Stackcount, Bodycallee-Quell-/Ziel-/Countargumente und genaue Storebytezahl.",
+      "Reverse nur bei identischem P und Source<Destination; verschiedene Ps mit aliasiertem Backing kopieren vorwaerts und koennen Folgesourcebytes ueberschreiben.",
+      "P48 wird bei tatsaechlichem 32B-Clamp weiter als64 uebernommen; keine Length-/Error-API aus R3 abgeleitet.",
+      "Pointerrebasing nullerhaltend modulo32, auch ausserhalb der tatsaechlich kopierten Spanne; TargetP20/Pool bleiben erhalten.",
+      "Neue Referenz1 nur nach Metadatencopy bei verschiedenen Ps; SourceRef bleibt7, SameP ebenfalls7.",
+      "Nonzero44/1B4-Masken und Resetfelder sowie Erhaltung von CR2..4/SP/r14..31.",
+      "Original303DEC PastEnd: unveraenderte Laenge wird geschrieben; Wrap: frueher Return ohne Laengenstore."
+    ],
+    "scope": {
+      "allocator_executed": false,
+      "caller_2FE69C_executed": false,
+      "P80_zero_in_full_copy_cases": true,
+      "Source4A8_4AC_zero": true,
+      "extension_callbacks_executed": false,
+      "logger_executed": false,
+      "runtime_return_presets": false,
+      "ISA_changes": false
+    }
+  },
+  "additional_independent_guards": {
+    "cases": 3,
+    "assertions": 25,
+    "original_model_steps": 85,
+    "rows": [
+      {
+        "name": "source-P80-guard",
+        "steps": 35,
+        "stopped_FILE": 2694212,
+        "logger_entered": false,
+        "complete_return": false,
+        "events": [
+          {
+            "op": "w",
+            "a": 1946159040,
+            "n": 4,
+            "v": 1946159104
+          },
+          {
+            "op": "w",
+            "a": 1946159068,
+            "n": 4,
+            "v": 905976817
+          },
+          {
+            "op": "w",
+            "a": 1946159076,
+            "n": 4,
+            "v": 905977439
+          },
+          {
+            "op": "w",
+            "a": 1946159088,
+            "n": 4,
+            "v": 905978372
+          },
+          {
+            "op": "w",
+            "a": 1946159100,
+            "n": 4,
+            "v": 905979305
+          },
+          {
+            "op": "w",
+            "a": 1946159060,
+            "n": 4,
+            "v": 905976195
+          },
+          {
+            "op": "w",
+            "a": 1946159084,
+            "n": 4,
+            "v": 905978061
+          },
+          {
+            "op": "w",
+            "a": 1946159092,
+            "n": 4,
+            "v": 905978683
+          },
+          {
+            "op": "w",
+            "a": 1946159108,
+            "n": 4,
+            "v": 1962934272
+          },
+          {
+            "op": "w",
+            "a": 1946159056,
+            "n": 4,
+            "v": 1515890085
+          },
+          {
+            "op": "w",
+            "a": 1946159048,
+            "n": 4,
+            "v": 64
+          },
+          {
+            "op": "r",
+            "a": 1895825536,
+            "n": 4,
+            "v": 1
+          },
+          {
+            "op": "r",
+            "a": 1895825584,
+            "n": 4,
+            "v": 1912602624
+          }
+        ]
+      },
+      {
+        "name": "dest-P80-guard",
+        "steps": 45,
+        "stopped_FILE": 2694212,
+        "logger_entered": false,
+        "complete_return": false,
+        "events": [
+          {
+            "op": "w",
+            "a": 1946159040,
+            "n": 4,
+            "v": 1946159104
+          },
+          {
+            "op": "w",
+            "a": 1946159068,
+            "n": 4,
+            "v": 905976817
+          },
+          {
+            "op": "w",
+            "a": 1946159076,
+            "n": 4,
+            "v": 905977439
+          },
+          {
+            "op": "w",
+            "a": 1946159088,
+            "n": 4,
+            "v": 905978372
+          },
+          {
+            "op": "w",
+            "a": 1946159100,
+            "n": 4,
+            "v": 905979305
+          },
+          {
+            "op": "w",
+            "a": 1946159060,
+            "n": 4,
+            "v": 905976195
+          },
+          {
+            "op": "w",
+            "a": 1946159084,
+            "n": 4,
+            "v": 905978061
+          },
+          {
+            "op": "w",
+            "a": 1946159092,
+            "n": 4,
+            "v": 905978683
+          },
+          {
+            "op": "w",
+            "a": 1946159108,
+            "n": 4,
+            "v": 1962934272
+          },
+          {
+            "op": "w",
+            "a": 1946159056,
+            "n": 4,
+            "v": 1515890085
+          },
+          {
+            "op": "w",
+            "a": 1946159048,
+            "n": 4,
+            "v": 64
+          },
+          {
+            "op": "r",
+            "a": 1895825536,
+            "n": 4,
+            "v": 0
+          },
+          {
+            "op": "r",
+            "a": 1895833728,
+            "n": 4,
+            "v": 2147483648
+          },
+          {
+            "op": "r",
+            "a": 1895833776,
+            "n": 4,
+            "v": 1912610816
+          }
+        ]
+      },
+      {
+        "name": "zero-Pool80-unmapped-length",
+        "steps": 5,
+        "return_r3": 0,
+        "poison_length_address": 1979711488,
+        "length_address_mapped": false,
+        "events": [
+          {
+            "op": "r",
+            "a": 1895833776,
+            "n": 4,
+            "v": 1912610816
+          },
+          {
+            "op": "r",
+            "a": 1912610944,
+            "n": 4,
+            "v": 0
+          }
+        ]
+      }
+    ],
+    "verified": [
+      "SourceP80=1 und DestP80=80000000 laufen ueber echte4080AC-Ruecklaeufe zum Original-BL291C44; Stopp vor erster Loggerinstruktion, keine erfundene Rueckgabe.",
+      "Exakte Loggerargumente, nur die erwarteten Packetmetadatenreads und Stackwrites, ganze Paketobjekte unveraendert; keine Body-/Capacity-/Metadata-Callees.",
+      "Pool80=0:303DEC kehrt in5 Originalschritten mitr3=0 zurueck, liest nurPB0 undPool80, keine Laengenpointer-/P20-/Global-/Pool8C-Zugriffe, keine Stores, alle anderen Register/CRfelder exakt."
+    ],
+    "own_harness_correction": "Erster privater Lauf scheiterte nach Sourceguard nur an eigener Assertion gegen nicht vorhandenes Memory.segments. Vorquelle/Fehler erhalten; korrigiert auf dokumentiertes regions/base/end. Originalcode und Engines unveraendert."
+  },
+  "allocator_static": {
+    "independent_direct_checks": 146,
+    "original_CPU_steps": 0,
+    "original_words": 105,
+    "BL_targets": 10,
+    "range_hashes": 12,
+    "table_entries": 9,
+    "BigInt_geometry_cases": 4,
+    "public_promotion_assertions": 144,
+    "public_promotion_report_exact_except": [
+      "created_utc"
+    ],
+    "CLI_stdout_passed": true,
+    "CLI_rejects": 3,
+    "verified": [
+      "MandatoryHook ohne Nullguard und anderes optionales Hookslot.",
+      "SignedRequest/Poolcapacity, P20=B+4 und konditionales H84/Pool8C44-Ende=B+Pool80+CC.",
+      "Eigenes NoWrap-Profil schliesst exklusives mathematisches Ende2^32 aus; kein behaupteter Originalfehler.",
+      "Dateiinitialwerte sind keine Livewerte, keine Heapreturns eingesetzt und keine Nichtaliasgarantie."
+    ]
+  },
+  "open_findings": [],
+  "limitations": [
+    "Keine Livequelle, echte Allocatorrueckgabe, Heapexklusivitaet, Packetgeneration, Lease oder Cache-/DMA-Sichtbarkeit bewiesen.",
+    "Direkter Copycallee mit eigenen Postallocatorobjekten ist kein vollstaendiger Erfolg des aeusseren Callers2FE69C.",
+    "Keine Format-/FCS-/RF-/5900MHz-/10MHz-/OpenTraffic-Aussage aus numerischem Copyvertrag."
+  ],
+  "old_sources_changed": false,
+  "hardware_access": false,
+  "network_access": false,
+  "raw_original_code_bytes_exported": false
+}

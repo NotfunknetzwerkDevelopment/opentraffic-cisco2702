@@ -1,0 +1,17 @@
+{
+  "work_milestone": "3.333",
+  "initial_source": {
+    "path": "evidence/builder-validator-initial.3.333.txt",
+    "bytes": 12535,
+    "sha256": "1772e890efe40be87c3bc4ff54e3146bbb1599d7dca10e27b35e5823b2f6eb74"
+  },
+  "first_failure": "1/0/0/0 ausschliesslich Bytezweig und echte Rueckkehr",
+  "correction": "Die eigene Schrittzahloracle hatte66 fuer den isolierten Kopierhelper erwartet. Tatsaechlich benoetigt COPYentry bis870C36Schritte;66 umfasst vorgeschaltete30Builderinstruktionen.",
+  "production_opcode_semantics_changed": false,
+  "final_report": {
+    "path": "evidence/builder-validator-final.3.333.json",
+    "bytes": 109058,
+    "sha256": "27f95b97d59f25f0c242231df69a082072c48d1bfdd95181b2218ca3c3d2ad87"
+  },
+  "hardware_access": false
+}

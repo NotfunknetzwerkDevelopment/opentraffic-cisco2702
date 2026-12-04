@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T20:52:24.392734+00:00",
+  "evidence_kind": "Kuratierter Ablauf- und Buildbericht",
+  "image_name": "notfunk-rx-combined-3.277.mzip",
+  "image_sha256": "0252c3aa09df0062c35c23f9bf4f0675f4bc8af774fa8030c48bc68e3559b841",
+  "image_MD5": "078a4e6da80ba9fcdab7ff07891724b1",
+  "image_bytes": 6656,
+  "image_memory_extent": 81920,
+  "combined_C_checks_in_model": 16217,
+  "model_cases": 9,
+  "new_image_transferred_by_this_attempt": false,
+  "new_image_native_execution_proven": false,
+  "native_attempt_succeeded": false,
+  "hardware_access": true,
+  "before_attempt_original_BOOT_verified": true,
+  "before_attempt_radios_up": [
+    0,
+    1
+  ],
+  "unsaved_configuration_question_observed": true,
+  "abort_input_hex": "030d",
+  "reload_observed_after_abort_attempt": true,
+  "abort_handling_defect_acknowledged": true,
+  "effect_on_unsaved_running_changes_verified": false,
+  "new_bootmonitor_or_transfer_commands_reached": false,
+  "original_BOOT_variable_set_commands_sent": false,
+  "explicit_configuration_save_command_sent": false,
+  "original_operation_after_reload_verified": false,
+  "latest_console_observation_utc": "2026-11-24T20:47:54.069632+00:00",
+  "latest_console_observation_bytes": 0,
+  "own_serial_sessions_closed": true,
+  "external_power_restart_requested": true,
+  "private_source_evidence_sha256": {
+    "ios-combined-preflight-3.279.json": "13c4f1e2a671cbd504e04371f92735ab53218a4897df71a8e6bc9b12d6abbe87",
+    "ios-own-boot-test-3.280.json": "9140176ecbf5787abfb1e17096aad6bac33c6be7e0296d9029fed8e1c49dada7",
+    "ios-own-boot-test-3.280-local.txt": "8a2d1035300f78507dc1ce484bfb5356e179d57134bff3004e13235c07d42979",
+    "ios-original-recovery-3.281.json": "6e4b92e7341d44c61392014249fd978726c45f4a4ec895e36b4491b30aee2fb9",
+    "ios-console-observation-3.282.json": "cc98b7d1205fdd90122e4528fed61ffb96f147a5d00e9d9744eeea1236020acd",
+    "ios-console-resync-3.282b.json": "a5d2385380e782b63a1961cbd91e3713d349532ed09ffd555c2f915e6eeddb89",
+    "ios-console-baud-observation-3.282c.json": "b9437a1d91e2fb5748e66862f5c0dd9ffde06cb36c106284360b824a6186ff6b",
+    "ios-console-break-observation-3.282d.json": "bd7ace0a2e029e7f431d98ff3e745edf94fe3feb1da32c1d7e4e8bf4820f2743"
+  },
+  "private_logs_or_serial_helpers_exported": false,
+  "functional_RF_receiver": false,
+  "limits": [
+    "Erfolgreicher Build und Modelltest, kein erfolgreicher neuer AP-Boot.",
+    "Der alte positive Originalzustand aus279 gilt nicht als neue Recoverybestaetigung.",
+    "Ursache der fehlenden Konsolenantwort offen; kein CPU-/Bus-/Registerfehler gemessen.",
+    "Vor weiteren Bootversuchen Originalbetrieb frisch nachweisen und Abbruchbehandlung korrigieren."
+  ]
+}

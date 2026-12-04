@@ -1,0 +1,32 @@
+{
+  "work_milestone": "3.355",
+  "created_utc": "2026-12-03T16:42:27.238Z",
+  "project_completed": false,
+  "working_receiver": false,
+  "current_own_image": "3.353 unchanged",
+  "actual_native_DIAG_execution": true,
+  "actual_native_synthetic_C_checks": 241,
+  "actual_XMODEM_blocks": 160,
+  "complete_original_recovery_verified": true,
+  "all6BOOTfields_equal": true,
+  "original_running_configuration_semantically_preserved": true,
+  "terminal_length": 24,
+  "terminal_width": 80,
+  "user_EXEC": true,
+  "all_serial_ports_closed": true,
+  "RF_parameter_write_commands_issued": false,
+  "full_receive_preserving_TX_suppression_proven": false,
+  "physical_5900MHz_10MHz_proven": false,
+  "actual_Cisco_ITS_G5_packets_proven": 0,
+  "actual_OpenTraffic_delivery_proven": false,
+  "all_AP_hardware_changes_authorized": true,
+  "reviewed_private_GitHub_upload_authorized": true,
+  "preserved_checkpoints": 60,
+  "preserved_exports": 256,
+  "remaining": [
+    "Actual complete MPDU provider with stable ownership/backing/cache/DMA",
+    "Full receive-preserving TX/ACK/CTS/Beacon suppression and suitable verified HF setup before RF experiments",
+    "Physical5900MHz10MHz ITS-G5 reception",
+    "Actual delivery to verified running OpenTraffic instance"
+  ]
+}

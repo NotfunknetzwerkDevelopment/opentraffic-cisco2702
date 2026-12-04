@@ -1,0 +1,32 @@
+{
+  "work_milestone": "3.322",
+  "created_utc": "2026-11-26T13:02:19.277Z",
+  "hardware_access": false,
+  "finding": "Die nominale A-Geometrie war im ersten Runner nur numerisch vorgegeben; ihre Originalanker fehlten im neuen Auditumfang.",
+  "reported_by": [
+    "/root/ppc_ios",
+    "/root/independent_qa",
+    "/root/its_opentraffic"
+  ],
+  "resolution": "Zwei enge Originalbereiche und sieben Anker fuer Start-/Endbildung und Stridevergleich statisch gebunden. Keine weitere Worker-Ausfuehrung.",
+  "initial_report": "evidence/context-domains-3.322.json",
+  "initial_report_sha256": "7fe95f23042c457b95a57e17f13c34575a0b3dd4879838be4c2e17eb5eb4814d",
+  "initial_runner_snapshot": "evidence/context-initial-runner-3.322.mjs.snapshot",
+  "initial_runner_sha256": "8579703b2a6ed40b55aa0103f6dba181059849262a1fce7075d8524baa167896",
+  "initial_export_is_pre_review_snapshot": true,
+  "final_report": "evidence/context-domains-final-3.322.json",
+  "final_report_sha256": "8cd10dfb0a162ccd36bfe78bb5683e5886ba032768736bdbe56a517e5f1f0d51",
+  "added_static_ranges": [
+    "A_origin",
+    "A_stride"
+  ],
+  "added_anchors": 7,
+  "assertions_before": 511,
+  "assertions_after": 520,
+  "original_steps_before": 1018,
+  "original_steps_after": 1018,
+  "executed_case_objects_equal": true,
+  "geometry_instructions_executed": false,
+  "wording_correction": "Die Bezeichnung nichtnegativ umfasst auch null.",
+  "resolved": true
+}

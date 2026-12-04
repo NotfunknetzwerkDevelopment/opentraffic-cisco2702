@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "created_utc": "2026-12-04T14:00:56.360Z",
+  "milestone": "3.358",
+  "verifier": {
+    "path": "src/analysis/verify_preservation_3_358.mjs",
+    "sha256": "d332643c30da87f1c28b9dfd8e747d347006801eaa73a67feb714feab077b26d"
+  },
+  "previous_manifest": {
+    "path": "evidence/offline-manifest-3.357.json",
+    "sha256": "7c57204f6a11d86d8d7b870ae11df234de8049b519c5fde51ff609f1450a8c2a",
+    "historical_commit": "e345a470289a6a3522287a0ea8b7701768d48c66",
+    "git_object_rehashed": true
+  },
+  "latest_immutable_files": 21,
+  "historical_document_versions": [
+    {
+      "path": "AGENTS.md",
+      "git_commit": "e345a470289a6a3522287a0ea8b7701768d48c66",
+      "historical_sha256": "4b18321676627c88c23e7c875b5f14a3f6ff7d875dbe78eccbcd93af204dfb61",
+      "current_sha256": "6a6599cc76479fa39c97e16103ba114ae0f812758591055ccac6579b4b2bdd67",
+      "current_matches_historical": false
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "git_commit": "e345a470289a6a3522287a0ea8b7701768d48c66",
+      "historical_sha256": "449eb9483fefd87b5c984ff5ae467fd54ae82cd05f6d6dcc847d41f7b10ac033",
+      "current_sha256": "97dfaaf9e4aac8c584713b72e76c81064c8f0333764e6972d932a3ab10230105",
+      "current_matches_historical": false
+    },
+    {
+      "path": "docs/STATUS.md",
+      "git_commit": "e345a470289a6a3522287a0ea8b7701768d48c66",
+      "historical_sha256": "b11b56d21ee8d23c321614e2863e9f28ac3d19dd1fea9fcb9b6b35583890bb18",
+      "current_sha256": "4de011a4de74224e5cebf5d263d81a1f56064e12eb08575621cfa0b1cd4be296",
+      "current_matches_historical": false
+    },
+    {
+      "path": "README.md",
+      "git_commit": "e345a470289a6a3522287a0ea8b7701768d48c66",
+      "historical_sha256": "1464c9206bdff97bb52d782880da0cffbfe7f5a93619ed4bdf2677a26a200ef8",
+      "current_sha256": "2ea711044ca183cb12e814a8e4bd615acae20b103fca3416ffadcd22d6821c84",
+      "current_matches_historical": false
+    }
+  ],
+  "frozen_checkpoint_count": 60,
+  "snapshot_files_rehashed": 256,
+  "last_frozen_checkpoint": "3.300",
+  "original_inventory_scope": "Bisherige Inventar-Metadatenprüfung unverändert übernommen; keine neue vollständige Originalfirmwareprüfung behauptet. Original-Flash-MX/XX-MD5 separat tatsächlich geprüft.",
+  "policy_files": [
+    {
+      "path": ".gitignore",
+      "sha256": "51ee5ffb09a4f2d0abe1066b2f130c08ba23dbfc0d621e8da0024c5c0a998c6a",
+      "unchanged": true
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "62febf684335365d2db308218e89c49ca13ea9a01e87b2d1c0800731a67a460e",
+      "unchanged": true
+    }
+  ],
+  "mismatches": 0,
+  "new_full_archive_checkpoint": false,
+  "all_failed_and_corrected_predecessor_receipts_preserved": true
+}

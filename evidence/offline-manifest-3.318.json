@@ -1,0 +1,63 @@
+{
+  "work_milestone": "3.318",
+  "created_utc": "2026-11-26T10:52:16.418Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "files": [
+    {
+      "path": "src/analysis/check_cisco_parameter_path_3_318.mjs",
+      "bytes": 9378,
+      "sha256": "b14c6477a458e9d41ff9d7b8fa171709afe5e60af3b2472ee90229fa4d424dc1"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_318.mjs",
+      "bytes": 1759,
+      "sha256": "f7fea493ffee6ebc24f959c47c29ee6ed969930d7b7d64bec5e5155b42baab70"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 26973,
+      "sha256": "fa1ca16470687fb211fd0976525287d7f3c2272c15b18d893477cf7e96f95129"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7280,
+      "sha256": "bbec4f9a405c9743a5c1b23e69a59e4d62dcb50968745759d2c152e3d5594e75"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 30164,
+      "sha256": "aa9e6fea4d92fc1680227f3a5c48d83608c12c9be7ac3167ec29975891bd026a"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 28827,
+      "sha256": "3ffe0ffe9b26c9c97774b8156ba7fe73910c28927191a860b5468850ec85e46c"
+    },
+    {
+      "path": "docs/RF-PARAMETER-CALLBACK.md",
+      "bytes": 6889,
+      "sha256": "7b1840aa34875633455c26b0ab18e756cbb6707744f19c42b05d28aec2b75311"
+    },
+    {
+      "path": "evidence/cisco-parameter-path-3.318.json",
+      "bytes": 83094,
+      "sha256": "396cec8e453ef444363b7e85ab589bfae7061c6d295e44a487dad3e68434c4ef"
+    },
+    {
+      "path": "evidence/preservation-3.318.json",
+      "bytes": 29503,
+      "sha256": "c8ec1a11c2161491b99051a460be67a4aee0c6ebd84ec338b22c0bd7ddbc530a"
+    },
+    {
+      "path": "evidence/status-3.318.json",
+      "bytes": 2031,
+      "sha256": "76aa29fd2320ab5ce9441b393dda38bfa1fba1817d10b3fe5469c5dda54a3dd1"
+    },
+    {
+      "path": "evidence/independent-review-3.318.json",
+      "bytes": 5048,
+      "sha256": "1d49a5ad00cb4b88fa8854c2dea26f30501e980fd31ba2ad7de0d57a32e7a781"
+    }
+  ]
+}

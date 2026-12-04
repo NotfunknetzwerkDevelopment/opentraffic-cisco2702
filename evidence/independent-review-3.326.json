@@ -1,0 +1,123 @@
+{
+  "work_milestone": "3.326",
+  "created_utc": "2026-11-26T17:05:48.599Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "reviewer_file_writes": false,
+  "hardware_access": false,
+  "network_access_for_primary_source_review": true,
+  "local_model_network_access": false,
+  "reviewed_source_sha256": {
+    "src/analysis/check_radio_validator_3_326.mjs": "4315f1c234edddaddf298eb34b96ddf8240990a18919539d7c48379e1b97db4f",
+    "src/analysis/a32_divide_ops_3_326.mjs": "8491e93704f7dfa3188632b94af15570ee36333ed6d315ecf09df817608633ee",
+    "src/analysis/verify_preservation_3_326.mjs": "a22df924eb5589b7a55a8b76aaef4ff8572785eea6d39d99990a7865729e48a0",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/a32_apply_ops_3_321.mjs": "9ab65a663ac04db9b974b21f20fff9869b26169656210eebb6d4746d84d57c52",
+    "src/analysis/a32_rsb_3_305.mjs": "8bc35e28ebc358fc4b07f0fddcf10cbbf22d7cd786b0fca33a3071136adf920e",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd"
+  },
+  "reviewed_document_sha256": {
+    "AGENTS.md": "a73663722c3e177648a8213dd887773c0625f3a92d6e63519ad9163e87f13a15",
+    "README.md": "286c21ddde9f6e743dd1eca33220c5a42902bf08949def6fbf21d84241baa2ca",
+    "docs/STATUS.md": "5f1fa7a3bcd09145f7d39c26d00e7339ca07d072bc77ebd8ee5597852abf014c",
+    "docs/PROGRESS.md": "e09493dc3909ad6c75908681817e031d89f885c76ea262000599cfb8d2a772c9",
+    "docs/RADIO-VALIDATOR.md": "b8bcfb37d55813b3ad9d2406ee580b0da7c11e9a92a2bab966a14451b3a70add"
+  },
+  "reports": {
+    "evidence/radio-validator-3.326.json": "2aff34a0ec3100c7510157aa5d4fa06a07a6aaa6c1c91ec3142ae80acdd3948e",
+    "evidence/preservation-3.326.json": "7e6b76e1b76958bfab3a8e9940cfb7ac337b70c08000b23df508d5a6edd3e595",
+    "evidence/status-3.326.json": "2b70c8e009adc3dcca0833691a120c55b4d409dafe51e765db4d267ac446af61",
+    "evidence/validator-corrections-3.326.json": "6c8e54e771c608f55da6da7e2142d77a72a88a6e809074caccb641e7b31ccf28",
+    "evidence/dwell-static-chain-3.326.json": "d1a04c623bd86201e80b86a8b3c469d27fab68a427ab415174bfc3b8eba7b819",
+    "evidence/dwell-static-chain-initial-3.326.json": "dec66d547bae8d6a32d6abebbcbca867503aecca479420ee66adc949e7a0716d",
+    "evidence/arm-primary-sources-3.326.json": "dde7720f7d55a17625cdce127210ac8a8190b79a4b250672420ea6328b0b904d",
+    "evidence/validator-initial-failure-3.326.json": "81b59407c67a81d3a46714b6bc3888acf76bca8a73c0fb2dffd01f82577cf542",
+    "evidence/check_radio_validator-initial-3.326.mjs.snapshot": "9eb1653c11932f7e471a867c2fd1cf2a86de5fe882d036d013e425ef14e5ef50",
+    "evidence/a32_divide_ops-initial-3.326.mjs.snapshot": "42ba58f523b941070e73f26928233f90a3f2c54d72a2d6e333c1abce2539fb21",
+    "evidence/a32_divide_ops-before-address-guard-3.326.mjs.snapshot": "0a9454f47020b9a4cbccddc33a22514eb1bf6b5c9d6a2afab6ccd4ffbcbc4453"
+  },
+  "independent_read_only_repeat": {
+    "final_source_executed": true,
+    "bounds_cases": 630,
+    "division_cases": 480,
+    "step_cases": 80,
+    "fill_prefix_cases": 2,
+    "main_assertions": 5746,
+    "original_ARM_steps": 34858,
+    "own_opcode_cases": 374,
+    "own_opcode_assertions": 1012,
+    "source_bindings_checked": 7,
+    "report_preservation_equals_export_and_fresh": true
+  },
+  "additional_QA_only_controls": {
+    "NZCV_preservation_cases": 32,
+    "included_in_main_counts": false,
+    "files_written": false
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "main_repeat_before_final_address_guard": true,
+      "final_guard_diff_reviewed": true,
+      "scope": "Carry/Z/Praedikation,echterStack/Ruecklauf,konkreteFehlernachrichten;Fuellzielkorrektur."
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "main_repeat_before_final_address_guard": true,
+      "scope": "Rollen ohne physische Einheit; bedingte Dwell-Quell-/Slot-/Wrapperkanten."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "main_repeat_before_final_address_guard": true,
+      "scope": "RO-Objekt, ganzeFramebytes, getrenntePhasen,Nullsonderpfad,Fuellstopps vorZielstores."
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "main_repeat": false,
+      "scope": "Getrennte Numerik-/Paket-/RF-Vertraege,keine vollstaendige Validator-/Diagnose-/Initialisierungsbehauptung."
+    }
+  ],
+  "resolved_findings": [
+    {
+      "finding": "RegistergesteuertesLSR im LDR/STR-Offset wurde von der neuen Operandfunktion unerlaubt zugelassen.",
+      "resolution": "EngerAddress-Bit4-Guard,vierNegativ-/Predikationsfaelle undzwei gueltige immediate-LSR-Faelle.",
+      "resolved": true,
+      "previous_source_preserved": true
+    },
+    {
+      "finding": "NegativeOpcodekontrollen akzeptierten beliebige Exceptions.",
+      "resolution": "Nur konkrete Formfehler zugelassen; kollidierendenHalfwordtest durch echteLSR-Form mitPCoperand ersetzt.",
+      "resolved": true
+    },
+    {
+      "finding": "ErsteOracle erwartete r2=78h noch imunalignedFuellpraefix.",
+      "resolution": "Argumente am echtenCalleeentry messen; spaeteresr2 alsEndpointer pruefen.",
+      "resolved": true,
+      "initial_failure_preserved": true
+    },
+    {
+      "finding": "InitialerDwellbeleg band Such-/Calleridentitaet noch zu schwach.",
+      "resolution": "AchtBereiche hinzugefuegt,Recordkanten ausdruecklich bedingt; ersterfreier vs ersterbelegter passenderSlot getrennt.",
+      "resolved": true,
+      "initial_static_export_preserved": true
+    }
+  ],
+  "static_original_ranges_independently_rehashed": 18,
+  "primary_Arm_reference_checked": true,
+  "preservation": {
+    "base_exports_3_300": 256,
+    "full_checkpoints_preserved": 60,
+    "work_3_325_current_immutable": 14,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "limits": [
+    "Diagnosecallee und vollerValidator nicht ausgefuehrt; keine bewiesene Abweisung/Abbruchwirkung.",
+    "Dwellslot-/Context-/Callbackstabilitaet nur Bedingungen, keinGenerations- oderLiveobjektnachweis.",
+    "Originaldivision imbegrenztenModell ist keine nativeARM-/RF-/MHz-/DMA-/Taktvalidierung."
+  ]
+}

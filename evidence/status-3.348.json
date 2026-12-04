@@ -1,0 +1,50 @@
+{
+  "work_milestone": "3.348",
+  "created_utc": "2026-12-02T20:34:32.666Z",
+  "project_completed": false,
+  "installable_working_receiver": false,
+  "native_component": {
+    "entry": "nf_mpdu_rx_pdu_ingress_run",
+    "PPC_input_bytes": 40,
+    "Win64_input_bytes": 56,
+    "result_bytes": 140,
+    "output_words": 35,
+    "C_checks_each_Windows_PPC": 52,
+    "production_cases": 25,
+    "observer_assertions": 277,
+    "production_model_steps": 108281,
+    "production_ELF_sha256": "7d6156c3dc9994e48e3fb6bc04d8822d79e268973e6a890c3f40c1d397f93dc9",
+    "production_ELF_bytes": 79156,
+    "production_byte_identical_builds": 3,
+    "independent_calls": 11,
+    "independent_assertions": 333,
+    "independent_PPC_steps": 79229,
+    "raw_transport_same_164_bytes": true,
+    "host_three_sections_bytes": 500,
+    "partial_prefix_bytes": 167
+  },
+  "passive_TX_suppression_proven": false,
+  "frequency_5900_MHz_proven": false,
+  "bandwidth_10_MHz_proven": false,
+  "live_RX_lease_cache_DMA_proven": false,
+  "actual_Cisco_RF_packets": 0,
+  "actual_OpenTraffic_delivery_proven": false,
+  "actual_OpenTraffic_backend_confirmed": false,
+  "hardware_access": false,
+  "COM15_access": false,
+  "firmware_transfer": false,
+  "AP_reboot": false,
+  "preserved_checkpoints": 60,
+  "preserved_exports": 256,
+  "previous_GitHub_verified": {
+    "milestone": "3.347",
+    "commit": "08f9822af239ec1935d7d72933e874f39fe92cef",
+    "file_blobs": 1045
+  },
+  "reviewed_current_private_upload_authorized": true,
+  "remaining": [
+    "Native complete stable MPDU/FCS/QoS source, lease and cache/DMA visibility",
+    "Documented receive-preserving total TX/ACK/CTS/beacon control and physical5900MHz10MHz evidence under separately approved isolated test conditions",
+    "Confirmed OpenTraffic target application URL/repository/version and receiver contract"
+  ]
+}

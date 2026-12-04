@@ -1,0 +1,101 @@
+{
+  "work_milestone": "3.321",
+  "created_utc": "2026-11-26T12:49:12.569Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Originaler Apply-Caller bis Abschnittsgrenze oder erstem Logger-/Applycallee, mit eigenen getrennten Context-, Tabellen- und Statuswerten. Keine RF-Funktionspruefung.",
+  "hardware_access": false,
+  "network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_apply_inputs_3_321.mjs": "fe71fd55c5d6eb4fa7feda20c23757cad3a7c7dc4d47547d0840574d93523e3d",
+    "src/analysis/a32_apply_ops_3_321.mjs": "9ab65a663ac04db9b974b21f20fff9869b26169656210eebb6d4746d84d57c52",
+    "src/analysis/verify_preservation_3_321.mjs": "6936444038fb80d9c087fdcf389c66c0d1139982d21fd283d17e9d0115c907bd",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "AGENTS.md": "d83084ba4b659c2ab9b707dea979b70b21adb80d5a2ada2d115eaa10e593c86d",
+    "README.md": "b04cd86b0d5b7bac7b8185b61c0a71df65b29debcf6d9a6ade2d1f9ec47a407e",
+    "docs/STATUS.md": "e8bad2c6a46168ba2f7c08265ecc199a80aef6758e33e10bfd32b75c60efe768",
+    "docs/PROGRESS.md": "83845fab2df261541263ba42322de1f3a2758366d074bc9376f3422a5861dfd5",
+    "docs/APPLY-PARAMETERS.md": "d9bd76fbf09b6e38843a9b430ac18a36e7ddf795827de7fe767de37f755883ac"
+  },
+  "reports": {
+    "evidence/apply-inputs-3.321.json": "92aa22711fd6783be00b39e8f2eb0fdf6e96edcf45070c032a87fa64af6f690d",
+    "evidence/preservation-3.321.json": "1154e21ffd3385f076561ecd02b49cdc14b5d3eb3b67b14ef26a9b5a4485e323",
+    "evidence/status-3.321.json": "778046b63ad100335eb52bc5755e816100cd545c74d23dd12629bc3f4b7f1768"
+  },
+  "independent_read_only_repeat": {
+    "main_cases": 80,
+    "counter_cases": 13,
+    "missing_slot_cases": 1,
+    "main_assertions": 959,
+    "original_ARM_steps": 4172,
+    "own_opcode_cases": 88,
+    "own_opcode_assertions": 158,
+    "executed_before_final_fixed_count_guard": true,
+    "final_delta_only_fixed_959_4172_guard": true,
+    "final_guard_source_reviewed": true,
+    "final_results_equal_repeated_revision": true,
+    "main_case_stop_counts": {
+      "A3E4": 48,
+      "D1004D0C": 24,
+      "D30821C8": 8
+    },
+    "counter_case_stops_all_A3E4": true,
+    "frame_active_bytes": 128,
+    "final_source_bindings_checked": 5,
+    "report_preservation_equals_standalone_and_fresh": true
+  },
+  "additional_QA_only_controls": {
+    "opcode_cases": 18,
+    "assertions": 36,
+    "scope": "MVN mit anfangs geloeschtem C/V und BigInt-Oracles, SXTH mit Rd=Rm, LDRSH mit Rd=Rn und asymmetrischen Bytes, exakte Formabweisungen und ungerader Zugriff.",
+    "files_written": false,
+    "replay_script_archived": false,
+    "included_in_main_or88_158_counts": false
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "read_only_model_repeat": true,
+      "scope": "Originalkanten, G-Grenzen ohne FFFF-Inkrementwrap, Tabellenread vor Flags, Vollwortvergleich vor Low8 und echte Callargumente."
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "read_only_model_repeat": false,
+      "scope": "Getrennte eigene C/T/Q-Werte, Dateianfang von G ohne Livebeweis, keine K/C-, RF-, MHz-, DMA-, Passiv- oder Taktbindung."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "read_only_model_repeat": true,
+      "scope": "RO-Eingaben, aktive echte Stackframes, fruehe S/G-Stores, Fehlerslot erst nach Prolog und fehlende atomare Paar-/Generationsgarantie."
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "read_only_model_repeat": false,
+      "scope": "400h-Vorrang, 80h-Kandidat, Wortvergleich und Byteweitergabe, Abschnittsstopp statt Return, unbetretene Callees."
+    }
+  ],
+  "final_editorial_delta": {
+    "file": "docs/APPLY-PARAMETERS.md",
+    "change": "Zwei Schreibweisen Q+C zu Q+0Ch verdeutlicht; nur Offsetnotation.",
+    "independent_byte_equivalence_check": true,
+    "tests_repeated": false
+  },
+  "independent_preservation": {
+    "base_exports_3_300": 256,
+    "full_checkpoints_preserved": 60,
+    "work_3_320_current_immutable": 8,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "limits": [
+    "Nur benannter Offlineumfang; keine ganze Firmware oder native Hardware geprueft.",
+    "C/T/Q und aktuelle S/G-Werte bleiben eigene Modellvorgaben; Dateianfang von G ist kein Livezustand.",
+    "A3E4 ist kein Return, fehlender Slot nur eigener Mappingfehler. Kein Logger-/Applycallee betreten und keine RF-Freigabe."
+  ]
+}

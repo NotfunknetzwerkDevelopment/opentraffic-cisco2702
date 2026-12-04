@@ -1,0 +1,122 @@
+{
+  "work_milestone": "3.332",
+  "created_utc": "2026-12-01T20:34:32.389Z",
+  "inventory_completed": false,
+  "observation_completed": true,
+  "hardware_access": true,
+  "user_authorized_scope": "COM15, rein lesende Original-IOS-Bestandsaufnahme und erneuter Versuch",
+  "serial": {
+    "port": "COM15",
+    "baud": 9600,
+    "data_bits": 8,
+    "parity": "none",
+    "stop_bits": 1,
+    "flow_control": "none",
+    "DTR": false,
+    "RTS": false
+  },
+  "observations": [
+    {
+      "created_utc": "2026-12-01T20:20:07.3536418Z",
+      "private_report_sha256": "b12bd84218bc6bd3354cfd937cdb5918a4164515f400f8114bdbbca4ce4eb371",
+      "private_log_sha256": "f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5",
+      "private_log_file_bytes": 3,
+      "received_characters": 0,
+      "port_opened": true,
+      "adapter_identity_verified": true,
+      "completed_IOS_queries": 0,
+      "authenticated_EXEC_prompt_observed": false,
+      "port_closed": true,
+      "error": "Timeout without exact command-related prompt; no fallback input",
+      "initial_wake_after_observed_stock_boot": false,
+      "known_console_DNS_lookup_cancel_sent": false,
+      "AP_control_processing_confirmed": false
+    },
+    {
+      "created_utc": "2026-12-01T20:21:40.0888110Z",
+      "private_report_sha256": "27d612b980288b1eae76d63c4779f9a8beab933fc7bf42cc1314584f0b2f6d0b",
+      "private_log_sha256": "5e090a2c3e9a1d9141bb7e5e7d6fe5062a9bbff6be3374ef6c394ca5bb96e01e",
+      "private_log_file_bytes": 738,
+      "received_characters": 735,
+      "port_opened": true,
+      "adapter_identity_verified": true,
+      "completed_IOS_queries": 0,
+      "authenticated_EXEC_prompt_observed": false,
+      "port_closed": true,
+      "error": "Timeout without exact command-related prompt; no fallback input",
+      "initial_wake_after_observed_stock_boot": false,
+      "known_console_DNS_lookup_cancel_sent": false,
+      "AP_control_processing_confirmed": false
+    },
+    {
+      "created_utc": "2026-12-01T20:22:34.9704900Z",
+      "private_report_sha256": "63731d8208fa6862d9f64720e0d92a912b4b63318cacf374d8b506d0ad772fb9",
+      "private_log_sha256": "088c1bad74744ee381f75163dbbc2e548d60a2700d6428d2186fd00d20c0eb39",
+      "private_log_file_bytes": 5697,
+      "received_characters": 5694,
+      "port_opened": true,
+      "adapter_identity_verified": true,
+      "completed_IOS_queries": 0,
+      "authenticated_EXEC_prompt_observed": false,
+      "port_closed": true,
+      "error": "Timeout without exact command-related prompt; no fallback input",
+      "initial_wake_after_observed_stock_boot": false,
+      "known_console_DNS_lookup_cancel_sent": false,
+      "AP_control_processing_confirmed": false
+    },
+    {
+      "created_utc": "2026-12-01T20:25:24.2954083Z",
+      "private_report_sha256": "a7131be3a88b3e15614758326986f434af1ef0628b4cd6cfdec877a49b2e8879",
+      "private_log_sha256": "3ff21a6e51ed48fc3c298dd23d0e9ac07ca7da968ad54e7ab21f7b57530f3f04",
+      "private_log_file_bytes": 778,
+      "received_characters": 775,
+      "port_opened": true,
+      "adapter_identity_verified": true,
+      "completed_IOS_queries": 0,
+      "authenticated_EXEC_prompt_observed": false,
+      "port_closed": true,
+      "error": "Timeout without exact command-related prompt; no fallback input",
+      "initial_wake_after_observed_stock_boot": true,
+      "known_console_DNS_lookup_cancel_sent": true,
+      "AP_control_processing_confirmed": false
+    }
+  ],
+  "stock_IOS_version_observed": "15.3(3)JK8b",
+  "stock_image_loading_observed": true,
+  "image_integrity_pass_message_observed": true,
+  "radio_startup_events": [
+    {
+      "index": 0,
+      "up_event_observed": true,
+      "current_status_query_completed": false
+    },
+    {
+      "index": 1,
+      "up_event_observed": true,
+      "current_status_query_completed": false
+    }
+  ],
+  "WLC_discovery_failure_observed": true,
+  "controller_DNS_lookup_observed": true,
+  "configuration_or_RF_change_requested": false,
+  "firmware_transfer": false,
+  "AP_restart_requested": false,
+  "observed_boot_trigger_known": false,
+  "IOS_show_commands_executed": 0,
+  "capture_commands_sent": 0,
+  "authenticated_prompt_observed": false,
+  "user_EXEC_confirmed": false,
+  "all_owned_serial_sessions_closed": true,
+  "private_raw_logs_or_access_helpers_exported": false,
+  "private_access_helper_current_sha256": "3c32b29021e488fe7a9e3b9909023c09bf879867878916b0a19fd76a5ce88f37",
+  "RF_reception_proven": false,
+  "passive_TX_off_state_proven": false,
+  "physical_sample_clock_proven": false,
+  "limits": [
+    "Empfang von Boot-/Systemmeldungen belegt den seriellen Rueckkanal, nicht den interaktiven Dialog.",
+    "Host-Controlzeichen wurden gesendet; ihre Verarbeitung durch den AP ist nicht bestaetigt.",
+    "Radios-up sind beobachtete Startmeldungen, keine frische vollstaendige Interfaceabfrage oder RF-Messung.",
+    "Kein vollstaendiger Original-BOOT-/MD5-/Konfigurationsnachweis dieser Sitzung.",
+    "Zeitueberschreitungen, Abbrueche und fehlender Prompt werden als unvollstaendige Bestandsaufnahme erhalten."
+  ]
+}

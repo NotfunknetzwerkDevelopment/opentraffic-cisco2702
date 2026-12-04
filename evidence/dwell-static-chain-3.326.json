@@ -1,0 +1,144 @@
+{
+  "work_milestone": "3.326",
+  "created_utc": "2026-11-26T16:54:51.021Z",
+  "original_ARM_sha256": "961bf05fc0e599bcd61022fd598ed7121b40b7c3fa363fa094b720346e759a89",
+  "static_only": true,
+  "hardware_access": false,
+  "code_fragments_executed": false,
+  "range_hash_assertions": 18,
+  "ranges": [
+    {
+      "name": "producer",
+      "start": 3540284128,
+      "end_exclusive": 3540284208,
+      "sha256": "e98859d3f83dc0eaf784799eb55942721bd5fef79e77a944f3a995e8413cda5d"
+    },
+    {
+      "name": "copy_arguments",
+      "start": 3540284624,
+      "end_exclusive": 3540284652,
+      "sha256": "53abf6e260627e24cf2a99fa5aaba20946327ec0ca000190863b8aa2d0ed561e"
+    },
+    {
+      "name": "dispatcher_source",
+      "start": 3540271172,
+      "end_exclusive": 3540271192,
+      "sha256": "649aa69bd998b32b7e86caef4223594ef93cf088f24bb0ca0aa70fe78cd59b8b"
+    },
+    {
+      "name": "dispatcher_call",
+      "start": 3540271300,
+      "end_exclusive": 3540271444,
+      "sha256": "f762617c2c9d4325869798802978e6ceaf9fa53c5608e208caaf82a372583454"
+    },
+    {
+      "name": "wrapper_before_allocator",
+      "start": 3540107000,
+      "end_exclusive": 3540107048,
+      "sha256": "4dc332c9e184d7cea21e5ff29e304b2ffb84386a2a05584a7d69168d2f94f598"
+    },
+    {
+      "name": "wrapper_after_allocator",
+      "start": 3540107048,
+      "end_exclusive": 3540107104,
+      "sha256": "5b7ef64d664a828d3dba4d4c7022692e94a7b454788d66ddcb16587ab4d205ae"
+    },
+    {
+      "name": "wrapper_callback",
+      "start": 3540107148,
+      "end_exclusive": 3540107180,
+      "sha256": "e7df29da21f68eb937eeddc69fad87e3cad77a3c5ce06c7473335c4b5d3fccb1"
+    },
+    {
+      "name": "callback_registration",
+      "start": 3540270908,
+      "end_exclusive": 3540270928,
+      "sha256": "7362d319e5a4f6535a39b185d15888deb62b45ad596acacb2d3411205c03fa49"
+    },
+    {
+      "name": "callback_context",
+      "start": 3540268464,
+      "end_exclusive": 3540268500,
+      "sha256": "7c19816c9bf9fb562e8f697f744a18cad871339562e31f8e8bc264a07bab8c5e"
+    },
+    {
+      "name": "copy_body",
+      "start": 3506456252,
+      "end_exclusive": 3506456448,
+      "sha256": "59dba79738e976ce57e3640addbd2cc5af22e08f1f26de53c1a90b120f716046"
+    },
+    {
+      "name": "producer_slot_search",
+      "start": 3540284040,
+      "end_exclusive": 3540284128,
+      "sha256": "c3ec3cbc93329525e1a9ee6736ce5936eab130383d26cf9541db915c48fa8557"
+    },
+    {
+      "name": "consumer_slot_search",
+      "start": 3540284388,
+      "end_exclusive": 3540284624,
+      "sha256": "7da7281c58cc1559463697281dfbb15445ac5e6575a51a039c9bb982972a93e9"
+    },
+    {
+      "name": "found_slot_gate",
+      "start": 3540284680,
+      "end_exclusive": 3540284700,
+      "sha256": "cd28259bb009620783e965db4b03980c973b4823a3359ee801aa6bddf9121a6d"
+    },
+    {
+      "name": "found_slot_search_helper",
+      "start": 3540283768,
+      "end_exclusive": 3540283852,
+      "sha256": "c919108980842470bdfee49716d7bb0da9bc5bf95757c4d473a35eea03e95c03"
+    },
+    {
+      "name": "copy_destination_branch",
+      "start": 3540284452,
+      "end_exclusive": 3540284492,
+      "sha256": "005b56b4e4723f114220607e4dcb14fee9210fc0b0e1b7d3363c3f54bed9edbb"
+    },
+    {
+      "name": "producer_caller_1",
+      "start": 3540287696,
+      "end_exclusive": 3540287716,
+      "sha256": "bdbb0f0a68e904d3fad17d0694424a3b9098ec0139cb2d7d62fc24da6781a29e"
+    },
+    {
+      "name": "producer_caller_2",
+      "start": 3540291860,
+      "end_exclusive": 3540291880,
+      "sha256": "7c46e3eb62961b14ccefbc82037b25d4b420aa52dd1c8c8c80df00ab4cd9b528"
+    },
+    {
+      "name": "producer_caller_3",
+      "start": 3540292820,
+      "end_exclusive": 3540292840,
+      "sha256": "98ff5e2fae2d947828f9de1222d5cfbc17e75e5e424f2c8ad673479b3d0c56ad"
+    }
+  ],
+  "observations_de": [
+    "Producer uebernimmt ContextC in r7 und BreitenquelleB in r8, waehlt den ersten freien Poolslot und bildet daraus Dwellrecord X.",
+    "Consumer uebernimmt ContextC in r5, waehlt dagegen den ersten belegten Poolslot mit Record+30==C in r4.",
+    "Copyargumente verwenden das dann aktuelle r4 als Quelle und [r5+5E88] als Ziel;48h sind72Byte. Zwischen Suche und Copy liegen weitere Guards und gegebenenfalls eine Allokation.",
+    "Dispatcher/Wrapper/VTable/Callback binden die Recorduebergabe strukturell; keine zusammenhaengende Ausfuehrung oder dauerhafte Callbackbelegung."
+  ],
+  "limits_de": [
+    "Allokation, Kopie, Dispatcher, Callback und Logger sind hier keine zusammenhaengend ausgefuehrte Kette.",
+    "Eigener Tabellen-/Callbackzustand und Lebensdauer sind nicht live gemessen; spaetere Aenderungen bleiben moeglich.",
+    "Der Dwellrecord ist nicht das RadioobjektT. kHz-Text weiterhin kein physischer Nachweis und keine ungepruefte Einheitenuebertragung.",
+    "Kein RF-/5900MHz-/10MHz-/Sampletaktnachweis oder Lease-/DMAvertrag."
+  ],
+  "pool": {
+    "base": 3545020768,
+    "stride": 72,
+    "extent": 576,
+    "nominal_slots": 8
+  },
+  "necessary_conditions_not_proven_de": [
+    "Nur wenn der Producer-X der erste belegte passende Slot ist, ist Consumer-r4 gerade dieser X. Ein aelterer passender Record wird im Ausschnitt nicht ausgeschlossen.",
+    "Gleiche Contextargumente, stabile Pool-/Callbackwerte und normale Rueckkehr vorheriger Helfer sind Bedingungen, keine gemessenen Liveeigenschaften.",
+    "Die kHz-Loggerbezeichnung wird nicht pauschal auf neue Radio-Tune-Zahlen uebertragen."
+  ],
+  "record_generation_identity_proven": false,
+  "initial_export_preserved": "evidence/dwell-static-chain-initial-3.326.json"
+}

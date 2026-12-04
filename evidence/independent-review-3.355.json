@@ -1,0 +1,117 @@
+{
+  "ok": true,
+  "work_milestone": "3.355",
+  "created_utc": "2026-12-03T16:42:27.238Z",
+  "current_public_source_bindings": [
+    {
+      "path": "src/analysis/xmodem_packet_3_355.mjs",
+      "bytes": 2744,
+      "sha256": "b836f3608542c9bcced0102ee17bf9d3b6a96bee46f96c82f69262fb8cf5bcdb"
+    },
+    {
+      "path": "src/analysis/test_xmodem_packet_3_355.mjs",
+      "bytes": 4264,
+      "sha256": "996827f0f37091c99626dd7851efe8362f921a702d5a6b7382050a43bebf7b5d"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_355.mjs",
+      "bytes": 2215,
+      "sha256": "fad3f7efb639ee96aabe674740ba840b284c9a90a7136db79c03350e467cd8a4"
+    }
+  ],
+  "private_author_and_review_reports": [
+    {
+      "path": "private/work/xmodem-3.355/final.json",
+      "bytes": 3817,
+      "sha256": "e0bff3aa96d9275ba59e32ac66f0973548600a4906395d0c5e159d1771355559"
+    },
+    {
+      "path": "private/work/xmodem-qa-3.355/independent-review.json",
+      "bytes": 53224,
+      "sha256": "363f156984249573a69f8381a267d91a5d8e3f10d27c6c3b60147e4bf15dc0f6"
+    },
+    {
+      "path": "private/work/hardware-baseline-review-3.355.json",
+      "bytes": 18126,
+      "sha256": "56da64a5a290c80357992427d4a7b290c3bf427492729968a97289974b95d1dd"
+    },
+    {
+      "path": "private/work/public-scope-review-3.355.json",
+      "bytes": 2386,
+      "sha256": "131cfb0f0b95456dcc91fee751e69a3f23f40f87e5dc6c92d6731255d05bec4d"
+    },
+    {
+      "path": "private/work/native353-real-frame-review-3.355.json",
+      "bytes": 3616,
+      "sha256": "c272b19e845c5acf368c079ad6da964d5f32edcd605c57e5232b9a1adf4567e0"
+    },
+    {
+      "path": "private/work/native353-basic-chain-review-3.355.json",
+      "bytes": 30621,
+      "sha256": "a51eb8eef28d3ab2e143ea5cea1b6a97ae960a77f4f727cf5329d567d45bd6da"
+    },
+    {
+      "path": "private/work/config-semantic-review-3.355.json",
+      "bytes": 4536,
+      "sha256": "8601dfd41cb751a29eaef580f186544df8c4ad5f4e0262927dfac2867a228535"
+    },
+    {
+      "path": "private/work/radio-curation-review-3.355.json",
+      "bytes": 5227,
+      "sha256": "ae1601bdd68489f4d607a8cf7b8457dfd537ec90bbcde7a70c322ffcddc406a4"
+    },
+    {
+      "path": "private/work/final-hardware-public-review-3.355.json",
+      "bytes": 19377,
+      "sha256": "c2914d3c2c85785674667de803d98f82615b1bc9d4b13ce059a8bd3081759642"
+    }
+  ],
+  "XMODEM": {
+    "author_assertions": 1390,
+    "independent_assertions": 1381,
+    "packets_per_run": 335,
+    "actual_image_blocks": 160
+  },
+  "actual_native_frame": {
+    "bytes": 75,
+    "SHA256": "e6ae67a7ab652e29cc92ff7a92da05f7e5f7f1a232d1407d6db8ae21fb706608",
+    "statuses": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "counts": [
+      52,
+      69,
+      97,
+      23
+    ],
+    "synthetic_C_checks": 241,
+    "isolated_frame_alone_proves_hardware_execution": false
+  },
+  "independent_native_basic_chain_checks": 514,
+  "independent_config_method_and_metadata_assertions": 17,
+  "independent_radio_curation_checks": 24,
+  "independent_private_configuration_contents_read": false,
+  "private_capture_or_configuration_review_limits": "Der tatsächliche eigene 75-Byte-Frame und numerische Kette wurden unabhängig geprüft. Private Rohaufnahmen und Konfigurationen wurden von den anderen Agenten nur über Größe/Hashes gebunden. Das Vergleichsverfahren wurde mit eigenen öffentlichen Beispielen unabhängig kontrolliert; die fünf echten privaten Kennwortvergleiche führte der Hauptagent aus.",
+  "native_hardware_evidence": {
+    "path": "evidence/native-pipeline-hardware-3.355.json",
+    "bytes": 5901,
+    "sha256": "916607193641d0573ed2117f8b2e5d713690bab4f598f0224ecbfd4b1a3edbf0"
+  },
+  "radio_status_evidence": {
+    "path": "evidence/radio-status-3.355.json",
+    "bytes": 2147,
+    "sha256": "a0e5403818370ab9f4fab271253c5e44819b02bed71037eb4f324a8766135e1c"
+  },
+  "original_state_final_approval": {
+    "path": "private/work/final-original-state-approved-3.355.json",
+    "bytes": 818,
+    "sha256": "d9e0693226b30fbcb44c028b1e9d276d6f32ba7470b1aeb1b945af559f41f43d"
+  },
+  "old_failed_serial_phases_preserved_unchanged": true,
+  "open_findings": [],
+  "actual_passive_RF_receiver_proven": false,
+  "private_raw_or_original_firmware_bytes_added": false
+}

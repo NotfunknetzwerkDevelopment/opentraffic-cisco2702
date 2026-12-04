@@ -1,0 +1,112 @@
+{
+  "schema": "notfunk.bootrom-owned-build-integration.3.357",
+  "createdUtc": "2026-12-03T21:25:00.266Z",
+  "required_read_alongside_header": true,
+  "source_pins": [
+    {
+      "path": "src/host/notfunk_bootrom_owned_357.h",
+      "bytes": 5253,
+      "sha256": "71759479470b160a2b97876c54b9c9b2369f70a09665084018a1760deee9b5e8"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357.c",
+      "bytes": 5487,
+      "sha256": "99defbee15082d4b5247f84235ea188ece527721c7f19a8da014c12727f27cd7"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357_ppc.c",
+      "bytes": 6296,
+      "sha256": "da4c9f5ced52595cc89bd0da5dd5ccc57237ba5eeedab9088efcc00783c64636"
+    },
+    {
+      "path": "src/host/notfunk_radio_fwdl.c",
+      "bytes": 3894,
+      "sha256": "9a99481e1d4440252cfa744620bbca2a80d6d887f97222d2523f1afa4d22baf2"
+    },
+    {
+      "path": "src/host/notfunk_radio_fwdl.h",
+      "bytes": 1161,
+      "sha256": "e8d3611b2d1982a82ece75135b3d314c30255f36f01085923bd5cbd8b1c46ffd"
+    }
+  ],
+  "author_build": {
+    "path": "build/bootrom-owned-3.357/attempt-e/report.json",
+    "bytes": 18239,
+    "sha256": "8c251c067e23dec8ce4695b2e6a9f4b66e8a562f129b1d25d6de8b92c284ff88"
+  },
+  "runner": {
+    "path": "private/work/bootrom-owned-3.357/run.mjs",
+    "bytes": 10420,
+    "sha256": "7287b01113e5305e8ff6c120a1f2493aaa219133b9c8461a291bd2dcb4a64348"
+  },
+  "history": {
+    "path": "private/work/bootrom-owned-3.357/development-history.json",
+    "bytes": 3564,
+    "sha256": "d7d631434469c904f6bf8196c58f76246dab7198f75ad1c13ca6778b533b45de"
+  },
+  "compiler_contract": {
+    "compiler": "Zig0.13.0",
+    "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "target": "powerpc-freestanding-none",
+    "CPU": "generic-hard_float-fpu-spe-altivec-vsx",
+    "float_ABI": "soft",
+    "core_and_adapter_optimization": "O2",
+    "core_byte_access": "Neue Core-LEreads und Stagecopy verwenden volatile uint8_t; keine unalignedword-Annahme.",
+    "FROZEN_FWDLPARSER_MUST_BE_COMPILED": "O0 in diesem gepinnten PPC-Build, nicht pauschalO2!",
+    "why": "Der O2-PPC-Build machte auch aus den bytebasierten frozenfwdl-Helpers unaligned32Loads. Die even6/10- und unalignedSource-Faelle ergaben40unalignedSamples und wurden abgewiesen. -mstrict-align wird von diesem Zig-PPC-Target nicht unterstuetzt. Der erfolgreiche Build verwendet unveraendertes fwdl-C mitO0, neueCore/Adapter mitO2.",
+    "required_common_flags": [
+      "-std=c11",
+      "-fno-builtin",
+      "-fno-stack-protector",
+      "-ffreestanding",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "-mno-red-zone",
+      "-ffunction-sections",
+      "-fdata-sections"
+    ],
+    "verification": "230Cchecks Win/PPC; PPC10201456 Schritte,0unaligned, ABI/SP erhalten. Windows x86_64O2 ist kein PPC-Alignmentbeweis.",
+    "future_integrations": "Ein spaeterer globalerO2-/andererCompilerbuild ist durch diesen Beleg NICHT validiert. Dann entweder identische perUnitFlags beibehalten oder tatsaechliche Bytezugriffe/ABI an even6/10 und unalignedSource erneut belegen. Keine stillschweigende Vererbung des Pass."
+  },
+  "actual_scope": {
+    "max_selected_records_including_terminal": 32,
+    "max_selected_blocks": 63,
+    "max_source_container_bytes": 4194304,
+    "max_total_records": 65536,
+    "skipped_records": "Unveraenderter fwdlParser darf weitere strukturell/CRCgepruefte (nicht kryptographisch authentifizierte) Records mit Startadresse>3FFFF ueberspringen. Selectedprofile wird nur auf uebertragene Records angewendet.",
+    "initial_16640_example": "16640Bytes ist nur das Maximum des engeren Beispiels mit32Gesamtrecords inklusiveTerminal,31Bodies512 und OHNE zusaetzliche skippedRecords. Es ist KEIN Eingangsbudget dieses aktuellen API.",
+    "profile_checks": [
+      "Max32selected inklTerminal, Body4..512 gerade/!=16, CRCs/ganzerSourceheader/Terminal durchfrozenfwdl.",
+      "Gesamte ausgewaehlte ARM-Datenzielspanne address..address+(body-4)<=40000, keinWrap/Overlap.",
+      "Gesamte ausgewaehlte Nutzdatenlaenge>0; CRC-onlyBody4 ist nur zusammenmitanderenNutzdaten zul?ssig."
+    ],
+    "bounds": {
+      "max_staged_bytes": 16896,
+      "max_DMA_block_bytes": 512,
+      "max_total_planned_transfer_bytes": 16384,
+      "max_total_selected_data_bytes_excluding_CRCS": 15748
+    },
+    "coverage_limits": "Eigene Tests enthalten max32selected/63Blocks,33Reject, einenSkippedRecord, CRC/Span/Overlap/Bytealignment und Zustandskanten. Kein4MiB-/65536RecordBreitenreplay oder universellerImage-/Leistungsnachweis."
+  },
+  "active_integration": {
+    "default": "NF_BOOTROM_357_ENABLE_ACTIVE=0 => gesperrt vorMMIO.",
+    "review_build": "Aktivkompilierte C-Librarynur zur Link-/Quellpruefung, keinStartup/Bootimage. Keine Installation oder Ausfuehrung.",
+    "runtime_conditions": "Zus?tzlich exakt15: exklusiverColdROM, wirklicheResidentOwnershipbisReset, kontrollierteHF-Bedingungen, eigenesimmutableImage. Callerattestationen, keineMessung/Auth.",
+    "staging": "Pure scalar range and completeCplan/CRC/profile before any hardwareguard I/O; then rawguards, BMEoff/Pending0 before Stagefill, whole16896Bclean. Each Publishaddress once. No deviceecho/reclaimclaim.",
+    "lifetime": "Abpublication_commit keineRueckkehr/Neuladen/BSSreset/Free/Reuse. AuchBLOCKS_DONE und Fehler enden imAdapter in ResidenthaltbisReset.",
+    "terminal": "Frisches beobachtetesCause2 nachdiesemPublish und danachCause0/CRCclear zwingend. SonstPENDING_TERMINAL_ACK. KeinNFCookie,0CRC-Retries,keinA5/READY/RF-Freiheitsclaim."
+  },
+  "old_reports_or_sources_modified": false,
+  "hardware_access": false,
+  "new_MZIP": false,
+  "IO_order_correction": {
+    "path": "private/work/bootrom-owned-3.357/io-order-correction.json",
+    "bytes": 1989,
+    "sha256": "2f46c0f5c1bacfcfdde90a34505f183c9bf265b985ac24c2152ea381be2cc60e"
+  },
+  "previous_integration_snapshot": {
+    "path": "private/work/bootrom-owned-3.357/BUILD-before-input-order.json.snapshot",
+    "bytes": 5578,
+    "sha256": "a3a51e3b45bc3dbe769e92c52fe5c552f064e715cfae1bf48854deba49ac446c"
+  }
+}

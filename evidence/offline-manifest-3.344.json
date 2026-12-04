@@ -1,0 +1,169 @@
+{
+  "work_milestone": "3.344",
+  "created_utc": "2026-12-02T19:09:45.055Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "project_completed": false,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 47522,
+      "sha256": "83650a18bef77ecb9eef445b1f52dc50d16012c34d06ac10eb8251ba1ee60b4c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9424,
+      "sha256": "6497cdef5ca17a4c824eebab05386f257b501d2172890577622a5bf0efa85b50"
+    },
+    {
+      "path": "artifacts/offline/mpdu-ingress-production-3.344.elf",
+      "bytes": 74700,
+      "sha256": "f8b0a049aff28576b631ed04025a73ac03cfb851e7a1adac8e71c781514e390c"
+    },
+    {
+      "path": "docs/NATIVE-MPDU-INGRESS-3.344.md",
+      "bytes": 8962,
+      "sha256": "ddb343e8790f75f904dab484df10105062671e46ab5425a35f5d888b586f09cb"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 57930,
+      "sha256": "12d895d417a33cddf4dca4fc556441e4a298d23c0c64ef706e3df01ca3217405"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 60154,
+      "sha256": "5e13db7cdadb0344beb7ce0dd4909ddac6029f6e79730f074c132013f3a40d44"
+    },
+    {
+      "path": "evidence/github-publication-3.343.json",
+      "bytes": 1621,
+      "sha256": "e46b283a53fea531e48f8e104c6e8c774a561d951cf0719d337c143e5b6f4e1b"
+    },
+    {
+      "path": "evidence/independent-review-3.344.json",
+      "bytes": 1301,
+      "sha256": "cd6e8f1f5dec871dc8e297df5879304f6db5eec707ff36df1c5d796f29f4122f"
+    },
+    {
+      "path": "evidence/mpdu-ingress-corrections.3.344.json",
+      "bytes": 2880,
+      "sha256": "817f327d3757e3b9d5cd9c9cec17480a7fdd84e49735e6f81573e59aef177be3"
+    },
+    {
+      "path": "evidence/mpdu-ingress-final.3.344.json",
+      "bytes": 794308,
+      "sha256": "8633dbea6932bd087bb8266d9cb39e9a2e388ab3ba120f413248dbc8fd0bd65b"
+    },
+    {
+      "path": "evidence/mpdu-ingress-first-link-failure.3.344.json",
+      "bytes": 16828,
+      "sha256": "f53b242fd5ee34f615b5923bc24f69c8f3155aebb895b470660b3df769304a54"
+    },
+    {
+      "path": "evidence/mpdu-ingress-first-model-failure.3.344.json",
+      "bytes": 13516,
+      "sha256": "60f38dc699ad8375fde1f4f51a8c9defcdda6d5754c1509b79857c76209224f3"
+    },
+    {
+      "path": "evidence/mpdu-ingress-independent-review.3.344.json",
+      "bytes": 103542,
+      "sha256": "2145128a45f61d7385019013f86625209c8e7c95a2638d18a942d254fd1d4f7b"
+    },
+    {
+      "path": "evidence/mpdu-ingress-rx-review.3.344.json",
+      "bytes": 5946,
+      "sha256": "1e9b920d7d2dd04899492a777714a4eadbac930bb14df43b0150bd24bba99145"
+    },
+    {
+      "path": "evidence/mpdu-ingress-store-audit.3.344.json",
+      "bytes": 4771,
+      "sha256": "14f881f9d04a52faf372d3d855547a2b62b93462345fb61714f8ede5ef9bfc4f"
+    },
+    {
+      "path": "evidence/mpdu-ingress-test-before-byte-fix.3.344.c.snapshot",
+      "bytes": 9474,
+      "sha256": "4806b4b7076255d2f901c19d1049bf05ddf9d91b9bb2f3e7c2a9f2d2431ca84a"
+    },
+    {
+      "path": "evidence/mpdu-ingress-test-before-copy-fix.3.344.c.snapshot",
+      "bytes": 8576,
+      "sha256": "39880984e31cd35e9acb133c96048055bfde0ee45251a2adcfe385cdee066b2e"
+    },
+    {
+      "path": "evidence/native-ingress-relay-before-session-oracle.3.344.mjs.snapshot",
+      "bytes": 11764,
+      "sha256": "bb4af716922760273f9ba325100e1009018eed728037c5d2a1b2795b0379d379"
+    },
+    {
+      "path": "evidence/native-ingress-relay-final.3.344.json",
+      "bytes": 8673,
+      "sha256": "3e5ce16b9688bc0f0ae57958f09cc7c990d001142a64d217895868db29cec198"
+    },
+    {
+      "path": "evidence/native-ingress-relay-independent.3.344.json",
+      "bytes": 8673,
+      "sha256": "53255b5057b6e77b347bb039bd970bd388c7fa279d2ec303b39667fa0bf41e16"
+    },
+    {
+      "path": "evidence/native-ingress-relay-oracle-correction.3.344.json",
+      "bytes": 904,
+      "sha256": "753d1dbb8c4d5d98eae9c9180ca376591bd30778e4382d0411117fa54f14bacd"
+    },
+    {
+      "path": "evidence/native-ingress-relay-review.3.344.json",
+      "bytes": 9055,
+      "sha256": "99cec1e17f60bc64c5bd4a6f12623f09a42ad14a993c78cd396929aef84b7511"
+    },
+    {
+      "path": "evidence/native-provider-gap-review.3.344.json",
+      "bytes": 12966,
+      "sha256": "1a3d1ebc7321b90d14d16e84459091a4cc3bfcac37d27dc5e0a45e220eb86df4"
+    },
+    {
+      "path": "evidence/passive-rf-primary-review.3.344.json",
+      "bytes": 16250,
+      "sha256": "f4f96e751e99fb44ca0d4b4687179f2a482344da1aba43e1d7c4025f59f9c844"
+    },
+    {
+      "path": "evidence/preservation-3.344.json",
+      "bytes": 65240,
+      "sha256": "d0a8e142eaa253b2d1380caa17041efc409ee101e6e1f80b7f239088b44edf25"
+    },
+    {
+      "path": "evidence/status-3.344.json",
+      "bytes": 1546,
+      "sha256": "c3025d4dd1c4e8a8c96e13a61fbdc1a75de216af722a2d726cbe401847f1f3db"
+    },
+    {
+      "path": "src/analysis/check_native_ingress_relay_3_344.mjs",
+      "bytes": 12020,
+      "sha256": "27e07655b7a85c3f18a1cf3e53ba179a5062ebee225221c15b2e6dee94903821"
+    },
+    {
+      "path": "src/analysis/run_mpdu_ingress_3_344.mjs",
+      "bytes": 21478,
+      "sha256": "9878ccd918563f49cb94a7c9368ce22623a8231ca3471de717508e8a0a46e37b"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_344.mjs",
+      "bytes": 2215,
+      "sha256": "edd4ff640981708624b0cc97dee1377dea8dfef6837591bbdfe8666df1836cff"
+    },
+    {
+      "path": "src/rx/notfunk_mpdu_ingress.c",
+      "bytes": 5160,
+      "sha256": "e68c8500b6152ebd2346efb6dcc9b6dfd720e9a233055ae37b281c9934ee0b09"
+    },
+    {
+      "path": "src/rx/notfunk_mpdu_ingress.h",
+      "bytes": 4849,
+      "sha256": "d61748dbcaafb19b3f57e5c5724940db0540623ecbec05bff614241401d53495"
+    },
+    {
+      "path": "src/rx/test_mpdu_ingress.c",
+      "bytes": 9501,
+      "sha256": "0dea0c2719a151dadb3dd74a2da6ba2c91fb61c30422480ffa9c56e5668ec22a"
+    }
+  ]
+}

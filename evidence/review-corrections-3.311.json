@@ -1,0 +1,48 @@
+{
+  "work_milestone": "3.311",
+  "created_utc": "2026-11-25T22:23:33.125Z",
+  "hardware_access": false,
+  "native_failure": false,
+  "retained_scope": "Reviewbefunde, Vorfassungs-Quellenhashes und Regressionen; keine AP-Messung und kein historischer Gesamtcheckpoint.",
+  "findings": [
+    {
+      "reviewer": "/root/independent_qa",
+      "severity": "medium",
+      "scope": "Windows-Pfadfilter der neuen Vorfassung",
+      "draft_source_sha256": "44bf78f406e9b638e350cca981a7e22bd851564482b8790b9388bdca24603630",
+      "observation": "1:qa-output.json und C:COM99 wurden vor der Korrektur von der reinen Pfadprüfung akzeptiert. Keine entsprechenden Geräte-/Streamzugriffe ausgeführt.",
+      "cause": "Die Doppelpunktprüfung übersprang pauschal zwei Zeichen; Gerätenamen wurden vor der kanonischen Pfadauflösung geprüft.",
+      "correction": "Nur absolutes ASCII-Laufwerkspräfix ausnehmen; laufwerkrelative Syntax ablehnen; rohe und aufgelöste Pfadsegmente auf Gerätenamen prüfen.",
+      "regressions": [
+        "1:qa-output.json",
+        "C:COM99",
+        "C:ordinary.otsh",
+        "COM¹",
+        "LPT².txt",
+        "CONIN$",
+        "CONOUT$"
+      ],
+      "independently_rechecked": true
+    },
+    {
+      "reviewer": "/root/rx_lifetime",
+      "severity": "medium",
+      "scope": "Exportierte Importfunktion replayRecord; CLI pinnt bereits korrekt",
+      "draft_source_sha256": "18f62f7dc74783bda39ba94818efd2187824aad01f137fd2cf37b0771815a093",
+      "observation": "Ein echtes älteres eigenes 3.310-b-ELF konnte in der Import-API Erfolg liefern, während das JSON den konstanten Hash des finalen ELF meldete.",
+      "cause": "Der ELF-Parameter der Importfunktion war nicht an loadReplayELF gebunden.",
+      "correction": "Gefrorener äußerer Handle und private WeakMap für verifizierte Symbol-/Abschnittsdaten. Ungeprüfte oder kopierte Handles werden vor Modellmapping abgewiesen.",
+      "regressions": [
+        "missing handle",
+        "copied handle",
+        "forged ELF"
+      ],
+      "independent_old_ELF_rejection_rechecked": true,
+      "independently_rechecked": true
+    }
+  ],
+  "final_source_sha256": "e603e18d4e9dd607f6a83ccd5f5ecf9e91a59a69bce5f6b53eea9cdb110dede1",
+  "final_test_report_sha256": "2b25da4c04f42d9ccf5fd36441857e3a3325dc10c05f9a1b5df3c812e7d5e095",
+  "final_assertions": 244,
+  "open_concrete_findings": []
+}

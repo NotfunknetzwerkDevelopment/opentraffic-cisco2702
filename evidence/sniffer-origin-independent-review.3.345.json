@@ -1,0 +1,129 @@
+{
+  "ok": true,
+  "work_milestone": "3.345",
+  "component": "independent public sniffer-origin rebinding review",
+  "created_utc": "2026-12-02T19:49:07.859Z",
+  "reviewer": "/root/model_test_review",
+  "bindings": [
+    {
+      "path": "src/analysis/check_sniffer_provenance_3_345.mjs",
+      "bytes": 23235,
+      "sha256": "cc0005597124491641acfe27c45852a97cd8f76b70d4c0eb73acb63ca8c01c84"
+    },
+    {
+      "path": "evidence/sniffer-provenance-final.3.345.json",
+      "bytes": 45987,
+      "sha256": "aa1bc9a7008162b81a5706424b7c4a025b2aa8265c22825351f45c0466d15c6f"
+    },
+    {
+      "path": "private/work/tooling-3.345/radio-format-independent-review.3.345.json",
+      "bytes": 3658,
+      "sha256": "91ee21b675692c90f5b46a8772d223cab3620162c1fed6e57b65fc7b19827c65"
+    },
+    {
+      "path": "private/work/sniffer-format-3.345/check_capture_select.mjs",
+      "bytes": 6681,
+      "sha256": "1d2bfaaf31237001d5e5d8d1b6168b4b26ec9dfb490a0e94485a0bcfe665b1c7"
+    },
+    {
+      "path": "private/work/sniffer-format-3.345/capture-select-review.json",
+      "bytes": 24664,
+      "sha256": "0423c08f3e3fc5eb677b9cacc1d36bc1bb4b97b86893c4fddf38bcdf9eff46b4"
+    },
+    {
+      "path": "private/work/sniffer-origin-qa-3.345/review_static.mjs",
+      "bytes": 7966,
+      "sha256": "f9ac75936fab12f71bd7899a6949b9fbd478098c9fa6bae0ff4d4e405ec90548"
+    },
+    {
+      "path": "private/work/sniffer-origin-qa-3.345/static-review-final.json",
+      "bytes": 1186,
+      "sha256": "7cbb8f8705b25ef573b667f630f1fc7ea0bef416d8a137440bec34ae0c8c016b"
+    },
+    {
+      "path": "private/work/sniffer-origin-qa-3.345/review-before-body-boundary.mjs.snapshot",
+      "bytes": 7941,
+      "sha256": "debb00350736446d75ed4c9d0c5c6addf3081e4bce4b620a70ef5934f564ac90"
+    },
+    {
+      "path": "private/work/sniffer-origin-qa-3.345/first-review-failure.json",
+      "bytes": 339,
+      "sha256": "5d02509d803de33ee3695cd8fd262a178fe12cd3c12304bb58b409b40330b6d0"
+    }
+  ],
+  "source_sha256": {
+    "src/analysis/check_sniffer_provenance_3_345.mjs": "cc0005597124491641acfe27c45852a97cd8f76b70d4c0eb73acb63ca8c01c84",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/ppc32_isel_3_275.mjs": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "original_inputs": {
+    "PPC_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+    "ARM_sha256": "961bf05fc0e599bcd61022fd598ed7121b40b7c3fa363fa094b720346e759a89",
+    "ARM_record_validation": {
+      "records": 4327,
+      "payload_records": 4326,
+      "total_CRC_checks": 8653,
+      "payload_bytes": 1089564,
+      "unique_mapped_bytes": 1089356,
+      "identical_overlap_bytes": 208,
+      "exact_end": true
+    }
+  },
+  "independent_static_assertions": 174,
+  "PPC_anchors_verified": 53,
+  "ARM_anchors_verified": 65,
+  "PPC_ranges_verified": 10,
+  "ARM_ranges_verified": 8,
+  "independent_scan": {
+    "aligned_words": 272339,
+    "store54_55_candidates": 170,
+    "bit80_immediate_candidates": 405,
+    "computed54_55_candidates": 44,
+    "independent_algorithm": "unique mapped bytes -> complete aligned words",
+    "disassembly_or_alias_proof": false
+  },
+  "old_PPC_scope_preserved": {
+    "cases": 87,
+    "reported_assertions": 556,
+    "reported_original_steps": 1739,
+    "model_rerun": false,
+    "exact_private_rows_match": true,
+    "copied4911_byte_body_sha256": "2eacb8b7220a5adbafff0079897cbf31424573c9b48314b4ca634161780166d1",
+    "public_function_separator": "one additional LF outside the copied private body",
+    "old_independent_LLVM_review_retained": true
+  },
+  "positive_findings": [
+    {
+      "kind": "conditional_null_fill",
+      "result": "Original tablebase2B734/index5 supplies target2EA68,size200000,count1,alignment32. Align-up and MUL retain requested200000 bytes. Actual BLX3270?BL30C8 preserves size/alignment order. Original Thumb allocator26551 remains unexecuted; zero STATUS enters the successful outpointer branch. BL30AC receives original requested length and value0;30B8 is actual postincrement STRB loop. This establishes only a conditional initial zero writer under valid successful allocator/object/no-wrap assumptions."
+    },
+    {
+      "kind": "first_bound_direct_frame54_read",
+      "result": "1B16C loadsr6 from RAMslot+4;1B1A4 directly reads[r6+54],1B1A8 saves status. Equal/limited-length path first passes through genuine MMIO operations and FC62 read. This is a static dataflow, no MMIO/helper execution or global nonalias proof."
+    },
+    {
+      "kind": "six_local_bit80_preserving_stores",
+      "result": "1B214 stores UXTH(savedstatus), retaining bit80; five actual ORR/store pairs use masks400,400,400,100,4000, all disjoint from80. Local read/modify/write effects preserve bit80. Unrelated helper side effects and arbitrary aliases remain outside scope."
+    },
+    {
+      "kind": "nearby_ORR80_not_frame54_store",
+      "result": "EQ-ORR80 occurrences flow to the packedword store atFrame+8 and separate byte atFrame+13, not a direct Frame54 store."
+    }
+  ],
+  "scan_limit": "All272339 complete aligned mapped words were independently enumerated from unique mapped bytes. Counts170/405/44 and exact direct-store candidate addresses match. Candidate patterns can include data/Thumb/literals and omit indexed, STM, arbitrary fill and alias-based writers. No candidate absence is used as an exhaustive disassembly, producer, hardware-origin or nonalias proof.",
+  "own_review_correction": "Own first comparison extracted the public separator LF after the byte-identical private body, causing a false comparison failure. Before-source and error note preserved; exact4911-byte body and only one added LF confirmed. No implementation or old file changed.",
+  "open_findings": [],
+  "nonzero_bit80_origin_resolved": false,
+  "FCS_semantics_proven": false,
+  "full_MPDU_or_frame_copy_proven": false,
+  "source_generation_or_lease_proven": false,
+  "original_CPU_steps_this_review": 0,
+  "old_CPU_suite_reexecuted": false,
+  "hardware_access": false,
+  "MMIO_execution": false,
+  "network_access": false,
+  "old_files_changed": false,
+  "raw_original_code_or_capture_bytes_exported": false
+}

@@ -11,3 +11,4 @@ ios-*
 *.img
 *.bin
 *.exe
+/.build/

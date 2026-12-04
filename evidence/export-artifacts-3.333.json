@@ -1,0 +1,141 @@
+{
+  "work_milestone": "3.333",
+  "created_utc": "2026-12-02T12:47:55.562Z",
+  "own_offline_test_artifacts_only": true,
+  "installable_AP_image": false,
+  "original_Cisco_firmware_exported": false,
+  "files": [
+    {
+      "source": "build/otsh-export-3.333/attempt-d/otsh-export.elf",
+      "path": "artifacts/offline/otsh-export-3.333.elf",
+      "bytes": 78656,
+      "sha256": "afc68ed91da1b627bf73f44796fdc7ac0f2a0f4b5f60e915921c9e023feaa377"
+    },
+    {
+      "source": "build/pcapng-3.333/pass2/pcapng.elf",
+      "path": "artifacts/offline/pcapng-3.333.elf",
+      "bytes": 74512,
+      "sha256": "163343e293098776221e1c0ffb63bc579044c986d78111320d77a4ab0a959933"
+    },
+    {
+      "source": "build/pcapng-3.333/test-initial.c",
+      "path": "evidence/export-history-3.333/pcapng-3.333/test-initial.c",
+      "bytes": 6546,
+      "sha256": "6b5dd7e80f64ae0f440cf271b6871dfde2dea11423493bc4de01b978107bc210"
+    },
+    {
+      "source": "build/pcapng-3.333/failure.json",
+      "path": "evidence/export-history-3.333/pcapng-3.333/failure.json",
+      "bytes": 2240,
+      "sha256": "80067bc463404e49ee0b72b1377a4f77a2e012692277a0f0838aa4a16a90be7c"
+    },
+    {
+      "source": "build/pcapng-3.333/pass1/test-before-volatile.c",
+      "path": "evidence/export-history-3.333/pcapng-3.333/pass1/test-before-volatile.c",
+      "bytes": 6570,
+      "sha256": "b4b59a505fbb5118761b42916578a78a3b5a1f769bd9d3bd4aacce34b57cd5eb"
+    },
+    {
+      "source": "build/pcapng-3.333/pass1/failure.json",
+      "path": "evidence/export-history-3.333/pcapng-3.333/pass1/failure.json",
+      "bytes": 7354,
+      "sha256": "df0d74a1dad05bf0e10f1ba311544be8d0dd8466cc5f19c57acc1c120503720e"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-a/failure.json",
+      "path": "evidence/export-history-3.333/otsh-export-3.333/attempt-a/failure.json",
+      "bytes": 9403,
+      "sha256": "e48b94f8fdd657de6dfb04694b59b46f761d2f322c8aa1a73efca10c3ffe0ad4"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-b/failure.json",
+      "path": "evidence/export-history-3.333/otsh-export-3.333/attempt-b/failure.json",
+      "bytes": 7138,
+      "sha256": "dea24cdc05582f0879cb2317e67be536ca4ec5a6822e938264435000f0ae4136"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-d/ppc-record-1-1-1.otsh",
+      "path": "evidence/otsh-records-3.333/ppc-record-1-1-1.otsh",
+      "bytes": 49,
+      "sha256": "acaa3c0799be6958052b853a1fe086c25acf5fe5ce6aabeaaf695de0df3c01ba"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-d/ppc-record-1-1-2.otsh",
+      "path": "evidence/otsh-records-3.333/ppc-record-1-1-2.otsh",
+      "bytes": 49,
+      "sha256": "854551a9c6b8c3137aaf8cf88a21a7b0afba5fe9931f5776c1764e768cad0cec"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-d/ppc-record-1-2-1.otsh",
+      "path": "evidence/otsh-records-3.333/ppc-record-1-2-1.otsh",
+      "bytes": 49,
+      "sha256": "2b08dc7c5ff8b4a4fd5c8ae8fb3a1f094eb7a4963748d455b2e4363a21b90e9e"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-d/ppc-record-1-2-2.otsh",
+      "path": "evidence/otsh-records-3.333/ppc-record-1-2-2.otsh",
+      "bytes": 49,
+      "sha256": "fb830cfc347f916787b019ae0021b828f64911112e1e78bd73516af0720f4168"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-d/ppc-record-257-1-1.otsh",
+      "path": "evidence/otsh-records-3.333/ppc-record-257-1-1.otsh",
+      "bytes": 305,
+      "sha256": "5a74e9c278a069e2dc4995fc1439fdc3fdd1ad10adcc1014044c3ef93ad446b4"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-d/ppc-record-257-1-2.otsh",
+      "path": "evidence/otsh-records-3.333/ppc-record-257-1-2.otsh",
+      "bytes": 305,
+      "sha256": "62e60c26e5c429ad7abdbceffd9f905d87cd6304213c3bb4ab6fc1ccd9f7d38c"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-d/ppc-record-257-2-1.otsh",
+      "path": "evidence/otsh-records-3.333/ppc-record-257-2-1.otsh",
+      "bytes": 305,
+      "sha256": "fbc0236cc7fbf239fbea525578d37f4083a07106055ab8fae69a9790e22138ce"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-d/ppc-record-257-2-2.otsh",
+      "path": "evidence/otsh-records-3.333/ppc-record-257-2-2.otsh",
+      "bytes": 305,
+      "sha256": "5a06423ae59399aad2fb30229acb4bc862c4cb0193f0fd0135e871ca83185941"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-d/ppc-record-65536-1-1.otsh",
+      "path": "evidence/otsh-records-3.333/ppc-record-65536-1-1.otsh",
+      "bytes": 65584,
+      "sha256": "6eade14306e819856712304d5faba5831b249291dd0806b6478103a5d0f48463"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-d/ppc-record-65536-1-2.otsh",
+      "path": "evidence/otsh-records-3.333/ppc-record-65536-1-2.otsh",
+      "bytes": 65584,
+      "sha256": "f11a4abb7d96fffce2ba5c457088a597165f1f37656534d9653d4ff8f38498dc"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-d/ppc-record-65536-2-1.otsh",
+      "path": "evidence/otsh-records-3.333/ppc-record-65536-2-1.otsh",
+      "bytes": 65584,
+      "sha256": "4b90eb1db8d51a3f32b474e23187d4b177c932226f5fcdfff1755dd2e7564bbc"
+    },
+    {
+      "source": "build/otsh-export-3.333/attempt-d/ppc-record-65536-2-2.otsh",
+      "path": "evidence/otsh-records-3.333/ppc-record-65536-2-2.otsh",
+      "bytes": 65584,
+      "sha256": "7f8da0ab0d6152b783513978632db0839d5556579acf2c1253ad383bf5a02538"
+    },
+    {
+      "source": "build/pcapng-3.333/pass2/native-example.pcapng",
+      "path": "evidence/pcapng-native-example.3.333.pcapng",
+      "bytes": 92,
+      "sha256": "ffdeaeafd8d397b450643e570c3248e9e36bcd8292a010b09acff3d17387e5d4"
+    },
+    {
+      "source": "build/pcapng-3.333/pass2/PPC-example.pcapng",
+      "path": "evidence/pcapng-PPC-example.3.333.pcapng",
+      "bytes": 92,
+      "sha256": "ffdeaeafd8d397b450643e570c3248e9e36bcd8292a010b09acff3d17387e5d4"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "work_milestone": "3.320",
+  "created_utc": "2026-11-26T11:38:40.615Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "files": [
+    {
+      "path": "src/analysis/check_mirror_handoff_3_320.mjs",
+      "bytes": 10351,
+      "sha256": "1125e5423b4994ae537efdb282e2503b1deebe2194971fa3413d9579a173ead4"
+    },
+    {
+      "path": "src/analysis/a32_block_ia_3_320.mjs",
+      "bytes": 2961,
+      "sha256": "4fe3804d5e2aeaa37df5383994b329d91f7089cc89cf9f3907515cbf97e34576"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_320.mjs",
+      "bytes": 1758,
+      "sha256": "8cc65f74393212ee28a5e8369ea0a98d8145edb610e84276c2600f26c1712b30"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 28284,
+      "sha256": "7d8b738cdf8854250c817ef7169fc66e8f27f8b10e2e68840e16dfe805495bc9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7347,
+      "sha256": "451264ff737d21de4792a7d1261e4e796ea710720df568996641cd71b3596885"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 32462,
+      "sha256": "83a14edaa53fdab8a4bcc1f42df16f4abad0fc9c3f93a1b6d64726b96b99fee5"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 30635,
+      "sha256": "45089e92ba265690eb2905cea6f30a492f7e8ee316b5bc86e76990e4906bf4c8"
+    },
+    {
+      "path": "docs/MIRROR-HANDOFF.md",
+      "bytes": 6917,
+      "sha256": "ae5c0a59392f54f7c5af4fbac242c5dc5f757186bb01750ea89e99d33bce023c"
+    },
+    {
+      "path": "evidence/mirror-handoff-3.320.json",
+      "bytes": 48592,
+      "sha256": "04d8ca8568a35431b1238bb2ff8f496aaba7fec3c712387b23087ad6e024e7e3"
+    },
+    {
+      "path": "evidence/preservation-3.320.json",
+      "bytes": 32891,
+      "sha256": "2a7db232b56cc009396a167e8b84f0f9a55fbc9b7abe588bef116e65dbd18667"
+    },
+    {
+      "path": "evidence/status-3.320.json",
+      "bytes": 2288,
+      "sha256": "872675b255374436d75cb9049d75ccb958958dacf72f06bab11045e9a7fdc59e"
+    },
+    {
+      "path": "evidence/independent-review-3.320.json",
+      "bytes": 5201,
+      "sha256": "e8355592bb067f8bdf06bd60ecbf2f416220e0e523db748bc93bb3231043d636"
+    }
+  ]
+}

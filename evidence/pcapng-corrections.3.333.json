@@ -1,0 +1,42 @@
+{
+  "work_milestone": "3.333",
+  "component": "PCAPNG serializer",
+  "preserved_early_failures": [
+    {
+      "path": "build/pcapng-3.333/test-initial.c",
+      "bytes": 6546,
+      "sha256": "6b5dd7e80f64ae0f440cf271b6871dfde2dea11423493bc4de01b978107bc210"
+    },
+    {
+      "path": "build/pcapng-3.333/failure.json",
+      "bytes": 2240,
+      "sha256": "80067bc463404e49ee0b72b1377a4f77a2e012692277a0f0838aa4a16a90be7c"
+    },
+    {
+      "path": "build/pcapng-3.333/pass1/test-before-volatile.c",
+      "bytes": 6570,
+      "sha256": "b4b59a505fbb5118761b42916578a78a3b5a1f769bd9d3bd4aacce34b57cd5eb"
+    },
+    {
+      "path": "build/pcapng-3.333/pass1/failure.json",
+      "bytes": 7354,
+      "sha256": "df0d74a1dad05bf0e10f1ba311544be8d0dd8466cc5f19c57acc1c120503720e"
+    }
+  ],
+  "corrections": [
+    {
+      "scope": "C selftest numerical range probe",
+      "finding": "Using a real stack pointer with UINT32_MAX length on Windows64 covered nearby output/counter spans and correctly returned ALIAS before the expected RANGE.",
+      "change": "Use numeric pointer1 for a mathematical range-rejection probe; no source dereference occurs."
+    },
+    {
+      "scope": "C selftest little-endian byte oracle",
+      "finding": "Compiler coalesced nonvolatile byte reads from deliberately unaligned test outputs into unaligned PPC word loads; serializer result was correct but ABI helper rejected misaligned test reads.",
+      "change": "Read test oracle bytes through const volatile uint8_t; final test model records zero misaligned accesses."
+    }
+  ],
+  "production_serializer_changed": false,
+  "final_report": "evidence/pcapng-build.3.333.json",
+  "hardware_access": false,
+  "network_access": false
+}

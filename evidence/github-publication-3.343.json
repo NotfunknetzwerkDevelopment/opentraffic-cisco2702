@@ -1,0 +1,32 @@
+{
+  "work_milestone": "3.343",
+  "verified_utc": "2026-12-02 18:58:39 UTC",
+  "repository": "https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702",
+  "visibility": "private",
+  "PR": "https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702/pull/1",
+  "draft": true,
+  "default_branch": "main",
+  "unchanged_main_commit": "4e31909375869525167d677968b3bd90668ca6d7",
+  "commit": "40a7fa56444cf528ded3810e1c2bd59469508b59",
+  "local_commit": "6661a846f3cf46202e339d1fe4dce4b90610b8ba",
+  "tree": "1cdd714231dc9f42f89f9da55d222f032a64b918",
+  "parents": [
+    "f3460f77bf09870f9881df53b5bc5797d8f32b93",
+    "6661a846f3cf46202e339d1fe4dce4b90610b8ba"
+  ],
+  "verified_blobs": 966,
+  "verified_bytes": 149218755,
+  "all_server_files_match_local": true,
+  "remote_branch": "codex/rx-pufferbesitz-3.265",
+  "local_commits_preserved": 50,
+  "changed_files_since_previous_upload": 666,
+  "changed_bytes_since_previous_upload": 21077501,
+  "no_force_push": true,
+  "private_files_or_original_Cisco_firmware_published": false,
+  "unreviewed_344_included": false,
+  "hardware_or_COM_access": false,
+  "RF_receiver_proven": false,
+  "approval": "Benutzer hat den Upload der Fortschritte ausdrücklich beauftragt.",
+  "validation": "Git-Push bestätigt; GitHub-Git-Commitbaum und sämtliche966 Blobkennungen/Dateigrössen/Modi stimmen mit dem geprüften lokalen Commit überein. Der Serverbaumabruf über den Commitref meldet den Ref als oberste sha; der echte TreeSHA stammt zusätzlich aus dem Git-Commitendpoint.",
+  "PR_title": "Passive OpenTraffic-Pipeline und native RX-Bausteine entwickeln (3.343)"
+}

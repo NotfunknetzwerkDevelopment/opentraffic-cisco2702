@@ -1,0 +1,148 @@
+{
+  "work_milestone": "3.355",
+  "created_utc": "2026-12-03T16:30:55.559Z",
+  "scope_de": "Echte Ausführung eigener synthetischer PPC-C-Pipelinetests und gesonderte vollständige Original-Recovery; kein Funkempfangstest.",
+  "hardware_model": "AIR-CAP2702I-E-K9",
+  "original_IOS_version_before_after": "15.3(3)JK8b",
+  "own_image": {
+    "path": "firmware/notfunk-pipeline-diag-3.353.mzip",
+    "bytes": 20480,
+    "SHA256": "dcce8cd98821f7a98ebf4454f18d5b4d0224f625286fd85b7a006b65c2c81975",
+    "actual_device_MD5": "604997f2bc0b735386a324b6b48d21dd",
+    "canonical_model_path": "evidence/pipeline-diag-abi-final.3.353.json",
+    "canonical_model_SHA256": "a2265d99ba1bc5abdeb6fa77ac05492e722710ce0ad11a037581a00e010a0df8",
+    "image_unchanged_since_353": true
+  },
+  "transfer": {
+    "packet_mode": "crc16",
+    "payload_bytes_per_block": 128,
+    "blocks_acknowledged": 160,
+    "serial_logged_ACKs_including_EOT": 161,
+    "serial_logged_NAKs": 1,
+    "serial_logged_CANs": 0,
+    "transfer_completion_and_monitor_verified": true,
+    "new_file_size": 20480
+  },
+  "native_execution": {
+    "actual_AP_boot_of_own_image": true,
+    "synthetic_tests_only": true,
+    "exact_frame_bytes": 75,
+    "frame_path": "evidence/native-pipeline-frame-3.355.bin",
+    "frame_SHA256": "e6ae67a7ab652e29cc92ff7a92da05f7e5f7f1a232d1407d6db8ae21fb706608",
+    "fields": [
+      0,
+      52,
+      0,
+      69,
+      0,
+      97,
+      0,
+      23
+    ],
+    "statuses": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "counts": [
+      52,
+      69,
+      97,
+      23
+    ],
+    "total_C_checks": 241,
+    "frame_prefix_occurrences_in_native_response_window": 1,
+    "fresh_terminal_bootmonitor_return": true,
+    "isolated_frame_alone_proves_hardware_execution": false,
+    "radio_firmware_or_PCI_or_DMA_started_by_own_image": false
+  },
+  "original_recovery": {
+    "full_reset_question_confirmed": true,
+    "original_model_and_image_path_verified": true,
+    "all_six_BOOT_fields_equal_to_fresh_original_baseline": true,
+    "old_snapshot_248_MD5": "eaad5b934119c791e1b1729b8f578999",
+    "old_combined_277_MD5": "078a4e6da80ba9fcdab7ff07891724b1",
+    "new_353_MD5": "604997f2bc0b735386a324b6b48d21dd",
+    "config_txt_bytes": 0,
+    "startup_config_absent": true,
+    "original_radio_interfaces_up": [
+      0,
+      1
+    ],
+    "private_running_snapshot_bytes_before_after": 22165,
+    "private_original_snapshot_SHA256": "4931be54d765ca5ed378e697fd0b3a22f89b9734324659f33209bb0b58f8a7cb",
+    "private_post_recovery_snapshot_SHA256": "8f60570a55ec418eb42bd2c250c4c92a81433f1cac2a3e420f1c16fbe3d2fa65",
+    "both_private_files_exact_device_MD5_verified": true,
+    "only_other_difference_is_header_timestamp": true,
+    "equivalent_changed_credential_encodings": 5,
+    "Type5_same_known_value_fields": 4,
+    "Type7_equal_decoded_byte_fields": 1,
+    "credential_values_and_hash_values_exported": false,
+    "configuration_restore_merge_or_startup_write_performed": false,
+    "original_active_debug_flag_set_restored": true,
+    "specific_console_CLI_gate_off_acknowledged": true,
+    "terminal_length": 24,
+    "terminal_width": 80,
+    "user_EXEC_at_complete_recovery_phase": true,
+    "port_closed_at_complete_recovery_phase": true,
+    "original_firmware_files_overwritten": false,
+    "BOOT_environment_changed": false,
+    "all_other_configuration_command_bytes_equal": true
+  },
+  "private_evidence_digests": [
+    {
+      "role": "authorised_reload_and_preboot_config_check",
+      "SHA256": "f206b699cff3d099173d9e64c7e1ca099306966eddde2fdee8cb7cb02f3f8522"
+    },
+    {
+      "role": "native_transfer_boot_and_reset_record",
+      "SHA256": "0a645aaf3c9a79b14012b6218f79d501e967201cd2f4fecffcd53cd5886c71eb"
+    },
+    {
+      "role": "native_response_capture_file",
+      "SHA256": "39b506dfcaa0f7b097f2b11f3f2fde1d7f465fe44a64766a96a90c2036bd760b"
+    },
+    {
+      "role": "complete_original_recovery_phase",
+      "SHA256": "4a891d3439aab54adb3ae4f139c428014c1bd99aacfefffe8b1061e9bea6eadc"
+    },
+    {
+      "role": "full_configuration_semantic_comparison",
+      "SHA256": "67cab05cd93e0577e3f335960f1a8824caace50f5e06ac05de6dbec4dc4f3019"
+    },
+    {
+      "role": "six_original_BOOT_field_comparison",
+      "SHA256": "e1558bf7c7c3d379813fae677a1f1fc10ba02c71b4d01b55768b9bd8a0a45d03"
+    },
+    {
+      "role": "final_post_radio_inventory_original_state",
+      "SHA256": "0abc4a03662deb57caa0579fab53527e7665112ca7dd0ca4db1af2c0e76c2b48"
+    },
+    {
+      "role": "independent_config_semantics_procedure_and_metadata",
+      "SHA256": "8601dfd41cb751a29eaef580f186544df8c4ad5f4e0262927dfac2867a228535"
+    },
+    {
+      "role": "independent_native_basic_chain_and_opaque_hashes",
+      "SHA256": "a51eb8eef28d3ab2e143ea5cea1b6a97ae960a77f4f727cf5329d567d45bd6da"
+    }
+  ],
+  "independent_review_limits_de": "Der tatsächliche eigene 75-Byte-Frame und numerische Kette wurden unabhängig geprüft. Private Rohaufnahmen und Konfigurationen wurden von den anderen Agenten nur über Größe/Hashes gebunden. Das Vergleichsverfahren wurde mit eigenen öffentlichen Beispielen unabhängig kontrolliert; die fünf echten privaten Kennwortvergleiche führte der Hauptagent aus.",
+  "earlier_failed_automation_receipts_preserved_unchanged": true,
+  "automation_interrupted_and_recovery_verified_in_separate_phase": true,
+  "RF_parameter_changes_issued": false,
+  "physical_5900MHz_10MHz_proven": false,
+  "full_receive_preserving_TX_suppression_proven": false,
+  "actual_ITS_G5_packets_proven": 0,
+  "actual_OpenTraffic_delivery_proven": false,
+  "project_completed": false,
+  "final_after_readonly_radio_inventory": {
+    "actual_complete_original_readback": true,
+    "all6BOOTfields_equal": true,
+    "terminal24_80": true,
+    "user_EXEC": true,
+    "port_closed": true,
+    "private_receipt_SHA256": "0abc4a03662deb57caa0579fab53527e7665112ca7dd0ca4db1af2c0e76c2b48"
+  }
+}

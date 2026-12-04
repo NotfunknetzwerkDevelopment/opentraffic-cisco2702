@@ -1,0 +1,88 @@
+{
+  "work_milestone": "3.311",
+  "created_utc": "2026-11-25T22:24:33.017Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Neue OTSH-Datei-/Import-/CLI-Schnittstelle, gezielte synthetische Modelltests, Dokumente und Erhaltungsbelege. Keine Gesamtprüfung historischer Firmware.",
+  "hardware_access": false,
+  "network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_record_replay_3_311.mjs": "7d8cf423f5433d12653b8a946bea90a03bc35bdaaee32fe743093a4025f0e200",
+    "src/analysis/snapshot_record_3_311.mjs": "e603e18d4e9dd607f6a83ccd5f5ecf9e91a59a69bce5f6b53eea9cdb110dede1",
+    "src/analysis/replay_snapshot_3_311.mjs": "8f5ccd66a07dbbda154e6f37be4684757278ce741e79bc5c04998ba8904beefa",
+    "src/analysis/verify_preservation_3_311.mjs": "3fe8e74310fdbf4c3e67f237cef085e3837b352fe08921a1b62c4f74de76dae7",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "AGENTS.md": "a1aeab29bb26358bafd56d1848b1032d9628e4678378ab6c58c79f5bb55eb71b",
+    "README.md": "44e2e0c6761d73a59828db99a73f9b66b8cf53a5201867f4cc2eaa75927beb08",
+    "docs/STATUS.md": "9bab73315d26497e92cf8ffb317b3cb7031576d665fe64a160241a766b6bea35",
+    "docs/PROGRESS.md": "a7161c873f019050f45b6402b561d59a8f86871fc2c20ae2669e5e22956cc4f8",
+    "docs/OFFLINE-REPLAY.md": "a97b4cf7fcb2bdfaf246c1cfc406086bd6bc52902ebb337f278d7391c594be94"
+  },
+  "reports": {
+    "evidence/record-replay-tests-3.311.json": "2b25da4c04f42d9ccf5fd36441857e3a3325dc10c05f9a1b5df3c812e7d5e095",
+    "evidence/preservation-3.311.json": "45e9c57e59399cd430d9fbd6f7bda324f396564f514289bcd041606e5ffe99b0",
+    "evidence/status-3.311.json": "efb6809c91c03eec64a753a7feb4314001361ad9a85306dff152006ccdfb5fc9",
+    "evidence/review-corrections-3.311.json": "9c0284fb4b438951ebe10c0767abbfd5b40b7ec8ff6f7ffa122ebb7bb76452de"
+  },
+  "independent_read_only_checks": {
+    "positive_imports": 19,
+    "positive_direct_model_instruction_steps": 3007896,
+    "two_unstored_positive_fixtures_reconstructed_only_in_RAM": true,
+    "record_rejections": 21,
+    "C_rejections": 12,
+    "model_budget_rejections": 3,
+    "unverified_artifact_handle_rejections": 3,
+    "CLI_cases_repeated_without_new_file_writes": 8,
+    "CLI_new_success_file_case_repeated": false,
+    "simulated_IO_branches": [
+      "Vorzeitiges EOF",
+      "Nachträgliche Größenänderung",
+      "Symlinkablehnung vor open"
+    ],
+    "IO_simulation_changed_files": false,
+    "Windows_ADS_and_drive_relative_path_regressions_passed": true
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "scope": "LE/BE, Request/Ergebnisindexe, feste Modellpointer, private ELF-Bindung, Budget. 17 gespeicherte positive Dateien/89 eigene Kontrollen und vier lesende CLI-Aufrufe."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "scope": "Begrenzte Lektüre, unabhängige Kopien, neue RO/RW-Bereiche, Statusgate und private Artefaktbindung; echter alter ELF-Gegenversuch nach Korrektur abgewiesen."
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "scope": "16 Matrixfixtures unabhängig byteweise nachgerechnet; Schema, CRC/Digests, relative Offsets und BTP-Portfelder, finale Dokumente und Zählung."
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "scope": "17 gespeicherte positive Records, gezielter Quellenlabelwechsel und Deklarationsprüfungen; finale Dokumente ohne RF-/Capture-/Takt-/MTUüberdehnung."
+    }
+  ],
+  "independent_preservation": {
+    "base_3_300": 256,
+    "work_3_310_current_immutable": 24,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "resolved_findings": [
+    "Windows-Doppelpunkt-/Laufwerkpfade vor Datei-I/O abweisen.",
+    "Exportierte Importgrenze ausschließlich an private verifizierte ELF-Handles binden."
+  ],
+  "correction_evidence": "evidence/review-corrections-3.311.json",
+  "open_concrete_findings": [],
+  "limits": [
+    "Eigene synthetische Testrecords und eigenes PPC-Ganzzahlmodell, keine neue native C-/AP-Ausführung.",
+    "Quellenlabel, Software-FCS und Digests beweisen keine Herkunft, Frische, Live-Lease oder RF-Funktion.",
+    "Drei I/O-Fehlerzweige unabhängig im RAM simuliert; keine vollständige Prüfung konkurrierender Dateimutationen oder aller Pfadrennen.",
+    "Der schreibende CLI-Erfolgsfall wurde im Hauptlauf geprüft, nicht vom lesenden Reviewer wiederholt.",
+    "60 Gesamtcheckpoints bleiben erhalten; dies ist ausschließlich ein zusätzlicher Git-Meilenstein."
+  ]
+}

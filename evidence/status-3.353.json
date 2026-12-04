@@ -1,0 +1,62 @@
+{
+  "work_milestone": "3.353",
+  "created_utc": "2026-12-03T06:06:01.773Z",
+  "project_completed": false,
+  "installable_working_receiver": false,
+  "installable_format_diagnostic_image": true,
+  "software_C_checks_each": {
+    "LPV350": 69,
+    "point351": 97,
+    "MPDU352": 23
+  },
+  "native_packet_to_point_component": "nf_its_g5_otv2_json",
+  "current_canonical_DIAG_report": "evidence/pipeline-diag-abi-final.3.353.json",
+  "diagnostic_image": {
+    "path": "firmware/notfunk-pipeline-diag-3.353.mzip",
+    "bytes": 20480,
+    "sha256": "dcce8cd98821f7a98ebf4454f18d5b4d0224f625286fd85b7a006b65c2c81975"
+  },
+  "diagnostic_image_MD5": "604997f2bc0b735386a324b6b48d21dd",
+  "diagnostic_synthetic_checks": 241,
+  "diagnostic_boot_model_cases": 9,
+  "diagnostic_model_steps_normal": 422626,
+  "diagnostic_observed_stack_bytes": 2224,
+  "diagnostic_memory_extent": 110592,
+  "hardware_authorization": {
+    "COM15": true,
+    "transfer": true,
+    "reboot": true,
+    "all_AP_hardware_changes": true
+  },
+  "hardware_access": true,
+  "COM15_access": true,
+  "serial_ports_closed": true,
+  "console_attempts": 3,
+  "IOS_queries_completed": 0,
+  "current_original_state_freshly_verified": false,
+  "firmware_transfer": false,
+  "AP_reboot": false,
+  "new_native_AP_execution": false,
+  "last_actual_native_DIAG_milestone": "3.298",
+  "last_complete_original_recovery": "3.299b",
+  "passive_TX_suppression_proven": false,
+  "physical_5900MHz_10MHz_proven": false,
+  "live_RX_cache_DMA_lease_proven": false,
+  "actual_Cisco_ITS_G5_packets_proven": 0,
+  "actual_OpenTraffic_delivery_proven": false,
+  "OpenTraffic_source_contract_confirmed": true,
+  "live_OpenTraffic_endpoint_verified": false,
+  "public_reference_opaque_LPV_calls": 10,
+  "public_reference_points_emitted": 0,
+  "preserved_checkpoints": 60,
+  "preserved_exports": 256,
+  "reviewed_private_upload_authorized": true,
+  "personal_participation_requested": "Console activation at9600baud8N1no flow control; terminal closed afterwards; no credentials in chat",
+  "remaining": [
+    "Usable authenticated console and fresh original-state backup/BOOT/image identity",
+    "Native DIAG boot and documented original recovery",
+    "Live complete MPDU provider with stable ownership and cache/DMA visibility",
+    "Receive-preserving full TX/ACK/CTS/beacon suppression and suitable HF test setup",
+    "Physical5900MHz10MHz reception of real ITS-G5 and delivery to verified running Reporter instance"
+  ]
+}

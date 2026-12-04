@@ -1,0 +1,13 @@
+{
+  "component": "own Windows test harness serialization only",
+  "before_sha256": "d467ea2bd5c412b43b703fa41d4b27e4214a639549d930830b387474b5ea4d9b",
+  "after_sha256": "107fcffc9344c20502e2de1d7df36b6506cabe4bb70e89e8958543986198670d",
+  "finding": "C JSON used G_SP while independent JS oracle required SP; native ARM decoder and ABI were not changed",
+  "independent_reviewers": [
+    "model_test_review",
+    "marvell_radio_review"
+  ],
+  "first_failure_preserved": true,
+  "production_ARM_ELF_changed": false,
+  "hardware_access": false
+}

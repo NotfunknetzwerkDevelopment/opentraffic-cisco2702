@@ -1,0 +1,80 @@
+{
+  "work_milestone": "3.330",
+  "created_utc": "2026-11-26T18:01:07.772Z",
+  "read_only_delegation": true,
+  "open_findings": [],
+  "final_report": {
+    "path": "evidence/radio-chain-final-3.330.json",
+    "bytes": 127390,
+    "sha256": "5e2da560e8c6d0989505e6c08aa1ead0955907093c25e90ae2d9f242eb9c287d"
+  },
+  "fresh_preservation": {
+    "path": "evidence/preservation-3.330.json",
+    "bytes": 49837,
+    "sha256": "030bdcf684846edb3010ac65e8630df60c6c68887ae73921bc48c6a859f094d5"
+  },
+  "topic_document": {
+    "path": "docs/RADIO-CHAIN.md",
+    "bytes": 7110,
+    "sha256": "6c1d774d670707c506041226e492b7d767ac4e2252377ecbd244211d55aa23c8"
+  },
+  "reviewers": [
+    {
+      "agent": "ppc_ios",
+      "result": "passed",
+      "original_ranges_verified": 5,
+      "anchors_verified": 16,
+      "source_bindings_verified": 8,
+      "helper_entries_verified": 162,
+      "additional_model_run": false
+    },
+    {
+      "agent": "marvell_rf",
+      "result": "passed",
+      "full_model_repeat": {
+        "cases": 43,
+        "assertions": 423,
+        "ARM_steps": 14319
+      },
+      "original_builder_roles_and_scope_checked": true
+    },
+    {
+      "agent": "rx_lifetime",
+      "result": "passed",
+      "full_model_repeat": {
+        "cases": 43,
+        "assertions": 423,
+        "ARM_steps": 14319
+      },
+      "external_store_and_whole_memory_oracles_checked": true
+    },
+    {
+      "agent": "its_opentraffic",
+      "result": "passed",
+      "source_bindings_verified": 8,
+      "derived_counts_and_integration_scope_checked": true,
+      "additional_model_run": false
+    },
+    {
+      "agent": "independent_qa",
+      "result": "passed",
+      "full_model_repeat": {
+        "cases": 43,
+        "assertions": 423,
+        "ARM_steps": 14319
+      },
+      "all_case_results_and_model_metadata_equal": true,
+      "fresh_preservation_equals_verifier": true,
+      "only_current_doc_hash_metadata_differs_from_main_report": 120,
+      "initial_source_and_failure_hashes_verified": true
+    }
+  ],
+  "limits": [
+    "Repeated runs use the same own bounded model and published vectors; no separate CPU architecture proof.",
+    "Builder ranges static only; T/G/Head remain explicit fixtures.",
+    "Handoffs start fresh CPU contexts after truncated original runs; no original logger/function return or continuous native call sequence.",
+    "RF, physical units, sample clock, DMA, live ownership and hardware remain unproven."
+  ],
+  "hardware_access": false,
+  "network_access": false
+}

@@ -1,0 +1,2811 @@
+{
+  "ok": true,
+  "work_milestone": "3.335",
+  "created_utc": "2026-12-02T13:32:55.269Z",
+  "original_PPC_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "source_sha256": {
+    "src/analysis/check_sniffer_headroom_3_335.mjs": "cb320d6b3e432089e7a7eac88f1ac0d261627692445da36974b68d1c12a743f1",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/ppc32_isel_3_275.mjs": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54"
+  },
+  "ranges": {
+    "headroom": [
+      3139228,
+      3139468,
+      "d93234cdf131b2fbb6fe71c471bd857bad46c65a519bef56d8c1f893b10bb811"
+    ],
+    "ng_header_prefix": [
+      10391636,
+      10391696,
+      "fb094a8bde160f12c8ca8cdcad8d21f9cd44ce0d069986138ec908a330919ae1"
+    ],
+    "capture_flags": [
+      10392172,
+      10392244,
+      "5b7883f9e070e9a4bb700e87ca7da1ed57b7d0743ac816eae18024c30f856a49"
+    ],
+    "decrypt_branch": [
+      10392416,
+      10392428,
+      "20a97dbee8a40217559fdb2a747328bb633456db8df12c8d27b45b8e544c3e82"
+    ]
+  },
+  "anchors": [
+    {
+      "FILE": 3139272,
+      "word": 2172583972
+    },
+    {
+      "FILE": 3139276,
+      "word": 2149515296
+    },
+    {
+      "FILE": 3139284,
+      "word": 2139105280
+    },
+    {
+      "FILE": 3139288,
+      "word": 1086062732
+    },
+    {
+      "FILE": 3139320,
+      "word": 1207970845
+    },
+    {
+      "FILE": 3139432,
+      "word": 2145647480
+    },
+    {
+      "FILE": 3139464,
+      "word": 1317011488
+    },
+    {
+      "FILE": 10391644,
+      "word": 1025507583
+    },
+    {
+      "FILE": 10391648,
+      "word": 1630120909
+    },
+    {
+      "FILE": 10391652,
+      "word": 941293623
+    },
+    {
+      "FILE": 10391660,
+      "word": 1006436297
+    },
+    {
+      "FILE": 10391664,
+      "word": 939524098
+    },
+    {
+      "FILE": 10391672,
+      "word": 2436693961
+    },
+    {
+      "FILE": 10391680,
+      "word": 2552168452
+    },
+    {
+      "FILE": 10391684,
+      "word": 939524102
+    },
+    {
+      "FILE": 10391688,
+      "word": 2436825093
+    },
+    {
+      "FILE": 10391692,
+      "word": 2417950729
+    }
+  ],
+  "cases": [
+    {
+      "name": "364/363/64/1/24/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 363,
+      "available_signed32": 363,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499179,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499203,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "364/363/64/1/32/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 363,
+      "available_signed32": 363,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499179,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499211,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "364/363/64/2/24/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 363,
+      "available_signed32": 363,
+      "requested_length": 64,
+      "initial_reference": 2,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499179,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499203,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "364/363/64/2/32/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 363,
+      "available_signed32": 363,
+      "requested_length": 64,
+      "initial_reference": 2,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499179,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499211,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "364/363/1500/1/24/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 363,
+      "available_signed32": 363,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499179,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499203,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "364/363/1500/1/32/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 363,
+      "available_signed32": 363,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499179,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499211,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "364/363/1500/2/24/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 363,
+      "available_signed32": 363,
+      "requested_length": 1500,
+      "initial_reference": 2,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499179,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499203,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "364/363/1500/2/32/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 363,
+      "available_signed32": 363,
+      "requested_length": 1500,
+      "initial_reference": 2,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499179,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499211,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "364/364/64/1/24/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 364,
+      "available_signed32": 364,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499180,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/364/64/1/32/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 364,
+      "available_signed32": 364,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499180,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/364/64/2/24/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 364,
+      "available_signed32": 364,
+      "requested_length": 64,
+      "initial_reference": 2,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499180,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/364/64/2/32/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 364,
+      "available_signed32": 364,
+      "requested_length": 64,
+      "initial_reference": 2,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499180,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/364/1500/1/24/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 364,
+      "available_signed32": 364,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499180,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/364/1500/1/32/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 364,
+      "available_signed32": 364,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499180,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/364/1500/2/24/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 364,
+      "available_signed32": 364,
+      "requested_length": 1500,
+      "initial_reference": 2,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499180,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/364/1500/2/32/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 364,
+      "available_signed32": 364,
+      "requested_length": 1500,
+      "initial_reference": 2,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499180,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/365/64/1/24/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 365,
+      "available_signed32": 365,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499181,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/365/64/1/32/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 365,
+      "available_signed32": 365,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499181,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/365/64/2/24/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 365,
+      "available_signed32": 365,
+      "requested_length": 64,
+      "initial_reference": 2,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499181,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/365/64/2/32/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 365,
+      "available_signed32": 365,
+      "requested_length": 64,
+      "initial_reference": 2,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499181,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/365/1500/1/24/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 365,
+      "available_signed32": 365,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499181,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/365/1500/1/32/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 365,
+      "available_signed32": 365,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499181,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/365/1500/2/24/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 365,
+      "available_signed32": 365,
+      "requested_length": 1500,
+      "initial_reference": 2,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499181,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/365/1500/2/32/false/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 365,
+      "available_signed32": 365,
+      "requested_length": 1500,
+      "initial_reference": 2,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499181,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/398/64/1/24/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 398,
+      "available_signed32": 398,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499214,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499238,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "399/398/64/1/32/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 398,
+      "available_signed32": 398,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499214,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499246,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "399/398/64/2/24/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 398,
+      "available_signed32": 398,
+      "requested_length": 64,
+      "initial_reference": 2,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499214,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499238,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "399/398/64/2/32/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 398,
+      "available_signed32": 398,
+      "requested_length": 64,
+      "initial_reference": 2,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499214,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499246,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "399/398/1500/1/24/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 398,
+      "available_signed32": 398,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499214,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499238,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "399/398/1500/1/32/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 398,
+      "available_signed32": 398,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499214,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499246,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "399/398/1500/2/24/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 398,
+      "available_signed32": 398,
+      "requested_length": 1500,
+      "initial_reference": 2,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499214,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499238,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "399/398/1500/2/32/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 398,
+      "available_signed32": 398,
+      "requested_length": 1500,
+      "initial_reference": 2,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499214,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694499246,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "399/399/64/1/24/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 399,
+      "available_signed32": 399,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499215,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/399/64/1/32/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 399,
+      "available_signed32": 399,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499215,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/399/64/2/24/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 399,
+      "available_signed32": 399,
+      "requested_length": 64,
+      "initial_reference": 2,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499215,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/399/64/2/32/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 399,
+      "available_signed32": 399,
+      "requested_length": 64,
+      "initial_reference": 2,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499215,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/399/1500/1/24/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 399,
+      "available_signed32": 399,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499215,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/399/1500/1/32/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 399,
+      "available_signed32": 399,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499215,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/399/1500/2/24/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 399,
+      "available_signed32": 399,
+      "requested_length": 1500,
+      "initial_reference": 2,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499215,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/399/1500/2/32/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 399,
+      "available_signed32": 399,
+      "requested_length": 1500,
+      "initial_reference": 2,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499215,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/400/64/1/24/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 400,
+      "available_signed32": 400,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499216,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/400/64/1/32/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 400,
+      "available_signed32": 400,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499216,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/400/64/2/24/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 400,
+      "available_signed32": 400,
+      "requested_length": 64,
+      "initial_reference": 2,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499216,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/400/64/2/32/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 400,
+      "available_signed32": 400,
+      "requested_length": 64,
+      "initial_reference": 2,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499216,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/400/1500/1/24/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 400,
+      "available_signed32": 400,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499216,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/400/1500/1/32/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 400,
+      "available_signed32": 400,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499216,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/400/1500/2/24/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 400,
+      "available_signed32": 400,
+      "requested_length": 1500,
+      "initial_reference": 2,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499216,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/400/1500/2/32/false/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 400,
+      "available_signed32": 400,
+      "requested_length": 1500,
+      "initial_reference": 2,
+      "P34_minus_P24": 32,
+      "null_input": false,
+      "numeric_control": false,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694499216,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/0/64/1/24/true/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 0,
+      "available_signed32": 0,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": true,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 0,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 21,
+      "packet_reads": []
+    },
+    {
+      "name": "364/0/1500/1/24/true/false",
+      "requested_headroom": 364,
+      "available_unsigned32": 0,
+      "available_signed32": 0,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": true,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 0,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 21,
+      "packet_reads": []
+    },
+    {
+      "name": "399/0/64/1/24/true/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 0,
+      "available_signed32": 0,
+      "requested_length": 64,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": true,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 0,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 21,
+      "packet_reads": []
+    },
+    {
+      "name": "399/0/1500/1/24/true/false",
+      "requested_headroom": 399,
+      "available_unsigned32": 0,
+      "available_signed32": 0,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": true,
+      "numeric_control": false,
+      "same_P_returned": false,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 0,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 21,
+      "packet_reads": []
+    },
+    {
+      "name": "364/2147483647/1500/1/24/false/true",
+      "requested_headroom": 364,
+      "available_unsigned32": 2147483647,
+      "available_signed32": 2147483647,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": true,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 3841982463,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "364/2147483648/1500/1/24/false/true",
+      "requested_headroom": 364,
+      "available_unsigned32": 2147483648,
+      "available_signed32": -2147483648,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": true,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 3841982464,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 3841982488,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "364/4294967295/1500/1/24/false/true",
+      "requested_headroom": 364,
+      "available_unsigned32": 4294967295,
+      "available_signed32": -1,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": true,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694498815,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694498839,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "399/2147483647/1500/1/24/false/true",
+      "requested_headroom": 399,
+      "available_unsigned32": 2147483647,
+      "available_signed32": 2147483647,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": true,
+      "same_P_returned": true,
+      "allocation_entry_reached": false,
+      "stop_FILE": null,
+      "returned_P": 1610612736,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 26,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 3841982463,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        }
+      ]
+    },
+    {
+      "name": "399/2147483648/1500/1/24/false/true",
+      "requested_headroom": 399,
+      "available_unsigned32": 2147483648,
+      "available_signed32": -2147483648,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": true,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 3841982464,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 3841982488,
+          "FILE": 3139292
+        }
+      ]
+    },
+    {
+      "name": "399/4294967295/1500/1/24/false/true",
+      "requested_headroom": 399,
+      "available_unsigned32": 4294967295,
+      "available_signed32": -1,
+      "requested_length": 1500,
+      "initial_reference": 1,
+      "P34_minus_P24": 24,
+      "null_input": false,
+      "numeric_control": true,
+      "same_P_returned": false,
+      "allocation_entry_reached": true,
+      "stop_FILE": 3150612,
+      "returned_P": null,
+      "allocator_first_instruction_executed": false,
+      "packet_body_mapped": false,
+      "exclusive_copy_proven": false,
+      "steps": 24,
+      "packet_reads": [
+        {
+          "op": "r",
+          "a": 1610612772,
+          "n": 4,
+          "v": 1694498815,
+          "FILE": 3139272
+        },
+        {
+          "op": "r",
+          "a": 1610612768,
+          "n": 4,
+          "v": 1694498816,
+          "FILE": 3139276
+        },
+        {
+          "op": "r",
+          "a": 1610612788,
+          "n": 4,
+          "v": 1694498839,
+          "FILE": 3139292
+        }
+      ]
+    }
+  ],
+  "capture_flag_cases": [
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 0,
+      "metadata_8": 0,
+      "metadata_C": 0,
+      "flags": 1,
+      "status": 0,
+      "steps": 15,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 0,
+      "metadata_8": 0,
+      "metadata_C": 4,
+      "flags": 1,
+      "status": 64,
+      "steps": 16,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 0,
+      "metadata_8": 1,
+      "metadata_C": 0,
+      "flags": 1,
+      "status": 8,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 0,
+      "metadata_8": 1,
+      "metadata_C": 4,
+      "flags": 1,
+      "status": 72,
+      "steps": 19,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 0,
+      "metadata_8": 2,
+      "metadata_C": 0,
+      "flags": 3,
+      "status": 0,
+      "steps": 17,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 0,
+      "metadata_8": 2,
+      "metadata_C": 4,
+      "flags": 3,
+      "status": 64,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 0,
+      "metadata_8": 3,
+      "metadata_C": 0,
+      "flags": 3,
+      "status": 0,
+      "steps": 17,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 0,
+      "metadata_8": 3,
+      "metadata_C": 4,
+      "flags": 3,
+      "status": 64,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 64,
+      "metadata_8": 0,
+      "metadata_C": 0,
+      "flags": 1,
+      "status": 4,
+      "steps": 15,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 64,
+      "metadata_8": 0,
+      "metadata_C": 4,
+      "flags": 1,
+      "status": 68,
+      "steps": 16,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 64,
+      "metadata_8": 1,
+      "metadata_C": 0,
+      "flags": 1,
+      "status": 12,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 64,
+      "metadata_8": 1,
+      "metadata_C": 4,
+      "flags": 1,
+      "status": 76,
+      "steps": 19,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 64,
+      "metadata_8": 2,
+      "metadata_C": 0,
+      "flags": 3,
+      "status": 4,
+      "steps": 17,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 64,
+      "metadata_8": 2,
+      "metadata_C": 4,
+      "flags": 3,
+      "status": 68,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 64,
+      "metadata_8": 3,
+      "metadata_C": 0,
+      "flags": 3,
+      "status": 4,
+      "steps": 17,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 4,
+      "second_FC_byte": 64,
+      "metadata_8": 3,
+      "metadata_C": 4,
+      "flags": 3,
+      "status": 68,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 0,
+      "metadata_8": 0,
+      "metadata_C": 0,
+      "flags": 0,
+      "status": 0,
+      "steps": 15,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 0,
+      "metadata_8": 0,
+      "metadata_C": 4,
+      "flags": 0,
+      "status": 64,
+      "steps": 16,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 0,
+      "metadata_8": 1,
+      "metadata_C": 0,
+      "flags": 0,
+      "status": 8,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 0,
+      "metadata_8": 1,
+      "metadata_C": 4,
+      "flags": 0,
+      "status": 72,
+      "steps": 19,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 0,
+      "metadata_8": 2,
+      "metadata_C": 0,
+      "flags": 2,
+      "status": 0,
+      "steps": 17,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 0,
+      "metadata_8": 2,
+      "metadata_C": 4,
+      "flags": 2,
+      "status": 64,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 0,
+      "metadata_8": 3,
+      "metadata_C": 0,
+      "flags": 2,
+      "status": 0,
+      "steps": 17,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 0,
+      "metadata_8": 3,
+      "metadata_C": 4,
+      "flags": 2,
+      "status": 64,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 64,
+      "metadata_8": 0,
+      "metadata_C": 0,
+      "flags": 0,
+      "status": 4,
+      "steps": 15,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 64,
+      "metadata_8": 0,
+      "metadata_C": 4,
+      "flags": 0,
+      "status": 68,
+      "steps": 16,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 64,
+      "metadata_8": 1,
+      "metadata_C": 0,
+      "flags": 0,
+      "status": 12,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 64,
+      "metadata_8": 1,
+      "metadata_C": 4,
+      "flags": 0,
+      "status": 76,
+      "steps": 19,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 64,
+      "metadata_8": 2,
+      "metadata_C": 0,
+      "flags": 2,
+      "status": 4,
+      "steps": 17,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 64,
+      "metadata_8": 2,
+      "metadata_C": 4,
+      "flags": 2,
+      "status": 68,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 64,
+      "metadata_8": 3,
+      "metadata_C": 0,
+      "flags": 2,
+      "status": 4,
+      "steps": 17,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 8,
+      "second_FC_byte": 64,
+      "metadata_8": 3,
+      "metadata_C": 4,
+      "flags": 2,
+      "status": 68,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 0,
+      "metadata_8": 0,
+      "metadata_C": 0,
+      "flags": 0,
+      "status": 0,
+      "steps": 15,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 0,
+      "metadata_8": 0,
+      "metadata_C": 4,
+      "flags": 0,
+      "status": 64,
+      "steps": 16,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 0,
+      "metadata_8": 1,
+      "metadata_C": 0,
+      "flags": 0,
+      "status": 8,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 0,
+      "metadata_8": 1,
+      "metadata_C": 4,
+      "flags": 0,
+      "status": 72,
+      "steps": 19,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 0,
+      "metadata_8": 2,
+      "metadata_C": 0,
+      "flags": 2,
+      "status": 0,
+      "steps": 17,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 0,
+      "metadata_8": 2,
+      "metadata_C": 4,
+      "flags": 2,
+      "status": 64,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 0,
+      "metadata_8": 3,
+      "metadata_C": 0,
+      "flags": 2,
+      "status": 0,
+      "steps": 17,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 0,
+      "metadata_8": 3,
+      "metadata_C": 4,
+      "flags": 2,
+      "status": 64,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 64,
+      "metadata_8": 0,
+      "metadata_C": 0,
+      "flags": 0,
+      "status": 4,
+      "steps": 15,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 64,
+      "metadata_8": 0,
+      "metadata_C": 4,
+      "flags": 0,
+      "status": 68,
+      "steps": 16,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 64,
+      "metadata_8": 1,
+      "metadata_C": 0,
+      "flags": 0,
+      "status": 12,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 64,
+      "metadata_8": 1,
+      "metadata_C": 4,
+      "flags": 0,
+      "status": 76,
+      "steps": 19,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 64,
+      "metadata_8": 2,
+      "metadata_C": 0,
+      "flags": 2,
+      "status": 4,
+      "steps": 17,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 64,
+      "metadata_8": 2,
+      "metadata_C": 4,
+      "flags": 2,
+      "status": 68,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 64,
+      "metadata_8": 3,
+      "metadata_C": 0,
+      "flags": 2,
+      "status": 4,
+      "steps": 17,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    },
+    {
+      "first_FC_byte": 136,
+      "second_FC_byte": 64,
+      "metadata_8": 3,
+      "metadata_C": 4,
+      "flags": 2,
+      "status": 68,
+      "steps": 18,
+      "body_mapped": false,
+      "FCS_calculated_or_validated": false,
+      "whole_header_or_frame_validity_proven": false
+    }
+  ],
+  "assertions": 656,
+  "original_model_steps": 2276,
+  "static_NG_header_prefix": {
+    "magic": 16755661,
+    "version": 2,
+    "header_bytes": 55,
+    "type": 6,
+    "executed_in_this_model": false
+  },
+  "hardware_access": false,
+  "network_access": false,
+  "limits": [
+    "Eigene P-/Stack-/Metadatenzahlen; Body und echte DMAquelle ungemappt.",
+    "2FE69C garantiert nicht allgemein ein neues Paket: Bei ausreichendem signiert verglichenem Headroom wird dasselbe P tatsaechlich zurueckgegeben.",
+    "Unzureichender Headroom endet nach echtem BL vor erster Allokatorinstruktion301314. Keine Allokations-/Kopier-/Freigaberueckkehr erfunden.",
+    "Referenz1/2 werden unveraendert vorgegeben und in diesem Teilpfad nicht gelesen; daraus entsteht keine Besitz- oder Konkurrenzgarantie.",
+    "NG-Praefix nur statisch gebunden. Der separate Flagblock schreibt lediglich Capturemetadaten, ohne FCS-Berechnung. Formatkonvention, Raw-MPDU-/FCS-Provenienz und realer Sniffermodus sind getrennte Fragen."
+  ]
+}

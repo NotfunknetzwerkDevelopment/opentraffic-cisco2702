@@ -1,0 +1,82 @@
+{
+  "work_milestone": "3.338",
+  "component": "bounded PCAPNG-to-MQTT relay partial-block deadline composition",
+  "language": "de",
+  "historical_problem": "Der unveraenderte337Decoder wurde bei einem unvollstaendigen Block nach seiner first-byte-Frist korrekt fatal und gab seinen Puffer frei. Der338Relay wartete jedoch weiterhin auf iterator.next(), wenn die Quelle legitimerweise keine weiteren Bytes lieferte. Erst ein spaeterer Abort loeste diesen Await und verdeckte die zuvor entstandene Decoderursache im Relay-Ergebnis.",
+  "discovery": "Unabhaengiger Integrationsreview durch Root; im zusaetzlichen statischen Modell-QA-Review bestaetigt. Die bisherige135444-Assertion-Suite pruefte diesen wartenden Quellpfad noch nicht.",
+  "preserved_before_correction": [
+    {
+      "path": "evidence/pcapng-mqtt-relay-source-before-deadline.3.338.txt",
+      "bytes": 11521,
+      "sha256": "12474b8e670c7829bfc2796d1cb40d55691fdf295e8714e1200b2404fdaafcbc"
+    },
+    {
+      "path": "evidence/pcapng-mqtt-relay-test-before-deadline.3.338.txt",
+      "bytes": 22823,
+      "sha256": "7390b666da7a17c22b44cc197921df9f11c3dbacda8095e6f31877ed9f3e0550"
+    },
+    {
+      "path": "evidence/pcapng-mqtt-relay-before-deadline.3.338.json",
+      "bytes": 31205,
+      "sha256": "8859900350409e053811e5341c3d7aa8c16c7c229b0d8d43e80da8adbfa5d909",
+      "scope": "Frischer135444-Assertions-/21-Faelle-Lauf des bytegleich gesicherten Vorstands, vor der Quellkorrektur erzeugt. Fruehere eigene Laeufe und der unabhaengige QA-Lauf nutzten '-' und erzeugten keinen Dateibeleg. Dieser Bericht wird unveraendert bewahrt."
+    }
+  ],
+  "correction": [
+    "Ausschliesslich338 wurde erweitert;333Reader,336Publisher und337Decoder bleiben bytegleich.",
+    "partialTimeoutMs ist eine Plain-Data-Option mit10..60000ms und Default10000ms. Sie wird vor dem ersten await gesichert und an337 uebergeben.",
+    "Eine12Byte-Grenzbuchhaltung stoppt die338-Zufuhr an den jeweils von337 bereits akzeptierten Blockgrenzen. Sie validiert keine eigene abweichende PCAPNG-Semantik.",
+    "Ein Monitor startet nach der ersten maximal12Byte langen Headerfuetterung eines Blocks, minimal nach337s eigentlichem first-byte-Start. Innerhalb desselben Blocks wird er nicht erneuert. Vollstaendiger Blockabschluss loescht ihn; ein neuer Partialblock im selben Quellchunk bekommt seinen eigenen Monitor.",
+    "Ein wartendes iterator.next() wird gegen den festen Monitortermin und optionalen Abort geraced, ohne Polling. Ablauf und bereits fataler337Zustand werden ueber push(empty) als urspruenglicher337Fehler propagiert.",
+    "Vor jedem Quellenpull und Batch sowie nach jedem abgeschlossenen Output wird337Fatal vor einem moeglichen Abort geprueft. Ein vollstaendiger Block ohne Partial hat weiterhin keine allgemeine Source-Idlefrist.",
+    "Ein Eventloop-Yield nach Batches und nach jedem Quellchunk inklusive Leerchunk verhindert Microtask-Starvation bei sofort bereiten vertrauenswuerdigen Quellen.",
+    "Timer und Abortlistener des Quell-Race werden bei jedem Ausgang entfernt. Iterator-Cleanup bleibt auf1s begrenzt; unkooperativer Quellcode wird nicht sandboxed."
+  ],
+  "corrected_artifacts": [
+    {
+      "path": "src/bridge/pcapng_mqtt_relay.mjs",
+      "bytes": 13918,
+      "sha256": "d284f2429b6cdff27222dec68a3d58bf8f5e2743f35d8bada966e1b1b462abdf"
+    },
+    {
+      "path": "src/analysis/check_pcapng_mqtt_relay_3_338.mjs",
+      "bytes": 27915,
+      "sha256": "c81bddc41e8e525ecea57ff24b9070cc4b3dfd73165d80528ed7014d88d5b940"
+    },
+    {
+      "path": "evidence/pcapng-mqtt-relay-final.3.338.json",
+      "bytes": 39987,
+      "sha256": "2086fc3cda47a4fe89d55ad70e1842e543815314aadd5a457bd91116c9198d8d"
+    }
+  ],
+  "fresh_corrected_run": {
+    "assertions": 135461,
+    "cases": 28,
+    "actual_local_TLS_long_stream_bytes": 18102060,
+    "actual_local_MQTT_long_stream_frames": 133665,
+    "test_bind_host": "127.0.0.1",
+    "public_broker_connections": 0
+  },
+  "targeted_regressions": [
+    "Partialdeadline mit ausstehendem next() ohne Abort",
+    "Unverlaengerte first-byte-Frist trotz spaeterer Kleinstchunks",
+    "Vorherigen Partialblock abschliessen und neuen Partialblock im selben Chunk beginnen",
+    "Vollstaendiger60ByteHeader bleibt ohne Source-Idlefrist wartbar",
+    "Partialfatal waehrend bereits laufender begrenzter336Ausgabe; abgeschlossener Batch bleibt gezaehlt, kein weiterer Pull",
+    "Timer-Abort erreicht endlose sofort bereite Quellen mit leeren oder vollstaendigen Framechunks"
+  ],
+  "independent_QA_report_received": {
+    "agent": "/root/model_test_review",
+    "historical_full_run": "135444Assertions/21Faelle und18.102.060Byte/133.665Loopbackframes vor Korrektur bestanden; Bindungen bestaetigt, kein Dateibeleg geschrieben.",
+    "corrected_targeted_review": "12eigene Assertions zu Deadline/Fairness/ungueltigen Optionen/gemischten BE-LE-Sektionen bestanden; dichter3273Einbyteframe-/65520Byte-Fall mit HWM1638Frames/8Batches/keinNetz bestanden; aktuelle Hashes und bytegleiche333/336/337Imports bestaetigt.",
+    "open_findings": 0,
+    "scope": "Tatsaechliche direkt berichtete Agentenpruefung, kein nachtraeglich erfundener eigener Vollwiederholungslauf."
+  },
+  "limits": [
+    "Die unveraenderte336API kann eine bereits laufende TLS-Sitzung nicht sofort abbrechen. Sie darf ihren begrenzten Batch abschliessen oder ihr vorhandenes Zeitlimit erreichen; erst danach kann338 diese Ausgabewarteposition verlassen.",
+    "frames_write_completed und der completed_output_sequence-Hash erfassen vollstaendig abgeschlossene Batches. Bereits geschriebene Prefixe eines gescheiterten Batches stehen ausschliesslich in publisher_partial_progress. dropped_unflushed_frames bedeutet nicht, dass nie Bytes dieser Frames geschrieben wurden.",
+    "QoS0-Schreibabschluss ist keine Brokerzustellbestaetigung. Spaetere Fehler koennen vorherige Ausgaben nicht zuruecknehmen.",
+    "Keine Echtzeitgarantie fuer JavaScript-Timer; keine allgemeine Quellcode-Sandbox oder garantierte Beendigung beliebigen Produzentencodes.",
+    "Kein UART-/TCP-Ingestadapter, kein COM-/AP-/RF-Zugriff, keine OpenTrafficMap-Zielbestaetigung und keine Hardwareempfangs- oder Zustellbehauptung."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "work_milestone": "3.326",
+  "created_utc": "2026-11-26T16:54:51.021Z",
+  "original_ARM_sha256": "961bf05fc0e599bcd61022fd598ed7121b40b7c3fa363fa094b720346e759a89",
+  "static_only": true,
+  "hardware_access": false,
+  "code_fragments_executed": false,
+  "range_hash_assertions": 10,
+  "ranges": [
+    {
+      "name": "producer",
+      "start": 3540284128,
+      "end_exclusive": 3540284208,
+      "sha256": "e98859d3f83dc0eaf784799eb55942721bd5fef79e77a944f3a995e8413cda5d"
+    },
+    {
+      "name": "copy_arguments",
+      "start": 3540284624,
+      "end_exclusive": 3540284652,
+      "sha256": "53abf6e260627e24cf2a99fa5aaba20946327ec0ca000190863b8aa2d0ed561e"
+    },
+    {
+      "name": "dispatcher_source",
+      "start": 3540271172,
+      "end_exclusive": 3540271192,
+      "sha256": "649aa69bd998b32b7e86caef4223594ef93cf088f24bb0ca0aa70fe78cd59b8b"
+    },
+    {
+      "name": "dispatcher_call",
+      "start": 3540271300,
+      "end_exclusive": 3540271444,
+      "sha256": "f762617c2c9d4325869798802978e6ceaf9fa53c5608e208caaf82a372583454"
+    },
+    {
+      "name": "wrapper_before_allocator",
+      "start": 3540107000,
+      "end_exclusive": 3540107048,
+      "sha256": "4dc332c9e184d7cea21e5ff29e304b2ffb84386a2a05584a7d69168d2f94f598"
+    },
+    {
+      "name": "wrapper_after_allocator",
+      "start": 3540107048,
+      "end_exclusive": 3540107104,
+      "sha256": "5b7ef64d664a828d3dba4d4c7022692e94a7b454788d66ddcb16587ab4d205ae"
+    },
+    {
+      "name": "wrapper_callback",
+      "start": 3540107148,
+      "end_exclusive": 3540107180,
+      "sha256": "e7df29da21f68eb937eeddc69fad87e3cad77a3c5ce06c7473335c4b5d3fccb1"
+    },
+    {
+      "name": "callback_registration",
+      "start": 3540270908,
+      "end_exclusive": 3540270928,
+      "sha256": "7362d319e5a4f6535a39b185d15888deb62b45ad596acacb2d3411205c03fa49"
+    },
+    {
+      "name": "callback_context",
+      "start": 3540268464,
+      "end_exclusive": 3540268500,
+      "sha256": "7c19816c9bf9fb562e8f697f744a18cad871339562e31f8e8bc264a07bab8c5e"
+    },
+    {
+      "name": "copy_body",
+      "start": 3506456252,
+      "end_exclusive": 3506456448,
+      "sha256": "59dba79738e976ce57e3640addbd2cc5af22e08f1f26de53c1a90b120f716046"
+    }
+  ],
+  "observations_de": [
+    "Producer bildet Dwellrecord X aus Context C und Breitenquelle B: X+30=C, X+C=C1C, X14/X18=C1C minus/plus (B4FC>>1).",
+    "Kopiercall deklariert 48h=72Byte nach C5E88; Dispatcher verwendet diese Recordbasis und uebergibt einen Record an D301BEF8.",
+    "Wrapper schreibt den Dwellpointer nach Wrapper+4 und ruft die Funktion aus VTable+10 mit Wrapper als zweitem Argument.",
+    "Die gebundene Registrierung zeigt auf D30435B0; dort wird r9 aus diesem zweiten Argument+4 geladen."
+  ],
+  "limits_de": [
+    "Allokation, Kopie, Dispatcher, Callback und Logger sind hier keine zusammenhaengend ausgefuehrte Kette.",
+    "Eigener Tabellen-/Callbackzustand und Lebensdauer sind nicht live gemessen; spaetere Aenderungen bleiben moeglich.",
+    "Der Dwellrecord ist nicht das RadioobjektT. kHz-Text weiterhin kein physischer Nachweis und keine ungepruefte Einheitenuebertragung.",
+    "Kein RF-/5900MHz-/10MHz-/Sampletaktnachweis oder Lease-/DMAvertrag."
+  ]
+}

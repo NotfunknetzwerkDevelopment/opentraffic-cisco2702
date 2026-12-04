@@ -1,0 +1,60 @@
+{
+  "work_milestone": "3.337",
+  "created_utc": "2026-12-02T14:19:16.797Z",
+  "finding": "A native rejected Promise with its own throwing constructor getter could make Promise.prototype.then species lookup throw before async_callback fatal state; original rejection could remain unhandled.",
+  "preserved_before_correction": [
+    {
+      "path": "evidence/pcapng-stream-source-before-Promise.3.337.txt",
+      "bytes": 7390,
+      "sha256": "f778720bd23a3825b3ff3912c463ff57b2d896cf13d3ac0dd0cf61d32ceb4bf0"
+    },
+    {
+      "path": "evidence/pcapng-stream-test-before-Promise.3.337.txt",
+      "bytes": 14371,
+      "sha256": "8cccbe33c4ad98af8e2230347120442edc57699ff6a37d75bec834ab28408360"
+    },
+    {
+      "path": "evidence/pcapng-stream-before-Promise.3.337.json",
+      "bytes": 8366,
+      "sha256": "4bc594082fc631af089e91774be440d23ab746410784496d5b69734c829a08e6"
+    }
+  ],
+  "change": "Set sticky async_callback fatal state and release pending block/header/timer BEFORE best-effort native Promise observation; catch observer/species errors without mutating Promise or global rejection policy.",
+  "contract_limit": "Returning native Promises violates the synchronous callback contract. Hostile species can prevent rejection observation; no asynchronous sandbox or guaranteed suppression of unhandled rejections is claimed.",
+  "regression": {
+    "own_throwing_constructor_getter": true,
+    "fatal_before_getter": true,
+    "no_second_callback": true,
+    "memory_and_timer_released": true,
+    "unhandled_rejection_observed_only_by_temporary_TEST_listener": true,
+    "production_global_handler": false,
+    "Promise_mutation": false
+  },
+  "independent_review": {
+    "agent": "model_test_review",
+    "assertions": 1259,
+    "expected_failures": 535,
+    "continuous_bytes": 17860752,
+    "callbacks": 153972,
+    "open_findings": []
+  },
+  "corrected_sources": [
+    {
+      "path": "src/bridge/pcapng_stream.mjs",
+      "bytes": 7817,
+      "sha256": "6c025c48e47066e77114571f392ebd002f7c282dedff1f1d576ff7f37375f9b5"
+    },
+    {
+      "path": "src/analysis/check_pcapng_stream_3_337.mjs",
+      "bytes": 16505,
+      "sha256": "5e779da3b5058a7537e17f3806b99e3c6173a08db276d03f05f4832df8234c99"
+    }
+  ],
+  "final_report": {
+    "path": "evidence/pcapng-stream-final.3.337.json",
+    "bytes": 8803,
+    "sha256": "e05b5dba4481252bd1141d0670f174922d5f5be0ea962582e0aa3f13810c6f8e"
+  },
+  "network_access": false,
+  "hardware_access": false
+}

@@ -1,0 +1,3895 @@
+{
+  "ok": true,
+  "work_milestone": "3.346",
+  "created_utc": "2026-12-02T19:38:46.333Z",
+  "component": "bounded exclusive-copy GNv1/unsecured SHB/BTP receiver observation parser",
+  "source_sha256": {
+    "src/its/notfunk_gn_shb_rx.c": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b",
+    "src/its/test_gn_shb_rx.c": "acdbc2556da9fff78eeec767433145e83989b96b1b67537445131c6782e92a5b",
+    "src/its/notfunk_gn_shb_rx.h": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/its/notfunk_its_g5.h": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+    "src/its/notfunk_gn_shb.c": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+    "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+    "src/analysis/run_gn_shb_rx_3_346.mjs": "2b6cfc57d46a547df26f84634d437b2d277dd85696e4ed502854cc8d7e74a813",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+  "compiler_version": "0.13.0",
+  "C_checks_per_Windows_and_PPC": 50,
+  "native_Windows_result": 0,
+  "native_count_exit": 50,
+  "native_exit_control": 17,
+  "observer_assertions": 173,
+  "PPC_output_ABI": [
+    68,
+    4,
+    64,
+    64
+  ],
+  "PPC_ABI_query": {
+    "result": 1157627904,
+    "steps": 8,
+    "SP_restored": true,
+    "preserved_GPRs": [
+      2,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "preserved_CR_fields": [
+      2,
+      3,
+      4
+    ],
+    "misaligned_accesses": 0
+  },
+  "C_selftest_model": {
+    "result": 0,
+    "steps": 242073,
+    "SP_restored": true,
+    "preserved_GPRs": [
+      2,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "preserved_CR_fields": [
+      2,
+      3,
+      4
+    ],
+    "misaligned_accesses": 0
+  },
+  "production_ELF": {
+    "path": "build/gn-shb-rx-3.346/attempt-a/gn-rx-production.elf",
+    "sha256": "43a5dd8dec7357e7febfdb4bd492a025a56d15ad6fcdfb07f57712c9de8400a4",
+    "bytes": 66776,
+    "symbols": {
+      "": 0,
+      "notfunk_gn_shb_rx.c": 0,
+      "nf_gn_shb_rx_decode": 1073741824
+    },
+    "undefined_symbols": []
+  },
+  "production_PPC_object": {
+    "path": "build/gn-shb-rx-3.346/attempt-a/unit-0.o",
+    "sha256": "f98d1ed4bda93b89e0b09c8cd40dd93b0a50bc8f9a81d6960f5a24f94797e61a",
+    "undefined_symbols": []
+  },
+  "production_Windows_object": {
+    "path": "build/gn-shb-rx-3.346/attempt-a/gn-rx-production.windows.o",
+    "sha256": "3bbc44eaedc26650253771a00d84da1c03ae03209ce733bbb6ad3d4bc18018d4"
+  },
+  "test_ELF": {
+    "path": "build/gn-shb-rx-3.346/attempt-a/gn-rx-test.elf",
+    "sha256": "c43f5373561c68823ca42906c2b9605675a4e564b01e16bac357a643a906e0bb",
+    "bytes": 74560
+  },
+  "production_cases": [
+    {
+      "name": "BTP-B-default",
+      "expected": 0,
+      "call": {
+        "result": 0,
+        "steps": 161,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        },
+        {
+          "offset": 3,
+          "width": 1
+        },
+        {
+          "offset": 10,
+          "width": 1
+        },
+        {
+          "offset": 8,
+          "width": 1
+        },
+        {
+          "offset": 9,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 6,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 36,
+          "width": 1
+        },
+        {
+          "offset": 37,
+          "width": 1
+        },
+        {
+          "offset": 38,
+          "width": 1
+        },
+        {
+          "offset": 39,
+          "width": 1
+        },
+        {
+          "offset": 40,
+          "width": 1
+        },
+        {
+          "offset": 41,
+          "width": 1
+        },
+        {
+          "offset": 42,
+          "width": 1
+        },
+        {
+          "offset": 43,
+          "width": 1
+        }
+      ],
+      "output_writes": [
+        {
+          "offset": 0,
+          "width": 4
+        },
+        {
+          "offset": 4,
+          "width": 4
+        },
+        {
+          "offset": 8,
+          "width": 4
+        },
+        {
+          "offset": 12,
+          "width": 4
+        },
+        {
+          "offset": 16,
+          "width": 4
+        },
+        {
+          "offset": 20,
+          "width": 4
+        },
+        {
+          "offset": 24,
+          "width": 4
+        },
+        {
+          "offset": 28,
+          "width": 4
+        },
+        {
+          "offset": 32,
+          "width": 4
+        },
+        {
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "offset": 40,
+          "width": 4
+        },
+        {
+          "offset": 44,
+          "width": 4
+        },
+        {
+          "offset": 48,
+          "width": 4
+        },
+        {
+          "offset": 52,
+          "width": 4
+        },
+        {
+          "offset": 56,
+          "width": 4
+        },
+        {
+          "offset": 60,
+          "width": 4
+        },
+        {
+          "offset": 64,
+          "width": 4
+        }
+      ],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "BTP-A-received-1-10",
+      "expected": 0,
+      "call": {
+        "result": 0,
+        "steps": 162,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 10,
+        "transport": 1
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        },
+        {
+          "offset": 3,
+          "width": 1
+        },
+        {
+          "offset": 10,
+          "width": 1
+        },
+        {
+          "offset": 8,
+          "width": 1
+        },
+        {
+          "offset": 9,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 6,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 36,
+          "width": 1
+        },
+        {
+          "offset": 37,
+          "width": 1
+        },
+        {
+          "offset": 38,
+          "width": 1
+        },
+        {
+          "offset": 39,
+          "width": 1
+        },
+        {
+          "offset": 40,
+          "width": 1
+        },
+        {
+          "offset": 41,
+          "width": 1
+        },
+        {
+          "offset": 42,
+          "width": 1
+        },
+        {
+          "offset": 43,
+          "width": 1
+        }
+      ],
+      "output_writes": [
+        {
+          "offset": 0,
+          "width": 4
+        },
+        {
+          "offset": 4,
+          "width": 4
+        },
+        {
+          "offset": 8,
+          "width": 4
+        },
+        {
+          "offset": 12,
+          "width": 4
+        },
+        {
+          "offset": 16,
+          "width": 4
+        },
+        {
+          "offset": 20,
+          "width": 4
+        },
+        {
+          "offset": 24,
+          "width": 4
+        },
+        {
+          "offset": 28,
+          "width": 4
+        },
+        {
+          "offset": 32,
+          "width": 4
+        },
+        {
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "offset": 40,
+          "width": 4
+        },
+        {
+          "offset": 44,
+          "width": 4
+        },
+        {
+          "offset": 48,
+          "width": 4
+        },
+        {
+          "offset": 52,
+          "width": 4
+        },
+        {
+          "offset": 56,
+          "width": 4
+        },
+        {
+          "offset": 60,
+          "width": 4
+        },
+        {
+          "offset": 64,
+          "width": 4
+        }
+      ],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "NH0-nondefault-hop-observations",
+      "expected": 0,
+      "call": {
+        "result": 0,
+        "steps": 161,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 0,
+        "remaining_hops": 1,
+        "maximum_hops": 10,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        },
+        {
+          "offset": 3,
+          "width": 1
+        },
+        {
+          "offset": 10,
+          "width": 1
+        },
+        {
+          "offset": 8,
+          "width": 1
+        },
+        {
+          "offset": 9,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 6,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 36,
+          "width": 1
+        },
+        {
+          "offset": 37,
+          "width": 1
+        },
+        {
+          "offset": 38,
+          "width": 1
+        },
+        {
+          "offset": 39,
+          "width": 1
+        },
+        {
+          "offset": 40,
+          "width": 1
+        },
+        {
+          "offset": 41,
+          "width": 1
+        },
+        {
+          "offset": 42,
+          "width": 1
+        },
+        {
+          "offset": 43,
+          "width": 1
+        }
+      ],
+      "output_writes": [
+        {
+          "offset": 0,
+          "width": 4
+        },
+        {
+          "offset": 4,
+          "width": 4
+        },
+        {
+          "offset": 8,
+          "width": 4
+        },
+        {
+          "offset": 12,
+          "width": 4
+        },
+        {
+          "offset": 16,
+          "width": 4
+        },
+        {
+          "offset": 20,
+          "width": 4
+        },
+        {
+          "offset": 24,
+          "width": 4
+        },
+        {
+          "offset": 28,
+          "width": 4
+        },
+        {
+          "offset": 32,
+          "width": 4
+        },
+        {
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "offset": 40,
+          "width": 4
+        },
+        {
+          "offset": 44,
+          "width": 4
+        },
+        {
+          "offset": 48,
+          "width": 4
+        },
+        {
+          "offset": 52,
+          "width": 4
+        },
+        {
+          "offset": 56,
+          "width": 4
+        },
+        {
+          "offset": 60,
+          "width": 4
+        },
+        {
+          "offset": 64,
+          "width": 4
+        }
+      ],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "NH0-zero-hops",
+      "expected": 0,
+      "call": {
+        "result": 0,
+        "steps": 161,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 0,
+        "remaining_hops": 0,
+        "maximum_hops": 0,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        },
+        {
+          "offset": 3,
+          "width": 1
+        },
+        {
+          "offset": 10,
+          "width": 1
+        },
+        {
+          "offset": 8,
+          "width": 1
+        },
+        {
+          "offset": 9,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 6,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 36,
+          "width": 1
+        },
+        {
+          "offset": 37,
+          "width": 1
+        },
+        {
+          "offset": 38,
+          "width": 1
+        },
+        {
+          "offset": 39,
+          "width": 1
+        },
+        {
+          "offset": 40,
+          "width": 1
+        },
+        {
+          "offset": 41,
+          "width": 1
+        },
+        {
+          "offset": 42,
+          "width": 1
+        },
+        {
+          "offset": 43,
+          "width": 1
+        }
+      ],
+      "output_writes": [
+        {
+          "offset": 0,
+          "width": 4
+        },
+        {
+          "offset": 4,
+          "width": 4
+        },
+        {
+          "offset": 8,
+          "width": 4
+        },
+        {
+          "offset": 12,
+          "width": 4
+        },
+        {
+          "offset": 16,
+          "width": 4
+        },
+        {
+          "offset": 20,
+          "width": 4
+        },
+        {
+          "offset": 24,
+          "width": 4
+        },
+        {
+          "offset": 28,
+          "width": 4
+        },
+        {
+          "offset": 32,
+          "width": 4
+        },
+        {
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "offset": 40,
+          "width": 4
+        },
+        {
+          "offset": 44,
+          "width": 4
+        },
+        {
+          "offset": 48,
+          "width": 4
+        },
+        {
+          "offset": 52,
+          "width": 4
+        },
+        {
+          "offset": 56,
+          "width": 4
+        },
+        {
+          "offset": 60,
+          "width": 4
+        },
+        {
+          "offset": 64,
+          "width": 4
+        }
+      ],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "maximum-hops",
+      "expected": 0,
+      "call": {
+        "result": 0,
+        "steps": 161,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 255,
+        "maximum_hops": 255,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        },
+        {
+          "offset": 3,
+          "width": 1
+        },
+        {
+          "offset": 10,
+          "width": 1
+        },
+        {
+          "offset": 8,
+          "width": 1
+        },
+        {
+          "offset": 9,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 6,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 36,
+          "width": 1
+        },
+        {
+          "offset": 37,
+          "width": 1
+        },
+        {
+          "offset": 38,
+          "width": 1
+        },
+        {
+          "offset": 39,
+          "width": 1
+        },
+        {
+          "offset": 40,
+          "width": 1
+        },
+        {
+          "offset": 41,
+          "width": 1
+        },
+        {
+          "offset": 42,
+          "width": 1
+        },
+        {
+          "offset": 43,
+          "width": 1
+        }
+      ],
+      "output_writes": [
+        {
+          "offset": 0,
+          "width": 4
+        },
+        {
+          "offset": 4,
+          "width": 4
+        },
+        {
+          "offset": 8,
+          "width": 4
+        },
+        {
+          "offset": 12,
+          "width": 4
+        },
+        {
+          "offset": 16,
+          "width": 4
+        },
+        {
+          "offset": 20,
+          "width": 4
+        },
+        {
+          "offset": 24,
+          "width": 4
+        },
+        {
+          "offset": 28,
+          "width": 4
+        },
+        {
+          "offset": 32,
+          "width": 4
+        },
+        {
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "offset": 40,
+          "width": 4
+        },
+        {
+          "offset": 44,
+          "width": 4
+        },
+        {
+          "offset": 48,
+          "width": 4
+        },
+        {
+          "offset": 52,
+          "width": 4
+        },
+        {
+          "offset": 56,
+          "width": 4
+        },
+        {
+          "offset": 60,
+          "width": 4
+        },
+        {
+          "offset": 64,
+          "width": 4
+        }
+      ],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "empty-BTP-application",
+      "expected": 0,
+      "call": {
+        "result": 0,
+        "steps": 161,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 44,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        44,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        },
+        {
+          "offset": 3,
+          "width": 1
+        },
+        {
+          "offset": 10,
+          "width": 1
+        },
+        {
+          "offset": 8,
+          "width": 1
+        },
+        {
+          "offset": 9,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 6,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 36,
+          "width": 1
+        },
+        {
+          "offset": 37,
+          "width": 1
+        },
+        {
+          "offset": 38,
+          "width": 1
+        },
+        {
+          "offset": 39,
+          "width": 1
+        },
+        {
+          "offset": 40,
+          "width": 1
+        },
+        {
+          "offset": 41,
+          "width": 1
+        },
+        {
+          "offset": 42,
+          "width": 1
+        },
+        {
+          "offset": 43,
+          "width": 1
+        }
+      ],
+      "output_writes": [
+        {
+          "offset": 0,
+          "width": 4
+        },
+        {
+          "offset": 4,
+          "width": 4
+        },
+        {
+          "offset": 8,
+          "width": 4
+        },
+        {
+          "offset": 12,
+          "width": 4
+        },
+        {
+          "offset": 16,
+          "width": 4
+        },
+        {
+          "offset": 20,
+          "width": 4
+        },
+        {
+          "offset": 24,
+          "width": 4
+        },
+        {
+          "offset": 28,
+          "width": 4
+        },
+        {
+          "offset": 32,
+          "width": 4
+        },
+        {
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "offset": 40,
+          "width": 4
+        },
+        {
+          "offset": 44,
+          "width": 4
+        },
+        {
+          "offset": 48,
+          "width": 4
+        },
+        {
+          "offset": 52,
+          "width": 4
+        },
+        {
+          "offset": 56,
+          "width": 4
+        },
+        {
+          "offset": 60,
+          "width": 4
+        },
+        {
+          "offset": 64,
+          "width": 4
+        }
+      ],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "GN-maximum-budget",
+      "expected": 0,
+      "call": {
+        "result": 0,
+        "steps": 161,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 65535,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        65535,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        },
+        {
+          "offset": 3,
+          "width": 1
+        },
+        {
+          "offset": 10,
+          "width": 1
+        },
+        {
+          "offset": 8,
+          "width": 1
+        },
+        {
+          "offset": 9,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 6,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 36,
+          "width": 1
+        },
+        {
+          "offset": 37,
+          "width": 1
+        },
+        {
+          "offset": 38,
+          "width": 1
+        },
+        {
+          "offset": 39,
+          "width": 1
+        },
+        {
+          "offset": 40,
+          "width": 1
+        },
+        {
+          "offset": 41,
+          "width": 1
+        },
+        {
+          "offset": 42,
+          "width": 1
+        },
+        {
+          "offset": 43,
+          "width": 1
+        }
+      ],
+      "output_writes": [
+        {
+          "offset": 0,
+          "width": 4
+        },
+        {
+          "offset": 4,
+          "width": 4
+        },
+        {
+          "offset": 8,
+          "width": 4
+        },
+        {
+          "offset": 12,
+          "width": 4
+        },
+        {
+          "offset": 16,
+          "width": 4
+        },
+        {
+          "offset": 20,
+          "width": 4
+        },
+        {
+          "offset": 24,
+          "width": 4
+        },
+        {
+          "offset": 28,
+          "width": 4
+        },
+        {
+          "offset": 32,
+          "width": 4
+        },
+        {
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "offset": 40,
+          "width": 4
+        },
+        {
+          "offset": 44,
+          "width": 4
+        },
+        {
+          "offset": 48,
+          "width": 4
+        },
+        {
+          "offset": 52,
+          "width": 4
+        },
+        {
+          "offset": 56,
+          "width": 4
+        },
+        {
+          "offset": 60,
+          "width": 4
+        },
+        {
+          "offset": 64,
+          "width": 4
+        }
+      ],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "capacity-maximum-budget",
+      "expected": 0,
+      "call": {
+        "result": 0,
+        "steps": 161,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 65535,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        65535
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        },
+        {
+          "offset": 3,
+          "width": 1
+        },
+        {
+          "offset": 10,
+          "width": 1
+        },
+        {
+          "offset": 8,
+          "width": 1
+        },
+        {
+          "offset": 9,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 2,
+          "width": 1
+        },
+        {
+          "offset": 6,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 36,
+          "width": 1
+        },
+        {
+          "offset": 37,
+          "width": 1
+        },
+        {
+          "offset": 38,
+          "width": 1
+        },
+        {
+          "offset": 39,
+          "width": 1
+        },
+        {
+          "offset": 40,
+          "width": 1
+        },
+        {
+          "offset": 41,
+          "width": 1
+        },
+        {
+          "offset": 42,
+          "width": 1
+        },
+        {
+          "offset": 43,
+          "width": 1
+        }
+      ],
+      "output_writes": [
+        {
+          "offset": 0,
+          "width": 4
+        },
+        {
+          "offset": 4,
+          "width": 4
+        },
+        {
+          "offset": 8,
+          "width": 4
+        },
+        {
+          "offset": 12,
+          "width": 4
+        },
+        {
+          "offset": 16,
+          "width": 4
+        },
+        {
+          "offset": 20,
+          "width": 4
+        },
+        {
+          "offset": 24,
+          "width": 4
+        },
+        {
+          "offset": 28,
+          "width": 4
+        },
+        {
+          "offset": 32,
+          "width": 4
+        },
+        {
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "offset": 40,
+          "width": 4
+        },
+        {
+          "offset": 44,
+          "width": 4
+        },
+        {
+          "offset": 48,
+          "width": 4
+        },
+        {
+          "offset": 52,
+          "width": 4
+        },
+        {
+          "offset": 56,
+          "width": 4
+        },
+        {
+          "offset": 60,
+          "width": 4
+        },
+        {
+          "offset": 64,
+          "width": 4
+        }
+      ],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "remaining-greater-than-maximum",
+      "expected": -306,
+      "call": {
+        "result": -306,
+        "steps": 87,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 11,
+        "maximum_hops": 10,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        },
+        {
+          "offset": 3,
+          "width": 1
+        },
+        {
+          "offset": 10,
+          "width": 1
+        }
+      ],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "secured-precedence-at-four-bytes",
+      "expected": -303,
+      "call": {
+        "result": -303,
+        "steps": 56,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 4,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        4,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 2,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        }
+      ],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "version-before-security",
+      "expected": -302,
+      "call": {
+        "result": -302,
+        "steps": 52,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 2,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        }
+      ],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "unsupported-basic-next",
+      "expected": -304,
+      "call": {
+        "result": -304,
+        "steps": 57,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 3,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        }
+      ],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "reserved-before-hops",
+      "expected": -305,
+      "call": {
+        "result": -305,
+        "steps": 63,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 2,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        }
+      ],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "unsupported-SHB-subtype",
+      "expected": -304,
+      "call": {
+        "result": -304,
+        "steps": 76,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        }
+      ],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "length-mismatch",
+      "expected": -307,
+      "call": {
+        "result": -307,
+        "steps": 96,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 50,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        50,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        },
+        {
+          "offset": 3,
+          "width": 1
+        },
+        {
+          "offset": 10,
+          "width": 1
+        },
+        {
+          "offset": 8,
+          "width": 1
+        },
+        {
+          "offset": 9,
+          "width": 1
+        }
+      ],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "too-short-BTP",
+      "expected": -301,
+      "call": {
+        "result": -301,
+        "steps": 99,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 43,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        43,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        },
+        {
+          "offset": 3,
+          "width": 1
+        },
+        {
+          "offset": 10,
+          "width": 1
+        },
+        {
+          "offset": 8,
+          "width": 1
+        },
+        {
+          "offset": 9,
+          "width": 1
+        }
+      ],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "basic-truncated-no-read",
+      "expected": -301,
+      "call": {
+        "result": -301,
+        "steps": 46,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 3,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        3,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "common-truncated",
+      "expected": -301,
+      "call": {
+        "result": -301,
+        "steps": 59,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 11,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        11,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        }
+      ],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "SHB-truncated",
+      "expected": -301,
+      "call": {
+        "result": -301,
+        "steps": 89,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 39,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        39,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 0,
+          "width": 1
+        },
+        {
+          "offset": 1,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 7,
+          "width": 1
+        },
+        {
+          "offset": 11,
+          "width": 1
+        },
+        {
+          "offset": 4,
+          "width": 1
+        },
+        {
+          "offset": 5,
+          "width": 1
+        },
+        {
+          "offset": 3,
+          "width": 1
+        },
+        {
+          "offset": 10,
+          "width": 1
+        }
+      ],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "GN-null",
+      "expected": -300,
+      "call": {
+        "result": -300,
+        "steps": 5,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        0,
+        51,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "out-null",
+      "expected": -300,
+      "call": {
+        "result": -300,
+        "steps": 7,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        0,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "GN-end-wrap",
+      "expected": -1200,
+      "call": {
+        "result": -1200,
+        "steps": 11,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        4294967280,
+        51,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "output-end-wrap",
+      "expected": -1200,
+      "call": {
+        "result": -1200,
+        "steps": 14,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        4294967280,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "output-unaligned",
+      "expected": -1201,
+      "call": {
+        "result": -1201,
+        "steps": 17,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405121,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "input-in-output-capacity-tail",
+      "expected": -308,
+      "call": {
+        "result": -308,
+        "steps": 37,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 1,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1174405247,
+        1,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "output-aliases-input-end",
+      "expected": -308,
+      "call": {
+        "result": -308,
+        "steps": 36,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1157627952,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "GN-budget",
+      "expected": -1203,
+      "call": {
+        "result": -1203,
+        "steps": 41,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 65536,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        65536,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "output-budget",
+      "expected": -1203,
+      "call": {
+        "result": -1203,
+        "steps": 41,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 65536,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        65536
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "output-capacity",
+      "expected": -1202,
+      "call": {
+        "result": -1202,
+        "steps": 44,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 67,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        67
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "null-before-range",
+      "expected": -300,
+      "call": {
+        "result": -300,
+        "steps": 5,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        0,
+        4294967295,
+        4294967280,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "range-before-alignment",
+      "expected": -1200,
+      "call": {
+        "result": -1200,
+        "steps": 14,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        4294967281,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "alias-before-budget",
+      "expected": -308,
+      "call": {
+        "result": -308,
+        "steps": 37,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 65536,
+      "output_capacity": 128,
+      "input_address": 1157627905,
+      "arguments": [
+        1174405247,
+        65536,
+        1174405120,
+        128
+      ],
+      "raw_fields": {
+        "basic_next": 1,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    },
+    {
+      "name": "capacity-before-gn-syntax",
+      "expected": -1202,
+      "call": {
+        "result": -1202,
+        "steps": 44,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      },
+      "GN_bytes": 51,
+      "output_capacity": 67,
+      "input_address": 1157627905,
+      "arguments": [
+        1157627905,
+        51,
+        1174405120,
+        67
+      ],
+      "raw_fields": {
+        "basic_next": 3,
+        "remaining_hops": 1,
+        "maximum_hops": 1,
+        "transport": 2
+      },
+      "GN_reads": [],
+      "output_writes": [],
+      "whole_input_preserved": true,
+      "whole_output_oracle": true,
+      "synthetic_input": true
+    }
+  ],
+  "production_model_steps": 2422,
+  "old_sources_unchanged": true,
+  "old_suites_reexecuted": false,
+  "embedded_vendor_or_capture_bytes": false,
+  "MMIO_access": false,
+  "hardware_access": false,
+  "network_access": false,
+  "commands": [
+    {
+      "executable": "zig",
+      "arguments": [
+        "version"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "0.13.0\n",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-nostdlib",
+        "-std=c11",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\src\\its",
+        "-Wl,--entry=nf_offline_entry",
+        "-Wl,--subsystem,console",
+        "-DNF_OFFLINE_TEST=nf_gn_shb_rx_selftest",
+        "$REPO\\src\\its\\notfunk_gn_shb_rx.c",
+        "$REPO\\src\\its\\test_gn_shb_rx.c",
+        "$REPO\\src\\analysis\\native_offline_entry.c",
+        "-o",
+        "$OUT\\gn-rx-test.exe"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "gn-rx-test.exe",
+      "arguments": [],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-nostdlib",
+        "-std=c11",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\src\\its",
+        "-Wl,--entry=nf_offline_entry",
+        "-Wl,--subsystem,console",
+        "-DNF_OFFLINE_TEST=nf_gn_shb_rx_selftest",
+        "$REPO\\src\\its\\notfunk_gn_shb_rx.c",
+        "$REPO\\src\\its\\test_gn_shb_rx.c",
+        "$REPO\\src\\analysis\\native_offline_entry.c",
+        "-DNF_OFFLINE_COUNT",
+        "-o",
+        "$OUT\\gn-rx-count.exe"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-nostdlib",
+        "-std=c11",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\src\\its",
+        "-Wl,--entry=nf_offline_entry",
+        "-Wl,--subsystem,console",
+        "-DNF_OFFLINE_TEST=nf_gn_shb_rx_selftest",
+        "$REPO\\src\\its\\notfunk_gn_shb_rx.c",
+        "$REPO\\src\\its\\test_gn_shb_rx.c",
+        "$REPO\\src\\analysis\\native_offline_entry.c",
+        "-DNF_OFFLINE_EXIT_CONTROL",
+        "-o",
+        "$OUT\\gn-rx-exit.exe"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "gn-rx-exit.exe",
+      "arguments": [],
+      "expected_exit": 17,
+      "actual_exit": 17,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "powerpc-freestanding-none",
+        "-mcpu=generic-hard_float-fpu-spe-altivec-vsx",
+        "-Xclang",
+        "-msoft-float",
+        "-Xclang",
+        "-mfloat-abi",
+        "-Xclang",
+        "soft",
+        "-mno-red-zone",
+        "-g0",
+        "-ffreestanding",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-std=c11",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\src\\its",
+        "-c",
+        "$REPO\\src\\its\\notfunk_gn_shb_rx.c",
+        "-o",
+        "$OUT\\unit-0.o"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "powerpc-freestanding-none",
+        "-mcpu=generic-hard_float-fpu-spe-altivec-vsx",
+        "-Xclang",
+        "-msoft-float",
+        "-Xclang",
+        "-mfloat-abi",
+        "-Xclang",
+        "soft",
+        "-mno-red-zone",
+        "-g0",
+        "-ffreestanding",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-std=c11",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\src\\its",
+        "-c",
+        "$REPO\\src\\its\\test_gn_shb_rx.c",
+        "-o",
+        "$OUT\\unit-1.o"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "build-exe",
+        "$OUT\\unit-0.o",
+        "$OUT\\unit-1.o",
+        "-target",
+        "powerpc-freestanding-none",
+        "-flld",
+        "-fno-compiler-rt",
+        "--gc-sections",
+        "-fentry=nf_gn_shb_rx_selftest",
+        "-T",
+        "$OUT\\gn-rx.ld",
+        "-femit-bin=$OUT\\gn-rx-test.elf"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "gn-rx-count.exe",
+      "arguments": [],
+      "expected_exit": 50,
+      "actual_exit": 50,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "build-exe",
+        "$OUT\\unit-0.o",
+        "-target",
+        "powerpc-freestanding-none",
+        "-flld",
+        "-fno-compiler-rt",
+        "--gc-sections",
+        "-fentry=nf_gn_shb_rx_decode",
+        "-T",
+        "$OUT\\gn-rx.ld",
+        "-femit-bin=$OUT\\gn-rx-production.elf"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-std=c11",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\src\\its",
+        "-c",
+        "$REPO\\src\\its\\notfunk_gn_shb_rx.c",
+        "-o",
+        "$OUT\\gn-rx-production.windows.o"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "limits": [
+    "Eigene synthetische Inputs; oeffentliche private Referenzcaptures werden hier nicht eingebettet oder ausgewertet.",
+    "FIELDS_PARSED bestaetigt nur das dokumentierte enge Profil. Hopfelder werden roh erhalten; Diagnostik ersetzt keine vollstaendige GN-Receiver-/Security-/CAM-/Frische-/RF-Validierung.",
+    "Neue Guards zu Range/Alignment/Ganzspannenalias/Budget sind C-Vertrag; sie beweisen keinen Speicherbesitz oder Live-Lease.",
+    "PPC-ELF ist freestanding eigener RAM-Modellcode, kein AP-Bootimage oder installierbarer Empfaenger."
+  ]
+}

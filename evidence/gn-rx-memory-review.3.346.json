@@ -1,0 +1,112 @@
+{
+  "ok": true,
+  "work_milestone": "3.346",
+  "reviewer": "rx_dma_review",
+  "review_date": "2026-12-02",
+  "scope": "Unabhaengiger lesender C/H-/Runner-/Feld-/Speicher-/Fehlerpraezedenzreview sowie Audit der gespeicherten tatsaechlichen Produktionsereignisse",
+  "source_sha256": {
+    "src/its/notfunk_gn_shb_rx.c": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b",
+    "src/its/test_gn_shb_rx.c": "acdbc2556da9fff78eeec767433145e83989b96b1b67537445131c6782e92a5b",
+    "src/its/notfunk_gn_shb_rx.h": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/its/notfunk_its_g5.h": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+    "src/its/notfunk_gn_shb.c": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+    "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+    "src/analysis/run_gn_shb_rx_3_346.mjs": "1a64beeea61d6d04919bb6419e9872762a588a56d7e032544dc6f77c959ab02d",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "reviewed_report": {
+    "path": "evidence/gn-shb-rx-boundary-final.3.346.json",
+    "bytes": 75988,
+    "sha256": "02250ead7b08b9bf950d0e11445a66449ced90eac91fb6c7d44c98e2c19a5acc"
+  },
+  "production_ELF": {
+    "path": "build/gn-shb-rx-3.346/attempt-b/gn-rx-production.elf",
+    "bytes": 66776,
+    "sha256": "43a5dd8dec7357e7febfdb4bd492a025a56d15ad6fcdfb07f57712c9de8400a4",
+    "entry_symbol": "nf_gn_shb_rx_decode",
+    "entry_hex": "40000000",
+    "undefined_symbols": []
+  },
+  "author_run_reviewed_not_reexecuted": {
+    "C_checks_per_Windows_and_PPC": 50,
+    "production_cases": 35,
+    "observer_assertions": 218,
+    "PPC_steps": 2526
+  },
+  "own_audit": {
+    "source_bindings_rehashed": 13,
+    "production_ELF_rehashed": true,
+    "positive_cases": 8,
+    "rejection_cases": 27,
+    "total_output_word_stores": 136,
+    "positive_exact_word_addresses_each": 17,
+    "output_bytes_each": 68,
+    "output_reads_all_cases": 0,
+    "rejections_output_stores": 0,
+    "input_access": "Ausschliesslich einzelne Bytezugriffe auf die benoetigten Header-/Portfelder innerhalbbytes; LPV12..35 und Anwendungsbytes ab44 nicht interpretiert",
+    "requested_precedence_cases": [
+      {
+        "name": "hops-before-SHB-truncated",
+        "result": -306,
+        "GN_reads": 10,
+        "max_offset": 11,
+        "stores": 0
+      },
+      {
+        "name": "too-short-BTP",
+        "result": -301,
+        "GN_reads": 12,
+        "max_offset": 11,
+        "stores": 0
+      },
+      {
+        "name": "output-unaligned-before-capacity",
+        "result": -1201,
+        "GN_reads": 0,
+        "max_offset": -1,
+        "stores": 0
+      }
+    ],
+    "new_production_CPU_calls": 0,
+    "old_suites_reexecuted": false
+  },
+  "source_contract_findings": [
+    "NULL vor numerischem Range, dann Outalignment, Ganzoutkapazitaetsalias, Bytebudget, Outmindestkapazitaet und erst danach Syntax.",
+    "Der gesamte out_capacity-Tail ist vom ganzen deklarierten GN-Eingang getrennt; Eingabebytes duerfen unaligned beginnen, der Output braucht Typalignment4.",
+    "Alle Syntaxfehlerpfade enden vor dem erstenOutputstore. Die Quellobjektgueltigkeit und Unveraenderlichkeit bleiben Aufruferpflicht, keine numerische Pointerpruefung validiert physische Seiten oder Besitz.",
+    "bytes>=40 vor PL-Read; PL==bytes-40 und PL>=4 erzwingen mindestens44Bytes vor den spaeteren Media-/Portreads bisOffset43.",
+    "Erfolg schreibt ausschliesslich17nativeu32=68Byte, keine WireABI und keine atomare Publikation; Ganzoutputoracles erhalten alle deklarierten Tails und Guards.",
+    "Lifetime liegt hoechstens bei63*100000=6300000 und passt inuint32. GNrelative Offsets12/40/44 sowie Payload-/Appgroessen sind unter den Guards arithmetisch konsistent.",
+    "BTP-A/B-Zweitfeld wird getrennt ausgegeben, das jeweils andere Feld explizit0. RHL/MHL und NH0-Beobachtung werden erhalten und nicht normalisiert.",
+    "Die vorhandenen alten GN-/ITS-C-Dateien werden durch den neuen Parser nicht umgeschrieben oder automatisch in dessen Profil ueberfuehrt."
+  ],
+  "syntax_error_order": [
+    "bytes<4",
+    "version",
+    "secured/basic-next",
+    "bytes<12",
+    "reserved-fields",
+    "SHB-type/transport",
+    "remaining>maximum",
+    "bytes<40",
+    "payload!=bytes-40",
+    "payload<4"
+  ],
+  "claim_boundaries": [
+    "FIELDS_PARSED bedeutet nur das dokumentierte enge Struktur-/Beobachtungsprofil. Diese Memorypruefung bescheinigt keine vollstaendige normative GN-Empfangsoperation.",
+    "Opaque LPV-/Anwendungsbytes, Identitaet, StationID, Position, Lifetimefrische, Security, CAM/DENM und Sourcekonformitaet bleiben ungeprueft.",
+    "Die68B-Ausgabe ist eine native C-View mit relativen Offsets, keine kopierte GN-Anwendung, kein schemaerkanntes PDU und kein neuer Wirecontainer.",
+    "RHL<=MHL mit nichtdefaulten Rohwerten ist keine vorgetaeuschte Sender1/1-Konformitaet; die separate normative/Korpuspruefung bleibt eigenstaendig.",
+    "Weder realer Cisco-MPDUprovider noch FCS-, Live-Lease-, Cache-/DMA-/IRQ-, RF-/5900-/10MHz- oder OpenTraffic-Zustellnachweis entstehen durch diesen Parser."
+  ],
+  "open_findings": [],
+  "C_or_header_or_runner_edits_by_reviewer": false,
+  "hardware_access": false,
+  "network_access": false,
+  "original_or_private_capture_bytes_included": false
+}

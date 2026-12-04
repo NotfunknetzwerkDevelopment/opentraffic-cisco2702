@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "error": "Unmapped/forbidden r4 at 0xd102f664",
+  "stack": "Error: Unmapped/forbidden r4 at 0xd102f664\n    at A32Memory.locate (file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/ppc32_integer_model.mjs:38:68)\n    at A32Memory.read32 (file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/a32_subset_3_304.mjs:10:33)\n    at A32Subset.step (file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/a32_subset_3_304.mjs:79:76)\n    at run (file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/check_profile_to_radio_3_331.mjs:18:124)\n    at checkProfileToRadio (file:///C:/Users/cler/Cisco2702-Backup/offline-analysis-20261116/cisco2702-notfunk-github/src/analysis/check_profile_to_radio_3_331.mjs:30:18)\n    at file:///C:/Users/cler/profile331-work.mjs:7:5\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:105:5)",
+  "created_utc": "2026-12-01T19:33:22.304Z"
+}

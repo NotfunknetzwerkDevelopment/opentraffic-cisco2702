@@ -1,0 +1,39 @@
+{
+  "work_milestone": "3.344",
+  "created_utc": "2026-12-02T19:09:45.055Z",
+  "current_source_bindings_checked": 59,
+  "reviews": [
+    {
+      "path": "evidence/mpdu-ingress-independent-review.3.344.json",
+      "bytes": 103542,
+      "sha256": "2145128a45f61d7385019013f86625209c8e7c95a2638d18a942d254fd1d4f7b"
+    },
+    {
+      "path": "evidence/mpdu-ingress-rx-review.3.344.json",
+      "bytes": 5946,
+      "sha256": "1e9b920d7d2dd04899492a777714a4eadbac930bb14df43b0150bd24bba99145"
+    },
+    {
+      "path": "evidence/mpdu-ingress-store-audit.3.344.json",
+      "bytes": 4771,
+      "sha256": "14f881f9d04a52faf372d3d855547a2b62b93462345fb61714f8ede5ef9bfc4f"
+    },
+    {
+      "path": "evidence/native-ingress-relay-review.3.344.json",
+      "bytes": 9055,
+      "sha256": "99cec1e17f60bc64c5bd4a6f12623f09a42ad14a993c78cd396929aef84b7511"
+    },
+    {
+      "path": "evidence/passive-rf-primary-review.3.344.json",
+      "bytes": 16250,
+      "sha256": "f4f96e751e99fb44ca0d4b4687179f2a482344da1aba43e1d7c4025f59f9c844"
+    }
+  ],
+  "independent_production_calls": 10,
+  "independent_production_assertions": 293,
+  "independent_host_assertions": 56,
+  "host_reports_equal_except_created_utc": true,
+  "open_findings": [],
+  "physical_hardware_test": false,
+  "RF_receiver_proven": false
+}

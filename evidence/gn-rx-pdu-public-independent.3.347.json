@@ -1,0 +1,847 @@
+{
+  "ok": true,
+  "work_milestone": "3.347",
+  "created_utc": "2026-12-02T19:59:08.717Z",
+  "component": "single native C GN-observation/PDU-header composition on unchanged public references",
+  "source_sha256": {
+    "src/analysis/check_gn_rx_pdu_public_3_347.mjs": "e1450269d26e58d6f3fb00b320e704d56cb5ccae680d42230b767c52e78a0bf5",
+    "src/analysis/triage_public_cam_3_341.mjs": "40ec8bdf6d2fff42060f688532a7e3c85384f37f59afd1c38d5444898ebcb5df",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/its/notfunk_gn_rx_pdu.c": "2f20e3e216e4eab9c7e746958656ed108c8852655b2034fb898219682194a352",
+    "src/its/notfunk_gn_rx_pdu.h": "deb31a048c6077ba7a0b240e805126a0e2874d3dc317c972305e3c4aa3b0f324",
+    "src/its/notfunk_gn_shb_rx.c": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b",
+    "src/its/notfunk_gn_shb_rx.h": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0",
+    "src/its/notfunk_its_pdu_header.c": "5b42419f596d913860cef1018279473f16f1198b449ef98db63ef5175b164651",
+    "src/its/notfunk_its_pdu_header.h": "6c2af53886e0c8c4e64b43181c4b2c325660a67a7f8dc3c7b27c1b04f0bf40bd"
+  },
+  "build_report": {
+    "path": "evidence/gn-rx-pdu-final.3.347.json",
+    "sha256": "a5f7144a2238843050af0a3f46a9fd316d044d29b2b894a408819c5267ef8dc5"
+  },
+  "production_ELF": {
+    "path": "build/gn-rx-pdu-3.347/attempt-a/gn-rx-pdu-production.elf",
+    "sha256": "fdd3b0d22580f58b98befbfe9e78b8b830fa5227f72831a8d96c88676589b6a0",
+    "bytes": 67700
+  },
+  "assertions": 336,
+  "actual_native_composition_calls": 47,
+  "actual_internal_GN_calls": 47,
+  "actual_internal_PDU_calls": 10,
+  "successful_same_context_GN_PDU_calls": 10,
+  "model_instruction_steps": 8061,
+  "analyses": [
+    {
+      "sample": "unsecured",
+      "bytes": 1712,
+      "sha256": "c57b36aac903af20642ba78bb26f3753b553d793f3e67baf777405176efac6c6",
+      "rows": [
+        {
+          "packet_index": 0,
+          "GN_bytes": 87,
+          "GN_sha256": "3c6fa7ae0097448af87156fcb0cd5005dd571fcaa78877cea4bea44fe46e89b8",
+          "C_status": 0,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 1
+          },
+          "model_instruction_steps": 351,
+          "header_bytes_rewritten": false,
+          "remaining_hops": 1,
+          "maximum_hops": 10,
+          "observations": 1,
+          "GN_application_offset": 44,
+          "application_bytes": 43,
+          "caller_declared_header_profile": "cdd-1.3.1-uper",
+          "protocol_version": 2,
+          "message_id": 2,
+          "body_offset_in_application": 6,
+          "body_bytes": 37,
+          "StationID_exported": false,
+          "CAM_body_decoded": false
+        },
+        {
+          "packet_index": 1,
+          "GN_bytes": 87,
+          "GN_sha256": "97a9eccbe394674ff373b3d412fe0dbe3a48a17671d8e507bfdc466daaa1c233",
+          "C_status": 0,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 1
+          },
+          "model_instruction_steps": 351,
+          "header_bytes_rewritten": false,
+          "remaining_hops": 1,
+          "maximum_hops": 10,
+          "observations": 1,
+          "GN_application_offset": 44,
+          "application_bytes": 43,
+          "caller_declared_header_profile": "cdd-1.3.1-uper",
+          "protocol_version": 2,
+          "message_id": 2,
+          "body_offset_in_application": 6,
+          "body_bytes": 37,
+          "StationID_exported": false,
+          "CAM_body_decoded": false
+        },
+        {
+          "packet_index": 2,
+          "GN_bytes": 87,
+          "GN_sha256": "2ebef9abc5914665595c48fdc6dfaaf4e5c3a01d9418ecd8bbb8172b82b31fc4",
+          "C_status": 0,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 1
+          },
+          "model_instruction_steps": 351,
+          "header_bytes_rewritten": false,
+          "remaining_hops": 1,
+          "maximum_hops": 10,
+          "observations": 1,
+          "GN_application_offset": 44,
+          "application_bytes": 43,
+          "caller_declared_header_profile": "cdd-1.3.1-uper",
+          "protocol_version": 2,
+          "message_id": 2,
+          "body_offset_in_application": 6,
+          "body_bytes": 37,
+          "StationID_exported": false,
+          "CAM_body_decoded": false
+        },
+        {
+          "packet_index": 3,
+          "GN_bytes": 87,
+          "GN_sha256": "dcd62a11b141fa4d8a44bb062981e88f115e88c59aa58ffad2e7405439d4a3b1",
+          "C_status": 0,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 1
+          },
+          "model_instruction_steps": 351,
+          "header_bytes_rewritten": false,
+          "remaining_hops": 1,
+          "maximum_hops": 10,
+          "observations": 1,
+          "GN_application_offset": 44,
+          "application_bytes": 43,
+          "caller_declared_header_profile": "cdd-1.3.1-uper",
+          "protocol_version": 2,
+          "message_id": 2,
+          "body_offset_in_application": 6,
+          "body_bytes": 37,
+          "StationID_exported": false,
+          "CAM_body_decoded": false
+        },
+        {
+          "packet_index": 4,
+          "GN_bytes": 87,
+          "GN_sha256": "e3cb55c6d8bad136cfe91fe206c8daa00c3cf7d6c04f0383659101ae55971ffc",
+          "C_status": 0,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 1
+          },
+          "model_instruction_steps": 351,
+          "header_bytes_rewritten": false,
+          "remaining_hops": 1,
+          "maximum_hops": 10,
+          "observations": 1,
+          "GN_application_offset": 44,
+          "application_bytes": 43,
+          "caller_declared_header_profile": "cdd-1.3.1-uper",
+          "protocol_version": 2,
+          "message_id": 2,
+          "body_offset_in_application": 6,
+          "body_bytes": 37,
+          "StationID_exported": false,
+          "CAM_body_decoded": false
+        },
+        {
+          "packet_index": 5,
+          "GN_bytes": 87,
+          "GN_sha256": "a5776957caf9a42ee3cc680a7e02570b112f0ccac491f4f0f135daa623f400db",
+          "C_status": 0,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 1
+          },
+          "model_instruction_steps": 351,
+          "header_bytes_rewritten": false,
+          "remaining_hops": 1,
+          "maximum_hops": 10,
+          "observations": 1,
+          "GN_application_offset": 44,
+          "application_bytes": 43,
+          "caller_declared_header_profile": "cdd-1.3.1-uper",
+          "protocol_version": 2,
+          "message_id": 2,
+          "body_offset_in_application": 6,
+          "body_bytes": 37,
+          "StationID_exported": false,
+          "CAM_body_decoded": false
+        },
+        {
+          "packet_index": 6,
+          "GN_bytes": 87,
+          "GN_sha256": "92d744c319774de6a7741f7e4971a39c8349f51e79d8ed3948a574215f1bfb7a",
+          "C_status": 0,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 1
+          },
+          "model_instruction_steps": 351,
+          "header_bytes_rewritten": false,
+          "remaining_hops": 1,
+          "maximum_hops": 10,
+          "observations": 1,
+          "GN_application_offset": 44,
+          "application_bytes": 43,
+          "caller_declared_header_profile": "cdd-1.3.1-uper",
+          "protocol_version": 2,
+          "message_id": 2,
+          "body_offset_in_application": 6,
+          "body_bytes": 37,
+          "StationID_exported": false,
+          "CAM_body_decoded": false
+        },
+        {
+          "packet_index": 7,
+          "GN_bytes": 87,
+          "GN_sha256": "9aded113ae0bf8778635de201ebb96bd54ded06c344f6cc3a31e22b37a7e5f1b",
+          "C_status": 0,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 1
+          },
+          "model_instruction_steps": 351,
+          "header_bytes_rewritten": false,
+          "remaining_hops": 1,
+          "maximum_hops": 10,
+          "observations": 1,
+          "GN_application_offset": 44,
+          "application_bytes": 43,
+          "caller_declared_header_profile": "cdd-1.3.1-uper",
+          "protocol_version": 2,
+          "message_id": 2,
+          "body_offset_in_application": 6,
+          "body_bytes": 37,
+          "StationID_exported": false,
+          "CAM_body_decoded": false
+        },
+        {
+          "packet_index": 8,
+          "GN_bytes": 87,
+          "GN_sha256": "4c90c16f30cc121c7c6c9e79c9d52a579c6c36cf5daed31b244b821c31fc77e0",
+          "C_status": 0,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 1
+          },
+          "model_instruction_steps": 351,
+          "header_bytes_rewritten": false,
+          "remaining_hops": 1,
+          "maximum_hops": 10,
+          "observations": 1,
+          "GN_application_offset": 44,
+          "application_bytes": 43,
+          "caller_declared_header_profile": "cdd-1.3.1-uper",
+          "protocol_version": 2,
+          "message_id": 2,
+          "body_offset_in_application": 6,
+          "body_bytes": 37,
+          "StationID_exported": false,
+          "CAM_body_decoded": false
+        },
+        {
+          "packet_index": 9,
+          "GN_bytes": 87,
+          "GN_sha256": "ff933ac6b83460a6614a0687d2d252e480efee15ebe74a3e7f7777a12ea423ef",
+          "C_status": 0,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 1
+          },
+          "model_instruction_steps": 351,
+          "header_bytes_rewritten": false,
+          "remaining_hops": 1,
+          "maximum_hops": 10,
+          "observations": 1,
+          "GN_application_offset": 44,
+          "application_bytes": 43,
+          "caller_declared_header_profile": "cdd-1.3.1-uper",
+          "protocol_version": 2,
+          "message_id": 2,
+          "body_offset_in_application": 6,
+          "body_bytes": 37,
+          "StationID_exported": false,
+          "CAM_body_decoded": false
+        }
+      ]
+    },
+    {
+      "sample": "secured",
+      "bytes": 13368,
+      "sha256": "42a1401f6f90ce7eff7ba11c62cc2aa444f914f91e8c9d2d01c53e416dc4d116",
+      "rows": [
+        {
+          "packet_index": 0,
+          "GN_bytes": 367,
+          "GN_sha256": "7169cd4ce5d8b01e3da0dca724bcf14c159a794c863f839ddb34a7253cbd418b",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 1,
+          "GN_bytes": 182,
+          "GN_sha256": "d101102af48bbc664452ed3fa1ccdc2b0c890c822ed6af15d8e05e27099a2103",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 2,
+          "GN_bytes": 367,
+          "GN_sha256": "c3b79b7ebda7355947dbb8dcc7237677dd00777440040204c018f57bff32995b",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 3,
+          "GN_bytes": 182,
+          "GN_sha256": "d2c4faa3b45073525fc549c3a4618c828071eee42cf535cbe2e127607d18797f",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 4,
+          "GN_bytes": 367,
+          "GN_sha256": "3e08d42717ef7b22ff33be8ee29015b310d685a1f01507810c1a2bee568c0e99",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 5,
+          "GN_bytes": 182,
+          "GN_sha256": "80732cbbfc10326a6c8bea6587286b71458771626a05ec1f61ddfecf2f35d4a1",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 6,
+          "GN_bytes": 367,
+          "GN_sha256": "af5859384da692fa8110f00ee6a74c197f446b1340d45d52f00cd8f04defdd38",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 7,
+          "GN_bytes": 182,
+          "GN_sha256": "f4e75aeccebd66ca72d82765ab91dfbef4ccb9652003d8e431f5ea07135c51ca",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 8,
+          "GN_bytes": 367,
+          "GN_sha256": "9399ff000ca5fdf681e4cf5028b3bbe6bc51ed69f0ec44e7a01a6ab04a59c04d",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 9,
+          "GN_bytes": 182,
+          "GN_sha256": "9b182c37f519f78f5d7fa8f1569e427ca9c9a6afe04617f2cf91af6df238cbf8",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 10,
+          "GN_bytes": 367,
+          "GN_sha256": "02bb5fc7b9ffe4ead6bbd2f482ba7e4b2a7cf728dedd24226f607818e1271476",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 11,
+          "GN_bytes": 182,
+          "GN_sha256": "6e5882e42695168483484193ba10a78bbe03d5dd8cc1a31de592b6cc608b7328",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 12,
+          "GN_bytes": 367,
+          "GN_sha256": "48a47839e97e9bbd42f725e6db27a8c87c1cdc2e91ea31aa4246e103050323c2",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 13,
+          "GN_bytes": 367,
+          "GN_sha256": "758bb9e5e0b5a272f37cd1075e933ad2ded1fc5fcd0a2403a89bf1d2bfd41ca6",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 14,
+          "GN_bytes": 182,
+          "GN_sha256": "0e78c1c2e7c04d968d1f6b2954b7d9fe0d4167a05722fae53545a2667bb0fea9",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 15,
+          "GN_bytes": 367,
+          "GN_sha256": "8e3c95c2803974edd654aa97751f634b9d4a4757cd168d00ed966764c166392f",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 16,
+          "GN_bytes": 182,
+          "GN_sha256": "e3a2666679293b29c06b4b468b1abc0159a86d2c43156bb4bfdeb7de609d8677",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 17,
+          "GN_bytes": 367,
+          "GN_sha256": "85f4ba6797d952247c1f36593fd8f00a4d0c7ca1a636e157210154ddcf1becf8",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 18,
+          "GN_bytes": 367,
+          "GN_sha256": "c8fb456e4d0a38666dfd329b49419795b172aaa163e9918e139217d71f123a31",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 20,
+          "GN_bytes": 367,
+          "GN_sha256": "0f33c770806aa8d9158e8b76c2f932bcd07b9fdc5138c9eb74aa98e23cb6d035",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 21,
+          "GN_bytes": 367,
+          "GN_sha256": "4f20a0341b5e4de52ffd6b8f3229d67622164695f2e11e7f074b923be7ca7e09",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 22,
+          "GN_bytes": 367,
+          "GN_sha256": "76dc2bac42ddfc67100864332395c04faabf72c57bd57cb7d8c211e58f7760da",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 23,
+          "GN_bytes": 182,
+          "GN_sha256": "c275a9eef0f3a67e8faf2e80466c4a2437158e47a9e19a9e6eee6217101fef3f",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 25,
+          "GN_bytes": 367,
+          "GN_sha256": "d3b505ba3708fd9517e1bc576c43c6c5a2c889e282dbe1dbccf6994369f61ced",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 27,
+          "GN_bytes": 182,
+          "GN_sha256": "4f54848f5d748e149d8416c02aa85a05dc7c412daee228255b9ec105fe86b8fd",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 29,
+          "GN_bytes": 367,
+          "GN_sha256": "3d8bc41d40011e4e245a7f61ed862b24b7b8dd2b6446837e0a2e6dca86a1f0e1",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 30,
+          "GN_bytes": 314,
+          "GN_sha256": "70748d7757e94ec364df8c5777abe339d22a1dc841a850b9d5f0f53df18cf2f8",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 31,
+          "GN_bytes": 367,
+          "GN_sha256": "4287ac69f6d1a54876399118312ff37961362e70cf8d7475823600bb80f19c38",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 32,
+          "GN_bytes": 182,
+          "GN_sha256": "a5d4b357b86ab7fbc1f936946510e8475ba2a2e69a0974c1960e9ed1445f4e30",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 33,
+          "GN_bytes": 367,
+          "GN_sha256": "7a3f84865eaff985b41ee0123828f0c0eeb05d5f17f83bdfc7ad17c4ae11637b",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 34,
+          "GN_bytes": 367,
+          "GN_sha256": "60b78ef18de061fc6dc5170c5d3ad8e1a6648cfd6e85c0a73deb3e92156ebc0e",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 35,
+          "GN_bytes": 182,
+          "GN_sha256": "cc788b178c5c49e4b482a51f074739b1cb578cf537b4e9664eb837bccc3c3699",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 36,
+          "GN_bytes": 367,
+          "GN_sha256": "d3093272d1ba893f916924b11e7ceffe58f38c409b12be3bb4383a22dcfff1e2",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 37,
+          "GN_bytes": 182,
+          "GN_sha256": "b9cd70a9e8c54f96607d58b069aa3c06079db5ae3d60ca69f29a994dd27c0d0c",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 38,
+          "GN_bytes": 367,
+          "GN_sha256": "56c59d87c95be87a2cfbd633e6834994ecba282287690f0f5d09046fe0585335",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 39,
+          "GN_bytes": 367,
+          "GN_sha256": "2c78b4f73f5640c7a8a89806e9dfec94c9e822c5ad034a9e91d4018e62c76e08",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        },
+        {
+          "packet_index": 40,
+          "GN_bytes": 182,
+          "GN_sha256": "7cc1f24d5362cb642b2862c5aac20eab2735cb568584ee403eb6d8e06473d117",
+          "C_status": -302,
+          "same_CPU_context": true,
+          "actual_entry_counts": {
+            "nf_gn_rx_pdu_decode": 1,
+            "nf_gn_shb_rx_decode": 1,
+            "nf_its_pdu_header_decode": 0
+          },
+          "model_instruction_steps": 123,
+          "header_bytes_rewritten": false
+        }
+      ]
+    }
+  ],
+  "header_bytes_rewritten": false,
+  "synthetic_80211_headers_added": false,
+  "station_ID_or_position_values_exported": false,
+  "raw_capture_bytes_published": false,
+  "security_payload_decoded": false,
+  "external_schema_provenance_validated": false,
+  "CAM_body_decoded": false,
+  "source_or_complete_receiver_conformance_claimed": false,
+  "actual_RF_capture_proven": false,
+  "actual_Cisco_RF_packets": 0,
+  "actual_OpenTraffic_delivery": false,
+  "hardware_access": false,
+  "network_access": false,
+  "limits": [
+    "Each packet invokes one real native C composition entry; both decoder callees run in that same bounded software CPU context.",
+    "Inputs remain the unchanged public Ethernet references; their actual RF capture/Cisco provenance is not independently proved.",
+    "Caller declares the supported PDU-header encoding profile. Header parsing does not validate CAM body, signatures, identities, position or schema provenance.",
+    "No fake802.11 header/FCS, capture rewrite or transport session is introduced."
+  ]
+}

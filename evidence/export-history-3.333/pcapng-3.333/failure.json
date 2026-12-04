@@ -1,0 +1,65 @@
+{
+  "ok": false,
+  "error": "Offline-Aufruf fehlgeschlagen: {\"executable\":\"pcapng.exe\",\"arguments\":[],\"expected_exit\":0,\"actual_exit\":71,\"stdout\":\"\",\"stderr\":\"\"} ",
+  "source_sha256": {
+    "src/export/notfunk_pcapng.c": "28b9fda4616ee5ab8da5d5420bb1ba32e9e2598ac601b1d3fd65e614821c18f6",
+    "src/export/test_pcapng.c": "6b5dd7e80f64ae0f440cf271b6871dfde2dea11423493bc4de01b978107bc210",
+    "src/export/notfunk_pcapng.h": "792b695a75c0b2755e9478b8bc8321bc56c5427a6b527effe0a875371ae2235e",
+    "src/analysis/run_pcapng_3_333.mjs": "c07cd33d8e50dacc08873fdaa619c9893e524fc87563f77bd4d1825b261faa4a",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+  },
+  "commands": [
+    {
+      "executable": "zig",
+      "arguments": [
+        "version"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "0.13.0\n",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-nostdlib",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\src\\export",
+        "-Wl,--entry=nf_offline_entry",
+        "-Wl,--subsystem,console",
+        "-DNF_OFFLINE_TEST=nf_pcapng_selftest",
+        "$REPO\\src\\export\\notfunk_pcapng.c",
+        "$REPO\\src\\export\\test_pcapng.c",
+        "$REPO\\src\\analysis\\native_offline_entry.c",
+        "-o",
+        "$OUT\\pcapng.exe"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "pcapng.exe",
+      "arguments": [],
+      "expected_exit": 0,
+      "actual_exit": 71,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

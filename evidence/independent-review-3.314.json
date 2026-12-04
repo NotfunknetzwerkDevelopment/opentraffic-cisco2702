@@ -1,0 +1,85 @@
+{
+  "work_milestone": "3.314",
+  "created_utc": "2026-11-26T08:32:56.687Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Ganzer ursprünglicher PPC-Nachfüller mit vorheriger Cacheablage im sequenziellen RAM-Modell, Free-Publish, Grenzen und Erhaltung. Keine historische Gesamtfirmwareprüfung.",
+  "hardware_access": false,
+  "network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_ppc_rx_refill_3_314.mjs": "710ecd2461716266adb60fea5c17e16d4de7e3979d4411cee9cbbc8e17469b0f",
+    "src/analysis/verify_preservation_3_314.mjs": "597048a3270d7a5dafc59bd9ae58abaae2b580e55ee47bd96e322d626fdfb677",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/ppc32_isel_3_275.mjs": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54",
+    "src/analysis/ppc32_scalar_msr_3_303.mjs": "f50e3019140f644fc843c66ae440c5cbac33183a9691dbcfed60fe03b45af660",
+    "AGENTS.md": "9844946f6e08abea09ccb539cafb97d2f0b3210c51191681a4a08c112f062f6f",
+    "README.md": "497fb763fca19bda916e98ff1f5560341f2a1bf3fadc9b91a3cba2e29a496f9d",
+    "docs/STATUS.md": "b00feb84dd00dd854255f53aa78cf52c973e8acdd2048ffe699660fdd3594a17",
+    "docs/PROGRESS.md": "42df1b73592ec83c1461361a5c938cdf7e81576a318702b94507dc5429a47cdd",
+    "docs/RX-FREE-PUBLISH.md": "e444b3e4d9ca35b517236b4f3fed07041112bf8fc0fed7922cbe59f76a50cd14"
+  },
+  "reports": {
+    "evidence/PPC-rx-refill-model-3.314.json": "22a601dfef0d9c64efd31662d23b12b216c95c3de94e6a8c1d12dcf8f3ff31b1",
+    "evidence/preservation-3.314.json": "b931f9f5a4fe071587b0847f768fa801d34877ffccddb817f5f2c911c32d551f",
+    "evidence/status-3.314.json": "a6614749fb4433f2549fe782b42d2999a5797e8a8829d8148f2d67a9c25508a3"
+  },
+  "independent_read_only_repeat": {
+    "revision": "a",
+    "scenarios": 96,
+    "thresholds": 4,
+    "boundaries": 6,
+    "cursor_prefixes": 3,
+    "assertions_executed": 4122,
+    "original_model_steps": 44799,
+    "final_additional_assertions_source_reviewed": 248,
+    "final_additional_assertions_independently_executed": false,
+    "final_main_assertions": 4370,
+    "final_result_groups_and_steps_equal_repeated_revision": true,
+    "final_source_and_document_bindings_verified": true
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "read_only_b_repeat": true,
+      "additional_independent_calculations": 654,
+      "final_binding_checks": 15,
+      "scope": "Voller äußerer BLR, Cache-Hit/LIFO, D-Adressen, LE32-Bytes, Wraps, Store-/Barrierenoracle und ABI."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "read_only_a_repeat": true,
+      "final_source_and_documents_reviewed": true,
+      "scope": "Vollständige RAM-Vergleiche, getrennte Guardwörter und D/Payload, Grenzen/FACD-Vorwirkungen, Nichtstackstorepräzisierung."
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "read_only_model_repeat": false,
+      "scope": "Free statt Done, numerische P24/P34-/Buswerte, fehlender Generation-/Livekopiernachweis, unveränderte Offline-API."
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "read_only_b_repeat": true,
+      "scope": "Guard-/Payloadgrenze, sequenzielle Publikation ohne physische Bus-/DMA-/RF-Ableitung und finale Dokumente."
+    }
+  ],
+  "independent_preservation": {
+    "base_3_300": 256,
+    "work_3_313_current_immutable": 10,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "resolved_document_precision": "MSR-Aussage auf Nichtstackstores im Veröffentlichungspfad begrenzt; Cursorpräfix ausdrücklich ohne Wortausrichtung.",
+  "open_concrete_findings": [],
+  "limits": [
+    "Nur synthetische getrennte RAM-Bereiche; gültige Cache-/Ring-/T-/D-Guardinvarianten werden vorgegeben.",
+    "Eigene8Guardbytes proD, D/Payload selbst ungemappt. Free-Bereitstellung beweist weder Done noch ARM-Konsum oder RF.",
+    "Ein-/Zweipaketfälle kehren vollständig zurück, FACD stoppt vor924AB0, ungültige Cursor vor erstem Slotclear.",
+    "SYNC/ISYNC/MSR sind nur sequenzielle/scalare Modellbeobachtungen; keine CPU-Cache-/DMA-/IRQ-/Timingsemantik.",
+    "Alte Checkpoints/Originalbelege unverändert, keine C-/nativen AP-Tests oder neue Livekopierfreigabe."
+  ]
+}

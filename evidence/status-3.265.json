@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "milestone": "3.265",
+  "new_own_firmware_image": false,
+  "own_native_execution_this_milestone": false,
+  "latest_own_native_firmware_checkpoint": "3.255",
+  "hardware_access": "Nur lesende Original-IOS-Abfragen,kein Boot-/Radio-/Konfigurationswechsel",
+  "original_PPC_anchors": 39,
+  "publish_barriers": [
+    "sync",
+    "isync"
+  ],
+  "host_tracking_entry_bytes": 16,
+  "host_tracking_sequence_bits": 32,
+  "tracking_reuse_is_not_packet_buffer_reuse": true,
+  "packet_data_pointer_phase_dependent": true,
+  "shared_buffers_current": 512,
+  "RX_ring_errors": {
+    "Pak": 0,
+    "Order": 0,
+    "Max": 0
+  },
+  "complete_inventory_version": "3.263",
+  "abstract_lifetime_model_cases": 5,
+  "abstract_model_is_CPU_or_DMA_emulation": false,
+  "safe_live_capture_proven": false,
+  "new_live_RX_capture": false,
+  "new_RF_or_configuration_change": false,
+  "functional_OpenTraffic_radio_receiver": false,
+  "original_IOS_preserved": true,
+  "original_BOOT_unchanged": true,
+  "both_radio_interfaces_up_observed": true,
+  "User_EXEC_restored": true,
+  "COM15_closed": true,
+  "next_work": [
+    "Ursprünglichen Paket-/Pufferfreigabepfad bis zur tatsächlichen Wiederverwendung von D verfolgen;Trackingfreigabe allein reicht nicht.",
+    "Firmwareseitige Done-Publikation sowie Cache-/DMA-Synchronisation belegen,bevor eine passive Live-Kopie angebunden wird.",
+    "Hohe Speicherbereitschaft und Registersemantik bleiben getrennt offen;keine unbekannten Freigabewrites nachspielen."
+  ]
+}

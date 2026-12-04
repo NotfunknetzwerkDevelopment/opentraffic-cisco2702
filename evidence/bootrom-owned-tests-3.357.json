@@ -1,0 +1,330 @@
+{
+  "schema": "notfunk.bootrom-owned-tests.3.357",
+  "ok": true,
+  "createdUtc": "2026-12-03T21:37:40.759Z",
+  "summary": "Eingeschraenkter eigener BootROM-Transportkern und konkreter PPC-IO-Adapter; reproduzierbarer Build, KEIN Hardware-/Firmware-/RF-Erfolg.",
+  "public_entrypoints": {
+    "runner": "src/analysis/run_bootrom_owned_3_357.mjs",
+    "synthetic_C_tests": "src/analysis/test_bootrom_owned_3_357.c",
+    "usage": "node src/analysis/run_bootrom_owned_3_357.mjs --zig LOCAL_ZIG_0_13_0 --out build/bootrom-owned-3.357/NEW_RUN",
+    "requirements": "Windowsx64, vorhandener gepinnter lokalerZig; neue projektlokale Ausgabe, keine Downloads/privaten Inputs. Alle Caches/TMP unter diesem Output."
+  },
+  "source_pins": [
+    {
+      "path": "src/host/notfunk_bootrom_owned_357.c",
+      "bytes": 5487,
+      "sha256": "99defbee15082d4b5247f84235ea188ece527721c7f19a8da014c12727f27cd7"
+    },
+    {
+      "path": "src/host/notfunk_radio_fwdl.c",
+      "bytes": 3894,
+      "sha256": "9a99481e1d4440252cfa744620bbca2a80d6d887f97222d2523f1afa4d22baf2"
+    },
+    {
+      "path": "src/analysis/test_bootrom_owned_3_357.c",
+      "bytes": 7507,
+      "sha256": "a8e4461c016fc7290b31f1185a439a18d95ce792015736d3b1aa15e2c74ce02a"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357.h",
+      "bytes": 5253,
+      "sha256": "71759479470b160a2b97876c54b9c9b2369f70a09665084018a1760deee9b5e8"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357_ppc.c",
+      "bytes": 6296,
+      "sha256": "da4c9f5ced52595cc89bd0da5dd5ccc57237ba5eeedab9088efcc00783c64636"
+    },
+    {
+      "path": "src/analysis/run_bootrom_owned_3_357.mjs",
+      "bytes": 12606,
+      "sha256": "4e2a1af442e4dd5a203bf315e035038b321234125aafc78cd6a332dc9b7bf19e"
+    },
+    {
+      "path": "src/host/notfunk_radio_fwdl.h",
+      "bytes": 1161,
+      "sha256": "e8d3611b2d1982a82ece75135b3d314c30255f36f01085923bd5cbd8b1c46ffd"
+    },
+    {
+      "path": "src/host/notfunk_radio_context_host.c",
+      "bytes": 19251,
+      "sha256": "4d91112505edb71fc884997465a67e580ee8ec80db0d194c6ee7f2899985a84d"
+    },
+    {
+      "path": "src/host/notfunk_radio_context_host.S",
+      "bytes": 3763,
+      "sha256": "114ac6485f77ecc6151f891ff051125419cc77e161713f82034d837272eae960"
+    },
+    {
+      "path": "src/analysis/read_ppc_build_3_310.mjs",
+      "bytes": 1552,
+      "sha256": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e"
+    },
+    {
+      "path": "src/analysis/offline_ppc_calls_3_308.mjs",
+      "bytes": 3265,
+      "sha256": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4"
+    },
+    {
+      "path": "src/analysis/ppc32_integer_model.mjs",
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_301.mjs",
+      "bytes": 2447,
+      "sha256": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+    },
+    {
+      "path": "src/analysis/native_offline_entry.c",
+      "bytes": 519,
+      "sha256": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267"
+    }
+  ],
+  "compiler": {
+    "version": "0.13.0",
+    "host": "x86_64-windows",
+    "executable_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "target": "powerpc-freestanding-none",
+    "CPU": "generic-hard_float-fpu-spe-altivec-vsx",
+    "soft_float_options": [
+      "-Xclang",
+      "-msoft-float",
+      "-Xclang",
+      "-mfloat-abi",
+      "-Xclang",
+      "soft"
+    ],
+    "required_flags": [
+      "-std=c11",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-stack-protector",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "-mno-red-zone",
+      "-ffunction-sections",
+      "-fdata-sections"
+    ],
+    "per_unit": [
+      {
+        "unit": "src/host/notfunk_bootrom_owned_357.c",
+        "PPC_optimization": "O2"
+      },
+      {
+        "unit": "src/host/notfunk_radio_fwdl.c",
+        "PPC_optimization": "O0_REQUIRED_FOR_BYTE_ACCESS"
+      },
+      {
+        "unit": "src/analysis/test_bootrom_owned_3_357.c",
+        "PPC_optimization": "O2"
+      }
+    ],
+    "adapter_optimization": "O2",
+    "CRITICAL_FROZEN_FWDLPARSER_OPTIMIZATION": "PPC-O0 is mandatory for this validated recipe. New core/adapter useO2 with explicitvolatile byte accesses. No globallyO2/othercompiler validation is claimed.",
+    "Windows_C_test_optimization": "O2, noCRT/native_offline_entry with exactuint32_t test signature",
+    "pins_checked_before_build": 12,
+    "source_hashes_captured_and_rechecked": 14
+  },
+  "software_test_results": {
+    "Windows_C_checks": 230,
+    "PPC_C_checks": 230,
+    "PPC_selftest": {
+      "result": 0,
+      "steps": 10201456,
+      "SP_restored": true,
+      "preserved_GPRs": [
+        2,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "preserved_CR_fields": [
+        2,
+        3,
+        4
+      ],
+      "misaligned_accesses": 0
+    },
+    "observer_assertions": 27,
+    "observation_scope": "Own generated containers plus scripted Cause/Scratch values. Not real device ACKs.",
+    "default_gate": {
+      "result": -1810,
+      "steps": 2,
+      "SP_restored": true,
+      "preserved_GPRs": [
+        2,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "preserved_CR_fields": [
+        2,
+        3,
+        4
+      ],
+      "misaligned_accesses": 0,
+      "actual_model_call": true,
+      "MMIO_executed": false
+    },
+    "active_adapter_calls": 0,
+    "root_fresh_public_rebuild": {
+      "passed": true,
+      "report_sha256": "895c24b6d295cd29ec7b242ae3a46220e01954ea91b7b5a7a0234ac126518372",
+      "report_bytes": 19549
+    },
+    "author_public_rebuild": {
+      "passed": true,
+      "report_sha256": "734cc1552e3fe3ff22bab6c5cf27c2dc548236e67faeb58a6ff0496329ca3211",
+      "report_bytes": 19533
+    },
+    "reports_exactly_equal_except": [
+      "createdUtc",
+      "four artifact output directory prefixes"
+    ],
+    "independent_native_C_and_source_review": {
+      "review_sha256": "418ca75dc8b45a5fa344d4fbbf0470a9103a6fb80e3648a5696f3c41514fbdb0",
+      "own_native_C_checks": 90,
+      "static_checks": 107,
+      "Core_and_adapter_findings_open": 0
+    }
+  },
+  "artifacts": [
+    {
+      "file": "core-production.elf",
+      "role": "Productive pure C plan/stage/state functions; no own test fixtures",
+      "bytes": 82972,
+      "sha256": "cae9361a63b464869a761d5c1f401af36a2426249e80f39a351899e712c79fa8",
+      "entry": 1073741824,
+      "undefined_symbols": [],
+      "contains_test_fixtures": false,
+      "executed_by_public_runner": false
+    },
+    {
+      "file": "adapter-disabled.elf",
+      "role": "Concrete PPC adapter compiled with activegate0",
+      "bytes": 12956,
+      "sha256": "8f3930daae234598554fc576763069151f0a9245862172fbbd36359c746efda1",
+      "entry": 33566720,
+      "undefined_symbols": [],
+      "contains_test_fixtures": false,
+      "executed_by_public_runner": "Only blocked defaultgate call"
+    },
+    {
+      "file": "adapter-active-review.elf",
+      "role": "Concrete PPC adapter activegate1 for compilation/static review ONLY; no startup/bootimage",
+      "bytes": 31976,
+      "sha256": "d78f3d770f3ae29e2d09fe41e783cd77169c424e33a5cb35a6e0a575eea21ccb",
+      "entry": 33581288,
+      "undefined_symbols": [],
+      "contains_test_fixtures": false,
+      "executed_by_public_runner": false
+    },
+    {
+      "file": "own-test.elf",
+      "role": "Separate own synthetic C test image, never firmware",
+      "bytes": 95576,
+      "sha256": "44f8b735c4a0522416acd83cbc3762063c6910c2e3141687f258e928a8a05ec4",
+      "entry": 1073763976,
+      "undefined_symbols": [],
+      "contains_test_fixtures": true,
+      "executed_by_public_runner": "Own scripted C selftest"
+    }
+  ],
+  "all_three_production_ELFs_entirely_byte_equal_to_reviewed_pre_promotion_build": true,
+  "contract": {
+    "max_selected_records_including_terminal": 32,
+    "max_logical_blocks": 63,
+    "header_arena_bytes": 1024,
+    "body_arena_bytes": 15872,
+    "total_immutable_staging_bytes": 16896,
+    "slot_alignment": 32,
+    "source_container_budget": 4194304,
+    "total_record_budget": 65536,
+    "initial_16640_example": "Only32TOTALrecords and no skipped records. Not an APIinputcap.",
+    "selected_body_profile": "4..512 bytes, even, never16; body4 CRC-only allowed only if total selected nonCRCpayload>0.",
+    "ARM_target_profile": "All selected data spans [address,address+bodybytes-4) inside[0,0x40000), no wrap/overlap.",
+    "pre_IO": "ScalarwholeContext/ImageEAspan then completeCplan/CRC/profile; only then actualPPC/SVR/TLB/PCIe guards. BMEoff/Pending0 before any stagefill; whole16896Bclean before publication.",
+    "normal_progress": "ActualpreRead Scratch==Request and Cause0; subsequent exact changed16<->body size with Cause0/CRCclear. Cause2 meanswait; everyotherCause failsclosed (ownprofile stricter than original exact2loop).",
+    "terminal_progress": "ObservedCause2 after THISpublication thenCause0/CRCclear required. OldScratch16 or0 alone neverACK. Missingfreshtransition ->PENDING_TERMINAL_ACK.",
+    "CRC_retries": 0,
+    "completion_state": "BLOCKS_DONE/PENDING_MODE; frozen parser staysFINISH_WAIT. No observed extraScratch0 is invented.",
+    "lifetime": "After publicationcommit BEFOREpointerwrite stickyquarantine: no slotreuse,reset/free/BSSreinit/monitorreturn. Concrete adapter staysresident even afterDONE/error/UARTfailure; attemptsBMEoff/Pending0 do not authorize reclaim.",
+    "activation": "Defaultbuildgate0. Active-reviewcompile additionally requires callerconditionsEXACT15: exclusivecoldROM,residentuntilreset,controlledHF,ownimmutableimage. Callerassertions are not measured/authenticated."
+  },
+  "author_history_correction_types": [
+    {
+      "type": "NodeWindowsimportHarness",
+      "description": "AbsoluteWindowsimports changed tofileURLs before any compiler/Cexecution."
+    },
+    {
+      "type": "OwnsyntheticFixture",
+      "description": "Copied15 ratherthan16magicbytes: frozen parser correctly rejected fixture; generator fixed."
+    },
+    {
+      "type": "PPCcompiledByteaccess",
+      "description": "EarlierO2 build had40unalignedsamples despite result0/230, thereforeFAIL. Strict-align feature rejected by pinnedcompiler. NewCore usesvolatilebytes, unchangedfwdl compiledPPC-O0; final0unaligned.",
+      "history_sha256": "d7d631434469c904f6bf8196c58f76246dab7198f75ad1c13ca6778b533b45de"
+    },
+    {
+      "type": "PPCadapterIOorder",
+      "description": "MovedpureCplanbeforehardwareguards afterscalarbounds. Prioradapter/BUILD/report preserved; core/header unchanged.",
+      "correction_sha256": "2f46c0f5c1bacfcfdde90a34505f183c9bf265b985ac24c2152ea381be2cc60e"
+    },
+    {
+      "type": "PublicCtestTypedABI",
+      "description": "Testwrapperreturnint incompatible with frozenexternuint32_t; fixedonlynewPublicwrapper to uint32_t plus explicitcast. AllproductionELFs andtestELF remainedbyteequal; no productionchange.",
+      "correction_sha256": "d80b7556e6159d08471e7b42021bdc4db315c120c86af302d7105f1a45ab9c82"
+    }
+  ],
+  "limits": [
+    "C-object validity/ownership, exclusive coldBootROM/session and HFconditions remain explicit prerequisites; numerical guard values are not device authenticity/freshness proof.",
+    "PPC source includes privileged instructions and actual MMIO. Bus/SPRexceptions or hanging hardware accesses are outside Cerror/boundedloop guarantees.",
+    "Historical LEwrite+SYNC andDCBST mappingprofile are retained; no invented GEN_PTRdeviceecho, generic provider callbacks or reclaimproof.",
+    "No test proves firmwareexecution, radioinactivity/RX/TXgate,5900MHz/10MHz,liveRXprovider or OpenTrafficdelivery. Upload can affect firmware/RF even withoutA5.",
+    "Own sourcecode andsynthetics only. No Ciscooriginalfirmware, capturebytes, privateaccesshelpers, configurations, Rawlogs or deviceidentifiers included."
+  ],
+  "execution": {
+    "old_suites_repeated": false,
+    "old_sources_modified": false,
+    "original_CPU_code_executed": false,
+    "active_PPC_MMIO_executed": false,
+    "hardware": false,
+    "COM": false,
+    "network": false,
+    "Git_mutation": false,
+    "new_MZIP": false
+  }
+}

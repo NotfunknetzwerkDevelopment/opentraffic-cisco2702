@@ -1,0 +1,22 @@
+{
+  "work_milestone": "3.326",
+  "created_utc": "2026-11-26T16:54:51.024Z",
+  "online_primary_research": true,
+  "local_tests_network_access": false,
+  "source": {
+    "publisher": "Arm",
+    "title": "Instruction Set Reference Guide",
+    "version": "1.0",
+    "document": "100076_0100_00_en",
+    "date": "2018-10-25",
+    "url": "https://documentation-service.arm.com/static/6245c734b059dc5ff9a8bdab",
+    "sections": [
+      "C2.5",
+      "C2.6",
+      "C2.69"
+    ]
+  },
+  "scope_de": "LSR-Operandsemantik und untere32MUL-Bits. Neue Teilmenge begrenzt auf immediate/register-LSR und MUL ohneS; keine allgemeine ARM-Emulation.",
+  "numeric_oracle": "Eigene BigInt- und Low8-/Carrykontrollen; Originaldivision unabhaengig gegen BigInt-Quotient/Rest.",
+  "limits_de": "Keine CPU-/Zeit-/MMU-/IRQ-/Cache-/DMA-/Hardwarevalidierung."
+}

@@ -1,0 +1,1764 @@
+{
+  "ok": true,
+  "work_milestone": "3.333",
+  "created_utc": "2026-12-01T20:43:50.745Z",
+  "node_version": "v26.13.1",
+  "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+  "source_sha256": {
+    "src/export/notfunk_otsh_export.c": "f1a30f6e88b4b8970447370f6127189a365957cf7a4e459774e2f91bed03c313",
+    "src/export/test_otsh_export.c": "addc53a9ee81cff72dd4cfd143330b07584e4cd09a8758440f2c888f49a8182a",
+    "src/export/notfunk_otsh_export.h": "212b760dd3c30e0a15428b45c8f85fb5b5d41a2bd82ecf5fbf5b05a2140b794c",
+    "src/analysis/run_otsh_export_3_333.mjs": "08e0636c292ca7f4bdd57931d9c1d673b996648920d83b6289d9591c3f532aca",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/snapshot_record_3_311.mjs": "e603e18d4e9dd607f6a83ccd5f5ecf9e91a59a69bce5f6b53eea9cdb110dede1"
+  },
+  "C_checks": 526799,
+  "observer_assertions": 147,
+  "native_Windows_result": 0,
+  "native_count_exit": 526799,
+  "native_exit_control": 17,
+  "native_exe_sha256": "5b4a0b3eeb5b9d5fe479d12a3f125fa32afe0a499cdcc04b63395baae3cf5a1d",
+  "ELF_sha256": "afc68ed91da1b627bf73f44796fdc7ac0f2a0f4b5f60e915921c9e023feaa377",
+  "ELF_bytes": 78656,
+  "undefined_symbols": [],
+  "PPC_request_layout": [
+    36,
+    32,
+    24,
+    28
+  ],
+  "symbols": {
+    "nf_otsh_export_encode": 1073741868,
+    "nf_otsh_export_selftest": 1073742948,
+    "nf_otsh_export_test_abi": 1073741824
+  },
+  "selftest_model": {
+    "result": 0,
+    "steps": 19584746,
+    "SP_restored": true,
+    "preserved_GPRs": [
+      2,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "preserved_CR_fields": [
+      2,
+      3,
+      4
+    ],
+    "misaligned_accesses": 0
+  },
+  "abi_query_model": {
+    "result": 0,
+    "steps": 11,
+    "SP_restored": true,
+    "preserved_GPRs": [
+      2,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "preserved_CR_fields": [
+      2,
+      3,
+      4
+    ],
+    "misaligned_accesses": 0
+  },
+  "JS_reader_compatibility": [
+    {
+      "snapshot_bytes": 1,
+      "input_format": 1,
+      "source_kind": 1,
+      "record_bytes": 49,
+      "record_sha256": "acaa3c0799be6958052b853a1fe086c25acf5fe5ce6aabeaaf695de0df3c01ba",
+      "artifact": "ppc-record-1-1-1.otsh",
+      "model": {
+        "result": 0,
+        "steps": 228,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "snapshot_bytes": 1,
+      "input_format": 1,
+      "source_kind": 2,
+      "record_bytes": 49,
+      "record_sha256": "854551a9c6b8c3137aaf8cf88a21a7b0afba5fe9931f5776c1764e768cad0cec",
+      "artifact": "ppc-record-1-1-2.otsh",
+      "model": {
+        "result": 0,
+        "steps": 228,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "snapshot_bytes": 1,
+      "input_format": 2,
+      "source_kind": 1,
+      "record_bytes": 49,
+      "record_sha256": "2b08dc7c5ff8b4a4fd5c8ae8fb3a1f094eb7a4963748d455b2e4363a21b90e9e",
+      "artifact": "ppc-record-1-2-1.otsh",
+      "model": {
+        "result": 0,
+        "steps": 228,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "snapshot_bytes": 1,
+      "input_format": 2,
+      "source_kind": 2,
+      "record_bytes": 49,
+      "record_sha256": "fb830cfc347f916787b019ae0021b828f64911112e1e78bd73516af0720f4168",
+      "artifact": "ppc-record-1-2-2.otsh",
+      "model": {
+        "result": 0,
+        "steps": 228,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "snapshot_bytes": 257,
+      "input_format": 1,
+      "source_kind": 1,
+      "record_bytes": 305,
+      "record_sha256": "5a74e9c278a069e2dc4995fc1439fdc3fdd1ad10adcc1014044c3ef93ad446b4",
+      "artifact": "ppc-record-257-1-1.otsh",
+      "model": {
+        "result": 0,
+        "steps": 996,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "snapshot_bytes": 257,
+      "input_format": 1,
+      "source_kind": 2,
+      "record_bytes": 305,
+      "record_sha256": "62e60c26e5c429ad7abdbceffd9f905d87cd6304213c3bb4ab6fc1ccd9f7d38c",
+      "artifact": "ppc-record-257-1-2.otsh",
+      "model": {
+        "result": 0,
+        "steps": 996,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "snapshot_bytes": 257,
+      "input_format": 2,
+      "source_kind": 1,
+      "record_bytes": 305,
+      "record_sha256": "fbc0236cc7fbf239fbea525578d37f4083a07106055ab8fae69a9790e22138ce",
+      "artifact": "ppc-record-257-2-1.otsh",
+      "model": {
+        "result": 0,
+        "steps": 996,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "snapshot_bytes": 257,
+      "input_format": 2,
+      "source_kind": 2,
+      "record_bytes": 305,
+      "record_sha256": "5a06423ae59399aad2fb30229acb4bc862c4cb0193f0fd0135e871ca83185941",
+      "artifact": "ppc-record-257-2-2.otsh",
+      "model": {
+        "result": 0,
+        "steps": 996,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "snapshot_bytes": 65536,
+      "input_format": 1,
+      "source_kind": 1,
+      "record_bytes": 65584,
+      "record_sha256": "6eade14306e819856712304d5faba5831b249291dd0806b6478103a5d0f48463",
+      "artifact": "ppc-record-65536-1-1.otsh",
+      "model": {
+        "result": 0,
+        "steps": 196833,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "snapshot_bytes": 65536,
+      "input_format": 1,
+      "source_kind": 2,
+      "record_bytes": 65584,
+      "record_sha256": "f11a4abb7d96fffce2ba5c457088a597165f1f37656534d9653d4ff8f38498dc",
+      "artifact": "ppc-record-65536-1-2.otsh",
+      "model": {
+        "result": 0,
+        "steps": 196833,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "snapshot_bytes": 65536,
+      "input_format": 2,
+      "source_kind": 1,
+      "record_bytes": 65584,
+      "record_sha256": "4b90eb1db8d51a3f32b474e23187d4b177c932226f5fcdfff1755dd2e7564bbc",
+      "artifact": "ppc-record-65536-2-1.otsh",
+      "model": {
+        "result": 0,
+        "steps": 196833,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "snapshot_bytes": 65536,
+      "input_format": 2,
+      "source_kind": 2,
+      "record_bytes": 65584,
+      "record_sha256": "7f8da0ab0d6152b783513978632db0839d5556579acf2c1253ad383bf5a02538",
+      "artifact": "ppc-record-65536-2-2.otsh",
+      "model": {
+        "result": 0,
+        "steps": 196833,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    }
+  ],
+  "guard_cases": [
+    {
+      "name": "short-capacity",
+      "status": -506,
+      "model": {
+        "result": -506,
+        "steps": 137,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "zero-capacity",
+      "status": -506,
+      "model": {
+        "result": -506,
+        "steps": 92,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "null-request",
+      "status": -500,
+      "model": {
+        "result": -500,
+        "steps": 5,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "null-destination",
+      "status": -500,
+      "model": {
+        "result": -500,
+        "steps": 7,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "null-count",
+      "status": -500,
+      "model": {
+        "result": -500,
+        "steps": 9,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "null-snapshot",
+      "status": -500,
+      "model": {
+        "result": -500,
+        "steps": 70,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "bad-profile",
+      "status": -501,
+      "model": {
+        "result": -501,
+        "steps": 74,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "bad-payload-kind",
+      "status": -502,
+      "model": {
+        "result": -502,
+        "steps": 78,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "bad-format",
+      "status": -503,
+      "model": {
+        "result": -503,
+        "steps": 83,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "bad-source",
+      "status": -504,
+      "model": {
+        "result": -504,
+        "steps": 88,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "zero-length",
+      "status": -505,
+      "model": {
+        "result": -505,
+        "steps": 95,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "oversize",
+      "status": -505,
+      "model": {
+        "result": -505,
+        "steps": 95,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "wrapped-length",
+      "status": -505,
+      "model": {
+        "result": -505,
+        "steps": 95,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "request-range",
+      "status": -508,
+      "model": {
+        "result": -508,
+        "steps": 13,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "destination-range",
+      "status": -508,
+      "model": {
+        "result": -508,
+        "steps": 16,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "count-range",
+      "status": -508,
+      "model": {
+        "result": -508,
+        "steps": 19,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "snapshot-range",
+      "status": -508,
+      "model": {
+        "result": -508,
+        "steps": 99,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "destination-request",
+      "status": -507,
+      "model": {
+        "result": -507,
+        "steps": 38,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "count-request",
+      "status": -507,
+      "model": {
+        "result": -507,
+        "steps": 53,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "destination-count",
+      "status": -507,
+      "model": {
+        "result": -507,
+        "steps": 66,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "destination-snapshot",
+      "status": -507,
+      "model": {
+        "result": -507,
+        "steps": 115,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "count-snapshot",
+      "status": -507,
+      "model": {
+        "result": -507,
+        "steps": 132,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "tail-snapshot",
+      "status": -507,
+      "model": {
+        "result": -507,
+        "steps": 115,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "tail-request",
+      "status": -507,
+      "model": {
+        "result": -507,
+        "steps": 37,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    },
+    {
+      "name": "tail-count",
+      "status": -507,
+      "model": {
+        "result": -507,
+        "steps": 66,
+        "SP_restored": true,
+        "preserved_GPRs": [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "preserved_CR_fields": [
+          2,
+          3,
+          4
+        ],
+        "misaligned_accesses": 0
+      }
+    }
+  ],
+  "old_C_suites_reexecuted": false,
+  "hardware_access": false,
+  "network_access": false,
+  "new_AP_image": false,
+  "live_ownership_proven": false,
+  "metadata_provenance_verified": false,
+  "RF_reception_proven": false,
+  "commands": [
+    {
+      "executable": "zig",
+      "arguments": [
+        "version"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "0.13.0\n",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-nostdlib",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\src\\export",
+        "-Wl,--entry=nf_offline_entry",
+        "-Wl,--subsystem,console",
+        "-DNF_OFFLINE_TEST=nf_otsh_export_selftest",
+        "$REPO\\src\\export\\notfunk_otsh_export.c",
+        "$REPO\\src\\export\\test_otsh_export.c",
+        "$REPO\\src\\analysis\\native_offline_entry.c",
+        "-o",
+        "$OUT\\otsh-export.exe"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "otsh-export.exe",
+      "arguments": [],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-nostdlib",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\src\\export",
+        "-Wl,--entry=nf_offline_entry",
+        "-Wl,--subsystem,console",
+        "-DNF_OFFLINE_TEST=nf_otsh_export_selftest",
+        "$REPO\\src\\export\\notfunk_otsh_export.c",
+        "$REPO\\src\\export\\test_otsh_export.c",
+        "$REPO\\src\\analysis\\native_offline_entry.c",
+        "-DNF_OFFLINE_COUNT",
+        "-o",
+        "$OUT\\otsh-export-count.exe"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "x86_64-windows-gnu",
+        "-nostdlib",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\src\\export",
+        "-Wl,--entry=nf_offline_entry",
+        "-Wl,--subsystem,console",
+        "-DNF_OFFLINE_TEST=nf_otsh_export_selftest",
+        "$REPO\\src\\export\\notfunk_otsh_export.c",
+        "$REPO\\src\\export\\test_otsh_export.c",
+        "$REPO\\src\\analysis\\native_offline_entry.c",
+        "-DNF_OFFLINE_EXIT_CONTROL",
+        "-o",
+        "$OUT\\exit-control.exe"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "exit-control.exe",
+      "arguments": [],
+      "expected_exit": 17,
+      "actual_exit": 17,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "powerpc-freestanding-none",
+        "-mcpu=generic-hard_float-fpu-spe-altivec-vsx",
+        "-Xclang",
+        "-msoft-float",
+        "-Xclang",
+        "-mfloat-abi",
+        "-Xclang",
+        "soft",
+        "-mno-red-zone",
+        "-g0",
+        "-ffreestanding",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\src\\export",
+        "-c",
+        "$REPO\\src\\export\\notfunk_otsh_export.c",
+        "-o",
+        "$OUT\\unit-0.o"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "cc",
+        "-target",
+        "powerpc-freestanding-none",
+        "-mcpu=generic-hard_float-fpu-spe-altivec-vsx",
+        "-Xclang",
+        "-msoft-float",
+        "-Xclang",
+        "-mfloat-abi",
+        "-Xclang",
+        "soft",
+        "-mno-red-zone",
+        "-g0",
+        "-ffreestanding",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-O2",
+        "-fno-builtin",
+        "-fno-stack-protector",
+        "-fno-unwind-tables",
+        "-fno-asynchronous-unwind-tables",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I",
+        "$REPO\\src\\export",
+        "-c",
+        "$REPO\\src\\export\\test_otsh_export.c",
+        "-o",
+        "$OUT\\unit-1.o"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "zig",
+      "arguments": [
+        "build-exe",
+        "$OUT\\unit-0.o",
+        "$OUT\\unit-1.o",
+        "-target",
+        "powerpc-freestanding-none",
+        "-flld",
+        "-fno-compiler-rt",
+        "--gc-sections",
+        "-fentry=nf_otsh_export_selftest",
+        "-T",
+        "$OUT\\otsh-export.ld",
+        "-femit-bin=$OUT\\otsh-export.elf"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "otsh-export-count.exe",
+      "arguments": [],
+      "expected_exit": 526799,
+      "actual_exit": 526799,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

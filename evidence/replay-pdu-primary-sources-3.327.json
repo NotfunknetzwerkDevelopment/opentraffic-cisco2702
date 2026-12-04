@@ -1,0 +1,22 @@
+{
+  "work_milestone": "3.327",
+  "created_utc": "2026-11-26T17:21:26.860Z",
+  "online_primary_research": true,
+  "local_tests_network_access": false,
+  "sources": [
+    {
+      "publisher": "Node.js",
+      "version_observed": "26.13.1",
+      "url": "https://nodejs.org/api/util.html",
+      "scope_de": "Native Typpruefung eines SharedArrayBuffer."
+    },
+    {
+      "publisher": "TC39",
+      "title_observed": "ECMAScript 2027 Language Specification",
+      "section": "23.2.3.2 get %TypedArray%.prototype.buffer",
+      "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-get-%typedarray%.prototype.buffer",
+      "scope_de": "Intrinsischer Getter liefert den internen ViewedArrayBuffer, keine eigene ueberschattende Eigenschaft."
+    }
+  ],
+  "limits_de": "Eigene RAM-Gegenfaelle pruefen Realm-/Propertygrenzen; keine tatsaechliche Datenrace-, DMA- oder Hardwaremessung."
+}

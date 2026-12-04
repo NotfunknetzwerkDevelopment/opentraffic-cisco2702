@@ -1,0 +1,2796 @@
+{
+  "ok": true,
+  "work_milestone": "3.341",
+  "created_utc": "2026-12-02T16:18:43.555Z",
+  "component": "pinned public CAM sample container and Ethernet GN boundary triage",
+  "source_sha256": {
+    "src/analysis/triage_public_cam_3_341.mjs": "40ec8bdf6d2fff42060f688532a7e3c85384f37f59afd1c38d5444898ebcb5df",
+    "src/its/notfunk_gn_shb.c": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/bridge/pcapng_frames.mjs": "2bd771a6d8dcfec06078bd7b98464adccfe8435294e7ed0bc066ca53f234a4cd",
+    "src/bridge/mqtt_frame_publish.mjs": "cd0141d3225281164478cce99a978befda2b80aa13ee05b0c2835da621c0f453",
+    "src/bridge/pcapng_stream.mjs": "6c025c48e47066e77114571f392ebd002f7c282dedff1f1d576ff7f37375f9b5",
+    "src/bridge/pcapng_mqtt_relay.mjs": "d284f2429b6cdff27222dec68a3d58bf8f5e2743f35d8bada966e1b1b462abdf"
+  },
+  "assertions": 81,
+  "own_synthetic_container_controls": 2,
+  "negative_container_cases": [
+    {
+      "case": "block-length-copy",
+      "error": "CAM341:block_length_copy"
+    },
+    {
+      "case": "byte-order-magic",
+      "error": "CAM341:byte_order_magic"
+    },
+    {
+      "case": "section-version",
+      "error": "CAM341:section_version"
+    },
+    {
+      "case": "option-overflow",
+      "error": "CAM341:range"
+    },
+    {
+      "case": "unknown-interface",
+      "error": "CAM341:packet_interface"
+    },
+    {
+      "case": "captured-exceeds-original",
+      "error": "CAM341:packet_length"
+    },
+    {
+      "case": "truncated-GN",
+      "error": "CAM341:truncated_GN"
+    },
+    {
+      "case": "captured-outside-block",
+      "error": "CAM341:range"
+    },
+    {
+      "case": "unsupported-block",
+      "error": "CAM341:unsupported_block"
+    },
+    {
+      "case": "trailing-byte",
+      "error": "CAM341:range"
+    }
+  ],
+  "inputs": {
+    "unsecured": {
+      "path": "private/reference/its-corpus-3.339/attempt-a/etsi-its-cam-unsecured.pcapng",
+      "bytes": 1712,
+      "sha256": "c57b36aac903af20642ba78bb26f3753b553d793f3e67baf777405176efac6c6",
+      "public_attachment": "https://wiki.wireshark.org/uploads/__moin_import__/attachments/SampleCaptures/etsi-its-cam-unsecured.pcapng",
+      "container": {
+        "bytes": 1712,
+        "sha256": "c57b36aac903af20642ba78bb26f3753b553d793f3e67baf777405176efac6c6",
+        "section_count": 1,
+        "interface_count": 1,
+        "enhanced_packet_count": 10,
+        "simple_packet_count": 0,
+        "block_type_histogram": {
+          "1": 1,
+          "5": 1,
+          "6": 10,
+          "168627466": 1
+        },
+        "ether_type_histogram": {
+          "35143": 10
+        },
+        "GN_packet_count": 10,
+        "GN_length_histogram": {
+          "87": 10
+        },
+        "sections": [
+          {
+            "file_offset": 0,
+            "block_type": 168627466,
+            "block_bytes": 176,
+            "section_index": 0,
+            "little_endian": true,
+            "version_major": 1,
+            "version_minor": 0,
+            "section_length_unspecified": true,
+            "options": [
+              {
+                "code": 2,
+                "length": 54
+              },
+              {
+                "code": 3,
+                "length": 23
+              },
+              {
+                "code": 4,
+                "length": 51
+              },
+              {
+                "code": 0,
+                "length": 0
+              }
+            ]
+          }
+        ],
+        "interfaces": [
+          {
+            "file_offset": 176,
+            "block_type": 1,
+            "block_bytes": 68,
+            "section_index": 0,
+            "interface_id": 0,
+            "linktype": 1,
+            "snaplen": 262144,
+            "options": [
+              {
+                "code": 2,
+                "length": 4
+              },
+              {
+                "code": 9,
+                "length": 1,
+                "base": 10,
+                "exponent": 9
+              },
+              {
+                "code": 12,
+                "length": 23
+              },
+              {
+                "code": 0,
+                "length": 0
+              }
+            ],
+            "fcs_bits_declared": null,
+            "radiotap_linktype": false,
+            "ieee80211_linktype": false
+          }
+        ],
+        "blocks": [
+          {
+            "file_offset": 0,
+            "block_type": 168627466,
+            "block_bytes": 176,
+            "section_index": 0,
+            "little_endian": true,
+            "version_major": 1,
+            "version_minor": 0,
+            "section_length_unspecified": true,
+            "options": [
+              {
+                "code": 2,
+                "length": 54
+              },
+              {
+                "code": 3,
+                "length": 23
+              },
+              {
+                "code": 4,
+                "length": 51
+              },
+              {
+                "code": 0,
+                "length": 0
+              }
+            ]
+          },
+          {
+            "file_offset": 176,
+            "block_type": 1,
+            "block_bytes": 68,
+            "section_index": 0,
+            "interface_id": 0,
+            "linktype": 1,
+            "snaplen": 262144,
+            "options": [
+              {
+                "code": 2,
+                "length": 4
+              },
+              {
+                "code": 9,
+                "length": 1,
+                "base": 10,
+                "exponent": 9
+              },
+              {
+                "code": 12,
+                "length": 23
+              },
+              {
+                "code": 0,
+                "length": 0
+              }
+            ],
+            "fcs_bits_declared": null,
+            "radiotap_linktype": false,
+            "ieee80211_linktype": false
+          },
+          {
+            "file_offset": 244,
+            "block_type": 6,
+            "block_bytes": 136,
+            "section_index": 0,
+            "packet_index": 0,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 380,
+            "block_type": 6,
+            "block_bytes": 136,
+            "section_index": 0,
+            "packet_index": 1,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 516,
+            "block_type": 6,
+            "block_bytes": 136,
+            "section_index": 0,
+            "packet_index": 2,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 652,
+            "block_type": 6,
+            "block_bytes": 136,
+            "section_index": 0,
+            "packet_index": 3,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 788,
+            "block_type": 6,
+            "block_bytes": 136,
+            "section_index": 0,
+            "packet_index": 4,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 924,
+            "block_type": 6,
+            "block_bytes": 136,
+            "section_index": 0,
+            "packet_index": 5,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 1060,
+            "block_type": 6,
+            "block_bytes": 136,
+            "section_index": 0,
+            "packet_index": 6,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 1196,
+            "block_type": 6,
+            "block_bytes": 136,
+            "section_index": 0,
+            "packet_index": 7,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 1332,
+            "block_type": 6,
+            "block_bytes": 136,
+            "section_index": 0,
+            "packet_index": 8,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 1468,
+            "block_type": 6,
+            "block_bytes": 136,
+            "section_index": 0,
+            "packet_index": 9,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 1604,
+            "block_type": 5,
+            "block_bytes": 108,
+            "section_index": 0,
+            "interface_id": 0,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [
+              {
+                "code": 1,
+                "length": 28
+              },
+              {
+                "code": 2,
+                "length": 8
+              },
+              {
+                "code": 3,
+                "length": 8
+              },
+              {
+                "code": 4,
+                "length": 8
+              },
+              {
+                "code": 5,
+                "length": 8
+              },
+              {
+                "code": 0,
+                "length": 0
+              }
+            ]
+          }
+        ],
+        "packets": [
+          {
+            "packet_index": 0,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 244,
+            "packet_offset": 272,
+            "captured_bytes": 101,
+            "original_bytes": 101,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "GN_common": {
+              "next": 2,
+              "reserved": 0,
+              "header_type": 5,
+              "header_subtype": 0,
+              "declared_payload_bytes": 47,
+              "maximum_hops": 10,
+              "reserved_last": 0
+            },
+            "GN_SHB_structure": {
+              "common_plus_extended_bytes": 40,
+              "btp_offset": 40,
+              "btp_header_bytes": 4,
+              "application_offset": 44,
+              "application_bytes": 43,
+              "declared_payload_matches_span": true
+            },
+            "GN_basic": {
+              "version": 1,
+              "next": 1,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 286,
+              "length": 87,
+              "sha256": "3c6fa7ae0097448af87156fcb0cd5005dd571fcaa78877cea4bea44fe46e89b8",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 1,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 380,
+            "packet_offset": 408,
+            "captured_bytes": 101,
+            "original_bytes": 101,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "GN_common": {
+              "next": 2,
+              "reserved": 0,
+              "header_type": 5,
+              "header_subtype": 0,
+              "declared_payload_bytes": 47,
+              "maximum_hops": 10,
+              "reserved_last": 0
+            },
+            "GN_SHB_structure": {
+              "common_plus_extended_bytes": 40,
+              "btp_offset": 40,
+              "btp_header_bytes": 4,
+              "application_offset": 44,
+              "application_bytes": 43,
+              "declared_payload_matches_span": true
+            },
+            "GN_basic": {
+              "version": 1,
+              "next": 1,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 422,
+              "length": 87,
+              "sha256": "97a9eccbe394674ff373b3d412fe0dbe3a48a17671d8e507bfdc466daaa1c233",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 2,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 516,
+            "packet_offset": 544,
+            "captured_bytes": 101,
+            "original_bytes": 101,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "GN_common": {
+              "next": 2,
+              "reserved": 0,
+              "header_type": 5,
+              "header_subtype": 0,
+              "declared_payload_bytes": 47,
+              "maximum_hops": 10,
+              "reserved_last": 0
+            },
+            "GN_SHB_structure": {
+              "common_plus_extended_bytes": 40,
+              "btp_offset": 40,
+              "btp_header_bytes": 4,
+              "application_offset": 44,
+              "application_bytes": 43,
+              "declared_payload_matches_span": true
+            },
+            "GN_basic": {
+              "version": 1,
+              "next": 1,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 558,
+              "length": 87,
+              "sha256": "2ebef9abc5914665595c48fdc6dfaaf4e5c3a01d9418ecd8bbb8172b82b31fc4",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 3,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 652,
+            "packet_offset": 680,
+            "captured_bytes": 101,
+            "original_bytes": 101,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "GN_common": {
+              "next": 2,
+              "reserved": 0,
+              "header_type": 5,
+              "header_subtype": 0,
+              "declared_payload_bytes": 47,
+              "maximum_hops": 10,
+              "reserved_last": 0
+            },
+            "GN_SHB_structure": {
+              "common_plus_extended_bytes": 40,
+              "btp_offset": 40,
+              "btp_header_bytes": 4,
+              "application_offset": 44,
+              "application_bytes": 43,
+              "declared_payload_matches_span": true
+            },
+            "GN_basic": {
+              "version": 1,
+              "next": 1,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 694,
+              "length": 87,
+              "sha256": "dcd62a11b141fa4d8a44bb062981e88f115e88c59aa58ffad2e7405439d4a3b1",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 4,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 788,
+            "packet_offset": 816,
+            "captured_bytes": 101,
+            "original_bytes": 101,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "GN_common": {
+              "next": 2,
+              "reserved": 0,
+              "header_type": 5,
+              "header_subtype": 0,
+              "declared_payload_bytes": 47,
+              "maximum_hops": 10,
+              "reserved_last": 0
+            },
+            "GN_SHB_structure": {
+              "common_plus_extended_bytes": 40,
+              "btp_offset": 40,
+              "btp_header_bytes": 4,
+              "application_offset": 44,
+              "application_bytes": 43,
+              "declared_payload_matches_span": true
+            },
+            "GN_basic": {
+              "version": 1,
+              "next": 1,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 830,
+              "length": 87,
+              "sha256": "e3cb55c6d8bad136cfe91fe206c8daa00c3cf7d6c04f0383659101ae55971ffc",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 5,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 924,
+            "packet_offset": 952,
+            "captured_bytes": 101,
+            "original_bytes": 101,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "GN_common": {
+              "next": 2,
+              "reserved": 0,
+              "header_type": 5,
+              "header_subtype": 0,
+              "declared_payload_bytes": 47,
+              "maximum_hops": 10,
+              "reserved_last": 0
+            },
+            "GN_SHB_structure": {
+              "common_plus_extended_bytes": 40,
+              "btp_offset": 40,
+              "btp_header_bytes": 4,
+              "application_offset": 44,
+              "application_bytes": 43,
+              "declared_payload_matches_span": true
+            },
+            "GN_basic": {
+              "version": 1,
+              "next": 1,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 966,
+              "length": 87,
+              "sha256": "a5776957caf9a42ee3cc680a7e02570b112f0ccac491f4f0f135daa623f400db",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 6,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 1060,
+            "packet_offset": 1088,
+            "captured_bytes": 101,
+            "original_bytes": 101,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "GN_common": {
+              "next": 2,
+              "reserved": 0,
+              "header_type": 5,
+              "header_subtype": 0,
+              "declared_payload_bytes": 47,
+              "maximum_hops": 10,
+              "reserved_last": 0
+            },
+            "GN_SHB_structure": {
+              "common_plus_extended_bytes": 40,
+              "btp_offset": 40,
+              "btp_header_bytes": 4,
+              "application_offset": 44,
+              "application_bytes": 43,
+              "declared_payload_matches_span": true
+            },
+            "GN_basic": {
+              "version": 1,
+              "next": 1,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 1102,
+              "length": 87,
+              "sha256": "92d744c319774de6a7741f7e4971a39c8349f51e79d8ed3948a574215f1bfb7a",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 7,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 1196,
+            "packet_offset": 1224,
+            "captured_bytes": 101,
+            "original_bytes": 101,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "GN_common": {
+              "next": 2,
+              "reserved": 0,
+              "header_type": 5,
+              "header_subtype": 0,
+              "declared_payload_bytes": 47,
+              "maximum_hops": 10,
+              "reserved_last": 0
+            },
+            "GN_SHB_structure": {
+              "common_plus_extended_bytes": 40,
+              "btp_offset": 40,
+              "btp_header_bytes": 4,
+              "application_offset": 44,
+              "application_bytes": 43,
+              "declared_payload_matches_span": true
+            },
+            "GN_basic": {
+              "version": 1,
+              "next": 1,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 1238,
+              "length": 87,
+              "sha256": "9aded113ae0bf8778635de201ebb96bd54ded06c344f6cc3a31e22b37a7e5f1b",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 8,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 1332,
+            "packet_offset": 1360,
+            "captured_bytes": 101,
+            "original_bytes": 101,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "GN_common": {
+              "next": 2,
+              "reserved": 0,
+              "header_type": 5,
+              "header_subtype": 0,
+              "declared_payload_bytes": 47,
+              "maximum_hops": 10,
+              "reserved_last": 0
+            },
+            "GN_SHB_structure": {
+              "common_plus_extended_bytes": 40,
+              "btp_offset": 40,
+              "btp_header_bytes": 4,
+              "application_offset": 44,
+              "application_bytes": 43,
+              "declared_payload_matches_span": true
+            },
+            "GN_basic": {
+              "version": 1,
+              "next": 1,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 1374,
+              "length": 87,
+              "sha256": "4c90c16f30cc121c7c6c9e79c9d52a579c6c36cf5daed31b244b821c31fc77e0",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 9,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 1468,
+            "packet_offset": 1496,
+            "captured_bytes": 101,
+            "original_bytes": 101,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "GN_common": {
+              "next": 2,
+              "reserved": 0,
+              "header_type": 5,
+              "header_subtype": 0,
+              "declared_payload_bytes": 47,
+              "maximum_hops": 10,
+              "reserved_last": 0
+            },
+            "GN_SHB_structure": {
+              "common_plus_extended_bytes": 40,
+              "btp_offset": 40,
+              "btp_header_bytes": 4,
+              "application_offset": 44,
+              "application_bytes": 43,
+              "declared_payload_matches_span": true
+            },
+            "GN_basic": {
+              "version": 1,
+              "next": 1,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 1510,
+              "length": 87,
+              "sha256": "ff933ac6b83460a6614a0687d2d252e480efee15ebe74a3e7f7777a12ea423ef",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          }
+        ],
+        "raw_capture_bytes_exported": false,
+        "addresses_positions_stationIDs_exported": false,
+        "timestamp_values_exported": false
+      }
+    },
+    "secured": {
+      "path": "private/reference/its-corpus-3.339/attempt-a/etsi-its-cam-secured.pcapng",
+      "bytes": 13368,
+      "sha256": "42a1401f6f90ce7eff7ba11c62cc2aa444f914f91e8c9d2d01c53e416dc4d116",
+      "public_attachment": "https://wiki.wireshark.org/uploads/__moin_import__/attachments/SampleCaptures/etsi-its-cam-secured.pcapng",
+      "container": {
+        "bytes": 13368,
+        "sha256": "42a1401f6f90ce7eff7ba11c62cc2aa444f914f91e8c9d2d01c53e416dc4d116",
+        "section_count": 1,
+        "interface_count": 1,
+        "enhanced_packet_count": 41,
+        "simple_packet_count": 0,
+        "block_type_histogram": {
+          "1": 1,
+          "5": 1,
+          "6": 41,
+          "168627466": 1
+        },
+        "ether_type_histogram": {
+          "2048": 2,
+          "2054": 2,
+          "35143": 37
+        },
+        "GN_packet_count": 37,
+        "GN_length_histogram": {
+          "182": 14,
+          "314": 1,
+          "367": 22
+        },
+        "sections": [
+          {
+            "file_offset": 0,
+            "block_type": 168627466,
+            "block_bytes": 176,
+            "section_index": 0,
+            "little_endian": true,
+            "version_major": 1,
+            "version_minor": 0,
+            "section_length_unspecified": true,
+            "options": [
+              {
+                "code": 2,
+                "length": 54
+              },
+              {
+                "code": 3,
+                "length": 23
+              },
+              {
+                "code": 4,
+                "length": 52
+              },
+              {
+                "code": 0,
+                "length": 0
+              }
+            ]
+          }
+        ],
+        "interfaces": [
+          {
+            "file_offset": 176,
+            "block_type": 1,
+            "block_bytes": 68,
+            "section_index": 0,
+            "interface_id": 0,
+            "linktype": 1,
+            "snaplen": 262144,
+            "options": [
+              {
+                "code": 2,
+                "length": 4
+              },
+              {
+                "code": 9,
+                "length": 1,
+                "base": 10,
+                "exponent": 9
+              },
+              {
+                "code": 12,
+                "length": 23
+              },
+              {
+                "code": 0,
+                "length": 0
+              }
+            ],
+            "fcs_bits_declared": null,
+            "radiotap_linktype": false,
+            "ieee80211_linktype": false
+          }
+        ],
+        "blocks": [
+          {
+            "file_offset": 0,
+            "block_type": 168627466,
+            "block_bytes": 176,
+            "section_index": 0,
+            "little_endian": true,
+            "version_major": 1,
+            "version_minor": 0,
+            "section_length_unspecified": true,
+            "options": [
+              {
+                "code": 2,
+                "length": 54
+              },
+              {
+                "code": 3,
+                "length": 23
+              },
+              {
+                "code": 4,
+                "length": 52
+              },
+              {
+                "code": 0,
+                "length": 0
+              }
+            ]
+          },
+          {
+            "file_offset": 176,
+            "block_type": 1,
+            "block_bytes": 68,
+            "section_index": 0,
+            "interface_id": 0,
+            "linktype": 1,
+            "snaplen": 262144,
+            "options": [
+              {
+                "code": 2,
+                "length": 4
+              },
+              {
+                "code": 9,
+                "length": 1,
+                "base": 10,
+                "exponent": 9
+              },
+              {
+                "code": 12,
+                "length": 23
+              },
+              {
+                "code": 0,
+                "length": 0
+              }
+            ],
+            "fcs_bits_declared": null,
+            "radiotap_linktype": false,
+            "ieee80211_linktype": false
+          },
+          {
+            "file_offset": 244,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 0,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 660,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 1,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 888,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 2,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 1304,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 3,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 1532,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 4,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 1948,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 5,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 2176,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 6,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 2592,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 7,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 2820,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 8,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 3236,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 9,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 3464,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 10,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 3880,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 11,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 4108,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 12,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 4524,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 13,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 4940,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 14,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 5168,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 15,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 5584,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 16,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 5812,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 17,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 6228,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 18,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 6644,
+            "block_type": 6,
+            "block_bytes": 84,
+            "section_index": 0,
+            "packet_index": 19,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 6728,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 20,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 7144,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 21,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 7560,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 22,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 7976,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 23,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 8204,
+            "block_type": 6,
+            "block_bytes": 76,
+            "section_index": 0,
+            "packet_index": 24,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 8280,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 25,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 8696,
+            "block_type": 6,
+            "block_bytes": 76,
+            "section_index": 0,
+            "packet_index": 26,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 8772,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 27,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 9000,
+            "block_type": 6,
+            "block_bytes": 76,
+            "section_index": 0,
+            "packet_index": 28,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 9076,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 29,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 9492,
+            "block_type": 6,
+            "block_bytes": 360,
+            "section_index": 0,
+            "packet_index": 30,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 9852,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 31,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 10268,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 32,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 10496,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 33,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 10912,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 34,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 11328,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 35,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 11556,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 36,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 11972,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 37,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 12200,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 38,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 12616,
+            "block_type": 6,
+            "block_bytes": 416,
+            "section_index": 0,
+            "packet_index": 39,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 13032,
+            "block_type": 6,
+            "block_bytes": 228,
+            "section_index": 0,
+            "packet_index": 40,
+            "interface_id": 0
+          },
+          {
+            "file_offset": 13260,
+            "block_type": 5,
+            "block_bytes": 108,
+            "section_index": 0,
+            "interface_id": 0,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [
+              {
+                "code": 1,
+                "length": 28
+              },
+              {
+                "code": 2,
+                "length": 8
+              },
+              {
+                "code": 3,
+                "length": 8
+              },
+              {
+                "code": 4,
+                "length": 8
+              },
+              {
+                "code": 5,
+                "length": 8
+              },
+              {
+                "code": 0,
+                "length": 0
+              }
+            ]
+          }
+        ],
+        "packets": [
+          {
+            "packet_index": 0,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 244,
+            "packet_offset": 272,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 286,
+              "length": 367,
+              "sha256": "7169cd4ce5d8b01e3da0dca724bcf14c159a794c863f839ddb34a7253cbd418b",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 1,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 660,
+            "packet_offset": 688,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 702,
+              "length": 182,
+              "sha256": "d101102af48bbc664452ed3fa1ccdc2b0c890c822ed6af15d8e05e27099a2103",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 2,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 888,
+            "packet_offset": 916,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 930,
+              "length": 367,
+              "sha256": "c3b79b7ebda7355947dbb8dcc7237677dd00777440040204c018f57bff32995b",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 3,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 1304,
+            "packet_offset": 1332,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 1346,
+              "length": 182,
+              "sha256": "d2c4faa3b45073525fc549c3a4618c828071eee42cf535cbe2e127607d18797f",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 4,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 1532,
+            "packet_offset": 1560,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 1574,
+              "length": 367,
+              "sha256": "3e08d42717ef7b22ff33be8ee29015b310d685a1f01507810c1a2bee568c0e99",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 5,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 1948,
+            "packet_offset": 1976,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 1990,
+              "length": 182,
+              "sha256": "80732cbbfc10326a6c8bea6587286b71458771626a05ec1f61ddfecf2f35d4a1",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 6,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 2176,
+            "packet_offset": 2204,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 2218,
+              "length": 367,
+              "sha256": "af5859384da692fa8110f00ee6a74c197f446b1340d45d52f00cd8f04defdd38",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 7,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 2592,
+            "packet_offset": 2620,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 2634,
+              "length": 182,
+              "sha256": "f4e75aeccebd66ca72d82765ab91dfbef4ccb9652003d8e431f5ea07135c51ca",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 8,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 2820,
+            "packet_offset": 2848,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 2862,
+              "length": 367,
+              "sha256": "9399ff000ca5fdf681e4cf5028b3bbe6bc51ed69f0ec44e7a01a6ab04a59c04d",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 9,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 3236,
+            "packet_offset": 3264,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 3278,
+              "length": 182,
+              "sha256": "9b182c37f519f78f5d7fa8f1569e427ca9c9a6afe04617f2cf91af6df238cbf8",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 10,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 3464,
+            "packet_offset": 3492,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 3506,
+              "length": 367,
+              "sha256": "02bb5fc7b9ffe4ead6bbd2f482ba7e4b2a7cf728dedd24226f607818e1271476",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 11,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 3880,
+            "packet_offset": 3908,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 3922,
+              "length": 182,
+              "sha256": "6e5882e42695168483484193ba10a78bbe03d5dd8cc1a31de592b6cc608b7328",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 12,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 4108,
+            "packet_offset": 4136,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 4150,
+              "length": 367,
+              "sha256": "48a47839e97e9bbd42f725e6db27a8c87c1cdc2e91ea31aa4246e103050323c2",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 13,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 4524,
+            "packet_offset": 4552,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 4566,
+              "length": 367,
+              "sha256": "758bb9e5e0b5a272f37cd1075e933ad2ded1fc5fcd0a2403a89bf1d2bfd41ca6",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 14,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 4940,
+            "packet_offset": 4968,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 4982,
+              "length": 182,
+              "sha256": "0e78c1c2e7c04d968d1f6b2954b7d9fe0d4167a05722fae53545a2667bb0fea9",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 15,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 5168,
+            "packet_offset": 5196,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 5210,
+              "length": 367,
+              "sha256": "8e3c95c2803974edd654aa97751f634b9d4a4757cd168d00ed966764c166392f",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 16,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 5584,
+            "packet_offset": 5612,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 5626,
+              "length": 182,
+              "sha256": "e3a2666679293b29c06b4b468b1abc0159a86d2c43156bb4bfdeb7de609d8677",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 17,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 5812,
+            "packet_offset": 5840,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 5854,
+              "length": 367,
+              "sha256": "85f4ba6797d952247c1f36593fd8f00a4d0c7ca1a636e157210154ddcf1becf8",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 18,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 6228,
+            "packet_offset": 6256,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 6270,
+              "length": 367,
+              "sha256": "c8fb456e4d0a38666dfd329b49419795b172aaa163e9918e139217d71f123a31",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 19,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 6644,
+            "packet_offset": 6672,
+            "captured_bytes": 51,
+            "original_bytes": 51,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 2048
+          },
+          {
+            "packet_index": 20,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 6728,
+            "packet_offset": 6756,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 6770,
+              "length": 367,
+              "sha256": "0f33c770806aa8d9158e8b76c2f932bcd07b9fdc5138c9eb74aa98e23cb6d035",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 21,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 7144,
+            "packet_offset": 7172,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 7186,
+              "length": 367,
+              "sha256": "4f20a0341b5e4de52ffd6b8f3229d67622164695f2e11e7f074b923be7ca7e09",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 22,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 7560,
+            "packet_offset": 7588,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 7602,
+              "length": 367,
+              "sha256": "76dc2bac42ddfc67100864332395c04faabf72c57bd57cb7d8c211e58f7760da",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 23,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 7976,
+            "packet_offset": 8004,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 8018,
+              "length": 182,
+              "sha256": "c275a9eef0f3a67e8faf2e80466c4a2437158e47a9e19a9e6eee6217101fef3f",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 24,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 8204,
+            "packet_offset": 8232,
+            "captured_bytes": 44,
+            "original_bytes": 44,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 2048
+          },
+          {
+            "packet_index": 25,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 8280,
+            "packet_offset": 8308,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 8322,
+              "length": 367,
+              "sha256": "d3b505ba3708fd9517e1bc576c43c6c5a2c889e282dbe1dbccf6994369f61ced",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 26,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 8696,
+            "packet_offset": 8724,
+            "captured_bytes": 42,
+            "original_bytes": 42,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 2054
+          },
+          {
+            "packet_index": 27,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 8772,
+            "packet_offset": 8800,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 8814,
+              "length": 182,
+              "sha256": "4f54848f5d748e149d8416c02aa85a05dc7c412daee228255b9ec105fe86b8fd",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 28,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 9000,
+            "packet_offset": 9028,
+            "captured_bytes": 42,
+            "original_bytes": 42,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 2054
+          },
+          {
+            "packet_index": 29,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 9076,
+            "packet_offset": 9104,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 9118,
+              "length": 367,
+              "sha256": "3d8bc41d40011e4e245a7f61ed862b24b7b8dd2b6446837e0a2e6dca86a1f0e1",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 30,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 9492,
+            "packet_offset": 9520,
+            "captured_bytes": 328,
+            "original_bytes": 328,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 9534,
+              "length": 314,
+              "sha256": "70748d7757e94ec364df8c5777abe339d22a1dc841a850b9d5f0f53df18cf2f8",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 31,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 9852,
+            "packet_offset": 9880,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 9894,
+              "length": 367,
+              "sha256": "4287ac69f6d1a54876399118312ff37961362e70cf8d7475823600bb80f19c38",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 32,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 10268,
+            "packet_offset": 10296,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 10310,
+              "length": 182,
+              "sha256": "a5d4b357b86ab7fbc1f936946510e8475ba2a2e69a0974c1960e9ed1445f4e30",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 33,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 10496,
+            "packet_offset": 10524,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 10538,
+              "length": 367,
+              "sha256": "7a3f84865eaff985b41ee0123828f0c0eeb05d5f17f83bdfc7ad17c4ae11637b",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 34,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 10912,
+            "packet_offset": 10940,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 10954,
+              "length": 367,
+              "sha256": "60b78ef18de061fc6dc5170c5d3ad8e1a6648cfd6e85c0a73deb3e92156ebc0e",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 35,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 11328,
+            "packet_offset": 11356,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 11370,
+              "length": 182,
+              "sha256": "cc788b178c5c49e4b482a51f074739b1cb578cf537b4e9664eb837bccc3c3699",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 36,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 11556,
+            "packet_offset": 11584,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 11598,
+              "length": 367,
+              "sha256": "d3093272d1ba893f916924b11e7ceffe58f38c409b12be3bb4383a22dcfff1e2",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 37,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 11972,
+            "packet_offset": 12000,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 12014,
+              "length": 182,
+              "sha256": "b9cd70a9e8c54f96607d58b069aa3c06079db5ae3d60ca69f29a994dd27c0d0c",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 38,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 12200,
+            "packet_offset": 12228,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 12242,
+              "length": 367,
+              "sha256": "56c59d87c95be87a2cfbd633e6834994ecba282287690f0f5d09046fe0585335",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 39,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 12616,
+            "packet_offset": 12644,
+            "captured_bytes": 381,
+            "original_bytes": 381,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 12658,
+              "length": 367,
+              "sha256": "2c78b4f73f5640c7a8a89806e9dfec94c9e822c5ad034a9e91d4018e62c76e08",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          },
+          {
+            "packet_index": 40,
+            "section_index": 0,
+            "interface_id": 0,
+            "block_offset": 13032,
+            "packet_offset": 13060,
+            "captured_bytes": 196,
+            "original_bytes": 196,
+            "truncated": false,
+            "linktype": 1,
+            "timestamp_present": true,
+            "timestamp_values_exported": false,
+            "options": [],
+            "fcs_bits_declared": null,
+            "ethernet_header_bytes": 14,
+            "ether_type": 35143,
+            "security_prefix": {
+              "announced_by_basic_next": true,
+              "post_basic_first_octet": 3,
+              "full_security_profile_validated": false,
+              "signature_or_certificate_verified": false
+            },
+            "GN_basic": {
+              "version": 0,
+              "next": 2,
+              "reserved": 0,
+              "remaining_hops": 1
+            },
+            "GN_span": {
+              "offset": 13074,
+              "length": 182,
+              "sha256": "7cc1f24d5362cb642b2862c5aac20eab2735cb568584ee403eb6d8e06473d117",
+              "all_after_Ethernet_bytes_preserved": true,
+              "FCS_removed": false
+            }
+          }
+        ],
+        "raw_capture_bytes_exported": false,
+        "addresses_positions_stationIDs_exported": false,
+        "timestamp_values_exported": false
+      }
+    }
+  },
+  "provenance": {
+    "page": "https://wiki.wireshark.org/SampleCaptures",
+    "page_section": "ETSI Intelligent Transport Systems (ITS) Protocols",
+    "page_descriptions": {
+      "unsecured": "CAM sample in non secured mode; references EN302637-2",
+      "secured": "CAM sample in secured mode"
+    },
+    "source_page_read_utc": "2026-12-02",
+    "capture_creation_method_independently_proven": false,
+    "actual_RF_capture_proven": false,
+    "Cisco_RX_proven": false,
+    "redistribution_license_inferred": false
+  },
+  "format_sources": [
+    {
+      "url": "https://www.ietf.org/archive/id/draft-ietf-opsawg-pcapng-05.html",
+      "revision": "draft-ietf-opsawg-pcapng-05, work in progress",
+      "sections": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.3.1",
+        "4.6"
+      ]
+    },
+    {
+      "url": "https://www.ietf.org/archive/id/draft-ietf-opsawg-pcaplinktype-13.html",
+      "revision": "draft-ietf-opsawg-pcaplinktype-13, work in progress",
+      "subject": "LINKTYPE_ETHERNET1"
+    },
+    {
+      "url": "https://www.etsi.org/deliver/etsi_en/302600_302699/3026360401/01.03.01_60/en_3026360401v010301p.pdf",
+      "revision": "ETSI EN302636-4-1 V1.3.1 (2017-08)",
+      "sections": [
+        "9.6",
+        "9.7",
+        "9.8"
+      ]
+    },
+    {
+      "url": "https://www.etsi.org/deliver/etsi_ts/103000_103099/103097/01.03.01_60/ts_103097v010301p.pdf",
+      "revision": "ETSI TS103097 V1.3.1 (2017-10)",
+      "sections": [
+        "5.1",
+        "Annex A.2"
+      ]
+    }
+  ],
+  "parser_boundary": {
+    "entry": "nf_gn_shb_decode(exclusive_copy_of_GN_span, GN_bytes, out)",
+    "Ethernet_bytes_to_remove": 14,
+    "GN_bytes_modified": false,
+    "unsecured_expected_result": "NF_GN_HOPS (-306): RHL1/MHL10, existing profile requires both1",
+    "secured_expected_result": "NF_GN_VERSION (-302): basic version0 is rejected before next2 check",
+    "PDU_decode_after_GN_failure": false,
+    "forwarder_profile": "Existing333/336/338 profile requires own SHB28/IDB105/FCS0or32/SPB; public Ethernet EPBs are expected preflight rejections, no header invention"
+  },
+  "hardware_access": false,
+  "private_access_helpers_used": false,
+  "network_in_runner": false,
+  "limits": [
+    "Container metadata and original protocol fields are numerical facts, not evidence of real RF reception or Cisco RX.",
+    "No MAC addresses, positions, station IDs, application bytes, signatures, certificates, keys or timestamp values are emitted.",
+    "Missing if_fcslen and missing epb_flags leave FCS unknown; no tail bytes are stripped.",
+    "Security next2 plus post-basic octet3 is only a version-prefix observation consistent with IEEE1609.2 v3; no full COER/security profile or authenticity is validated.",
+    "No GN MHL/version normalization, synthetic80211 wrapper, CAM body decoder or transport success is introduced."
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "ok": true,
+  "work_milestone": "3.351",
+  "reviewer": "rx_dma_review",
+  "created_utc": "2026-12-03T05:48:37.969Z",
+  "method": "Read-only C/header/runner/event review plus12 independent calls of unchanged pinned production ELF in own PPC model; no build or callee overrides",
+  "source_pins": {
+    "evidence/otv2-location-json-final.3.351.json": {
+      "bytes": 1378572,
+      "sha256": "87b3c7717a0b20f871383bd0927f4085a01f506fa8b7d3a01dd584c410405db8"
+    },
+    "src/its/notfunk_otv2_location_json.c": {
+      "bytes": 4970,
+      "sha256": "960818c30a6ccabbbf5b646a48276bf074908fd15b08f43129fd595eba8e46ec"
+    },
+    "src/its/notfunk_otv2_location_json.h": {
+      "bytes": 3986,
+      "sha256": "b527f2e9b7915c7a336581cb65a516967c94319c46f34ea2507e764e94b84e8c"
+    },
+    "src/its/test_otv2_location_json.c": {
+      "bytes": 5509,
+      "sha256": "942d15f1a63c0b09fd45dbb7ec400c6154de6807a6c64485205381cd770f18d5"
+    },
+    "src/analysis/run_otv2_location_json_3_351.mjs": {
+      "bytes": 21251,
+      "sha256": "a8940490f5cbb2ff5f26e4d51d0562fd013fa7962a1e3f5e430808b76269f388"
+    },
+    "src/its/notfunk_gn_lpv_raw.c": {
+      "bytes": 2878,
+      "sha256": "a4a60dce6e5aa524878d9adea40d42f0a2e63c2f7d7168cc048c471e50988bf1"
+    },
+    "src/its/notfunk_gn_lpv_raw.h": {
+      "bytes": 3111,
+      "sha256": "20169244aa7615a267a26eae2bcc87520aa32634157b955cbe55215afa85e38d"
+    },
+    "src/analysis/ppc32_integer_model.mjs": {
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    "src/analysis/read_ppc_build_3_310.mjs": {
+      "bytes": 1552,
+      "sha256": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e"
+    },
+    "artifacts/offline/otv2-location-json-production-3.351.elf": {
+      "bytes": 70412,
+      "sha256": "69819a42d5a49cac25edd69f605c3410e6a84480c0f7b28f5c14296e54ab7c99"
+    },
+    "private/work/json-qa-3.351/independent.mjs": {
+      "bytes": 15342,
+      "sha256": "265f75c95ff7d3976769b37245f002f6587d39f40c9ef4b0e89b6df427eab622"
+    }
+  },
+  "all_current_bindings_checked": 28,
+  "private_detailed_evidence": {
+    "path": "private/work/json-qa-3.351/independent-result.json",
+    "bytes": 846444,
+    "sha256": "eb3aae862fb0d14f74b4d34ebcdd04c3beefdac81bfcae969f2a813f7ee27775"
+  },
+  "review_assertions": 447,
+  "author_event_audit": {
+    "cases": 43,
+    "actual350_calls": 11,
+    "successful_output_bytes": 700,
+    "written_last_stores": 7,
+    "whole_memory_oracles_and_error_no_stores": true
+  },
+  "independent_production_calls": 12,
+  "independent_production_steps": 18842,
+  "independent_actual350_calls": 7,
+  "independent_cases": [
+    {
+      "name": "negative-unit-with-explicit-zero-policy-values",
+      "expected": 0,
+      "result": 0,
+      "steps": 1669,
+      "own_synthetic": true,
+      "expected_JSON": "{\"uuid\":\"caller.zero\",\"lat\":-0.0000001,\"lon\":-0.0000001,\"time\":0,\"accuracy\":0}",
+      "expected_bytes": 78,
+      "expected_JSON_sha256": "131cd9c320606514e65e4dec16413b8e84b938aaba36e513719692f6c2a8d188",
+      "input_LPV_sha256": "44a5f7891570e5631e8c91c85186e6633f4ab5364f644040b2a00126a07985b6",
+      "policy": {
+        "uuid_bytes": 11,
+        "unix_seconds": 0,
+        "accuracy_m": 0,
+        "known_mask": 15
+      },
+      "out_capacity": 256,
+      "actual350": [
+        {
+          "kind": "entry",
+          "step": 450,
+          "PC": 1073744396,
+          "LR": 1073743024
+        },
+        {
+          "kind": "return",
+          "step": 614,
+          "PC": 1073743024,
+          "result": 0
+        }
+      ],
+      "LPV_read_count": 24,
+      "UUID_read_count": 11,
+      "policy_member_read_count": 5,
+      "external_store_count": 79,
+      "written_store_is_last": true,
+      "whole_memory_oracles": true,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "host_services": 0,
+      "observed_stack_bytes": 448
+    },
+    {
+      "name": "max216-exact216-output-128-UUID",
+      "expected": 0,
+      "result": 0,
+      "steps": 5191,
+      "own_synthetic": true,
+      "expected_JSON": "{\"uuid\":\"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\",\"lat\":-90.0000000,\"lon\":-180.0000000,\"time\":4294967295,\"accuracy\":2147483647}",
+      "expected_bytes": 216,
+      "expected_JSON_sha256": "1d3ca551db3c204d066b6d172906b221c417f7a0411c35b7bb7a62d66c9798ed",
+      "input_LPV_sha256": "fbc9e4ad91a2b7621e7436779b27e2da821f5ba5a37dcaad729ccfca176eeb31",
+      "policy": {
+        "uuid_bytes": 128,
+        "unix_seconds": 4294967295,
+        "accuracy_m": 2147483647,
+        "known_mask": 15
+      },
+      "out_capacity": 216,
+      "actual350": [
+        {
+          "kind": "entry",
+          "step": 2905,
+          "PC": 1073744396,
+          "LR": 1073743024
+        },
+        {
+          "kind": "return",
+          "step": 3069,
+          "PC": 1073743024,
+          "result": 0
+        }
+      ],
+      "LPV_read_count": 24,
+      "UUID_read_count": 128,
+      "policy_member_read_count": 5,
+      "external_store_count": 217,
+      "written_store_is_last": true,
+      "whole_memory_oracles": true,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "host_services": 0,
+      "observed_stack_bytes": 448
+    },
+    {
+      "name": "max216-one-byte-short-preserves-output",
+      "expected": -1610,
+      "result": -1610,
+      "steps": 4535,
+      "own_synthetic": true,
+      "expected_JSON": null,
+      "expected_bytes": null,
+      "expected_JSON_sha256": null,
+      "input_LPV_sha256": "fbc9e4ad91a2b7621e7436779b27e2da821f5ba5a37dcaad729ccfca176eeb31",
+      "policy": {
+        "uuid_bytes": 128,
+        "unix_seconds": 4294967295,
+        "accuracy_m": 2147483647,
+        "known_mask": 15
+      },
+      "out_capacity": 215,
+      "actual350": [
+        {
+          "kind": "entry",
+          "step": 2905,
+          "PC": 1073744396,
+          "LR": 1073743024
+        },
+        {
+          "kind": "return",
+          "step": 3069,
+          "PC": 1073743024,
+          "result": 0
+        }
+      ],
+      "LPV_read_count": 24,
+      "UUID_read_count": 128,
+      "policy_member_read_count": 5,
+      "external_store_count": 0,
+      "written_store_is_last": false,
+      "whole_memory_oracles": true,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "host_services": 0,
+      "observed_stack_bytes": 448
+    },
+    {
+      "name": "mixed-fraction-and-safe-identifier-alphabet",
+      "expected": 0,
+      "result": 0,
+      "steps": 2340,
+      "own_synthetic": true,
+      "expected_JSON": "{\"uuid\":\"a_0.-:Z9\",\"lat\":12.3456789,\"lon\":-98.7654321,\"time\":305419896,\"accuracy\":123456789}",
+      "expected_bytes": 92,
+      "expected_JSON_sha256": "236029f7772af2de3095bcca0e83ad39c996a3eade78c3b90fd3961a6fe01f3e",
+      "input_LPV_sha256": "083089bd93e9fa3f6e0592504177941c0cb281e961f93c40b75fbe394fb2c7c1",
+      "policy": {
+        "uuid_bytes": 8,
+        "unix_seconds": 305419896,
+        "accuracy_m": 123456789,
+        "known_mask": 15
+      },
+      "out_capacity": 256,
+      "actual350": [
+        {
+          "kind": "entry",
+          "step": 399,
+          "PC": 1073744396,
+          "LR": 1073743024
+        },
+        {
+          "kind": "return",
+          "step": 563,
+          "PC": 1073743024,
+          "result": 0
+        }
+      ],
+      "LPV_read_count": 24,
+      "UUID_read_count": 8,
+      "policy_member_read_count": 5,
+      "external_store_count": 93,
+      "written_store_is_last": true,
+      "whole_memory_oracles": true,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "host_services": 0,
+      "observed_stack_bytes": 448
+    },
+    {
+      "name": "all-zero-LPV-explicitly-known-values",
+      "expected": 0,
+      "result": 0,
+      "steps": 1699,
+      "own_synthetic": true,
+      "expected_JSON": "{\"uuid\":\"explicit.zero\",\"lat\":0.0000000,\"lon\":0.0000000,\"time\":0,\"accuracy\":0}",
+      "expected_bytes": 78,
+      "expected_JSON_sha256": "af697afa58bf87becf5361ade4d41c09283e757afde075efae8f81eeed67c490",
+      "input_LPV_sha256": "9d908ecfb6b256def8b49a7c504e6c889c4b0e41fe6ce3e01863dd7b61a20aa0",
+      "policy": {
+        "uuid_bytes": 13,
+        "unix_seconds": 0,
+        "accuracy_m": 0,
+        "known_mask": 15
+      },
+      "out_capacity": 256,
+      "actual350": [
+        {
+          "kind": "entry",
+          "step": 492,
+          "PC": 1073744396,
+          "LR": 1073743024
+        },
+        {
+          "kind": "return",
+          "step": 656,
+          "PC": 1073743024,
+          "result": 0
+        }
+      ],
+      "LPV_read_count": 24,
+      "UUID_read_count": 13,
+      "policy_member_read_count": 5,
+      "external_store_count": 79,
+      "written_store_is_last": true,
+      "whole_memory_oracles": true,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "host_services": 0,
+      "observed_stack_bytes": 448
+    },
+    {
+      "name": "same-zero-values-missing-time-known-bit",
+      "expected": -1607,
+      "result": -1607,
+      "steps": 206,
+      "own_synthetic": true,
+      "expected_JSON": null,
+      "expected_bytes": null,
+      "expected_JSON_sha256": null,
+      "input_LPV_sha256": "9d908ecfb6b256def8b49a7c504e6c889c4b0e41fe6ce3e01863dd7b61a20aa0",
+      "policy": {
+        "uuid_bytes": 13,
+        "unix_seconds": 0,
+        "accuracy_m": 0,
+        "known_mask": 11
+      },
+      "out_capacity": 256,
+      "actual350": [],
+      "LPV_read_count": 0,
+      "UUID_read_count": 0,
+      "policy_member_read_count": 5,
+      "external_store_count": 0,
+      "written_store_is_last": false,
+      "whole_memory_oracles": true,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "host_services": 0,
+      "observed_stack_bytes": 384
+    },
+    {
+      "name": "accuracy-outside-explicit-int32-policy",
+      "expected": -1608,
+      "result": -1608,
+      "steps": 210,
+      "own_synthetic": true,
+      "expected_JSON": null,
+      "expected_bytes": null,
+      "expected_JSON_sha256": null,
+      "input_LPV_sha256": "35a0dc3f0ccbfd69e13200f120b960b43434213b819f098286018316eae47d66",
+      "policy": {
+        "uuid_bytes": 15,
+        "unix_seconds": 7,
+        "accuracy_m": 2147483648,
+        "known_mask": 15
+      },
+      "out_capacity": 256,
+      "actual350": [],
+      "LPV_read_count": 0,
+      "UUID_read_count": 0,
+      "policy_member_read_count": 5,
+      "external_store_count": 0,
+      "written_store_is_last": false,
+      "whole_memory_oracles": true,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "host_services": 0,
+      "observed_stack_bytes": 384
+    },
+    {
+      "name": "UUID-quote-is-rejected-without-escape-or-default",
+      "expected": -1606,
+      "result": -1606,
+      "steps": 278,
+      "own_synthetic": true,
+      "expected_JSON": null,
+      "expected_bytes": null,
+      "expected_JSON_sha256": null,
+      "input_LPV_sha256": "35a0dc3f0ccbfd69e13200f120b960b43434213b819f098286018316eae47d66",
+      "policy": {
+        "uuid_bytes": 3,
+        "unix_seconds": 7,
+        "accuracy_m": 1,
+        "known_mask": 15
+      },
+      "out_capacity": 256,
+      "actual350": [],
+      "LPV_read_count": 0,
+      "UUID_read_count": 2,
+      "policy_member_read_count": 5,
+      "external_store_count": 0,
+      "written_store_is_last": false,
+      "whole_memory_oracles": true,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "host_services": 0,
+      "observed_stack_bytes": 384
+    },
+    {
+      "name": "INT32-MIN-coordinate-rejected-after-real350",
+      "expected": -1609,
+      "result": -1609,
+      "steps": 769,
+      "own_synthetic": true,
+      "expected_JSON": null,
+      "expected_bytes": null,
+      "expected_JSON_sha256": null,
+      "input_LPV_sha256": "05e91e3c75f5cb7f2e711cb10a044b34b18cea4f71dabae1612654bf00a305ba",
+      "policy": {
+        "uuid_bytes": 17,
+        "unix_seconds": 8,
+        "accuracy_m": 2,
+        "known_mask": 15
+      },
+      "out_capacity": 256,
+      "actual350": [
+        {
+          "kind": "entry",
+          "step": 576,
+          "PC": 1073744396,
+          "LR": 1073743024
+        },
+        {
+          "kind": "return",
+          "step": 739,
+          "PC": 1073743024,
+          "result": 0
+        }
+      ],
+      "LPV_read_count": 24,
+      "UUID_read_count": 17,
+      "policy_member_read_count": 5,
+      "external_store_count": 0,
+      "written_store_is_last": false,
+      "whole_memory_oracles": true,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "host_services": 0,
+      "observed_stack_bytes": 448
+    },
+    {
+      "name": "original-policy-in-unused-output-tail",
+      "expected": -1603,
+      "result": -1603,
+      "steps": 114,
+      "own_synthetic": true,
+      "expected_JSON": null,
+      "expected_bytes": null,
+      "expected_JSON_sha256": null,
+      "input_LPV_sha256": "35a0dc3f0ccbfd69e13200f120b960b43434213b819f098286018316eae47d66",
+      "policy": {
+        "uuid_bytes": 12,
+        "unix_seconds": 8,
+        "accuracy_m": 2,
+        "known_mask": 15
+      },
+      "out_capacity": 256,
+      "actual350": [],
+      "LPV_read_count": 0,
+      "UUID_read_count": 0,
+      "policy_member_read_count": 0,
+      "external_store_count": 0,
+      "written_store_is_last": false,
+      "whole_memory_oracles": true,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "host_services": 0,
+      "observed_stack_bytes": 384
+    },
+    {
+      "name": "written-word-in-unused-output-tail",
+      "expected": -1603,
+      "result": -1603,
+      "steps": 80,
+      "own_synthetic": true,
+      "expected_JSON": null,
+      "expected_bytes": null,
+      "expected_JSON_sha256": null,
+      "input_LPV_sha256": "35a0dc3f0ccbfd69e13200f120b960b43434213b819f098286018316eae47d66",
+      "policy": {
+        "uuid_bytes": 12,
+        "unix_seconds": 8,
+        "accuracy_m": 2,
+        "known_mask": 15
+      },
+      "out_capacity": 256,
+      "actual350": [],
+      "LPV_read_count": 0,
+      "UUID_read_count": 0,
+      "policy_member_read_count": 0,
+      "external_store_count": 0,
+      "written_store_is_last": false,
+      "whole_memory_oracles": true,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "host_services": 0,
+      "observed_stack_bytes": 384
+    },
+    {
+      "name": "UUID-adjacent-to-full-output-capacity-positive-endpoints",
+      "expected": 0,
+      "result": 0,
+      "steps": 1751,
+      "own_synthetic": true,
+      "expected_JSON": "{\"uuid\":\"adj:_.-A0\",\"lat\":90.0000000,\"lon\":180.0000000,\"time\":1,\"accuracy\":1}",
+      "expected_bytes": 77,
+      "expected_JSON_sha256": "cad057e89dd31719c1694b48cfa852d0f5d525fce224d241954ae378e4c9d4e1",
+      "input_LPV_sha256": "2531b0b8a047fd68e93bb82f71c260a30fa1e7f1c7ad420662ca1c0053899fbf",
+      "policy": {
+        "uuid_bytes": 9,
+        "unix_seconds": 1,
+        "accuracy_m": 1,
+        "known_mask": 15
+      },
+      "out_capacity": 256,
+      "actual350": [
+        {
+          "kind": "entry",
+          "step": 424,
+          "PC": 1073744396,
+          "LR": 1073743024
+        },
+        {
+          "kind": "return",
+          "step": 588,
+          "PC": 1073743024,
+          "result": 0
+        }
+      ],
+      "LPV_read_count": 24,
+      "UUID_read_count": 9,
+      "policy_member_read_count": 5,
+      "external_store_count": 78,
+      "written_store_is_last": true,
+      "whole_memory_oracles": true,
+      "ABI_preserved": true,
+      "misaligned_accesses": 0,
+      "host_services": 0,
+      "observed_stack_bytes": 448
+    }
+  ],
+  "findings": [],
+  "confirmed_contract": [
+    "Explicit caller UUID/Unixseconds/accuracy and exact knownmask15; no defaults derived from GN_ADDR/TAI/PAI or zero wire bytes.",
+    "Exactly7 coordinate decimals without floating point, including -0.0000001 and geographic endpoints.",
+    "Maximum216B with UUID128, exact216 capacity succeeds and215 fails preserving all output/written bytes.",
+    "All original policy/output/written tails and exact source spans guarded. Whole-capacity alias rejected before data reads; UUID adjacency accepted.",
+    "Real350 BL/entry/return in same CPU, LPV exactly24 reads, JSON built locally before byte commit, written last.",
+    "All43 author event cases and current source/preservation bindings inspected."
+  ],
+  "limitations": [
+    "Own synthetic bytes only; this is a restricted RawFormatter point serializer, not a batch /report endpoint, Reporter execution, authentication, server delivery or live RX adapter.",
+    "UUID is opaque allowed ASCII, no RFCUUID/vehicle/AP identity; raw LPV availability, UTC/era, PAI accuracy or sentinels are not inferred.",
+    "Own PPC model and Windows author tests are not AP hardwarevalidation; downstream float32 coordinate precision remains a separate documented limit.",
+    "Prior attempt scratch-store alignment correction is retained; the final production model calls have zero misaligned accesses."
+  ],
+  "hardware_access": false,
+  "serial_access": false,
+  "network_access": false,
+  "git_access": false,
+  "old_sources_changed": false,
+  "build_executed": false
+}

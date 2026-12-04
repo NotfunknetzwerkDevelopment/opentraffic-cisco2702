@@ -1,0 +1,55 @@
+{
+  "work_milestone": "3.323",
+  "created_utc": "2026-11-26T16:02:16.162Z",
+  "online_research_authorized": true,
+  "read_only_network_research": true,
+  "hardware_access": false,
+  "serial_access": false,
+  "firmware_transfer": false,
+  "AP_reboot": false,
+  "git_push": false,
+  "downloaded_code_executed": false,
+  "sources": [
+    {
+      "repository": "kaloz/mwlwifi",
+      "commit": "db97edf20fadea2617805006f5230665fadc6a8c",
+      "path": "hif/hostcmd.h",
+      "git_blob_sha": "8d54bc32fd10ed76007470eae8487f9128f1e732",
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/hostcmd.h#L99-L109",
+      "observed": "CH_10_MHZ_WIDTH=1 vorhanden. Keine alleinige Aussage ueber erreichbaren Hostpfad oder Firmwarefaehigkeit."
+    },
+    {
+      "repository": "kaloz/mwlwifi",
+      "commit": "db97edf20fadea2617805006f5230665fadc6a8c",
+      "path": "hif/fwcmd.c",
+      "lines": [
+        1530,
+        1605
+      ],
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/fwcmd.c#L1530-L1605",
+      "observed": "Kanalbreitenswitch behandelt20/40/80/160, defaultEINVAL vor mwl_hif_exec_cmd. Andere ABI als Cisco-Command10."
+    },
+    {
+      "publisher": "Cisco",
+      "document_id": 200480,
+      "updated": "2023-02-14",
+      "url": "https://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-lan-wlan/200480-Troubleshooting-Guide-for-Wireless-Clien.html",
+      "section": "802.11ac OTA Captures",
+      "observed": "2702 als Snifferplattform fuer3SS-802.11ac-Capture genannt. Kein lokaler Messtest."
+    },
+    {
+      "publisher": "Cisco",
+      "document_id": 200527,
+      "updated": "2024-01-16",
+      "url": "https://www.cisco.com/c/en/us/support/docs/wireless-mobility/80211/200527-Fundamentals-of-802-11-Wireless-Sniffing.html",
+      "section": "Wireless Sniffing using Cisco Autonomous (IOS) AP",
+      "observed": "Herstelleranleitung beschreibt autonomen Sniffer und UDPexport. Moeglicher spaeterer Referenzpfad ist unsere Schlussfolgerung."
+    }
+  ],
+  "limits": [
+    "Keine Bestaetigung der konkreten IOS-Imagekompatibilitaet, Exportkapselung, FCS-Semantik oder vollstaendigen Sendefreiheit.",
+    "Kein Nachweis fuer5900MHz/10MHz, IQ-Samples, physischen Takt oder Cisco-/mwlwifi-ABIgleichheit.",
+    "Lokale Originalwerte5900000 und TuneLBE/TuneRBE/TuneStep bleiben eine getrennte Spur ohne belegte Einheit.",
+    "Historische Offlineaussagen nicht rueckwirkend umgedeutet; lokale Modellprogramme verwenden weiterhin kein Netzwerk."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "work_milestone": "3.323",
+  "created_utc": "2026-11-26T16:05:42.872Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "hardware_access": false,
+  "network_access_for_primary_source_review": true,
+  "model_network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_context_sources_3_323.mjs": "613ffad09f8511c42fa5ae88d8a92526b3d62409028f1698eba7fb871dcb4e4e",
+    "src/analysis/verify_preservation_3_323.mjs": "e216cf95f67c7f28a4506f50f2c680bd5ecb847c22fb1d228f41a0a1f9a928c1",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "AGENTS.md": "59ad678168055198a9a1a12e5d5c00dfa5504209ccd813294ed9ed4b1aa9427f",
+    "README.md": "7a2385dbd2c5df5b7440ac17267e5512cae8a4d8419578e38912d611bc9a2952",
+    "docs/STATUS.md": "0619ca1f6c2271610ba4d09cb39f49b74c132ac10d4e8b1d0d753fc598968aa3",
+    "docs/PROGRESS.md": "5b1c3477629d8e88e47de658f6ef14bb2546501543665a668f708bdfb2cc28cd",
+    "docs/CONTEXT-SOURCES.md": "9a21234fd0451b8ccada93c3db75ef16986d2fcf8387a0997cee21452fbaf961",
+    "docs/ONLINE-RF-SOURCES.md": "6a4b6ab3ce19e97a0fd8bf1bf65ba7d9be727eef18920286fa899c067b9ba87b"
+  },
+  "reports": {
+    "evidence/context-sources-3.323.json": "48b336ad4ba6792e33237868a9a44e742cd10454f478a75d0f857a0a1989f0fb",
+    "evidence/preservation-3.323.json": "d96f0eea2a03591f50139f97b81876a5da0e15e177afd7c0d6e9d330597b8490",
+    "evidence/status-3.323.json": "2d9cc05f7849656b79536adfe19ddc3abec3000a80db63306d449a6647898622",
+    "evidence/online-rf-sources-3.323.json": "8f761497b5de609cb72edfef537310ad84ae723416dbe401417b417fa083c1c8"
+  },
+  "independent_read_only_repeat": {
+    "constructor_cases": 87,
+    "fresh_lookups": 50,
+    "assertions": 1175,
+    "original_ARM_steps": 2325,
+    "executed_initial_runner_sha256": "8bf722e80d522a04d863c639e9f7969cc69b5cd34fba82c2b7c3b71caa1ebd52",
+    "final_runner_only_adds_fixed_counter_guard": true,
+    "final_source_reexecuted": false,
+    "all_source_bindings_checked": true,
+    "report_preservation_equals_standalone_and_fresh": true
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "read_only_model_repeat": true
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "read_only_model_repeat": true
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "read_only_model_repeat": true
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "read_only_model_repeat": false
+    }
+  ],
+  "documentation_precision": {
+    "C_1C_mapped_unchanged_unread": true,
+    "S_G_Q_data_unmapped": true,
+    "mode2_gate_explicitly_injected": true
+  },
+  "online_review": {
+    "primary_Cisco_documents": [
+      200480,
+      200527
+    ],
+    "mwlwifi_commit": "db97edf20fadea2617805006f5230665fadc6a8c",
+    "hostcmd_git_blob": "8d54bc32fd10ed76007470eae8487f9128f1e732",
+    "fwcmd_git_blob": "aa8df6ac7652e53fceda3845dec6db569b3fbfb3",
+    "model_and_online_evidence_separated": true
+  },
+  "independent_preservation": {
+    "base_exports_3_300": 256,
+    "full_checkpoints_preserved": 60,
+    "work_3_322_current_immutable": 11,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "limits": [
+    "Keine vollstaendige Konstruktion/Lease/K-zu-C-/RF-/DMA-/MHz-/Passiv-/Taktfreigabe.",
+    "Originalsniffer ist Herstelleraussage, kein lokaler Empfangstest oder konkrete Imagefreigabe."
+  ]
+}

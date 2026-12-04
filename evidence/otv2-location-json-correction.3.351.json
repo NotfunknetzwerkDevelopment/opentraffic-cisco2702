@@ -1,0 +1,111 @@
+{
+  "ok": true,
+  "work_milestone": "3.351",
+  "created_utc": "2026-12-03T05:19:15.763Z",
+  "initial_alignment_failure": {
+    "source_snapshot": {
+      "path": "evidence/otv2-location-json-before-alignment.3.351.c.snapshot",
+      "bytes": 4934,
+      "sha256": "c5539400f2366900ed6228ffd8099f1b69db00990dd742fe56bf2e1d428bb2a0"
+    },
+    "test_snapshot": {
+      "path": "evidence/otv2-location-json-test-before-alignment.3.351.c.snapshot",
+      "bytes": 5489,
+      "sha256": "f87c80d88e9c4fdc8a2dc78e5108bb508201c04ec0dfa5dc7f15cf41e312d9d3"
+    },
+    "failure": {
+      "path": "evidence/otv2-location-json-alignment-initial.3.351.json",
+      "bytes": 8614,
+      "sha256": "1719d544f768178d3e0d9aecc0edd6c99593c8f1df46710f48f946bc345d4792"
+    },
+    "Windows_C_checks": 97,
+    "PPC_selftest_result": 0,
+    "PPC_C_checks": 97,
+    "PPC_misaligned_accesses": 52,
+    "ABI_preserved": true,
+    "cause": "Compiler coalesced nonvolatile local JSON literal bytes into unaligned word stores; one selftest UUID literal store was also unaligned.",
+    "change": "Only new serializer scratch and helper byte pointers made volatile; own test UUID buffer aligned4. Caller byte commit was already volatile. Frozen350 and PPC engine unchanged."
+  },
+  "testmap_failure": {
+    "runner_snapshot": {
+      "path": "evidence/otv2-location-json-before-testmap.3.351.mjs.snapshot",
+      "bytes": 20960,
+      "sha256": "2088fcd013ae7f58c8157bc01dc5cd947de44eb9fcfc5199647516a77586d19d"
+    },
+    "failure": {
+      "path": "evidence/otv2-location-json-testmap-initial.3.351.json",
+      "bytes": 9992,
+      "sha256": "10ec401963229e5f8d9704bdb5cf39c370e5a8f1e831ca01689970504fdf2759"
+    },
+    "cause": "The output-budget65536 test map reached the independent written-word map; Memory.map rejected overlap before guest call.",
+    "change": "Only own test written address moved from46003000 to47003000. Production C/H/ELF remained byte identical."
+  },
+  "test_oracle_strengthening": "Final runner explicitly JSON.parses actual C output bytes after their equality to independent BigInt decimal oracle; previous passing runner parsed expected JSON with exact-store/whole-memory equality checks.",
+  "final": {
+    "report": {
+      "path": "evidence/otv2-location-json-final.3.351.json",
+      "bytes": 1378572,
+      "sha256": "87b3c7717a0b20f871383bd0927f4085a01f506fa8b7d3a01dd584c410405db8"
+    },
+    "artifact": {
+      "path": "artifacts/offline/otv2-location-json-production-3.351.elf",
+      "bytes": 70412,
+      "sha256": "69819a42d5a49cac25edd69f605c3410e6a84480c0f7b28f5c14296e54ab7c99"
+    },
+    "source_sha256": {
+      "src/its/notfunk_otv2_location_json.c": "960818c30a6ccabbbf5b646a48276bf074908fd15b08f43129fd595eba8e46ec",
+      "src/its/notfunk_gn_lpv_raw.c": "a4a60dce6e5aa524878d9adea40d42f0a2e63c2f7d7168cc048c471e50988bf1",
+      "src/its/test_otv2_location_json.c": "942d15f1a63c0b09fd45dbb7ec400c6154de6807a6c64485205381cd770f18d5",
+      "src/its/notfunk_otv2_location_json.h": "b527f2e9b7915c7a336581cb65a516967c94319c46f34ea2507e764e94b84e8c",
+      "src/its/notfunk_gn_lpv_raw.h": "20169244aa7615a267a26eae2bcc87520aa32634157b955cbe55215afa85e38d",
+      "src/analysis/run_otv2_location_json_3_351.mjs": "a8940490f5cbb2ff5f26e4d51d0562fd013fa7962a1e3f5e430808b76269f388",
+      "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+      "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+      "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+      "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+      "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+    },
+    "C_checks_each": 97,
+    "production_cases": 43,
+    "observer_assertions": 728,
+    "production_model_steps": 23836,
+    "max_observed_SP_drop": 448,
+    "misaligned_accesses": 0,
+    "exact_maximum_JSON_bytes": 216,
+    "local_JSON_scratch_bytes": 256,
+    "separate_raw_view_bytes": 44
+  },
+  "byte_identical_production_builds": [
+    {
+      "build": "build/otv2-location-json-3.351/attempt-b",
+      "sha256": "69819a42d5a49cac25edd69f605c3410e6a84480c0f7b28f5c14296e54ab7c99"
+    },
+    {
+      "build": "build/otv2-location-json-3.351/attempt-c",
+      "sha256": "69819a42d5a49cac25edd69f605c3410e6a84480c0f7b28f5c14296e54ab7c99"
+    },
+    {
+      "build": "build/otv2-location-json-3.351/final",
+      "sha256": "69819a42d5a49cac25edd69f605c3410e6a84480c0f7b28f5c14296e54ab7c99"
+    }
+  ],
+  "CLI_guards": [
+    {
+      "name": "existing-output",
+      "exit": 1,
+      "expected_rejection": true,
+      "new_output_created": false
+    },
+    {
+      "name": "outside-dedicated-build",
+      "exit": 1,
+      "expected_rejection": true,
+      "new_output_created": false
+    }
+  ],
+  "target_primary_hash_verified": true,
+  "upstream_Java_execution": false,
+  "old_sources_changed": false,
+  "hardware_access": false,
+  "network_access": false
+}

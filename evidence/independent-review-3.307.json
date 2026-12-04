@@ -1,0 +1,87 @@
+{
+  "work_milestone": "3.307",
+  "created_utc": "2026-11-25T19:45:15.686Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Neue Queue-4-Initialisierungsfragmente, inklusive Enden und Wraps, getrennt statischer Statusaudit, Erhaltung sowie aktuelle Dokumentation. Keine Vollprüfung der historischen Firmware.",
+  "hardware_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_arm_queue4_origin_3_307.mjs": "2148cd5e39c5aa5c33578a925671569c6ed4cdd78ccd3ab06384c8775d782002",
+    "src/analysis/verify_preservation_3_307.mjs": "73017cd957f352b714ab21edae1cfd2a96f5d19a925f29972547b25c96857b92",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "AGENTS.md": "a76f7992b82e1b331e4a2be67eec0d28720bb3bf692736fc501a7d3475622f94",
+    "README.md": "15da869235fc066758426f7d7cd15f6088988621e9fa4976a1c960428ccab2c9",
+    "docs/STATUS.md": "9bfc1eda75db47e0394c927dcd5dae1eca5cfbb5bb0206363c4bec75436d5e49",
+    "docs/PROGRESS.md": "94a53a79deb72923af2bb4b2ce5b738d14ddbe61b69c74f564c1f57b35c30cc5",
+    "docs/ARM-STATUS-ORIGIN.md": "32b502c49a3e40dfa09044c02e313808962cc8c36d0dbfddfcd4312f61a935f1"
+  },
+  "reports": {
+    "evidence/ARM-queue4-origin-3.307.json": "58b781fad89294aad1dc4afcc82f2fd05ae83b18265f0ab986a6ba1f26f914c7"
+  },
+  "independent_read_only_repeat": {
+    "allocator_prefix_cases": 2,
+    "constructor_fragment_cases": 4,
+    "status_prefix_cases": 4,
+    "request_wrap_cases": 16,
+    "completion_wrap_cases": 16,
+    "static_status_rows": 60,
+    "assertions": 159,
+    "original_model_steps": 288
+  },
+  "additional_QA_observation": {
+    "prefixes": 4,
+    "stop_ARM": "D048",
+    "register_r8": 4,
+    "register_r6": "30A6C",
+    "cursor_matches_synthetic_status_allocation": true,
+    "MMIO_read_executed": false
+  },
+  "separate_ARM_specialist": {
+    "agent": "/root/marvell_rf",
+    "read_only_repeat_passed": true,
+    "source_bindings": 4,
+    "original_ranges": 12,
+    "scope": "Hohe Originalfelder, getrennte Allocatorvorgaben, 256er Spannen, Zeiger, echte Wraps und unbetretene Decoder-/MMIO-Grenzen."
+  },
+  "separate_PPC_IOS_specialist": {
+    "agent": "/root/ppc_ios",
+    "read_only_repeat_passed": true,
+    "additional_independent_arithmetic_checks": 178,
+    "scope": "Inklusive Enden und voller 28-Byte-Eintrag bei Index255/256/511; unsigned-HI-Wrap erst oberhalb des letzten gültigen Slotanfangs."
+  },
+  "lifetime_review": {
+    "agent": "/root/rx_lifetime",
+    "read_only_repeat_passed": true,
+    "scope": "9-Bit-Feld wählt Requesteintrag, nicht Statusringkapazität. Keine gemessenen Liveindizes oder neue Lebensdauerfreigabe."
+  },
+  "integration_review": {
+    "agent": "/root/its_opentraffic",
+    "report_row_mismatches": 0,
+    "scope": "Keine Strukturidentität zu Free-/Done-Zeigerringen oder Aussage über Paket-/RF-Anzahl; keine MPDU-/FCS-/GN-/Kopierfreigabe."
+  },
+  "independent_preservation": {
+    "base_3_300": 256,
+    "work_3_301_current_immutable": 22,
+    "work_3_302_current_immutable": 27,
+    "work_3_303_current_immutable": 15,
+    "work_3_304_current_immutable": 14,
+    "work_3_305_current_immutable": 13,
+    "work_3_306_current_immutable": 11,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "review_clarifications": [
+    "A5 ist eigener RAM-Sentinel; keine Slotnullung oder Livebelegung daraus ableiten.",
+    "Statische Requestindexbreite und Statusringkapazität ausdrücklich trennen.",
+    "Die 511-Kontrollen aus 3.305 bleiben unverändert numerisch; kein Originalfehler wird behauptet."
+  ],
+  "open_concrete_findings": [],
+  "limits": [
+    "Nur explizit synthetische R/L-Rückgaben und Registerzustände, kein vollständiger hoher Initialisierer oder Allokationslauf.",
+    "D060..D0D0 nur statisch interpretiert, keine neuen Enginefunktionen und keine ausgeführten Statusdecoderinstruktionen.",
+    "Allocator, ursprüngliche MMIO-Operationen und Postindexstore bleiben unausgeführt; keine IRQ-/Cache-/DMA-/MMU-/Zeitsemantik.",
+    "Keine gemessene Statusherkunft, hohe Speicherbereitschaft, sichere Kopie, RF oder physischer Sampletakt."
+  ]
+}

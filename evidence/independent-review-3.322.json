@@ -1,0 +1,119 @@
+{
+  "work_milestone": "3.322",
+  "created_utc": "2026-11-26T13:05:10.746Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Getrennte Originalfragmente fuer C-Linkpool, Pop-/Pushpraefixe und signed Clamp mit vollstaendigem lokalen Listleaf; A-Geometrie zusaetzlich statisch gebunden. Keine native Worker- oder RF-Pruefung.",
+  "hardware_access": false,
+  "network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_context_domains_3_322.mjs": "6b4541507a775657b861a631f741ae2a10a3fcde4048cc8b551a0fb8efc9cbf0",
+    "src/analysis/a32_signed_byte_3_322.mjs": "ad762b1d7fb232ee2976550204f141e34ad8ba99efe0a92e1f11b47cdd88bc64",
+    "src/analysis/verify_preservation_3_322.mjs": "0b0a31e1e9cab26024b6fd49d98b2a346e71f55af8f5b2845aae1ead8955bbbb",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "AGENTS.md": "2ddb38bf02d665e5ca41d432ef3c8664607beb886d86d50ece9a108e0cd39a54",
+    "README.md": "f977c1eca3cb1c9ba4077b4a0ff830d96f0067796ab21e64a440bda7b2ea654a",
+    "docs/STATUS.md": "629165e70388f362c06549abd4d4cb0cbdb87b3a2327051b2fdc5880ccc82001",
+    "docs/PROGRESS.md": "c38bcf6bdb34c4148b02e9008eeb0653ce546ebdfe714bcf4a627d9704ba6faf",
+    "docs/CONTEXT-DOMAINS.md": "af31895524c1deecc95c7701892b73d261194c309f806aa65f6b2c9d9eede2eb"
+  },
+  "reports": {
+    "evidence/context-domains-final-3.322.json": "8cd10dfb0a162ccd36bfe78bb5683e5886ba032768736bdbe56a517e5f1f0d51",
+    "evidence/context-domains-3.322.json": "7fe95f23042c457b95a57e17f13c34575a0b3dd4879838be4c2e17eb5eb4814d",
+    "evidence/context-initial-runner-3.322.mjs.snapshot": "8579703b2a6ed40b55aa0103f6dba181059849262a1fce7075d8524baa167896",
+    "evidence/context-review-correction-3.322.json": "bcfd11970b3b82b5edc93c993664a69e92dd433ffc771f5d2206489a8a331975",
+    "evidence/preservation-3.322.json": "5fe23035d5c2b6f409aa1263fe2e799daebd572a29b068df862044976a662c10",
+    "evidence/status-3.322.json": "b8a35ea3e3c8700507b2d1c206bf3e6f289f6e65431e9c3fb2bf14ec59d2f95e"
+  },
+  "independent_read_only_repeat": {
+    "final_source_executed": true,
+    "C_pool_nodes": 12,
+    "C_pool_pop_prefixes": 12,
+    "C_pool_push_prefixes": 12,
+    "C_pool_init_steps": 91,
+    "clamp_cases": 50,
+    "skip_cases": 25,
+    "nonnegative_cases": 9,
+    "negative_leaf_returns": 16,
+    "main_assertions": 520,
+    "original_ARM_steps": 1018,
+    "own_opcode_cases": 40,
+    "own_opcode_assertions": 70,
+    "source_bindings_checked": 5,
+    "report_preservation_equals_standalone_and_fresh": true
+  },
+  "additional_QA_only_controls": {
+    "LDRSB_cases": 10,
+    "assertions": 20,
+    "scope": "Rd==Rn, maximaler immediateOffset FF, beide Richtungen, asymmetrische signierte Bytes, anfangs geloeschte Flags und Byteadresswrap gegen BigInt.",
+    "files_written": false,
+    "replay_script_archived": false,
+    "included_in_main_or40_70_counts": false
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "read_only_initial_model_repeat": true,
+      "final_static_binding_and_hash_review": true,
+      "scope": "Originale Poolpraefixe und Pop-Clear/Statusstore, A-Geometrie-Bindungsluecke gefunden und finale Bereiche/Anker bestaetigt."
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "read_only_initial_model_repeat": true,
+      "final_source_hashes_checked": 5,
+      "scope": "Nominale getrennte A/C-Ursprungsbereiche, neuer synthetischer Clampstart, lokale State4-Rueckkehr ohne ASR/Switch/Apply-/RF-Folgerung."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "read_only_initial_model_repeat": true,
+      "final_source_hashes_checked": 5,
+      "scope": "Abstrakte Listenoracle, gueltige getrennte Bereiche, ganze Node-/Header-/Stackbytes, fortbestehender Popstatus und begrenzte Alias-/Besitzaussage."
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "read_only_model_repeat": false,
+      "final_source_hashes_checked": 5,
+      "scope": "Getrennte Contextvertraege, State5 ohne Reads, nichtnegative Grenze, echte negative Leafrueckkehr und statische A-Bindung statt ausgefuehrter Konstruktion."
+    }
+  ],
+  "resolved_review_finding": {
+    "finding": "A-Start, Ende und Stride waren im Erstexport nur numerische Konstanten.",
+    "reporters": [
+      "/root/ppc_ios",
+      "/root/independent_qa",
+      "/root/its_opentraffic"
+    ],
+    "added_original_static_ranges": 2,
+    "added_original_anchors": 7,
+    "assertions_before": 511,
+    "assertions_after": 520,
+    "original_steps_unchanged": true,
+    "executed_case_objects_identical": true,
+    "initial_report_and_runner_retained": true,
+    "correction_file": "evidence/context-review-correction-3.322.json",
+    "resolved": true
+  },
+  "exploratory_correction": {
+    "initial_pop_link_description": "Alter Link bleibe erhalten.",
+    "original_bound_effect": "Pop schreibt Head weiter, C+0Ch=1 und C+0=0; Push laesst Statuswort1 erhalten.",
+    "resolved_before_first_model_export": true
+  },
+  "independent_preservation": {
+    "base_exports_3_300": 256,
+    "full_checkpoints_preserved": 60,
+    "work_3_321_current_immutable": 8,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "limits": [
+    "Poollinker und Pop/Push sind getrennte Praefixe; keine volle Contextinitialisierung, Allokation oder Freigabe.",
+    "Gueltige getrennte Listen sind Testvorgaben. A1C-Erhalt ist kein universeller Aliasschutz, State4 kein Capture- oder Paketbesitz.",
+    "Nominale A/C-Ursprungsbereiche sind keine universelle Liveklassifikation. Kein K zu Apply-, RF-, MHz-, Passiv-, DMA- oder Taktbeweis."
+  ]
+}

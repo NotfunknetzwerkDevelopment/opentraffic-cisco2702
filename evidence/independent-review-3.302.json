@@ -1,0 +1,112 @@
+{
+    "work_milestone":  "3.302",
+    "created_utc":  "2026-11-25T16:10:02.6478363Z",
+    "independent_review_completed":  true,
+    "hardware_access":  false,
+    "reviewer":  "/root/independent_qa",
+    "reviewer_file_writes":  false,
+    "scope":  "Neue GN-/BTP-Quellen, frische MPDU-Kette, Runner/Guards, Erhaltung, statischer Nominalaudit und aktuelle Dokumentation; keine Vollpruefung historischer Firmware.",
+    "report":  "evidence/offline-tests-3.302.json",
+    "report_sha256":  "d93b49c98a0cb10f71cf0f14ddc024f4192cde2d07e67f3528f304e01f15a960",
+    "reviewed_files_sha256":  {
+                                  "src/rx/notfunk_rx_snapshot.c":  "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+                                  "src/rx/test_rx_snapshot.c":  "8086592933ab3829675c1fa31fd2632c7b0ad5d1fae91429bc6a52bcdecc1c85",
+                                  "src/rx/notfunk_rx_layout.c":  "23fd0bdbbeb0964f19fb50d328b1e90ad4c12668b95be4b6e51d6c087240d0e5",
+                                  "src/rx/test_rx_layout.c":  "857bcf406cae9289d030177eb32a4ea9d650a70023e6b0b0308eec4ab556eddb",
+                                  "src/its/notfunk_its_g5.c":  "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+                                  "src/its/test_its_g5.c":  "95480ec089bd6f1e88e5eadfd09810423c7657279c2e445d561851ec4cfbf343",
+                                  "src/its/notfunk_gn_shb.c":  "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+                                  "src/its/test_gn_shb.c":  "7a95b89f7eefe188e5c976c2995649787fab68a14801ab1398a034a6bc97072d",
+                                  "src/rx/notfunk_rx_snapshot.h":  "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03",
+                                  "src/rx/notfunk_rx_layout.h":  "b1185e2c1cfdf845311abf9362f98af64468e9adad5a07a7a8b971c77478af08",
+                                  "src/its/notfunk_its_g5.h":  "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+                                  "src/analysis/native_offline_entry.c":  "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+                                  "src/analysis/ppc32_integer_model.mjs":  "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+                                  "src/its/notfunk_gn_shb.h":  "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+                                  "src/analysis/verify_preservation_3_301.mjs":  "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf",
+                                  "src/analysis/verify_preservation_3_302.mjs":  "a07c26d93e530aec0b54bada73c94efc952b12bb5aeedbc4f06e120794128587",
+                                  "src/analysis/guard_gn_inputs_3_302.mjs":  "ba32b3cc04410422a31f4de4dbbfcd72b079549a99200e69fa8a5ede44ddb758",
+                                  "src/analysis/check_nominal_provenance_3_302.mjs":  "09cf0bd8d4b3482ecba25a0d4a077c42bfbe4e972dc345ab2591b9d1fb12e256",
+                                  "src/analysis/run_offline_3_302.mjs":  "c76cdae87e0862452b697ed14d70172b502424077afbdf4ed5979e07736b2ea8",
+                                  "README.md":  "cb3fe4e76bb7a8ba389c9412eff89d0ea69d118a8ab059ba88e264e22e739f7e",
+                                  "AGENTS.md":  "fded7dd14628b88ec33e72489e80395c48de23c8074cc64a8e90f1087abcf234",
+                                  "docs/STATUS.md":  "e75bf05fa1d1f9d68a9c25d7e1d81c60e9c2acf206c74bc74b7f18ade968dcb4",
+                                  "docs/PROGRESS.md":  "baae5ff76fa52853f3cee00202e18419cc1432efd6e009de8488cfe9cb1f46e7",
+                                  "docs/OFFLINE-GN-SHB.md":  "0364bf8360271dde58d5d4a32224cfa4db38b2b1c6ea1f414ef6faa394b7d909"
+                              },
+    "independent_source_hash_matches":  19,
+    "independent_EXE_hash_matches":  4,
+    "independent_ELF_hash_matches":  4,
+    "independent_Windows_repeats":  [
+                                        {
+                                            "suite":  "snapshot",
+                                            "normal_exit":  0,
+                                            "count_exit":  14132
+                                        },
+                                        {
+                                            "suite":  "layout",
+                                            "normal_exit":  0,
+                                            "count_exit":  2085
+                                        },
+                                        {
+                                            "suite":  "its-g5",
+                                            "normal_exit":  0,
+                                            "count_exit":  1019
+                                        },
+                                        {
+                                            "suite":  "gn-shb",
+                                            "normal_exit":  0,
+                                            "count_exit":  2247
+                                        },
+                                        {
+                                            "suite":  "exit-control",
+                                            "normal_exit":  17
+                                        }
+                                    ],
+    "total_C_checks_per_execution":  19483,
+    "independent_QA_repeated_PPC_model":  false,
+    "separate_PPC_specialist_repeat":  {
+                                           "reviewer":  "/root/ppc_ios",
+                                                "mode":  "Vorhandenes gebundenes ELF nur im RAM nachgerechnet",
+                                           "C_checks":  2247,
+                                           "PPC_steps":  2431354,
+                                           "GN_guard_cases":  843,
+                                           "GN_guard_steps":  645928,
+                                           "misaligned_accesses":  0,
+                                           "out_of_bounds_accesses":  0,
+                                           "ABI_sentinels_preserved":  true,
+                                           "files_written":  false
+                                       },
+    "independent_preservation_repeat":  {
+                                            "base_3_300_current_files":  256,
+                                            "work_3_301_current_immutable_files":  22,
+                                            "work_3_301_historical_documents":  4,
+                                            "historical_commit":  "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+                                            "mismatches":  0
+                                        },
+    "independent_nominal_audit_repeat":  {
+                                             "member_hash_checks":  4,
+                                             "static_anchor_checks":  11,
+                                             "new_IQ_decode":  false
+                                         },
+    "resolved_findings":  [
+                              "Implizite PPC-memcpy-Abhaengigkeit durch feste Ausgabestores behoben.",
+                              "Erwartete GN-CHECK-Zahl nach erstem vollstaendigen Lauf auf 2247 gebunden.",
+                              "65.575-Byte-Test ausdruecklich nur als numerische Grenze dokumentiert."
+                          ],
+    "unresolved_concrete_findings":  [
+
+                                     ],
+    "specialist_agents":  [
+                              "/root/ppc_ios",
+                              "/root/marvell_rf",
+                              "/root/rx_lifetime",
+                              "/root/its_opentraffic",
+                              "/root/independent_qa"
+                          ],
+    "limits":  [
+                   "Synthetische Bytes und eigenes PPC-Modell, keine RF-/DMA-/Cachepruefung.",
+                   "GN-Profil bewusst eng; kein Security-/Positions-/DCC-/CAM-/DENM-Gueltigkeitsbeweis.",
+                   "Samplemetadaten und CRC erzeugen keine physische Provenienz."
+               ]
+}

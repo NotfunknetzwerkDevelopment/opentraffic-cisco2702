@@ -1,0 +1,321 @@
+{
+  "work_milestone": "3.344",
+  "reviewer": "marvell_radio_review",
+  "date": "2026-12-02",
+  "status": "completed_bounded_source_review",
+  "review_kind": "Eigene lesende Primärquellen- und C/H-Grenzprüfung; keine RF-/Geräteausführung und kein eigener wiederholter Produktionslauf.",
+  "public_content": {
+    "own_interpretations_only": true,
+    "GPL_source_copies": false,
+    "vendor_binary_bytes": false,
+    "capture_bytes": false
+  },
+  "mwlwifi_commit": "db97edf20fadea2617805006f5230665fadc6a8c",
+  "tree_truncated": false,
+  "primary_source_files": {
+    "mac80211.c": {
+      "git_blob_sha1": "f8ab66bfbdc74994ff738d632b28054cbc0c2a4e",
+      "bytes_in_git_tree": 25047,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/mac80211.c"
+    },
+    "core.c": {
+      "git_blob_sha1": "d8e334f0241eafefac07ced45ab23742645ab5be",
+      "bytes_in_git_tree": 32085,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/core.c"
+    },
+    "core.h": {
+      "git_blob_sha1": "9f1d61d4d8af3742d6ee75ac3d20de67c95ec688",
+      "bytes_in_git_tree": 13757,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/core.h"
+    },
+    "hif/fwcmd.c": {
+      "git_blob_sha1": "aa8df6ac7652e53fceda3845dec6db569b3fbfb3",
+      "bytes_in_git_tree": 101740,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/fwcmd.c"
+    },
+    "hif/fwcmd.h": {
+      "git_blob_sha1": "9565cc447dc6ec4d09ad70210a800f721d6c0a06",
+      "bytes_in_git_tree": 9085,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/fwcmd.h"
+    },
+    "hif/hostcmd.h": {
+      "git_blob_sha1": "8d54bc32fd10ed76007470eae8487f9128f1e732",
+      "bytes_in_git_tree": 34278,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/hostcmd.h"
+    },
+    "hif/hif-ops.h": {
+      "git_blob_sha1": "aec47928b133473d868b322fa1abdcc33f71aa01",
+      "bytes_in_git_tree": 7151,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/hif-ops.h"
+    },
+    "hif/pcie/pcie.c": {
+      "git_blob_sha1": "81dbfe53857cd78d11abeac194834568ebb2a214",
+      "bytes_in_git_tree": 53130,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/pcie.c"
+    },
+    "hif/pcie/8864/rx.c": {
+      "git_blob_sha1": "e20054ad50c32599f1dca26f60a7312accb74567",
+      "bytes_in_git_tree": 13317,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/8864/rx.c"
+    },
+    "hif/pcie/8864/tx.c": {
+      "git_blob_sha1": "05b6021c98bafa04d5f847820c489e3abb6680fa",
+      "bytes_in_git_tree": 25945,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/8864/tx.c"
+    },
+    "hif/pcie/dev.h": {
+      "git_blob_sha1": "f7173e077e6535c2b2c503cc8ad2df462ca3d321",
+      "bytes_in_git_tree": 39899,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/dev.h"
+    },
+    "thermal.c": {
+      "git_blob_sha1": "7c59def51e7fbea9991006b5ab5ecc8d5c35464e",
+      "bytes_in_git_tree": 4641,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/thermal.c"
+    },
+    "debugfs.c": {
+      "git_blob_sha1": "89cecac9d441210234a2f9048451a2d7ba1c8be8",
+      "bytes_in_git_tree": 59445,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/debugfs.c"
+    },
+    "vendor_cmd.c": {
+      "git_blob_sha1": "d4948e4c8c5af07eac0b8b3a7f48cdee46054716",
+      "bytes_in_git_tree": 3796,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/vendor_cmd.c"
+    },
+    "vendor_cmd.h": {
+      "git_blob_sha1": "b6fdf70c22fb443f9261c7e1015e13382c93dde4",
+      "bytes_in_git_tree": 1871,
+      "url": "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/vendor_cmd.h"
+    }
+  },
+  "source_binding": "GitHub Contents API am exakten Commit; jede Blobkennung gegen den vollständigen Commitbaum geprüft. Quellzeilen stammen aus dieser API-Fassung. Abweichende Web-Raw-Auszüge wurden nicht für negative Quellbehauptungen verwendet.",
+  "numeric_bindings": {
+    "PCI_device_hex": "2a55",
+    "driver_chip": "MWL8864",
+    "firmware_name": "mwlwifi/88W8864.bin",
+    "MCAST_CTS_command_hex": "4001",
+    "MCAST_CTS_8864_callback_present": false,
+    "MCAST_CTS_8964_NDP_callback_present": true,
+    "MONITOR_START_action": 3,
+    "header_10MHz_width_code": 1,
+    "channel_setter_widths_MHz": [
+      20,
+      40,
+      80,
+      160
+    ],
+    "advertised_5GHz_channel_count": 24,
+    "advertised_minimum_MHz": 5180,
+    "advertised_maximum_MHz": 5805,
+    "channel180_5900MHz_present": false
+  },
+  "findings": [
+    {
+      "id": "radar-monitor",
+      "locations": [
+        "mac80211.c:341-345",
+        "hif/fwcmd.c:1736-1776",
+        "hif/fwcmd.h:47-50"
+      ],
+      "result": "MONITOR_START wird unter radar_enabled mit 802.11h-Radarparametern verwendet; kein belegter passiver Radio-MAC-Modus.",
+      "references": [
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/mac80211.c#L341-L345",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/fwcmd.c#L1736-L1776",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/fwcmd.h#L47-L50"
+      ]
+    },
+    {
+      "id": "mcast-cts-not-8864",
+      "locations": [
+        "hif/pcie/pcie.c:51-61",
+        "hif/pcie/pcie.c:781-808",
+        "hif/pcie/pcie.c:1658",
+        "hif/pcie/pcie.c:1695-1700",
+        "hif/hif-ops.h:288-295",
+        "hif/fwcmd.c:3858-3879"
+      ],
+      "result": "MCAST_CTS gehört zur NDP-Operationstabelle für 8964. Die 8864-Tabelle besitzt keinen Callback, deshalb liefert der HIF-Wrapper ENOTSUPP. Name und Enableargument definieren keinen globalen ACK-/CTS-/Beacon-Sperrvertrag.",
+      "references": [
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/pcie.c#L51-L61",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/pcie.c#L781-L808",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/pcie.c#L1658",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/pcie.c#L1695-L1700",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/hif-ops.h#L288-L295",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/fwcmd.c#L3858-L3879"
+      ]
+    },
+    {
+      "id": "monitor-delivery",
+      "locations": [
+        "mac80211.c:186-201",
+        "mac80211.c:498-507",
+        "hif/pcie/8864/rx.c:484-497"
+      ],
+      "result": "rx_decrypt ermöglicht eine Host-Monitorkopie bereits empfangener entschlüsselter Daten. Der Klon erhält ONLY_MONITOR und sein Protectedbit wird gelöscht. Das belegt weder unveränderte On-Air-Bytes noch eine TX-/Autoantwortsperre.",
+      "references": [
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/mac80211.c#L186-L201",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/mac80211.c#L498-L507",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/8864/rx.c#L484-L497"
+      ]
+    },
+    {
+      "id": "monitor-callback-caveat",
+      "locations": [
+        "core.c:778-788",
+        "mac80211.c:186-201"
+      ],
+      "result": "Das direkte MONITOR->EINVAL im Treibercallback beweist keine allgemeine Monitor-Unmöglichkeit: passiver virtueller Monitor und aktiver Monitor-VIF sind im mac80211 verschieden.",
+      "references": [
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/core.c#L778-L788",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/mac80211.c#L186-L201"
+      ]
+    },
+    {
+      "id": "bandwidth",
+      "locations": [
+        "hif/hostcmd.h:99-109",
+        "hif/fwcmd.c:1530-1605"
+      ],
+      "result": "Das 10-MHz-Makro hat hier keinen Kanalstellerzweig. Andere Breiten als 20_NOHT/20/40/80/160 enden vor dem Firmwarecall mit EINVAL. Hardware-Unmöglichkeit oder Cisco-Unterstützung wird daraus nicht behauptet.",
+      "references": [
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/hostcmd.h#L99-L109",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/fwcmd.c#L1530-L1605"
+      ]
+    },
+    {
+      "id": "frequency",
+      "locations": [
+        "core.c:64-89"
+      ],
+      "result": "Die veröffentlichte 5-GHz-Hostkanaltabelle reicht von 5180 bis 5805 MHz und enthält keinen 5900-MHz-Kanal 180. Ergänzte Hosttabellen beweisen weder Synthesizer-/Baseband-/Kalibrierungsgrenzen noch Cisco-Betrieb.",
+      "references": [
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/core.c#L64-L89"
+      ]
+    },
+    {
+      "id": "tx-policy",
+      "locations": [
+        "hif/pcie/8864/tx.c:685-699",
+        "hif/pcie/8864/tx.c:792-793"
+      ],
+      "result": "Die 8864-TX-Verarbeitung setzt ACK-Policy ausgehender Frame-Metadaten. Das ist kein dokumentiertes Gate automatischer Antworten auf empfangene Frames.",
+      "references": [
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/8864/tx.c#L685-L699",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/8864/tx.c#L792-L793"
+      ]
+    },
+    {
+      "id": "radio-disable",
+      "locations": [
+        "hif/fwcmd.c:117-146",
+        "hif/fwcmd.c:1082-1089",
+        "mac80211.c:162-172"
+      ],
+      "result": "RadioDisable und der Stopppfad enthalten keine zugesicherte RX-Erhaltung; Stop deaktiviert auch RX-Datenaufgaben.",
+      "references": [
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/fwcmd.c#L117-L146",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/fwcmd.c#L1082-L1089",
+        "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/mac80211.c#L162-L172"
+      ]
+    }
+  ],
+  "chip_dispatch": {
+    "references": [
+      "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/pcie.c#L50-L66",
+      "https://github.com/kaloz/mwlwifi/blob/db97edf20fadea2617805006f5230665fadc6a8c/hif/pcie/pcie.c#L1695-L1703"
+    ],
+    "result": "8864 wählt ops_8864; 8964 und 8997 verwenden andere Operationstabellen."
+  },
+  "mac80211_virtual_monitor_caveat": {
+    "url": "https://github.com/torvalds/linux/blob/v6.12/net/mac80211/iface.c#L1126-L1159",
+    "git_blob_sha1": "6ef0990d3d296a3163f592695939fd10d61d4b8c",
+    "additional_location": "1331-1345",
+    "result": "Passiver virtueller Monitor ruft drv_add_interface nur bei WANT_MONITOR_VIF auf; aktiver Monitor ist getrennt. Die generische API-Einordnung ist kein 8864-Firmwarevertrag."
+  },
+  "vendor_sources": [
+    {
+      "url": "https://www.nxp.com/docs/en/fact-sheet/88W8864-FACT-SHEET.pdf",
+      "document": "285842FS Rev0, Seite2",
+      "result": "88W8864 ist ausdrücklich genannt: Dualband 2,4/5 GHz und Kanalbreite bis 80 MHz; kein 5900-/10-MHz-RX- oder vollständiger Autoantwort-Sperrvertrag."
+    },
+    {
+      "url": "https://www.nxp.com/docs/en/reference-manual/RM00297.pdf",
+      "document": "RM00297 Rev4.0, 29.05.2026, §1.1 und §5.1.21",
+      "result": "Die Produktliste enthält keinen 88W8864. Die moal-/mon_filter-Anleitung darf nicht auf ihn übertragen werden; ihre Filter beschreiben die Captureauswahl."
+    },
+    {
+      "url": "https://community.nxp.com/t5/Wi-Fi-Bluetooth-802-15-4/Firmware-of-88W8864-and-88W8964/m-p/1765732",
+      "document": "NXP TechSupport, Antwort 29.11.2023",
+      "result": "Verweise auf nxp-imx/mwifiex und imx-firmware liefern keinen konkreten 8864-Vertrag für RX-erhaltenes Global-TX-off oder 5900/10 MHz."
+    }
+  ],
+  "actionable_missing_contract": [
+    "Zur tatsächlichen 88W8864-/Cisco-Firmwarerevision passende Command-/Registerdefinitionen für RX-Erhaltung bei gesperrtem Hostdaten-/Management-TX, Beacon-/Probe-Generator und Auto-ACK/BlockACK/CTS einschließlich Übergängen und späteren Writern.",
+    "Erreichbarer 10-MHz-RX-Vertrag mit Baseband-/Sampleclock-/Decimationseinstellungen sowie 5900-MHz-Tuning und passenden Analog-/Kalibrierungsgrenzen.",
+    "Unabhängiger physischer Nachweis von erhaltenem RX und ausbleibenden getrennten Sendepfaden. Dieser Review führt keinen solchen Versuch aus und erteilt keine Hardwarefreigabe."
+  ],
+  "ingress_source_review": {
+    "status": "passed_source_review_no_open_finding",
+    "own_runtime_execution": false,
+    "source_edits": false,
+    "source_sha256": {
+      "src/rx/notfunk_mpdu_ingress.c": "e68c8500b6152ebd2346efb6dcc9b6dfd720e9a233055ae37b281c9934ee0b09",
+      "src/rx/notfunk_mpdu_ingress.h": "d61748dbcaafb19b3f57e5c5724940db0540623ecbec05bff614241401d53495",
+      "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+      "src/its/notfunk_gn_shb.c": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+      "src/export/notfunk_pcapng.c": "28b9fda4616ee5ab8da5d5420bb1ba32e9e2598ac601b1d3fd65e614821c18f6",
+      "src/export/notfunk_stream_sink.c": "696988b233a68ebaecb79c294afb3cb454e24eca3d35e0efef06b76a11e8d607"
+    },
+    "fresh_source_pins_matched_to_author_report": 6,
+    "author_report": {
+      "path": "evidence/mpdu-ingress-final.3.344.json",
+      "sha256": "8633dbea6932bd087bb8266d9cb39e9a2e388ab3ba120f413248dbc8fd0bd65b",
+      "C_checks_reported_per_Windows_PPC": 126,
+      "production_cases_reported": 40,
+      "reviewer_reexecution": false
+    },
+    "confirmed": [
+      {
+        "location": "src/rx/notfunk_mpdu_ingress.c:38-72",
+        "result": "Endwrap, Ausrichtung, volle Kapazitätsaliase, Profile, Länge und Budget werden vor Scratch-/Resultstores und Callback geprüft."
+      },
+      {
+        "location": "src/rx/notfunk_mpdu_ingress.c:74-82",
+        "result": "Analyse ist optional; Linkfehler verhindern nur GN-Analyse. GN wird nach LinkOK und erneuter Offsetprüfung aufgerufen. Fehlgeschlagene/ausgelassene Views bleiben durch Reset und unveränderte Parser null."
+      },
+      {
+        "location": "src/rx/notfunk_mpdu_ingress.c:83-93",
+        "result": "ITS1=FCS-present wird ausdrücklich auf PCAPNG2 abgebildet, ITS2=absent auf PCAPNG1. Alle n Eingabebytes werden unverändert serialisiert, ohne Filter oder Reparatur."
+      },
+      {
+        "location": "src/rx/notfunk_mpdu_ingress.c:94-97",
+        "result": "Die Rückgabe ist der Streamstatus; Analysefehler bleiben getrennte Felder. sent_bytes zählt nur zuvor bestätigte Callbackbytes. Teilfehler bewahren den vollständig vorbereiteten Record, garantieren aber keine externe Wirkungslosigkeit des fehlerhaften Callbacks."
+      },
+      {
+        "location": "src/rx/notfunk_mpdu_ingress.h",
+        "result": "Vollständige exklusive MPDU und FCS-Status sind Aufruferverträge. Keine ARM8B-/Host4B-/D62-/D80-Rekonstruktion, kein OCB-/CAM-/RF-Beweis, kein Hardwareprovider. Nach Teilblockfehler bleibt Streamabbruch/Neuaufsetzen Aufgabe des Aufrufers."
+      }
+    ],
+    "offset_domains": {
+      "link_view": "MPDU-Anfang",
+      "gn_view": "GN-Anfang; keine automatische Umdeutung in absolute MPDUoffsets"
+    },
+    "unproved": [
+      "Live-Besitz und Cache-/DMA-Kohärenz",
+      "RF-Herkunft und Sendesperren",
+      "5900MHz/10MHz",
+      "CAM-Schema oder Signatur",
+      "physische oder entfernte Zustellbestätigung"
+    ]
+  },
+  "actions": {
+    "hardware": false,
+    "COM": false,
+    "MMIO_execution": false,
+    "firmware_or_driver_binary_download": false,
+    "installation": false,
+    "frozen_model_changes": false,
+    "old_source_changes": false
+  }
+}

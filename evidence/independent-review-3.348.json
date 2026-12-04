@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "work_milestone": "3.348",
+  "created_utc": "2026-12-02T20:34:32.666Z",
+  "source_sha256": {
+    "src/rx/notfunk_mpdu_rx_pdu_ingress.c": "06a26b9c549d98bc3de6708708891ba0fb6c7b1123cd01fec038957ae7bd6881",
+    "src/its/notfunk_gn_rx_pdu.c": "2f20e3e216e4eab9c7e746958656ed108c8852655b2034fb898219682194a352",
+    "src/its/notfunk_gn_shb_rx.c": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b",
+    "src/its/notfunk_its_pdu_header.c": "5b42419f596d913860cef1018279473f16f1198b449ef98db63ef5175b164651",
+    "src/rx/notfunk_mpdu_ingress.c": "e68c8500b6152ebd2346efb6dcc9b6dfd720e9a233055ae37b281c9934ee0b09",
+    "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+    "src/its/notfunk_gn_shb.c": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+    "src/export/notfunk_pcapng.c": "28b9fda4616ee5ab8da5d5420bb1ba32e9e2598ac601b1d3fd65e614821c18f6",
+    "src/export/notfunk_stream_sink.c": "696988b233a68ebaecb79c294afb3cb454e24eca3d35e0efef06b76a11e8d607",
+    "src/rx/test_mpdu_rx_pdu_ingress.c": "21a64a3f3ada5f95a66cca6475d7b439718d6d21341753df128a8be6a4ead36f",
+    "src/rx/notfunk_mpdu_rx_pdu_ingress.h": "18e17567dae317f27705f143b58ec4a6d7b83af10b584b4dfa5d1ca0d96d2d80",
+    "src/its/notfunk_gn_rx_pdu.h": "deb31a048c6077ba7a0b240e805126a0e2874d3dc317c972305e3c4aa3b0f324",
+    "src/its/notfunk_gn_shb_rx.h": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0",
+    "src/its/notfunk_its_pdu_header.h": "6c2af53886e0c8c4e64b43181c4b2c325660a67a7f8dc3c7b27c1b04f0bf40bd",
+    "src/rx/notfunk_mpdu_ingress.h": "d61748dbcaafb19b3f57e5c5724940db0540623ecbec05bff614241401d53495",
+    "src/its/notfunk_its_g5.h": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/export/notfunk_pcapng.h": "792b695a75c0b2755e9478b8bc8321bc56c5427a6b527effe0a875371ae2235e",
+    "src/export/notfunk_stream_sink.h": "1f69f7b76dbb7c2e311d3621fc3a71a856661c2a38ab6a16f53ad589d881304d",
+    "src/analysis/run_mpdu_rx_pdu_ingress_3_348.mjs": "4ec911f2f1c9f2ae8e5a09df0b33faf33a3e2187c06dda57af851546ddf5b49b",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf",
+    "src/bridge/pcapng_frames.mjs": "2bd771a6d8dcfec06078bd7b98464adccfe8435294e7ed0bc066ca53f234a4cd",
+    "src/bridge/pcapng_stream.mjs": "6c025c48e47066e77114571f392ebd002f7c282dedff1f1d576ff7f37375f9b5",
+    "src/analysis/verify_preservation_3_348.mjs": "6346a3aee9d5ad4ab18292829caac4e71c2457865f20076abad84a5bceef0278"
+  },
+  "current_source_binding_occurrences": 81,
+  "unique_current_source_files": 28,
+  "additional_file_bindings_rehashed": 10,
+  "reports": [
+    {
+      "path": "evidence/mpdu-rx-pdu-ingress-final.3.348.json",
+      "bytes": 3193570,
+      "sha256": "4c6c637aff5c67f561fb9db4426bfb63ceb4c725be36c65342e6718a650d40e4"
+    },
+    {
+      "path": "evidence/mpdu-rx-pdu-independent-review.3.348.json",
+      "bytes": 19643,
+      "sha256": "fce8b82ed11978e353eddd354996a60e01bce2f16e31339295901d3a5224009d"
+    },
+    {
+      "path": "evidence/mpdu-rx-pdu-memory-review.3.348.json",
+      "bytes": 10928,
+      "sha256": "6d40555a0d94b0a5671139a91e825234e2e41ef465ae1cecf65d90b6c9fa65ca"
+    }
+  ],
+  "native_author_cases": 25,
+  "native_independent_calls": 11,
+  "native_independent_assertions": 333,
+  "byte_identical_raw_differential": {
+    "new_case": "Q348-01",
+    "old_case": "Q348-11",
+    "same_production_ELF": true,
+    "identical_initial_sink_input": true,
+    "fresh_separate_RAM": true,
+    "actual_C_callback_records_byte_identical": true,
+    "record_bytes": 164,
+    "record_sha256": "0441548896baea3dae6813f6cebffe57edfdd90376801de5b6c6b1788748d5c5",
+    "old_main_status": 0,
+    "new_main_status": 0,
+    "old_strict_GN_status": -306,
+    "new_GN_PDU_status": 0,
+    "new_raw_hops": [
+      1,
+      10
+    ],
+    "new_observations": 1,
+    "meaning": "Native diagnosis changes from strict sender-hop rejection to explicit receiver-side raw-hop/PDU fields while all PCAPNG/callback bytes remain unchanged."
+  },
+  "radio_public_curation_review": {
+    "path": "private/work/radio-public-curation-review-3.348.json",
+    "sha256": "d85ef72cef0c55c6c72d472739ca8610bd2354099ddaa8f71a265f76439b9c36"
+  },
+  "original_C_firmware_or_capture_bytes_added": false,
+  "open_findings": [],
+  "actual_Cisco_RF_test": false
+}

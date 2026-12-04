@@ -1,0 +1,41 @@
+{
+  "work_milestone": "3.304",
+  "created_utc": "2026-11-25T18:11:05.389Z",
+  "hardware_access": false,
+  "scope": "Korrekturen eigener neuer Offline-Modelle während der Entwicklung; keine historische Hardwarekorrektur.",
+  "corrections": [
+    {
+      "finding": "Die unabhängige QA fand, dass die erste A32-Teilmodellfassung Writeback mit Rn==Rd nur bei Ladeschritten ablehnte.",
+      "effect": "STR/STRB mit gleichem Basis- und Datenregister konnten fälschlich modelliert werden.",
+      "correction": "Bei aktivem Writeback sowohl Rn==15 als auch Rn==Rd für alle unterstützten Transferformen vor jeder Mutation ablehnen.",
+      "negative_opcodes": [
+        "E5A00004",
+        "E5E00004"
+      ],
+      "regression": "348 Kontrollfälle mit 671 Assertions bestehen; negative Storekontrollen prüfen Ablehnung vor Ausführung (steps===0). Zusätzliche unabhängige QA-Gegenprüfungen bestätigten unveränderte Register und Daten.",
+      "historical_files_changed": false,
+      "resolved": true
+    },
+    {
+      "finding": "Das benötigte originale indizierte LDR bei 190E8 war zunächst nicht unterstützt.",
+      "correction": "Die begrenzte Teilmenge unterstützt jetzt explizit sichere LSL-Registeroffsets; reservierte Registerverschiebungsformen werden abgewiesen.",
+      "scope": "Eigene Teilmodellergänzung mit positiven und negativen Kontrollen; keine vollständige ARM-Validierung.",
+      "resolved": true
+    },
+    {
+      "finding": "Null-/Übergrößenpfade würden nach 195C8 in nicht modellierte Diagnosezugriffe laufen.",
+      "correction": "Die Grenzfälle stoppen vor 195C8. Es wurden weder Diagnosezähler noch MMIO-Zugriffe ausgeführt.",
+      "resolved": true
+    },
+    {
+      "finding": "Der hohe Initialisierer enthält einen statischen Modus-1-Store; dessen Wert darf nicht als allgemeiner Livewert gelten.",
+      "correction": "Storeadresse und Wert werden gebunden, der Store bleibt unausgeführt. Modus 0 und 1 sind getrennt synthetische Leseeingänge.",
+      "resolved": true
+    }
+  ],
+  "retained_baseline": "Alle 256 Exportdateien und unveränderlichen Ergänzungsdateien bleiben unverändert; alte Statusbytes sind über historische Git-Blobs geprüft.",
+  "final_reports": {
+    "evidence/ARM-done-descriptor-model-3.304.json": "e850d879616092817d1bae94d195fb9f4bc02f66402b266489a56d1cd120d989",
+    "evidence/PPC-done-range-model-3.304.json": "4a0dd0fc869fe474f894e742fe2c9f0810e46ecfb4f6ddb6bf678965d78b55a9"
+  }
+}

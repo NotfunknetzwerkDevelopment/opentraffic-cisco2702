@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "work_milestone": "3.336",
+  "created_utc": "2026-12-02T14:02:57.862Z",
+  "initial_failure": {
+    "evidence": "evidence/fman-txbd-initial-failure.3.336.json",
+    "message": "Offlineaufruf fehlgeschlagen: {\"executable\":\"txbd-test.exe\",\"arguments\":[],\"expected_exit\":0,\"actual_exit\":75,\"stdout\":\"\",\"stderr\":\"\"} ",
+    "native_exit": 75,
+    "source_role": "Falsche C-Testvorgabe: 65536B-BD-Kapazitaet ab kleinem Stackarray, isolierter Budgetstatus erwartet.",
+    "diagnosis": "Die gesamte deklarierte BD-Spanne wird vor dem Budget auf Requestalias geprueft. Der Testspan kann den lokalen Request umfassen; diese fruehere Fehlergrenze hat Vorrang. Keine gueltige isolierte Budgetfixture."
+  },
+  "correction": "Eigener gueltiger separater statischer 65536B-Ausgabepuffer fuer den Budgetgegenfall; alle seine Bytes bleiben erhalten.",
+  "production_source_changed": false,
+  "old_CPU_model_changed": false,
+  "preserved_initial_test_source": "evidence/fman-txbd-initial-test-source.3.336.c.snapshot",
+  "preserved_initial_runner": "evidence/fman-txbd-initial-runner.3.336.mjs.snapshot",
+  "initial_source_sha256": {
+    "src/platform/notfunk_fman_txbd.c": "6151029ac0c3479fe988c5b99479a382041899dd3b4b3b9c6e91ed23b88a73bf",
+    "src/platform/test_fman_txbd.c": "bd809d7ff0a0b7a75d4edfee775d08823eae2bb99c8cbc3d33e54823b680bb45",
+    "src/platform/notfunk_fman_txbd.h": "ab79f390bd8ee06f8bda4015b6cc8ef74c6debf5fc7958a540e13a2e54c55aae",
+    "src/analysis/run_fman_txbd_3_336.mjs": "5d893f94a22eba28d97bbb2aff77a1c9bf48ebc8ed36301f8434342bc7bd9242",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "final_source_sha256": {
+    "src/platform/notfunk_fman_txbd.c": "6151029ac0c3479fe988c5b99479a382041899dd3b4b3b9c6e91ed23b88a73bf",
+    "src/platform/test_fman_txbd.c": "9311886f5af25529646682f8e15c0dd6a674b7bec38bf4e6adc222a32d9cecec",
+    "src/platform/notfunk_fman_txbd.h": "ab79f390bd8ee06f8bda4015b6cc8ef74c6debf5fc7958a540e13a2e54c55aae",
+    "src/analysis/run_fman_txbd_3_336.mjs": "5d893f94a22eba28d97bbb2aff77a1c9bf48ebc8ed36301f8434342bc7bd9242",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "final_report": "evidence/fman-txbd-final.3.336.json",
+  "final_C_checks": 464,
+  "final_PPC_selftest_steps": 837180,
+  "final_misaligned_accesses": 0,
+  "final_positive_cases": 88,
+  "final_negative_cases": 50,
+  "final_observer_assertions": 978,
+  "framebody_access": false,
+  "READY_published": false,
+  "hardware_access": false,
+  "vendor_bytes": false
+}

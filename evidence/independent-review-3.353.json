@@ -1,0 +1,233 @@
+{
+  "ok": true,
+  "work_milestone": "3.353",
+  "created_utc": "2026-12-03T06:08:41.956Z",
+  "kind": "Aggregation independently reviewed software reports; no new CPU/hardware success inferred",
+  "reports": [
+    {
+      "path": "evidence/mpdu-rx-pdu-diag-final.3.349.json",
+      "bytes": 30768,
+      "sha256": "7e0bd7f9095387f7850bbe5d689b8d14a9b10cfc1dd1f0c7c4e17580d0f25c1a"
+    },
+    {
+      "path": "evidence/mpdu-rx-pdu-diag-repro.3.349.json",
+      "bytes": 4439,
+      "sha256": "ed4037a18624c5ab60b93e8b5fa61c04d3ca586c90ad836a717750199f5fcf00"
+    },
+    {
+      "path": "evidence/gn-lpv-raw-final.3.350.json",
+      "bytes": 253772,
+      "sha256": "0a6956ec0f3ff56c0a9b9e14d6804355ba1291949274713abc70a4237e4f2ce7"
+    },
+    {
+      "path": "evidence/gn-lpv-raw-independent-review.3.350.json",
+      "bytes": 11223,
+      "sha256": "6ea82fcfd0658be2fb0e7004a5f3f7bd02139cbef6a71fddde73b98ec1ce0c3f"
+    },
+    {
+      "path": "evidence/otv2-location-json-final.3.351.json",
+      "bytes": 1378572,
+      "sha256": "87b3c7717a0b20f871383bd0927f4085a01f506fa8b7d3a01dd584c410405db8"
+    },
+    {
+      "path": "evidence/otv2-location-json-independent-review.3.351.json",
+      "bytes": 17241,
+      "sha256": "8c7607f82c2371eac2f24c2df35ab23c6e340b6f937ac4848e937f5fb276b9f3"
+    },
+    {
+      "path": "evidence/its-g5-otv2-json-final.3.352.json",
+      "bytes": 1681579,
+      "sha256": "857833e764e9676c280d056a1a815743d7b54dd613eed1ee99e75f2cb363445d"
+    },
+    {
+      "path": "evidence/its-g5-otv2-independent-review.3.352.json",
+      "bytes": 23712,
+      "sha256": "4549b4fbb5ad9b8509b56c8d4fb847de5950dcf2fe8dd8bc9cd3f4fa14e4319a"
+    },
+    {
+      "path": "evidence/pipeline-diag-abi-final.3.353.json",
+      "bytes": 40142,
+      "sha256": "a2265d99ba1bc5abdeb6fa77ac05492e722710ce0ad11a037581a00e010a0df8"
+    },
+    {
+      "path": "evidence/pipeline-diag-abi-repro.3.353.json",
+      "bytes": 6010,
+      "sha256": "f505c45f7ddc1736e9e4f5f30b31d30b447755b855a6e23536d169c7941bf575"
+    },
+    {
+      "path": "evidence/pipeline-diag-rx-review.3.353.json",
+      "bytes": 12441,
+      "sha256": "22f024d6f0a73b84ac87411fd62288c986cf7008de687a50b83df1e3736b36ce"
+    },
+    {
+      "path": "evidence/lpv-public-reference-scoped.3.352.json",
+      "bytes": 20200,
+      "sha256": "086d6631fa993d146950a61d5ca4f55744e51780bb89e6a514d4cfb5107db7e9"
+    },
+    {
+      "path": "evidence/lpv-public-reference-independent.3.352.json",
+      "bytes": 20200,
+      "sha256": "535c3c81ea7c2edf1e16722b8933e7083ee134001a1153838a078c7e67744e5a"
+    }
+  ],
+  "current_binding_occurrences": 475,
+  "unique_current_bindings": 101,
+  "path_and_digest_objects_rehashed": 41,
+  "current_source_and_artifact_sha256": {
+    "src/host/notfunk_rx_combined.S": "88441af6d7db8ce41c069dd489b4a95edf5e3b55a6328e013775a2be2519036d",
+    "src/host/notfunk_mpdu_rx_pdu_diag_3_349.c": "24d15aeda52f7b891a63ed0c7cccef779ab6665dd0b42b1d817787bcf529e0ea",
+    "src/rx/notfunk_mpdu_rx_pdu_ingress.c": "06a26b9c549d98bc3de6708708891ba0fb6c7b1123cd01fec038957ae7bd6881",
+    "src/its/notfunk_gn_rx_pdu.c": "2f20e3e216e4eab9c7e746958656ed108c8852655b2034fb898219682194a352",
+    "src/its/notfunk_gn_shb_rx.c": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b",
+    "src/its/notfunk_its_pdu_header.c": "5b42419f596d913860cef1018279473f16f1198b449ef98db63ef5175b164651",
+    "src/rx/notfunk_mpdu_ingress.c": "e68c8500b6152ebd2346efb6dcc9b6dfd720e9a233055ae37b281c9934ee0b09",
+    "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+    "src/its/notfunk_gn_shb.c": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+    "src/export/notfunk_pcapng.c": "28b9fda4616ee5ab8da5d5420bb1ba32e9e2598ac601b1d3fd65e614821c18f6",
+    "src/export/notfunk_stream_sink.c": "696988b233a68ebaecb79c294afb3cb454e24eca3d35e0efef06b76a11e8d607",
+    "src/rx/test_mpdu_rx_pdu_ingress.c": "21a64a3f3ada5f95a66cca6475d7b439718d6d21341753df128a8be6a4ead36f",
+    "src/rx/notfunk_mpdu_rx_pdu_ingress.h": "18e17567dae317f27705f143b58ec4a6d7b83af10b584b4dfa5d1ca0d96d2d80",
+    "src/rx/notfunk_mpdu_ingress.h": "d61748dbcaafb19b3f57e5c5724940db0540623ecbec05bff614241401d53495",
+    "src/its/notfunk_gn_rx_pdu.h": "deb31a048c6077ba7a0b240e805126a0e2874d3dc317c972305e3c4aa3b0f324",
+    "src/its/notfunk_gn_shb_rx.h": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0",
+    "src/its/notfunk_its_pdu_header.h": "6c2af53886e0c8c4e64b43181c4b2c325660a67a7f8dc3c7b27c1b04f0bf40bd",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/its/notfunk_its_g5.h": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+    "src/export/notfunk_pcapng.h": "792b695a75c0b2755e9478b8bc8321bc56c5427a6b527effe0a875371ae2235e",
+    "src/export/notfunk_stream_sink.h": "1f69f7b76dbb7c2e311d3621fc3a71a856661c2a38ab6a16f53ad589d881304d",
+    "src/host/notfunk_rx_combined.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea",
+    "evidence/mpdu-rx-pdu-ingress-final.3.348.json": "4c6c637aff5c67f561fb9db4426bfb63ceb4c725be36c65342e6718a650d40e4",
+    "evidence/boot-build-3.277.json": "4736f0dfe8770e0ac65acb2ebdc22a14d11146ae7afdf51be641f5fb36111c42",
+    "evidence/combined-native-C-and-recovery-3.300.json": "00860d855bf834d99bdc3cc28105d27d3a04b8e172af268efb7da74822f0d401",
+    "src/analysis/build_mpdu_rx_pdu_diag_3_349.mjs": "a5185e81d962d860a226bbe7af774023f8fcc07e38e6ec3abde3f89caff2b83f",
+    "src/analysis/ppc_boot_diag_model_3_349.mjs": "2397e8b9d1dcf0b0cc4e60784ede2b51d69aa4de7d6768c8f374d2eea55b95da",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf",
+    "src/its/notfunk_gn_lpv_raw.c": "a4a60dce6e5aa524878d9adea40d42f0a2e63c2f7d7168cc048c471e50988bf1",
+    "src/its/test_gn_lpv_raw.c": "d82a79f19a3dbb6a5d745a1837cb4519413b29f9fbc93b6c607c19f2e994f3f0",
+    "src/its/notfunk_gn_lpv_raw.h": "20169244aa7615a267a26eae2bcc87520aa32634157b955cbe55215afa85e38d",
+    "src/analysis/run_gn_lpv_raw_3_350.mjs": "726c489cb7d87462b3d8477e387bd88641983048215e2bb713db947aef4df277",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "evidence/gn-lpv-raw-final.3.350.json": "0a6956ec0f3ff56c0a9b9e14d6804355ba1291949274713abc70a4237e4f2ce7",
+    "artifacts/offline/gn-lpv-raw-production-3.350.elf": "27af95dff06a4868a192aab7f96f1b1f696c975bfd341c79dcf09e908d794d5c",
+    "src/its/notfunk_otv2_location_json.c": "960818c30a6ccabbbf5b646a48276bf074908fd15b08f43129fd595eba8e46ec",
+    "src/its/test_otv2_location_json.c": "942d15f1a63c0b09fd45dbb7ec400c6154de6807a6c64485205381cd770f18d5",
+    "src/its/notfunk_otv2_location_json.h": "b527f2e9b7915c7a336581cb65a516967c94319c46f34ea2507e764e94b84e8c",
+    "src/analysis/run_otv2_location_json_3_351.mjs": "a8940490f5cbb2ff5f26e4d51d0562fd013fa7962a1e3f5e430808b76269f388",
+    "evidence/otv2-location-json-final.3.351.json": "87b3c7717a0b20f871383bd0927f4085a01f506fa8b7d3a01dd584c410405db8",
+    "artifacts/offline/otv2-location-json-production-3.351.elf": "69819a42d5a49cac25edd69f605c3410e6a84480c0f7b28f5c14296e54ab7c99",
+    "src/its/notfunk_its_g5_otv2_json.c": "7901b6766d8cb1dd58c935a7f458f2d3d37e28d75572a5dc013280df07f0c6a1",
+    "src/its/test_its_g5_otv2_json.c": "11306b23077855d8f69db5cfa46b38b39e75083a0625d3842cf67dda7b120578",
+    "src/its/notfunk_its_g5_otv2_json.h": "ebf02d211f92956b172c4ad53785f82dfdf4836532c7d65ef0149418d91a885d",
+    "src/analysis/run_its_g5_otv2_json_3_352.mjs": "f7eddb6be668041103b7bed57da6021edec82a770b7f7c2d74dc87fdc93ad126",
+    "evidence/gn-shb-rx-boundary-final.3.346.json": "02250ead7b08b9bf950d0e11445a66449ced90eac91fb6c7d44c98e2c19a5acc",
+    "src/its/test_gn_shb_rx.c": "acdbc2556da9fff78eeec767433145e83989b96b1b67537445131c6782e92a5b",
+    "src/host/notfunk_pipeline_diag_3_353.c": "d2d47e0979d69b62a444004e5c1eb66172cfc78933ab5bfd8f0a3f8272a83198",
+    "evidence/its-g5-otv2-json-final.3.352.json": "857833e764e9676c280d056a1a815743d7b54dd613eed1ee99e75f2cb363445d",
+    "evidence/its-g5-otv2-independent-review.3.352.json": "4549b4fbb5ad9b8509b56c8d4fb847de5950dcf2fe8dd8bc9cd3f4fa14e4319a",
+    "firmware/notfunk-mpdu-rx-pdu-diag-3.349.mzip": "95dc2d0bfa44d18ba4092c053a43139ccfb00a62f44ea2e4a91ba7f0674ecd3e",
+    "src/analysis/build_pipeline_diag_3_353.mjs": "fcba3088344ab75a9f1d3fedca603aef2ea2617ac976150a6e33a8fe403bfdd5",
+    "evidence/pipeline-diag-abi-final.3.353.json": "a2265d99ba1bc5abdeb6fa77ac05492e722710ce0ad11a037581a00e010a0df8",
+    "evidence/pipeline-diag-abi-correction.3.353.json": "cee4c28e314f7bffa4453e344253d7c36474e3ae4be621bf12ae9f90364bbf8c",
+    "evidence/pipeline-diag-main-before-abi-correction.3.353.c.snapshot": "5c1d86269afa616fa02ab6a81cf7c90607443d31c36e2ff89bc5121af85be8d1",
+    "evidence/pipeline-diag-before-abi-correction.3.353.json.snapshot": "8e4f411faf23b8bbe666d2b73150064bdde2a4b1c48a09ccc3f7fe8a148a4821",
+    "evidence/pipeline-diag-final.3.353.json": "8e4f411faf23b8bbe666d2b73150064bdde2a4b1c48a09ccc3f7fe8a148a4821",
+    "evidence/pipeline-diag-abi-repro.3.353.json": "f505c45f7ddc1736e9e4f5f30b31d30b447755b855a6e23536d169c7941bf575",
+    "firmware/notfunk-pipeline-diag-3.353.mzip": "dcce8cd98821f7a98ebf4454f18d5b4d0224f625286fd85b7a006b65c2c81975",
+    "artifacts/offline/pipeline-diag-3.353.elf": "eb44594ab69c0f8e1dc8a54988efe32087f0af6d019936cde4e975837c748715",
+    "src/its/test_gn_rx_pdu.c": "fc0346e681c782cbe85bca74b392f4b66d74a5e3fca38907229b8a93781a952a",
+    "src/analysis/run_gn_rx_pdu_3_347.mjs": "ec503ac645af434c7e3bc96267e00330426d077bdbcaffd21eac09bdb8727c9f",
+    "src/analysis/check_lpv_public_3_352.mjs": "15e21faec7b0b56942936ef0b2cbc898e344d892d799a291828f7198218b004c",
+    "src/analysis/triage_public_cam_3_341.mjs": "40ec8bdf6d2fff42060f688532a7e3c85384f37f59afd1c38d5444898ebcb5df",
+    "evidence/gn-lpv-raw-before-pathguard.3.350.mjs.snapshot": "f92818497b211c7296efdfe5f8a3196e845bfb56438d2827e984e1937cca826e",
+    "evidence/gn-lpv-raw-before-pathguard.3.350.json": "9b1f4ab17935fd0d2617c0d011004f868bfa88f65edba313504a01001256f2ca",
+    "evidence/otv2-location-json-before-alignment.3.351.c.snapshot": "c5539400f2366900ed6228ffd8099f1b69db00990dd742fe56bf2e1d428bb2a0",
+    "evidence/otv2-location-json-test-before-alignment.3.351.c.snapshot": "f87c80d88e9c4fdc8a2dc78e5108bb508201c04ec0dfa5dc7f15cf41e312d9d3",
+    "evidence/otv2-location-json-alignment-initial.3.351.json": "1719d544f768178d3e0d9aecc0edd6c99593c8f1df46710f48f946bc345d4792",
+    "evidence/otv2-location-json-before-testmap.3.351.mjs.snapshot": "2088fcd013ae7f58c8157bc01dc5cd947de44eb9fcfc5199647516a77586d19d",
+    "evidence/otv2-location-json-testmap-initial.3.351.json": "10ec401963229e5f8d9704bdb5cf39c370e5a8f1e831ca01689970504fdf2759",
+    "artifacts/offline/its-g5-otv2-json-production-3.352.elf": "8e46b21dd3d569a2910df5ed8733e728cc73fea969ac5bc9e5dd4063bfaea76c",
+    "artifacts/offline/mpdu-rx-pdu-diag-3.349.elf": "bf9077d8da1b614d83977dd4705db9047ce9617e668f75f036627950e454c350"
+  },
+  "additional_private_peer_reviews": [
+    {
+      "path": "private/work/hardware-curation-review-3.349.json",
+      "bytes": 2688,
+      "sha256": "1e041002ba53ec2e54cd2634bd73bcf7806c84ea9baf74b30634008fcab6a642"
+    },
+    {
+      "path": "private/work/lpv-preservation-review-3.350.json",
+      "bytes": 7189,
+      "sha256": "706476f284d2a43270cf6b904478f49d7f52ce6b794e03c2b9e082ba1affc9d7"
+    },
+    {
+      "path": "private/work/receiver-curation-review-3.351.json",
+      "bytes": 5243,
+      "sha256": "ace1cef9f8ce61acd404ec59ef85ae870a22156b9ba57e8f497a351c8beba058"
+    },
+    {
+      "path": "private/work/lpv-reference-review-3.352.json",
+      "bytes": 3026,
+      "sha256": "953ec87f676a366a6ed2ed99143ba49faaab67ba4cd0fb15bfd94d4c6a379b7b"
+    },
+    {
+      "path": "private/work/final-doc-review-3.353.json",
+      "bytes": 5286,
+      "sha256": "9237833cfa44553d0aabc9fade26f9eb4109f108deaf75d9c85123765eab3ec1"
+    },
+    {
+      "path": "private/work/private-literal-scan-3.353.json",
+      "bytes": 180,
+      "sha256": "428df62c0063359e124b933a6a2cc8e1d0246e13635e23bbedbfba28ed62172c"
+    }
+  ],
+  "independent_production_calls_each": 12,
+  "independent_assertions": {
+    "LPV350": 227,
+    "point351": 447,
+    "MPDU352": 229,
+    "diagnostic353_saved_models_and_bytes": 106,
+    "public_reference352": 288
+  },
+  "corrections": [
+    {
+      "path": "evidence/gn-lpv-raw-path-correction.3.350.json",
+      "bytes": 4104,
+      "sha256": "d16b9a0f0aa3f0cd1d095a3a71e07ed57884900877090e7e31667a14711e7716"
+    },
+    {
+      "path": "evidence/otv2-location-json-correction.3.351.json",
+      "bytes": 5148,
+      "sha256": "e77234c791f37d84f4e227247d249c68434c57029ab02fb14865e0e6de0bc35b"
+    },
+    {
+      "path": "evidence/pipeline-diag-abi-correction.3.353.json",
+      "bytes": 1726,
+      "sha256": "cee4c28e314f7bffa4453e344253d7c36474e3ae4be621bf12ae9f90364bbf8c"
+    }
+  ],
+  "historical_reports_are_not_current_source_bindings": [
+    "evidence/gn-lpv-raw-before-pathguard.3.350.json",
+    "evidence/otv2-location-json-alignment-initial.3.351.json",
+    "evidence/otv2-location-json-testmap-initial.3.351.json",
+    "evidence/pipeline-diag-final.3.353.json",
+    "evidence/pipeline-diag-repro.3.353.json"
+  ],
+  "open_findings": [],
+  "actual_Cisco_RF_test": false,
+  "original_firmware_bytes_added": false,
+  "historical_header_preservation": {
+    "path": "evidence/gn-lpv-raw-header-before-wording.3.350.h.snapshot",
+    "bytes": 3109,
+    "sha256": "96b355fc388bb65c9625358b912257f598a25c22430b8fad5291aad3c80ec3fa",
+    "original_preserved_copy": "private/work/lpv-fresh-tree-3.350/project/src/its/notfunk_gn_lpv_raw.h",
+    "bound_by_historical_report": "evidence/gn-lpv-raw-before-pathguard.3.350.json",
+    "historical_source_path": "src/its/notfunk_gn_lpv_raw.h",
+    "copied_byte_identical": true,
+    "reconstructed": false,
+    "current_header_unchanged_sha256": "20169244aa7615a267a26eae2bcc87520aa32634157b955cbe55215afa85e38d",
+    "finding": "Final package reviewer found missing public snapshot for historical TST comment wording; exact original cached source recovered and separately curated before commit"
+  }
+}

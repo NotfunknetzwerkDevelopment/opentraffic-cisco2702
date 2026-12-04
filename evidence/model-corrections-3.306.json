@@ -1,0 +1,24 @@
+{
+  "work_milestone": "3.306",
+  "created_utc": "2026-11-25T19:27:52.813Z",
+  "hardware_access": false,
+  "corrections": [
+    {
+      "finding": "Der erste Entwurf versuchte, alle Globaladressen mittels Datenbias aus dem Dateiinhalt zu lesen; mehrere liegen jenseits vorhandener Bytes.",
+      "observed_error": "ERR_OUT_OF_RANGE: offset 45084988 exceeds last readable word offset 44866292.",
+      "correction": "Nur vorhandene Dateibytes werden gelesen. Abwesende Wörter sind file_bytes_present=false/value=null; synthetische RAM-Werte bleiben davon getrennt.",
+      "failed_attempt_completed_report_written": false,
+      "original_bytes_changed": false,
+      "resolved": true
+    },
+    {
+      "finding": "Der skalare MSR-Endwert an einer späteren MMIO-Grenze beschreibt nicht notwendig den Wert beim vorherigen Referenzstore.",
+      "reviewer": "/root/independent_qa",
+      "correction": "Der Hauptbeleg protokolliert den skalaren Wert direkt beim STH302D90 und prüft 97 Stores: 49 mit Maske8000,48 ohne. Keine IRQ-Messung oder neue Hardwaresemantik.",
+      "resolved": true
+    }
+  ],
+  "report_sha256": "8160347e400b460daa969714f17c4eba93fed52d16fbb3916a16004b70cddd65",
+  "baseline_preserved": true,
+  "scope": "Eigene neue Offline-Analyse. Historische Dokumente und fehlgeschlagene Originalbelege werden nicht umgeschrieben."
+}

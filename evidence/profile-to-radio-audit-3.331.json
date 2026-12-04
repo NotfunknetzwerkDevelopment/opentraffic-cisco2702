@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "work_milestone": "3.331",
+  "created_utc": "2026-12-01T20:13:17.346Z",
+  "checks": 1036,
+  "cases": 32,
+  "group_counts": {
+    "complete": 8,
+    "before-gain": 8,
+    "zero-rate": 8,
+    "invalid-step": 8
+  },
+  "final_source_bindings_verified": true,
+  "builder_byte_hashes_verified": true,
+  "explicit_mutations_reconstructed": true,
+  "validator_byte_hashes_and_all_recorded_T_reads_verified": true,
+  "final_document_hashes_equal_fresh_preservation": true,
+  "full_model_repeat": false,
+  "original_report": {
+    "path": "evidence/profile-to-radio-final-3.331.json",
+    "bytes": 294748,
+    "sha256": "815b982a78aac1eefb8039ca10f0c19dfea2716a5fe6fcf0c495b42d924319b0"
+  },
+  "hardware_access": false,
+  "network_access": false
+}
