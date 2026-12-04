@@ -1,0 +1,82 @@
+{
+  "schema": "notfunk.status.3.357",
+  "language": "de",
+  "created_utc": "2026-12-03T22:46:15.107Z",
+  "project_complete": false,
+  "installable_passive_ITS_G5_firmware": false,
+  "software": {
+    "bootrom_own_core": {
+      "default_adapter_disabled": true,
+      "active_adapter_calls": 0,
+      "Windows_C_checks": 230,
+      "PPC_model_C_checks": 230,
+      "PPC_steps": 10201456,
+      "unaligned_model_accesses": 0,
+      "independent_native_C_checks": 90,
+      "independent_static_checks": 107,
+      "evidence": "evidence/bootrom-owned-tests-3.357.json"
+    },
+    "own_ARM_ELF_8006_generator": {
+      "golden_container_bytes": 1624,
+      "golden_container_sha256": "be3968503dd67267c9772c200a31aa3cc974c69b3927ae402893e8c1d69b3272",
+      "author_and_root_checks_each": 199,
+      "author_and_root_C_calls_each": 9,
+      "independent_checks": 476,
+      "independent_C_calls": 7,
+      "ARM_or_adapter_execution": false,
+      "new_MZIP": false,
+      "evidence": "evidence/owned-arm-8006-3.357.json"
+    }
+  },
+  "actual_hardware": {
+    "kind": "Original IOS CPU metadata/debug-mask cycle, not own native radio firmware",
+    "complete_corrected_cycle_pass": true,
+    "command_replies": 74,
+    "source_word_queries": 48,
+    "source_byte_observations": 192,
+    "radio1_trace_effect": "0 to2 to0; print0",
+    "radio0_unchanged_zero": true,
+    "RX_trace_progress_proved": false,
+    "packet_contents_read": false,
+    "RF_changes": false,
+    "AP_restart": false,
+    "firmware_transfer": false,
+    "original_radios_up_up_after_probe": true,
+    "debug_flags_restored": true,
+    "terminal": "24/80",
+    "CLI_gate_off": true,
+    "user_EXEC": true,
+    "COM15_closed": true,
+    "evidence": "evidence/ios-cpu-rx-observer-3.357.json",
+    "earlier_failed_phases_preserved": true
+  },
+  "CPU_identity": {
+    "MIDR": "413FC090",
+    "core": "Cortex-A9r3p0",
+    "kind": "Interpretation of existing native171 evidence, no new CPU measurement",
+    "evidence": "evidence/radio-cpu-identity-3.357.json"
+  },
+  "unproven": [
+    "RX-preserving complete suppression of all TX classes including autonomous responses",
+    "Suitable controlled HF setup and known5900MHz/10MHz ITS-G5 source; user answer outstanding",
+    "Physical5900MHz and10MHz receive configuration",
+    "Filled/exclusive MPDU/FCS provenance, live DMA/cache/buffer lifetime",
+    "Native radio initialization and installable receiver image",
+    "Real ITS-G5 packet processing and actual OpenTraffic target delivery"
+  ],
+  "authorization": {
+    "AP_COM15_reboot_transfer": true,
+    "reviewed_existing_private_GitHub_PR_upload": true,
+    "no_force_merge_public_visibility_change": true,
+    "experimental_RF_requires_TXproof_and_HFconditions": true
+  },
+  "preservation": {
+    "checkpoints": 60,
+    "exports": 256,
+    "previous_manifest_sha256": "d8d2c2c460f97e87f8fa88d16191ea85f05983835542ac24df532f2f94e1ebf5",
+    "evidence": "evidence/preservation-3.357.json"
+  },
+  "percent_complete_not_measured": true,
+  "hardware_and_models_separate": true,
+  "private_firmware_credentials_rawlogs_configs_or_packet_data_published": false
+}

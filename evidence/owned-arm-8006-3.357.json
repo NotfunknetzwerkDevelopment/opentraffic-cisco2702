@@ -1,0 +1,230 @@
+{
+  "schema": "notfunk.owned-arm-8006.3.357",
+  "ok": true,
+  "createdUtc": "2026-12-03T22:08:53.767Z",
+  "summary": "Oeffentlicher eigener ARM-ELF->8006/Data-only-C-Erzeuger. Nur Datei-/Byteverarbeitung und Software-C-Komposition; kein Start/Upload/Hardware/RF-Erfolg.",
+  "source_pins": [
+    {
+      "path": "src/analysis/owned_arm_8006_3_357.mjs",
+      "bytes": 10187,
+      "sha256": "8399b19c61af6c2a1ccea6247d3abc24dc74c35fafdb90f50a53c65e7367202e"
+    },
+    {
+      "path": "src/analysis/pack_owned_arm_8006_3_357.mjs",
+      "bytes": 7777,
+      "sha256": "c757c13b307b612b725de58b793d75de52f5ae60ac2dd10082da7f78f62f7ae6"
+    },
+    {
+      "path": "src/analysis/test_owned_arm_8006_3_357.mjs",
+      "bytes": 11760,
+      "sha256": "5cde19bf90f8b36cfc974b36c9578c70068df8fff0710a535fe1a05e5b021604"
+    },
+    {
+      "path": "src/analysis/owned_arm_context_golden_3_357.json",
+      "bytes": 1384,
+      "sha256": "fed1cc79d41233cc24774b2dbcc0084ac037a2023a9df2cee545f0af5083a6a4"
+    },
+    {
+      "path": "src/arm/notfunk_radio_context.S",
+      "bytes": 5598,
+      "sha256": "28423a886d96b7e5e4149a50c50e912ea8197ee1417e2bdee0d300a126d0f5c2"
+    },
+    {
+      "path": "src/arm/notfunk_radio_context.ld",
+      "bytes": 131,
+      "sha256": "a069afbdb53452ee5d5a896203990e6675e04b362d24d7663e0e2d5a1c65ddde"
+    },
+    {
+      "path": "src/host/notfunk_radio_fwdl.c",
+      "bytes": 3894,
+      "sha256": "9a99481e1d4440252cfa744620bbca2a80d6d887f97222d2523f1afa4d22baf2"
+    },
+    {
+      "path": "src/host/notfunk_radio_fwdl.h",
+      "bytes": 1161,
+      "sha256": "e8d3611b2d1982a82ece75135b3d314c30255f36f01085923bd5cbd8b1c46ffd"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357.c",
+      "bytes": 5487,
+      "sha256": "99defbee15082d4b5247f84235ea188ece527721c7f19a8da014c12727f27cd7"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357.h",
+      "bytes": 5253,
+      "sha256": "71759479470b160a2b97876c54b9c9b2369f70a09665084018a1760deee9b5e8"
+    },
+    {
+      "path": "src/analysis/read_ppc_build_3_310.mjs",
+      "bytes": 1552,
+      "sha256": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e"
+    },
+    {
+      "path": "src/analysis/offline_ppc_calls_3_308.mjs",
+      "bytes": 3265,
+      "sha256": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4"
+    },
+    {
+      "path": "src/analysis/ppc32_integer_model.mjs",
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    }
+  ],
+  "public_API": {
+    "library": "src/analysis/owned_arm_8006_3_357.mjs",
+    "function": "packOwnedArmElf357(elfBytes,{ownInput:true,dataBytesPerRecord:252|508})",
+    "default_chunk": 252,
+    "outputs": "EigeneContainerbytes, reineData-onlyC/H-Strings und numerischeHash-/Spannenmetadata; keineCallback-/MMIOh?lle.",
+    "own_declaration": "ExpliziteCallererklaerung, keineHerkunftsauthentisierung.",
+    "payload_digest": "File-backedLOADbytes in Zielreihenfolgekonkateniert; Gapsausgelassen, keinaufgefuelltesZielspeicherbild."
+  },
+  "CLI": {
+    "file": "src/analysis/pack_owned_arm_8006_3_357.mjs",
+    "golden_command": "node src/analysis/pack_owned_arm_8006_3_357.mjs --declare-own --golden-context --zig LOCAL_ZIG_0_13_0 --out build/owned-arm-8006-3.357/NEW",
+    "ELF_command": "node src/analysis/pack_owned_arm_8006_3_357.mjs --declare-own --input OWN_PROJECT_ELF --out build/owned-arm-8006-3.357/NEW [--chunk-data 252|508]",
+    "test_command": "node src/analysis/test_owned_arm_8006_3_357.mjs OWN_GOLDEN_ELF REVIEWED_CORE_ELF NEW_PROJECT_REPORT_OR_MINUS",
+    "filesystem": "Nur lokale regulaere expliziteProjektinputs; UNC/Geraet/ADS/Symlink-/Budgetsperren. NeueatomarreservierteOutdirs; keineOverwrite-/Netz-/Download-/Serialfunktion. Compilerist expliziteslokalesTool ausserhalbProjekt erlaubt, Ausgabe/Caches/TMPnurProjekt.",
+    "generated_files": [
+      "owned_arm_8006_357.bin",
+      "owned_arm_8006_357.c",
+      "owned_arm_8006_357.h",
+      "manifest.json"
+    ]
+  },
+  "restricted_profile": {
+    "ELF": "ELF32LE/EM_ARM40/ET_EXEC/EABI5baseoderSoftfloat,entry0. file-backedEXECLOADundallocatedEXECsectionamEntry0, phys==virt, Lowtarget[0,40000).",
+    "forbidden": "LOADBSS/Zero-fill, Target-/File-LOADoverlap, WX, executableStack, Dynamic/Reloc/TLS/undefined/COMMON/unsupportedreservedSHN/Thumbfunction/-mapping; fehlendeoderNURNULL-Symboltable.",
+    "symbol_audit": "Mindestens1geprueftenamedSectiondefinition; global<=4096Symbole, Namen<=128Bytes. Das istkeineCodeverhaltens-/Authentizitaetspruefung.",
+    "limits": {
+      "ELF_file_bytes": 4194304,
+      "program_headers": 64,
+      "section_headers": 128,
+      "LOAD_payload_bytes": 15748,
+      "selected_records_including_terminal": 32,
+      "container_bytes": 16640
+    },
+    "chunks": "Daten252oder508 plusBECRC4; alleBodieseven4..512!=16. Rest12wirdohnePaddinggeteilt: Singleton4+8 oder vorherigerChunkminus4/Tail16. SchlusschunksundRecordbudgetnochmalsgeprueft.",
+    "GNU_STACK": "RW-Metadata ignoriert, NICHTgeladen/allokiert;16MiBimGolden-ELF sindkeine8006-/CStackreservierung.",
+    "container": "256BHeader mitmagic16/imageID8006; Datenheader16 LEtag/address/bodylen+BECRC32(erste12); Bodyrawbytes+BECRC32; genauerterminaler16Btag4/addr0/len0.",
+    "CRC": "Nonreflectedpoly04C11DB7,init0,xorout0. KeinekryptographischeAuthentisierung."
+  },
+  "golden": {
+    "source_binding": "src/analysis/owned_arm_context_golden_3_357.json",
+    "historical_public_binding": "evidence/context-ARM-build-3.164.json",
+    "historical_public_binding_sha256": "ee500197b7e24b445a0378836f2eb0b9e096bc9b3bc26afbf6421399c7c1e995",
+    "compiler": {
+      "version": "0.13.0",
+      "sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+      "target": "arm-freestanding-eabi",
+      "CPU": "cortex_a9"
+    },
+    "compiler_CPU_is_build_target_not_measurement": true,
+    "ELF_bytes": 67860,
+    "ELF_sha256": "a23113b701ecb987df9582b413acf3491c80da1599cf1755550cbaeda989715a",
+    "payload_bytes": 1252,
+    "payload_sha256": "aa10f62f151bfd503f1fcaf7334633daeb6ff21ace6994e5ac62360ec9821ed7",
+    "container_bytes": 1624,
+    "container_sha256": "be3968503dd67267c9772c200a31aa3cc974c69b3927ae402893e8c1d69b3272",
+    "selected_records": 6,
+    "logical_blocks": 11,
+    "body_bytes": [
+      256,
+      256,
+      256,
+      256,
+      248
+    ],
+    "whole_old_OWN_container_byte_reproduction": true,
+    "no_monolithic_host_dependency": true,
+    "root_fresh_manifest_sha256": "813fa17a276134618f4224f3eecdccb2b67fd4e7bb4005618ebcc68daaab91d6",
+    "author_manifest_sha256": "3f8b9f8676353bec6905bdb9d3edca6dd45f65abc01625b13496cf10966fad3d",
+    "manifests_exactly_equal_except_createdUtc": true,
+    "semantics": "Bestehende eigene CP15-/Exceptions-/MMIO-/Mailboxdiagnose, KEINERadiofirmware. Compilerzielcortex_a9 istkeineeigeneHardwaremessung; Uploadmodus0xA5 istkeinCPUtyp."
+  },
+  "tests": {
+    "author_checks": 199,
+    "author_expected_rejects": 29,
+    "own_ELF_positive_cases": 10,
+    "independent_BigInt_CRC_and_whole_data_coverage": true,
+    "actual_PPC_C_calls": 9,
+    "PPC_model_steps": 639628,
+    "actual_C_scope": "4erzeugteContainer(12B,264B,Gap,Golden) jeweilsrealerunveraenderterC-Coreplan+Stage, plusmanipulierteCRC->realerPlan/fwdl-603vorStage. KeinePublish-/Adapter-/ARMcalls.",
+    "core_ELF_sha256": "cae9361a63b464869a761d5c1f401af36a2426249e80f39a351899e712c79fa8",
+    "typed_C_object_contract": "PPCcontext18272B/align32, Inputbewusstbyteunaligned, volleGuards/Inputerhaltung,0unaligned/ABI/SPabweichungen.",
+    "report_sha256": "02c033f95592148f5e9f019a60fc6ed08e5988cf5821b071c9ea214176f8c02f",
+    "root_reported_test_sha256": "02c033f95592148f5e9f019a60fc6ed08e5988cf5821b071c9ea214176f8c02f",
+    "root_test_entirely_byte_equal": true,
+    "CLI_and_compiled_data_object_checks": 22,
+    "CLI_expected_preflight_rejects": [
+      {
+        "name": "missingdecl",
+        "status": 1,
+        "code": "explicit_own_input_mode_and_output_required"
+      },
+      {
+        "name": "device",
+        "status": 1,
+        "code": "device_path"
+      },
+      {
+        "name": "existing",
+        "status": 1,
+        "code": "new_project_build_directory_required"
+      },
+      {
+        "name": "outsideout",
+        "status": 1,
+        "code": "new_project_build_directory_required"
+      },
+      {
+        "name": "invalidELF",
+        "status": 1,
+        "code": "elf32le_required"
+      }
+    ],
+    "compiled_PPC_data_object": {
+      "sha256": "e61f4b02e4b74a482ad7a637d99d5b10e8349e0cf280ff03e6d14749742e3ab3",
+      "bytes": 2428,
+      "undefined": [],
+      "functions": 0,
+      "readonly_data_only": true,
+      "whole_container_array_equal": true,
+      "length1624": true
+    },
+    "generated_C_meaning": "Nurconstuint8_tArray+constuint32_tLaenge; alle1624kompiliertenArraybytesundBE1624geprueft,0Funktionen/0Undefs/nurreadonlyData.",
+    "independent_review": {
+      "path": "evidence/owned-arm-generator-independent-review.3.357.json",
+      "sha256": "23ea0fd6c4b0d338517e0db5708c14951f02da5115663ec9018e477eca97d59c",
+      "checks": 476,
+      "own_positive_ELFs": 8,
+      "expected_rejects": 46,
+      "new_Windows_C_init_plan_compositions": 7,
+      "open_findings": 0
+    }
+  },
+  "development_review_hardening": [
+    "Pflichtnichtleere/namedSYMTAB stattstripped/NULL-onlyErfolg; globalesSymbol-/Namenbudget.",
+    "AllocatedEXECEntrysectionstattnonallocFake; korrekteSymsection-/Reservedindex-/Thumb13Guards.",
+    "Explizite252/508ChunkoptionvermeidetunbelegteallgemeineChunkingregel; keinPaddingzur16Bodyrettung.",
+    "CLIreservationatomar, invalidELFvorOutput; Data-onlyCobjektzusaetzlichwirklichkompiliert."
+  ],
+  "limits": [
+    "ELFstructuralaudit/Hashes/CRCs/ownInput:truebeweisenkeineHerkunft, Bootfaehigkeit, ARMsemantikoderRFsicherheit.",
+    "GoldenprogrammveraendertCP15/Exceptionkontext, liestMMIOundwartetACKs. EswirdhierNICHTgestartet.",
+    "Unveraenderter357Core/Adapter/compilervertragbleibtmassgeblich;frozenfwdl-PPC-O0nichtdurchglobalO2ersetzen.",
+    "ColdROMsession, ResidentOwnershipbisReset, frischeTerminalquittungundHFbedingungenbleibenextern. KeinA5-/Ready-/reclaim-/RX-/5900MHz/10MHz-/OpenTrafficzustellungsnachweis.",
+    "KeineCiscoOriginalfirmware-/Capturebytes/Positionen/IDs/Rohlogs/privatenZugangshelferoderabsolutenPfadeenthalten."
+  ],
+  "execution": {
+    "old_230_suite_repeated": false,
+    "frozen_Core_or_gate_sources_changed": false,
+    "ARM_executed": false,
+    "active_adapter_calls": 0,
+    "upload_mode_0xA5_written": false,
+    "hardware": false,
+    "COM": false,
+    "network": false,
+    "Git_mutation": false,
+    "new_MZIP": false
+  }
+}

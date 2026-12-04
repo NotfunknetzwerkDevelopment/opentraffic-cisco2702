@@ -1,0 +1,153 @@
+{
+  "schema": "notfunk.offline-manifest.3.357",
+  "created_utc": "2026-12-03T22:52:04.538Z",
+  "milestone": "3.357",
+  "kind": "Own guarded transport/generator software, numeric CPU observation and independently reviewed evidence; no working ITS-G5 receiver",
+  "previous_manifest": {
+    "path": "evidence/offline-manifest-3.356.json",
+    "sha256": "d8d2c2c460f97e87f8fa88d16191ea85f05983835542ac24df532f2f94e1ebf5",
+    "historical_commit": "cbe63b5ca44c5a24c55ae3bdcfe65d825e24cda1"
+  },
+  "member_count": 25,
+  "total_member_bytes": 403586,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 64002,
+      "sha256": "4b18321676627c88c23e7c875b5f14a3f6ff7d875dbe78eccbcd93af204dfb61"
+    },
+    {
+      "path": "docs/BOOTROM-OWNED-3.357.md",
+      "bytes": 12215,
+      "sha256": "e9b7445a109b89cf99dd3097f1b2619dc34dbde84729137b88a8cc02b0501a45"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 73321,
+      "sha256": "449eb9483fefd87b5c984ff5ae467fd54ae82cd05f6d6dcc847d41f7b10ac033"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 78161,
+      "sha256": "b11b56d21ee8d23c321614e2863e9f28ac3d19dd1fea9fcb9b6b35583890bb18"
+    },
+    {
+      "path": "evidence/bootrom-owned-public-source-review-3.357.json",
+      "bytes": 6273,
+      "sha256": "d871228ec1ba6209a1607622502864075fc218f23aa9f2eebbeff45dc1f58b72"
+    },
+    {
+      "path": "evidence/bootrom-owned-tests-3.357.json",
+      "bytes": 12563,
+      "sha256": "ecbab53b14b6f3e1732f2e6c79a0955b84ca9e70ab891783742ad86b46bb0255"
+    },
+    {
+      "path": "evidence/independent-review-3.357.json",
+      "bytes": 9381,
+      "sha256": "36f21799ba3814fa6967918b21808b34893369c91da8733fb37742d6b9a6fc13"
+    },
+    {
+      "path": "evidence/ios-cpu-rx-observer-3.357.json",
+      "bytes": 11518,
+      "sha256": "ad6a8f4be10373b304a2058d4848e195811a6de992ee43f2fea2e81940dc92cf"
+    },
+    {
+      "path": "evidence/owned-arm-8006-3.357.json",
+      "bytes": 10696,
+      "sha256": "90fc207a76ecfe4cb06472cced443f2b3340a2a38ece5113a19e9dc0a1932a67"
+    },
+    {
+      "path": "evidence/owned-arm-generator-independent-review.3.357.json",
+      "bytes": 13401,
+      "sha256": "23ea0fd6c4b0d338517e0db5708c14951f02da5115663ec9018e477eca97d59c"
+    },
+    {
+      "path": "evidence/preservation-3.357.json",
+      "bytes": 2679,
+      "sha256": "0d276af27261e6a5d8e5dbc47ee50030f62cc5d9f0d5189df5c2681cf3e01ffe"
+    },
+    {
+      "path": "evidence/radio-cpu-identity-3.357.json",
+      "bytes": 6492,
+      "sha256": "65b4dbf3581abc2b64c9795f4c54fa1cedae5e0d454ad6d6cce5a3540fdb52aa"
+    },
+    {
+      "path": "evidence/status-3.357.json",
+      "bytes": 3125,
+      "sha256": "86aeefaeec19048261d70d66999609f0e1bffbb3a94cd62524da66415fc4a95b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 23206,
+      "sha256": "1464c9206bdff97bb52d782880da0cffbfe7f5a93619ed4bdf2677a26a200ef8"
+    },
+    {
+      "path": "src/analysis/owned_arm_8006_3_357.mjs",
+      "bytes": 10187,
+      "sha256": "8399b19c61af6c2a1ccea6247d3abc24dc74c35fafdb90f50a53c65e7367202e"
+    },
+    {
+      "path": "src/analysis/owned_arm_context_golden_3_357.json",
+      "bytes": 1384,
+      "sha256": "fed1cc79d41233cc24774b2dbcc0084ac037a2023a9df2cee545f0af5083a6a4"
+    },
+    {
+      "path": "src/analysis/pack_owned_arm_8006_3_357.mjs",
+      "bytes": 7777,
+      "sha256": "c757c13b307b612b725de58b793d75de52f5ae60ac2dd10082da7f78f62f7ae6"
+    },
+    {
+      "path": "src/analysis/run_bootrom_owned_3_357.mjs",
+      "bytes": 12606,
+      "sha256": "4e2a1af442e4dd5a203bf315e035038b321234125aafc78cd6a332dc9b7bf19e"
+    },
+    {
+      "path": "src/analysis/test_bootrom_owned_3_357.c",
+      "bytes": 7507,
+      "sha256": "a8e4461c016fc7290b31f1185a439a18d95ce792015736d3b1aa15e2c74ce02a"
+    },
+    {
+      "path": "src/analysis/test_owned_arm_8006_3_357.mjs",
+      "bytes": 11760,
+      "sha256": "5cde19bf90f8b36cfc974b36c9578c70068df8fff0710a535fe1a05e5b021604"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_357.mjs",
+      "bytes": 2215,
+      "sha256": "42ce6d85c1460e10ce82ed3a6527966880e46795ce0496d834376e545ff6d70d"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357_BUILD.json",
+      "bytes": 6081,
+      "sha256": "9da783b7a4aff3c8466dbd3c9fe41821116d942ad669b0c63ca6386f734e9913"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357_ppc.c",
+      "bytes": 6296,
+      "sha256": "da4c9f5ced52595cc89bd0da5dd5ccc57237ba5eeedab9088efcc00783c64636"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357.c",
+      "bytes": 5487,
+      "sha256": "99defbee15082d4b5247f84235ea188ece527721c7f19a8da014c12727f27cd7"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357.h",
+      "bytes": 5253,
+      "sha256": "71759479470b160a2b97876c54b9c9b2369f70a09665084018a1760deee9b5e8"
+    }
+  ],
+  "scope": {
+    "project_complete": false,
+    "installable_receiver": false,
+    "active_own_adapter_hardware": false,
+    "ARM_started": false,
+    "RF_changes": false,
+    "CPU_mask_full_cycle_pass": true,
+    "physical_ITS_G5_5900_10MHz_or_TXsafe_proved": false,
+    "private_Cisco_firmware_rawlogs_credentials_configs_packet_contents_included": false,
+    "previous_checkpoints": 60,
+    "previous_exports": 256
+  },
+  "self_hash_excluded": true
+}

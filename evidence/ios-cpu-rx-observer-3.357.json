@@ -1,0 +1,303 @@
+{
+  "schema": "notfunk.ios-cpu-rx-observation.3.357",
+  "language": "de",
+  "created_utc": "2026-12-03T22:24:23.340Z",
+  "kind": "Tatsächliche Root-Beobachtung von CPU-RAM und selektiver Debugmaskenwirkung im Original-IOS; keine native eigene Radiofirmware",
+  "original": {
+    "model": "AIR-CAP2702I-E-K9",
+    "IOS": "JK8b",
+    "fresh_mx_MD5": "b62ba30680caf70990624445cc0138e5",
+    "fresh_xx_MD5": "6b2934406a25b787f6898d6f5489dfd6",
+    "uncompressed_source_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db"
+  },
+  "reader_scope": {
+    "each_query_source_bytes": 4,
+    "reads_interleaved_with_printf": true,
+    "atomic_snapshot": false,
+    "object_lease": false,
+    "ABA_excluded": false
+  },
+  "baseline": {
+    "radio_units": [
+      0,
+      1
+    ],
+    "trace_masks": [
+      "00000000",
+      "00000000"
+    ],
+    "print_masks": [
+      "00000000",
+      "00000000"
+    ],
+    "word_query_count": 24,
+    "source_byte_observations": 96,
+    "distinct_word_addresses": 19,
+    "distinct_source_bytes": 76,
+    "curation_sha256": "ff8f9a9489a15be955a90db004b4a4117296df5ee059bd951b9838c58c15cff3",
+    "independent_scope_QA_sha256": "5f4b9021a486ab92353a44ddc3dc92feb9d06bb508872f5ad1d79ebf85f9bdf1"
+  },
+  "actual_CPU_mask_test": {
+    "command": "debug dot11 Dot11Radio 1 trace store rcv",
+    "radio1_trace_after": "00000002",
+    "radio1_print_after": "00000000",
+    "radio0_trace_print_remained_zero": true,
+    "configured_observation_wait_ms": 5000,
+    "actual_total_activation_duration_not_measured": true,
+    "first_phase_ok": false,
+    "first_phase_error": "Prompt without matching command echo",
+    "first_phase_failed_receipt_sha256": "935e4b1b7afacd558582cf2d2d901233ece9308e5cd1b376ee75e9b98431c6ef",
+    "failure_preserved": true,
+    "off_request_sent_before_failure": true,
+    "off_effect_not_asserted_from_failed_phase": true,
+    "radio1_trace_word_reply": {
+      "address": "0B067CC4",
+      "bytes": 4,
+      "word": "00000002",
+      "reply_sha256": "47c4078016e5e9caa44fcc4f3c440aaf86d877c3cfb73997a92bf3629a71e13c",
+      "source_occurrence": "last query for this address in the first physical phase, after store command"
+    },
+    "radio1_print_word_reply": {
+      "address": "0B067CC8",
+      "bytes": 4,
+      "word": "00000000",
+      "reply_sha256": "9058fd06dcf38f542d3ef7101b062c5f64cc555820e09eea62f03a52035e4346",
+      "source_occurrence": "last query for this address in the first physical phase, after store command"
+    },
+    "radio0_after_store_word_replies": [
+      {
+        "address": "0ADBB1D0",
+        "bytes": 4,
+        "word": "00000000",
+        "reply_sha256": "e637eb50f277aa958a5730cc9e2a3abba5b5b53d27a916eb92761cf98c135412",
+        "source_occurrence": "last query for this address in the first physical phase, after store command"
+      },
+      {
+        "address": "0ADBB1D4",
+        "bytes": 4,
+        "word": "00000000",
+        "reply_sha256": "ce71ce2a5ee79f5e235840e7c77686674d491a4748d82af73c9447f32cc57cbc",
+        "source_occurrence": "last query for this address in the first physical phase, after store command"
+      }
+    ]
+  },
+  "separate_restoration": {
+    "phase_ok": true,
+    "receipt_sha256": "ce7fd33be3318f4bf9cd32b7cb39ac990b25ff1fc49039ec2628594fe94b329c",
+    "positive_selective_off_units": [
+      1,
+      0
+    ],
+    "restored_mask_words": [
+      {
+        "address": "0ADBB1D0",
+        "bytes": 4,
+        "word": "00000000",
+        "reply_sha256": "e637eb50f277aa958a5730cc9e2a3abba5b5b53d27a916eb92761cf98c135412"
+      },
+      {
+        "address": "0ADBB1D4",
+        "bytes": 4,
+        "word": "00000000",
+        "reply_sha256": "ce71ce2a5ee79f5e235840e7c77686674d491a4748d82af73c9447f32cc57cbc"
+      },
+      {
+        "address": "0B067CC4",
+        "bytes": 4,
+        "word": "00000000",
+        "reply_sha256": "d4930ad7761b955006f165a5282738d2d09d1dafb228bc15811882ac195eca15"
+      },
+      {
+        "address": "0B067CC8",
+        "bytes": 4,
+        "word": "00000000",
+        "reply_sha256": "9058fd06dcf38f542d3ef7101b062c5f64cc555820e09eea62f03a52035e4346"
+      }
+    ],
+    "global_print_store_countdown_override_all_zero": true,
+    "matching_head_driver_endpoint_samples": true,
+    "original_mx_xx_MD5_matches": true,
+    "original_radios_up_up": true,
+    "original_debug_flags": true,
+    "terminal": "24/80",
+    "CLI_gate_off": true,
+    "user_EXEC": true,
+    "port_closed": true,
+    "original_six_BOOT_fields_checked": true,
+    "BOOT_reply_sha256": "569a8d454e121fb397638defcb1d8b252c032733fce46823de0eb3aad8230bd3"
+  },
+  "ring_result": {
+    "head_before": "056EE854",
+    "read_before": "056EE854",
+    "head_after": "056EE854",
+    "read_after": "056EE854",
+    "first_owner": "00000000",
+    "first_mask": "00000000",
+    "first_type_byte": "00",
+    "RX_trace_progress_proved": false,
+    "whole_pool_atomic_census": false,
+    "record_commit_marker": false,
+    "packet_header_or_body_read": false
+  },
+  "static_source_review": {
+    "positive_parser_sha256": "325221105ab92e77a2f6d7905da417c2edbab20e60be2eb25ff91adf1ac492da",
+    "EOL_addendum_sha256": "a45d3f41988ce44362a7274af402838988bd9f29fd8df2b117a5fa5eb561128b",
+    "independent_parser_sha256": "1952f392a946705fd7d9489d27a1c1f0bf3c5e94cb7056a34fc609738f1fa713",
+    "independent_parser_static_checks": 846,
+    "ring_contract_sha256": "95622fe0a77adae50e2233a86f7ac0bb1fbbd5a282a6a4d4096feda61cd03810",
+    "independent_ring_sha256": "7ee1ce9850c94da07a8a34ba8b1a0396dc8022d370f5b08a6c584513b4dad317",
+    "independent_ring_checks": 92,
+    "live_C98_or_OS_hooks_not_read": true,
+    "direct_EOL_leaf_guard": "C98==0 OR (DC0&0x70)!=0; else CPU result metadata, no trace callback forwarding"
+  },
+  "scope": {
+    "sole_physical_observer": "root",
+    "independent_review_was_source_and_curated_metadata_only": true,
+    "RF_commands": false,
+    "frequency_or_bandwidth_changed": false,
+    "AP_restart": false,
+    "firmware_transfer": false,
+    "native_own_BootROM_adapter_executed": false,
+    "ITS_G5_packets_proved": false,
+    "TX_suppression_proved": false,
+    "physical_5900MHz_10MHz_proved": false,
+    "OpenTraffic_delivery_proved": false,
+    "private_rawlogs_configs_credentials_packet_contents_exported": false
+  },
+  "interpretation": "Beobachtete selektive CPU-Maskenwirkung mit separat vollständig bestätigter Rückstellung. Kein RX-Tracefortschritt im beprobten Ringzustand nachgewiesen. Dies ist kein Beleg für ausbleibenden gesamten Funkempfang und kein voller Paket-/FCS-/MPDU-/Firmwareempfangstest.",
+  "curation_correction": {
+    "created_utc": "2026-12-03T22:27:22.546Z",
+    "previous_sha256": "b3e7b73eb411220f145779cd85c3fbcd21ce98ab3bb9efa4e6ecbc2de313f50d",
+    "reason": "First-versus-last duplicate read query selected the initial zero baseline instead of the actual after-store word2. Corrected only temporal proof selection and labels, added explicit six-BOOT-field check; original physical receipts remain unchanged.",
+    "physical_measurement_repeated": false
+  },
+  "corrected_full_cycle_rerun": {
+    "phase_ok": true,
+    "receipt_sha256": "2da515fc0760360abca00954ef0ae171dfb6804949f95bf354553c0f9d4051ab",
+    "created_utc": "2026-12-03T22:38:55.2205265Z",
+    "finished_utc": "2026-12-03T22:39:54.3067342Z",
+    "completed_command_replies": 74,
+    "source_word_queries": 48,
+    "each_source_query_bytes": 4,
+    "source_byte_observations": 192,
+    "distinct_word_addresses": 28,
+    "after_store_before_off": [
+      {
+        "address": "0ADBB1D0",
+        "bytes": 4,
+        "word": "00000000",
+        "query_ordinal": 50,
+        "reply_sha256": "e637eb50f277aa958a5730cc9e2a3abba5b5b53d27a916eb92761cf98c135412"
+      },
+      {
+        "address": "0ADBB1D4",
+        "bytes": 4,
+        "word": "00000000",
+        "query_ordinal": 51,
+        "reply_sha256": "ce71ce2a5ee79f5e235840e7c77686674d491a4748d82af73c9447f32cc57cbc"
+      },
+      {
+        "address": "0B067CC4",
+        "bytes": 4,
+        "word": "00000002",
+        "query_ordinal": 48,
+        "reply_sha256": "47c4078016e5e9caa44fcc4f3c440aaf86d877c3cfb73997a92bf3629a71e13c"
+      },
+      {
+        "address": "0B067CC8",
+        "bytes": 4,
+        "word": "00000000",
+        "query_ordinal": 49,
+        "reply_sha256": "9058fd06dcf38f542d3ef7101b062c5f64cc555820e09eea62f03a52035e4346"
+      }
+    ],
+    "after_positive_off": [
+      {
+        "address": "0ADBB1D0",
+        "bytes": 4,
+        "word": "00000000",
+        "query_ordinal": 54,
+        "reply_sha256": "e637eb50f277aa958a5730cc9e2a3abba5b5b53d27a916eb92761cf98c135412"
+      },
+      {
+        "address": "0ADBB1D4",
+        "bytes": 4,
+        "word": "00000000",
+        "query_ordinal": 55,
+        "reply_sha256": "ce71ce2a5ee79f5e235840e7c77686674d491a4748d82af73c9447f32cc57cbc"
+      },
+      {
+        "address": "0B067CC4",
+        "bytes": 4,
+        "word": "00000000",
+        "query_ordinal": 56,
+        "reply_sha256": "d4930ad7761b955006f165a5282738d2d09d1dafb228bc15811882ac195eca15"
+      },
+      {
+        "address": "0B067CC8",
+        "bytes": 4,
+        "word": "00000000",
+        "query_ordinal": 57,
+        "reply_sha256": "9058fd06dcf38f542d3ef7101b062c5f64cc555820e09eea62f03a52035e4346"
+      }
+    ],
+    "global_before": {
+      "04C49E50": "00000000",
+      "04C49E54": "00000000",
+      "04C49E58": "00000000",
+      "04C49E64": "00000000"
+    },
+    "global_after": {
+      "04C49E50": "00000000",
+      "04C49E54": "00000000",
+      "04C49E58": "00000000",
+      "04C49E64": "00000000"
+    },
+    "host_timestamps": {
+      "store_request": "2026-12-03T22:39:32.3234835Z",
+      "mask2_observed": "2026-12-03T22:39:35.1016407Z",
+      "off_request": "2026-12-03T22:39:40.1133354Z",
+      "zero_masks_observed": "2026-12-03T22:39:43.4086446Z",
+      "configured_observation_wait_ms": 5000,
+      "request_to_zero_observed_host_interval_ms": 11085,
+      "exact_device_activation_duration_proved": false
+    },
+    "ring": {
+      "head_before": "056EE854",
+      "read_before": "056EE854",
+      "head_after": "056EE854",
+      "read_after": "056EE854",
+      "first_owner": "00000000",
+      "first_mask": "00000000",
+      "first_type_byte": "00",
+      "packet_contents_read": false,
+      "atomic_snapshot": false,
+      "commit_marker": false,
+      "RX_lease": false
+    },
+    "RX_trace_progress_proved": false,
+    "original_mx_xx_MD5_preflight_matches": true,
+    "original_radios_up_up_after_probe": true,
+    "debug_flags_original": true,
+    "terminal": "24/80",
+    "CLI_gate_off": true,
+    "user_EXEC": true,
+    "port_closed": true,
+    "RF_changes": false,
+    "new_boot_or_transfer": false,
+    "packet_contents_read": false,
+    "conclusion": "Korrigierte Konsolenrahmung im vollständigen CPU-Maskenzyklus bestanden; keine RX-Trace-/Paket-/Funkempfangsbehauptung."
+  },
+  "rerun_addendum": {
+    "created_utc": "2026-12-03T22:42:28.004Z",
+    "previous_reviewed_curation_sha256": "052e275058c4a3dea4baa2b823a9ca7592eab3449968dcc80d969e654180846f",
+    "old_failed_phases_and_separate_recovery_unchanged": true,
+    "fix_scope": "Nur eng bekannte CAPWAP/DHCP/DNS-Prompthintergründe, angrenzende Promptredraws und feste Wiederherstellungs-/Leseliterale; keine Timeout-Returnantwort oder RF-Freigabe.",
+    "pure_observed_fixture_checks": {
+      "owned_auth_background": 14,
+      "exact_restore_framing": 7,
+      "known_background_and_adjacent_prompts": 17
+    },
+    "root_only_physical_observation": true
+  }
+}

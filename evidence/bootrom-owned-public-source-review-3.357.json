@@ -1,0 +1,148 @@
+{
+  "schema": "notfunk.bootrom-owned-public-source-review.3.357",
+  "ok": true,
+  "created_utc": "2026-12-03T21:36:34.049Z",
+  "scope": "Unabhaengiger lesender Review des oeffentlichen Nachbaueinstiegs und seiner Compiler-/Artefaktbindungen; kein neuer eigener Nachbaulauf.",
+  "source_pins": [
+    {
+      "path": "src/host/notfunk_bootrom_owned_357.h",
+      "bytes": 5253,
+      "sha256": "71759479470b160a2b97876c54b9c9b2369f70a09665084018a1760deee9b5e8"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357.c",
+      "bytes": 5487,
+      "sha256": "99defbee15082d4b5247f84235ea188ece527721c7f19a8da014c12727f27cd7"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357_ppc.c",
+      "bytes": 6296,
+      "sha256": "da4c9f5ced52595cc89bd0da5dd5ccc57237ba5eeedab9088efcc00783c64636"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_owned_357_BUILD.json",
+      "bytes": 6081,
+      "sha256": "9da783b7a4aff3c8466dbd3c9fe41821116d942ad669b0c63ca6386f734e9913"
+    },
+    {
+      "path": "src/analysis/run_bootrom_owned_3_357.mjs",
+      "bytes": 12606,
+      "sha256": "4e2a1af442e4dd5a203bf315e035038b321234125aafc78cd6a332dc9b7bf19e"
+    },
+    {
+      "path": "src/analysis/test_bootrom_owned_3_357.c",
+      "bytes": 7507,
+      "sha256": "a8e4461c016fc7290b31f1185a439a18d95ce792015736d3b1aa15e2c74ce02a"
+    },
+    {
+      "path": "src/host/notfunk_radio_fwdl.c",
+      "bytes": 3894,
+      "sha256": "9a99481e1d4440252cfa744620bbca2a80d6d887f97222d2523f1afa4d22baf2"
+    },
+    {
+      "path": "src/host/notfunk_radio_fwdl.h",
+      "bytes": 1161,
+      "sha256": "e8d3611b2d1982a82ece75135b3d314c30255f36f01085923bd5cbd8b1c46ffd"
+    },
+    {
+      "path": "src/host/notfunk_radio_context_host.S",
+      "bytes": 3763,
+      "sha256": "114ac6485f77ecc6151f891ff051125419cc77e161713f82034d837272eae960"
+    },
+    {
+      "path": "src/analysis/native_offline_entry.c",
+      "bytes": 519,
+      "sha256": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267"
+    },
+    {
+      "path": "src/analysis/read_ppc_build_3_310.mjs",
+      "bytes": 1552,
+      "sha256": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e"
+    },
+    {
+      "path": "src/analysis/offline_ppc_calls_3_308.mjs",
+      "bytes": 3265,
+      "sha256": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4"
+    },
+    {
+      "path": "src/analysis/ppc32_integer_model.mjs",
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_301.mjs",
+      "bytes": 2447,
+      "sha256": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+    }
+  ],
+  "recipe": {
+    "entrypoint": "src/analysis/run_bootrom_owned_3_357.mjs",
+    "synthetic_C": "src/analysis/test_bootrom_owned_3_357.c",
+    "root": "import.meta.url relativ ../..",
+    "compiler": "Explizite lokale Zig0.13.0-Datei, SHA256-gepinnt",
+    "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "PPC_frozen_fwdl": "O0 verpflichtend, anhand Unitpfad gewaehlt und im Rezept geprueft",
+    "PPC_new_core_and_adapter": "O2",
+    "Windows_C": "O2; kein PPC-Alignmentbeweis",
+    "outputs": "Neuer build/bootrom-owned-3.357-Unterordner, kein Ueberschreiben; Caches/TMP dort",
+    "private_imports_or_Original_firmware_archives_or_vendor_inputs_required": false,
+    "downloads": false,
+    "pins_before_build_directory_and_compiler": true,
+    "source_hashes_rechecked_after_execution": true,
+    "production_excludes_synthetic_test_TU": true,
+    "active_adapter_compile_only": true
+  },
+  "typed_ABI": {
+    "resolved": true,
+    "definition": "uint32_t nf_br357_selftest(uint32_t *)",
+    "frozen_declaration": "extern uint32_t NF_OFFLINE_TEST(uint32_t *)",
+    "previous_int_wrapper_sha256": "91e80905bae2050eb1d43e05f486f1cf8a6cf2d470e90113366553d91151c6cc",
+    "correction": "Echter Funktionstypfehler im neuen Testharness, nicht blosse Oraclekorrektur. Nur der neue Publictestwrapper wurde korrigiert; Core/H/Adapter/frozenEntry unveraendert. Vorstaende bleiben erhalten.",
+    "preserved_correction_sha256": "d80b7556e6159d08471e7b42021bdc4db315c120c86af302d7105f1a45ab9c82"
+  },
+  "author_public_rebuild": {
+    "report_sha256": "734cc1552e3fe3ff22bab6c5cf27c2dc548236e67faeb58a6ff0496329ca3211",
+    "Windows_C_checks": 230,
+    "PPC_C_checks": 230,
+    "PPC_steps": 10201456,
+    "unaligned": 0,
+    "observer_assertions": 27,
+    "production_ELF_sha256": {
+      "core": "cae9361a63b464869a761d5c1f401af36a2426249e80f39a351899e712c79fa8",
+      "active": "d78f3d770f3ae29e2d09fe41e783cd77169c424e33a5cb35a6e0a575eea21ccb",
+      "disabled": "8f3930daae234598554fc576763069151f0a9245862172fbbd36359c746efda1"
+    },
+    "active_adapter_calls": 0,
+    "default_disabled_gate": {
+      "result": -1810,
+      "steps": 2
+    },
+    "active_caller_gate_not_executed": true,
+    "hardware": false
+  },
+  "prior_independent_core_review": {
+    "report_sha256": "418ca75dc8b45a5fa344d4fbbf0470a9103a6fb80e3648a5696f3c41514fbdb0",
+    "Windows_C_checks": 90,
+    "static_checks": 107,
+    "not_repeated_for_public_promotion": true,
+    "not_added_to_author_counts": true
+  },
+  "limits": [
+    "Scripted observations sind keine echten BootROM-ACKs oder Session-/DMA-/Ownershipmessungen.",
+    "Der Publicrunner modelliert nur den gesperrten Defaultadapter; kein aktiver Adapter- oder zweiter Caller-Gatelauf wird behauptet.",
+    "Aktiv kompiliertes Artefakt ist ein normaler C-Einstieg ohne Startup/MZIP/Installation und wird vom Runner nicht ausgefuehrt.",
+    "Fresh terminal Busy->Done, permanente Quarantaene bis Reset und externe ColdROM/HF/Ownershipbedingungen bleiben erforderlich.",
+    "Kein A5-/Ready-/RF-still-/RX-/5900MHz-/10MHz-/OpenTraffic-Zustellnachweis; Upload kann Firmware-/RF-Wirkung haben.",
+    "Separate Root-CLI-Reproduktion gehoert nicht zum Umfang dieses lesenden Reviews."
+  ],
+  "reviewer_execution": {
+    "new_builds": 0,
+    "new_core_test_runs": 0,
+    "active_adapter_calls": 0,
+    "hardware": false,
+    "Git": false
+  },
+  "frozen356_manifest_sha256": "d8d2c2c460f97e87f8fa88d16191ea85f05983835542ac24df532f2f94e1ebf5",
+  "frozen356_members_unchanged": 29,
+  "findings": []
+}
