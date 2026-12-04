@@ -2,7 +2,19 @@
 
 Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-Firmware für den Cisco AIR-CAP2702I-E-K9. Ein funktionsfähiger RF-Empfänger, die Nutzung von 5,9 GHz bei 10 MHz Kanalbreite und ein physischer Sampletakt sind noch nicht nachgewiesen.
 
-## Aktueller Fortsetzungsstand3.357
+## Aktueller Fortsetzungsstand 3.358
+
+Neues eigenes CPU-Diagnoseimage9.344B/73CRC16-Blöcke tatsächlich auf dem AP ausgeführt: Frame51B mit Status0/0/230/FFFFF8EE/0, gesperrter realer Defaultadapter−1810 und Monitorrückkehr. Kein aktiver PCI-/DMA-/Radio-/ARM-Code, kein realer Radio-BootROM-Transfer. Modell230 einmal im vollständigen neuen Bootlauf; unabhängiger Neubau ELF/Payload/MZIP bytegleich. Source/Build/Evidence und Grenzen: docs/NATIVE-CORE-RX-3.358.md.
+
+Erste native Automationsphase bleibt FAILED nach erfolgreichem Test/Original-Reset wegen IOS-Prompttimeout. Separate vollständige Original-Recovery PASS: OriginalJK8b/MX/XX/6BOOT, neueImageMD5, beideInterfacesup/up, config.txt0/startupabsent, ursprünglicheDebugflags überReset, CLIoff/TTY24_80/UserEXEC/COMclosed. Exakte22165B-Konfiguration nachher durch448verschiedene Snapshotbytes+pinnedRest+GanzdateiMD5 rekonstruiert; nicht alle22165B erneut ausgelesen. Nur Kopfzeit und fünf lokal bewiesene gleichwertige Zugangsdatenkodierungen unterscheiden sich. Keine Rückspielung/Startup-Speicherung. Native Hardwareaktion beendet; nur root verwendetCOM15/privateZugangsmittel/Rohlogs/Configs. Konsumierten358-v4-Boothelper nicht wieder ausführen.
+
+Neue CPU-RX-Beobachtung VOR diesem Neustart: Hook0192CBCC/N0AE2AA8C/B1F315750/E1F3190CC/Q1F318E7C,256×4/Index108;49Abfragen/27×4=108B. Zuvor gesonderter begrenzter Fehlstopp18×4=72B vor IOMEM-Folge. Keine Ringzelle/Token/Paketbytes gelesen, keineRF-/Speicherwrites. Endpunkte sind keine Atomizität/ABA-/Leasefreigabe. Diese Livezeiger müssen nach dem Neustart frisch gebunden werden.
+
+IOMEM-Startupabbildung ist nur bedingt; aktiver IOS-TLB/MAS7/physRAM/Cache/DMA bleiben offen. Standardpoolcallback ist Ref16++, kein Payloadreset; P48+8-Füllung ungeklärt. Neuer TX-Pendingpfad hat Belegungsbyte S+0x83, nicht0x1083; Mappinghelper0475A904→0475A8C4 verwendet signierte ADDI-Unterhälfte. Fehlerfassungen/Kuratoren bleiben privat erhalten, korrigierte Befunde unabhängig geprüft. Kein globaler RX-erhaltender TX-Sperrnachweis, kein5900MHz/10MHz-/echterITS-G5-/OpenTraffic-Erfolg.
+
+Hardware-/privateGitHubfreigaben gelten weiter; keineRoutinefreigabe erneut verlangen. KeinexperimentellerRFwrite ohne geschlossenenTX-Sperrnachweis und bestätigtengeeignetenHF-Aufbau; technischeAusrüstungsantwort fehltweiter. Nur geprüfter bestehenderprivaterDraftPR, keinMerge/Force/Publictoggle. Alle neuen Dateien/Temp/Builds imProjekt; Originale/Checkpoints/Exporte/Fehlerbelege sowie .gitignore/.gitattributes unverändert. Aktuelle private Fortsetzung: private/work/continuation-3.358.json.
+
+## Früherer Fortsetzungsstand3.357
 
 Eigener restricted BootROM-Core mit vorgefüllten16896B-Slots/18272B-Kontext und konkretem standardmäßig gesperrtem PPC-Adapter; kein Startup/Main/MZIP oder echter Transfer. Frisches TerminalBusy2→Done0 nach Commit zwingend, sonstPending; keine Retries/kein Uploadmodus0xA5/READY. Ab Commit resident bis physischemReset, keinMonitorreturn/Reclaim. Pflichtbuild: unverändertes fwdl-PPC-O0, neueCore/AdapterO2 mitvolatileBytes. Rootnachbau230Cchecks jeWin/PPC/27Observer/10201456Steps/0unaligned; Peer90NativeC+107statisch getrennt.
 

@@ -1,0 +1,113 @@
+{
+  "schema": "notfunk.offline-manifest.3.358",
+  "created_utc": "2026-12-04T14:05:53.232Z",
+  "milestone": "3.358",
+  "kind": "Eigene native CPU-Diagnose mit vollständiger Original-Recovery und begrenzte CPU-RX-Metadaten; keine funktionsfähige ITS-G5-Firmware",
+  "previous_manifest": {
+    "path": "evidence/offline-manifest-3.357.json",
+    "sha256": "7c57204f6a11d86d8d7b870ae11df234de8049b519c5fde51ff609f1450a8c2a",
+    "historical_commit": "e345a470289a6a3522287a0ea8b7701768d48c66"
+  },
+  "member_count": 19,
+  "total_member_bytes": 356670,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 66616,
+      "sha256": "6a6599cc76479fa39c97e16103ba114ae0f812758591055ccac6579b4b2bdd67"
+    },
+    {
+      "path": "README.md",
+      "bytes": 25334,
+      "sha256": "2ea711044ca183cb12e814a8e4bd615acae20b103fca3416ffadcd22d6821c84"
+    },
+    {
+      "path": "docs/NATIVE-CORE-RX-3.358.md",
+      "bytes": 9872,
+      "sha256": "f90427cc4ea2857c3ffb648e1a364754b8159c0143a5ba2aa426362944b922ff"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 75007,
+      "sha256": "97dfaaf9e4aac8c584713b72e76c81064c8f0333764e6972d932a3ab10230105"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 80443,
+      "sha256": "4de011a4de74224e5cebf5d263d81a1f56064e12eb08575621cfa0b1cd4be296"
+    },
+    {
+      "path": "evidence/bootrom-diag-tests-3.358.json",
+      "bytes": 22184,
+      "sha256": "11261a9bcde842952e69a014c6ecc4cfa95b2c91793861abe661c536d069007e"
+    },
+    {
+      "path": "evidence/independent-review-3.358.json",
+      "bytes": 11632,
+      "sha256": "b5f9d449551c3b61dabecdf34d42e5fbe5b513fbbbee38e7d3b3e3d57a9ee641"
+    },
+    {
+      "path": "evidence/ios-rx-done-metadata-3.358.json",
+      "bytes": 6297,
+      "sha256": "9a1ab6470ca45afecd7b313c5cfbda038401f4bff49b7aedccfd0efabedafdd2"
+    },
+    {
+      "path": "evidence/native-bootrom-diag-3.358.json",
+      "bytes": 4738,
+      "sha256": "28bb743b848140c4a40c9b9cd81d250e384d4aa0eced49a05adda834de89c7c0"
+    },
+    {
+      "path": "evidence/preservation-3.358.json",
+      "bytes": 2696,
+      "sha256": "6f617c670208b060c74e5879df299628aa002276c6447d3ebd3350c99543a9cf"
+    },
+    {
+      "path": "evidence/rx-dma-tx-contracts-3.358.json",
+      "bytes": 5451,
+      "sha256": "6a0fbb1015826ecb2740df8e504ae4745629fcd516a436df4730f417c25f8c4a"
+    },
+    {
+      "path": "evidence/status-3.358.json",
+      "bytes": 3654,
+      "sha256": "863b968885a9e30c4c58110ca5ddb08ec764f7012eb4031745993ec3c1ca6177"
+    },
+    {
+      "path": "firmware/notfunk-bootrom-core-diag-3.358.mzip",
+      "bytes": 9344,
+      "sha256": "486d801afce41f68495b1f019ba108344c0e2e119cb5cdf89c295557e2fe5eae"
+    },
+    {
+      "path": "src/analysis/build_bootrom_diag_3_358.mjs",
+      "bytes": 22317,
+      "sha256": "ba7b2bf00499545e4e2a84cefe834c285c1a42693aef6cbb1690988f16a274dc"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_358.mjs",
+      "bytes": 2215,
+      "sha256": "d332643c30da87f1c28b9dfd8e747d347006801eaa73a67feb714feab077b26d"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_diag_3_358.S",
+      "bytes": 1990,
+      "sha256": "0ba71aad4e61482cdcf735feb6c3138c2f0ea83060b0443527ad49881651341e"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_diag_3_358.c",
+      "bytes": 1546,
+      "sha256": "e7c51004f471a026391cbbcce3dbc17595d7199d3fdab5ce10bf96448557708e"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_diag_3_358.ld",
+      "bytes": 646,
+      "sha256": "0ff812472ac029453686c6df8bac168a227a6781c3d6cf3cdfb1542fe675666f"
+    },
+    {
+      "path": "src/host/notfunk_bootrom_diag_3_358_BUILD.json",
+      "bytes": 4688,
+      "sha256": "f66bba53f689b0fcb6e30c3a760060b9c2ffdb40c9a5d9c4d563a2a4935014e9"
+    }
+  ],
+  "project_complete": false,
+  "actual_RF_reception": false,
+  "private_rawlogs_configs_credentials_original_firmware_included": false
+}

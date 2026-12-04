@@ -3,7 +3,17 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.357
+## Aktuelle Weiterentwicklung: 3.358
+
+Das neue eigene Diagnoseimage mit 9.344 Byte besteht jetzt tatsächlich auf dem Cisco 230 synthetische C-Prüfungen im CPU-RAM, den realen gesperrten Adapteraufruf mit Rückgabe −1810 und die Rückkehr zum Bootmonitor. Quellen, vollständiges Bootmodell und ein unabhängiger bytegleicher Neubau sind geprüft. Das ist ein nativer CPU-Test des Transferkerns; ein produktiver Radio-BootROM-Transfer wurde nicht ausgeführt. [Image, Nachbau und kontrollierte Wiederherstellung](docs/NATIVE-CORE-RX-3.358.md).
+
+Die erste Automatikphase behält ihren anschließenden IOS-Prompttimeout. Eine separate vollständige Recovery bestätigt Original-IOS, alle BOOT-Werte und Prüfsummen, beide ursprünglichen Funkinterfaces, Konfigurationsinhalt, ursprüngliche Debugflags, CLI-Sperre, Terminal 24/80, User EXEC und Portschluss. Die exakte Nachher-Konfiguration ist über 448 ausgelesene Snapshotbytes plus gepinnte Basis und Ganzdatei-MD5 belegt; Kopfzeit und fünf lokal geprüfte gleichwertige Zugangsdatenkodierungen sind die einzigen Unterschiede. [Kuratierter Hardwarebeleg](evidence/native-bootrom-diag-3.358.json).
+
+Vor dem Neustart wurde die normale RX-Done-Kontextkette bis zu den CPU-Metadaten für Backing, Ende und Cursor gebunden: 256 Zellen zu vier Byte, beobachteter Index 108. Dieser Index beweist keinen Paketfortschritt. Kein IOMEM-Backing, keine Ringzelle und keine Paketbytes wurden gelesen. Aktive IOS-Abbildung, gefüllte MPDU-Spannen einschließlich P48+8, Cache/DMA und RX-erhaltende vollständige Sendeunterdrückung bleiben offen. [CPU-Metadaten](evidence/ios-rx-done-metadata-3.358.json) und [neue Treibergrenzen](evidence/rx-dma-tx-contracts-3.358.json).
+
+**Eine installierbare, nachweislich empfangende ITS-G5-Firmware ist weiterhin nicht vorhanden.** Geeignete HF-Testbedingungen, vollständige TX-Sperre bei erhaltenem RX, 5900 MHz/10 MHz und echte OpenTraffic-Zustellung sind nicht nachgewiesen. Alle Originale, 60 Checkpoints, 256 Exporte und eingefrorenen Vorgänger bleiben erhalten; private Konfigurationen, Rohkonsole und Cisco-Originalfirmware werden nicht hochgeladen.
+
+## Vorheriger Stand3.357
 
 Der neue eigene BootROM-Transport besitzt getrennte vorgefüllte Slots, einen Commit vor der Zeigerpublikation und ein konservatives Terminal-ACK-Profil. Sein konkreter PPC-Adapter bleibt im Standardbuild gesperrt und wurde nicht auf dem AP ausgeführt. Der öffentliche Nachbau besteht je 230 C-Prüfungen unter Windows und im PPC-Modell; neue Quellen und alle drei Produktions-ELFs sind unabhängig geprüft. Feste MMIO-Werte oder Callerflags werden dadurch nicht zu gemessenen DMA-/RF-Verträgen.
 
