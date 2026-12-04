@@ -1,0 +1,121 @@
+{
+  "kind": "Eigener reproduzierbarer nativer CPU-Diagnosebuild; kein Radio-BootROM-/RX-Firmwareimage",
+  "milestone": "3.358",
+  "command": "node src/analysis/build_bootrom_diag_3_358.mjs --zig LOCAL_ZIG_0_13_0_EXE --out build/bootrom-diag-3.358/NEW_DIRECTORY",
+  "Windows_required": true,
+  "compiler": {
+    "version": "0.13.0",
+    "sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "recipe": [
+      {
+        "unit": "src/host/notfunk_bootrom_diag_3_358.S",
+        "optimization": "O2",
+        "default_adapter_enable": 0
+      },
+      {
+        "unit": "src/host/notfunk_bootrom_diag_3_358.c",
+        "optimization": "O2",
+        "default_adapter_enable": 0
+      },
+      {
+        "unit": "src/host/notfunk_bootrom_owned_357.c",
+        "optimization": "O2",
+        "default_adapter_enable": 0
+      },
+      {
+        "unit": "src/host/notfunk_radio_fwdl.c",
+        "optimization": "O0_REQUIRED",
+        "default_adapter_enable": 0
+      },
+      {
+        "unit": "src/analysis/test_bootrom_owned_3_357.c",
+        "optimization": "O2",
+        "default_adapter_enable": 0
+      },
+      {
+        "unit": "src/host/notfunk_bootrom_owned_357_ppc.c",
+        "optimization": "O2",
+        "default_adapter_enable": 0
+      }
+    ]
+  },
+  "source_pins": {
+    "src/host/notfunk_bootrom_diag_3_358.S": "0ba71aad4e61482cdcf735feb6c3138c2f0ea83060b0443527ad49881651341e",
+    "src/host/notfunk_bootrom_diag_3_358.c": "e7c51004f471a026391cbbcce3dbc17595d7199d3fdab5ce10bf96448557708e",
+    "src/host/notfunk_bootrom_owned_357.c": "99defbee15082d4b5247f84235ea188ece527721c7f19a8da014c12727f27cd7",
+    "src/host/notfunk_radio_fwdl.c": "9a99481e1d4440252cfa744620bbca2a80d6d887f97222d2523f1afa4d22baf2",
+    "src/analysis/test_bootrom_owned_3_357.c": "a8e4461c016fc7290b31f1185a439a18d95ce792015736d3b1aa15e2c74ce02a",
+    "src/host/notfunk_bootrom_owned_357_ppc.c": "da4c9f5ced52595cc89bd0da5dd5ccc57237ba5eeedab9088efcc00783c64636",
+    "src/host/notfunk_bootrom_diag_3_358.ld": "0ff812472ac029453686c6df8bac168a227a6781c3d6cf3cdfb1542fe675666f",
+    "src/analysis/build_bootrom_diag_3_358.mjs": "ba7b2bf00499545e4e2a84cefe834c285c1a42693aef6cbb1690988f16a274dc",
+    "src/host/notfunk_bootrom_owned_357.h": "71759479470b160a2b97876c54b9c9b2369f70a09665084018a1760deee9b5e8",
+    "src/host/notfunk_radio_fwdl.h": "e8d3611b2d1982a82ece75135b3d314c30255f36f01085923bd5cbd8b1c46ffd",
+    "src/analysis/ppc_boot_diag_model_3_349.mjs": "2397e8b9d1dcf0b0cc4e60784ede2b51d69aa4de7d6768c8f374d2eea55b95da",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf",
+    "src/host/notfunk_rx_combined.S": "88441af6d7db8ce41c069dd489b4a95edf5e3b55a6328e013775a2be2519036d",
+    "src/host/notfunk_rx_combined.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea"
+  },
+  "entry_hex": "02003000",
+  "memory_extent_bytes": 131072,
+  "private_stack_bytes": 65536,
+  "raw_slack_bytes": 2496,
+  "sections": [
+    {
+      "name": ".text",
+      "base_hex": "02003000",
+      "bytes": 23032
+    },
+    {
+      "name": ".rodata",
+      "base_hex": "02009000",
+      "bytes": 52
+    },
+    {
+      "name": ".data",
+      "base_hex": "02009040",
+      "bytes": 8
+    },
+    {
+      "name": ".bss",
+      "base_hex": "02009080",
+      "bytes": 38304
+    },
+    {
+      "name": ".stack",
+      "base_hex": "02012640",
+      "bytes": 65536
+    }
+  ],
+  "ELF": {
+    "bytes": 38756,
+    "sha256": "f35ceda814aa4cba1f7ea398d08db3d2a5191faf81cfb125d99888291bc315ab"
+  },
+  "payload": {
+    "bytes": 24648,
+    "sha256": "f757da2689278c07643a528ddfe85fe1fb22752c0d54ee2eb6ab42fa3d80728f"
+  },
+  "image": {
+    "path": "firmware/notfunk-bootrom-core-diag-3.358.mzip",
+    "bytes": 9344,
+    "sha256": "486d801afce41f68495b1f019ba108344c0e2e119cb5cdf89c295557e2fe5eae",
+    "MD5": "44a419477b08af5c6873b43a935dd4cf",
+    "blocks128": 73
+  },
+  "expected_frame_bytes": 51,
+  "expected_words_be_hex": [
+    "00000000",
+    "00000000",
+    "000000E6",
+    "FFFFF8EE",
+    "00000000"
+  ],
+  "default_adapter_enabled": false,
+  "active_PCI_Radio_DMA_ARM_code_linked": false,
+  "synthetic_test_context_reset_is_not_production_reclaim": true,
+  "independent_entire_ELF_payload_and_MZIP_byte_equal": true,
+  "software_evidence": "evidence/bootrom-diag-tests-3.358.json",
+  "actual_CPU_hardware_evidence": "evidence/native-bootrom-diag-3.358.json",
+  "actual_RF_receiver": false
+}

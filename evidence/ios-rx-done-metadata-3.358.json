@@ -1,0 +1,159 @@
+{
+  "schema": "notfunk.ios-rx-done-metadata.3.358",
+  "language": "de",
+  "created_utc": "2026-12-04T13:47:39.937Z",
+  "status": "Erste Phase begrenzt fehlgeschlagen; getrennte zweite CPU-Metadatenphase bestanden; kein Paket-/Empfangstest",
+  "temporal_scope": {
+    "observations_before_subsequent_own_native_diagnostic_reboot": true,
+    "post_reboot_pointer_validity_claimed": false,
+    "note": "Die Zahlen sind Root-Beobachtungen vor dem nachfolgenden eigenen nativen Diagnose-Neustart. Sie werden nicht als aktuelle Zeiger nach diesem Neustart fortgeschrieben."
+  },
+  "provenance": {
+    "sole_physical_observer": "root",
+    "private_raw_receipts_opened_by_this_curation": false,
+    "private_rawlogs_helpers_configs_or_Cisco_instruction_bytes_published": false,
+    "root_curated_metadata": [
+      {
+        "role": "Früherer begrenzter Fehlstopp",
+        "bytes": 1671,
+        "sha256": "377f34a0c47c18660d8b4768f90d5edbcee2c98b60a180eb057c52c4b93392a5"
+      },
+      {
+        "role": "Getrennte erfolgreiche E/Q-Metadatenphase",
+        "bytes": 1912,
+        "sha256": "564f01f669fdf4ddcd38c0598a7f7c3d7a6d113149625f89f2603ff37f637c6e"
+      }
+    ],
+    "source_peer_reviews": [
+      {
+        "scope": "Original-Caller und sechs Vierbyte-Fenster, zusätzliche Hostgates",
+        "checks": 179,
+        "bytes": 5291,
+        "sha256": "0f5dffd89513374eac3c76ad8d593addc00dd834ec667ea81242e4708e97fd0d",
+        "hardware": false,
+        "second_physical_observation": false
+      },
+      {
+        "scope": "Begrenzter Fehlstopp, IOMEM-Poolherkunft und RAM/Device-Abgrenzung",
+        "checks": 113,
+        "bytes": 6440,
+        "sha256": "dc34835de0b665dba7e2722756c7b68a1c668aac1f8f66d94ecc647c3bdf973b",
+        "hardware": false,
+        "second_physical_observation": false
+      },
+      {
+        "scope": "Getrennte E/Q-Beobachtung: Arithmetik und Aussagegrenzen",
+        "checks": 56,
+        "bytes": 2395,
+        "sha256": "422cb7667633ebf078c33c90dc35467b45b9926404550bb5435d1a057df2aaf9",
+        "hardware": false,
+        "second_physical_observation": false
+      }
+    ],
+    "peer_counts_are_separate_not_added": true
+  },
+  "failed_phase": {
+    "phase_ok": false,
+    "curated_utc": "2026-12-04T13:32:11.607Z",
+    "receipt_sha256": "8406b0e111d4592be560de9ff73eb65e36e6e6446d0f13a2fa274ff02dc9ea18",
+    "error": "Backing null/range/alignment rejected",
+    "source_memory_read_calls": 18,
+    "each_source_query_bytes": 4,
+    "source_byte_observations": 72,
+    "stop_at": "B lag außerhalb des ausdrücklich zugelassenen CPU-Heaps; vor E/Q/V angehalten",
+    "IOmem_backing_followed": false,
+    "end_cursor_or_cell_read": false,
+    "packet_bytes_read": 0,
+    "cleanup_root_attested": {
+      "gate_and_debug_restored": true,
+      "terminal_restored": true,
+      "user_EXEC": true,
+      "port_closed": true
+    },
+    "later_phase_does_not_relabel_this_failure": true
+  },
+  "separate_bounds_phase": {
+    "phase_ok": true,
+    "curated_utc": "2026-12-04T13:37:33.387Z",
+    "receipt_sha256": "be70fc20997522adcb403669551f32cbf4db4c3dd1fea89134c9a24767563eb7",
+    "phase_command_queries_root_attested": 49,
+    "phase_command_query_count_source": "Ergänzende ausdrückliche Root-Attestation zum Gesamtphasenablauf; nicht aus Rohprotokoll nachgezählt",
+    "source_memory_read_calls": 27,
+    "each_source_query_bytes": 4,
+    "source_byte_observations": 108,
+    "hook_N_B_E_Q_subset": {
+      "initial_source_bytes": 20,
+      "with_three_endpoint_samples_bytes": 32
+    },
+    "matching_endpoint_samples": true,
+    "IOmem_read": false,
+    "cell_word_read": false,
+    "token_followed": false,
+    "packet_bytes_read": 0,
+    "cleanup_root_attested": {
+      "gate_and_debug_restored": true,
+      "terminal24_80": true,
+      "user_EXEC": true,
+      "port_closed": true
+    }
+  },
+  "radio1_numeric_metadata": {
+    "unit": 1,
+    "driver": "0AFBD358",
+    "hook_field": "0B0ADB00",
+    "hook_code_address": "0192CBCC",
+    "normal_state_field": "0B0ADD54",
+    "normal_state": "0AE2AA8C",
+    "backing_field": "0AE2BAE0",
+    "backing": "1F315750",
+    "end_field": "0AE2F680",
+    "end_exclusive": "1F3190CC",
+    "cursor_field": "0AE2F67C",
+    "cursor": "1F318E7C",
+    "hook_is_code_address_not_data_pointer": true
+  },
+  "derived_ring_arithmetic": {
+    "start": "1F318CCC",
+    "end_exclusive": "1F3190CC",
+    "bytes": 1024,
+    "cell_bytes": 4,
+    "slots": 256,
+    "observed_cursor_index_zero_based": 108,
+    "cursor_index_is_not_packet_or_progress_counter": true,
+    "source_geometry_matches": true,
+    "ring_cell_contents_not_observed": true
+  },
+  "read_boundary": {
+    "allowed_CPU_heap": {
+      "start": "05B676C4",
+      "end_inclusive": "17FFD7FF"
+    },
+    "E_and_Q_field_four_byte_windows_inside_CPU_heap": true,
+    "backing_and_derived_ring_outside_that_heap": true,
+    "IOmem_is_only_software_region_class_or_pool_provenance_here": true,
+    "RAM_vs_Device_or_live_MAS_WIMG_cache_DMA_mapping_proved": false,
+    "ring_or_token_read_authorized_by_region_name": false,
+    "source_byte_observations_are_not_console_wire_bytes": true,
+    "interleaved_byte_reads_not_atomic_words": true
+  },
+  "scope": {
+    "atomic_snapshot": false,
+    "ABA_excluded": false,
+    "held_object_or_RX_lease": false,
+    "live_allocation_capacity_proved": false,
+    "packet_capture": false,
+    "full_MPDU_or_FCS_proved": false,
+    "filled_source_bytes_proved": false,
+    "cache_DMA_coherence_proved": false,
+    "RX_trace_or_packet_progress_proved": false,
+    "absence_of_all_RX_proved": false,
+    "trace_or_RF_parameter_changes": false,
+    "direct_CPU_memory_write_command": false,
+    "AP_restart_in_these_two_phases": false,
+    "firmware_transfer_in_these_two_phases": false,
+    "ITS_G5_5900MHz_10MHz_proved": false,
+    "TX_suppression_proved": false,
+    "OpenTraffic_delivery_proved": false
+  },
+  "interpretation": "Begrenzte CPU-Zeiger- und Ringgeometriebeobachtung. Gleiche Hook-/N-/Q-Endpunkte sind kein Lease-/ABA-/Atomizitätsbeweis. Es wurden weder IOMEM-Backing noch Ringzellen, Token, Paketheader oder Paketbody gelesen. Der Index108 beschreibt nur die beobachtete Cursorposition. Alle Hardware- und Cleanup-Aussagen stammen von Root; die Peerprüfungen sind keine zweite physische Beobachtung."
+}

@@ -1,0 +1,615 @@
+{
+  "ok": true,
+  "milestone": "3.358",
+  "createdUtc": "2026-12-04T13:29:59.737Z",
+  "scope": "New own CPU-only e500 Bootmonitor diagnosis: frozen357 RAM-only230Cselftest plus actual default-blocked adapter. Software evidence; no native hardware observation.",
+  "public_recipe": {
+    "command": "node src/analysis/build_bootrom_diag_3_358.mjs --zig LOCAL_ZIG_0_13_0 --out build/bootrom-diag-3.358/NEW",
+    "Windows": true,
+    "new_project_local_output_and_caches": true,
+    "dependency_downloads": false,
+    "private_imports_or_original_firmware_inputs": false
+  },
+  "source_pins": {
+    "src/host/notfunk_bootrom_diag_3_358.S": "0ba71aad4e61482cdcf735feb6c3138c2f0ea83060b0443527ad49881651341e",
+    "src/host/notfunk_bootrom_diag_3_358.c": "e7c51004f471a026391cbbcce3dbc17595d7199d3fdab5ce10bf96448557708e",
+    "src/host/notfunk_bootrom_owned_357.c": "99defbee15082d4b5247f84235ea188ece527721c7f19a8da014c12727f27cd7",
+    "src/host/notfunk_radio_fwdl.c": "9a99481e1d4440252cfa744620bbca2a80d6d887f97222d2523f1afa4d22baf2",
+    "src/analysis/test_bootrom_owned_3_357.c": "a8e4461c016fc7290b31f1185a439a18d95ce792015736d3b1aa15e2c74ce02a",
+    "src/host/notfunk_bootrom_owned_357_ppc.c": "da4c9f5ced52595cc89bd0da5dd5ccc57237ba5eeedab9088efcc00783c64636",
+    "src/host/notfunk_bootrom_diag_3_358.ld": "0ff812472ac029453686c6df8bac168a227a6781c3d6cf3cdfb1542fe675666f",
+    "src/analysis/build_bootrom_diag_3_358.mjs": "ba7b2bf00499545e4e2a84cefe834c285c1a42693aef6cbb1690988f16a274dc",
+    "src/host/notfunk_bootrom_owned_357.h": "71759479470b160a2b97876c54b9c9b2369f70a09665084018a1760deee9b5e8",
+    "src/host/notfunk_radio_fwdl.h": "e8d3611b2d1982a82ece75135b3d314c30255f36f01085923bd5cbd8b1c46ffd",
+    "src/analysis/ppc_boot_diag_model_3_349.mjs": "2397e8b9d1dcf0b0cc4e60784ede2b51d69aa4de7d6768c8f374d2eea55b95da",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf",
+    "src/host/notfunk_rx_combined.S": "88441af6d7db8ce41c069dd489b4a95edf5e3b55a6328e013775a2be2519036d",
+    "src/host/notfunk_rx_combined.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea"
+  },
+  "compiler": {
+    "version": "0.13.0",
+    "sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "recipe": [
+      {
+        "unit": "src/host/notfunk_bootrom_diag_3_358.S",
+        "optimization": "O2",
+        "default_adapter_enable": 0
+      },
+      {
+        "unit": "src/host/notfunk_bootrom_diag_3_358.c",
+        "optimization": "O2",
+        "default_adapter_enable": 0
+      },
+      {
+        "unit": "src/host/notfunk_bootrom_owned_357.c",
+        "optimization": "O2",
+        "default_adapter_enable": 0
+      },
+      {
+        "unit": "src/host/notfunk_radio_fwdl.c",
+        "optimization": "O0_REQUIRED",
+        "default_adapter_enable": 0
+      },
+      {
+        "unit": "src/analysis/test_bootrom_owned_3_357.c",
+        "optimization": "O2",
+        "default_adapter_enable": 0
+      },
+      {
+        "unit": "src/host/notfunk_bootrom_owned_357_ppc.c",
+        "optimization": "O2",
+        "default_adapter_enable": 0
+      }
+    ],
+    "mandatory_contract": "Unchanged nf_radio_fwdl.c must be compiled PPC-O0. New core/main/test/defaultadapter O2; explicit NF_BOOTROM_357_ENABLE_ACTIVE=0. Per-unit flags enforced in public builder.",
+    "ISA": "PPC32BE integer-only, noFP/SPE; no cache/TLB/MSR write configuration"
+  },
+  "artifacts": {
+    "ELF": {
+      "path": "build/bootrom-diag-3.358/attempt-c/notfunk-bootrom-core-diag-3.358.elf",
+      "sha256": "f35ceda814aa4cba1f7ea398d08db3d2a5191faf81cfb125d99888291bc315ab",
+      "bytes": 38756,
+      "entry": 33566720,
+      "symbols": {
+        "": 0,
+        "notfunk_bootrom_diag_3_358.c": 0,
+        "notfunk_bootrom_owned_357.c": 0,
+        "notfunk_radio_fwdl.c": 0,
+        "fail": 33573960,
+        "le32": 33574340,
+        "nf_radio_fwdl_init.magic": 33591313,
+        "crc": 33589084,
+        "be32": 33575464,
+        "select_record": 33576176,
+        "test_bootrom_owned_3_357.c": 0,
+        "image_storage": 33591432,
+        "make": 33588264,
+        "s": 33611456,
+        "prepared_plan": 33589024,
+        "header": 33589332,
+        "notfunk_bootrom_owned_357_ppc.c": 0,
+        "nf_bootrom_diag_entry_358": 33566720,
+        "nf_bootrom_diag_saved_358": 33591360,
+        "nf_bootrom_diag_bss_start_358": 33591424,
+        "nf_bootrom_diag_bss_end_358": 33629728,
+        "nf_bootrom_diag_stack_top_358": 33695296,
+        "nf_bootrom_diag_main_358": 33566940,
+        "nf_bootrom_diag_putc_358": 33566860,
+        "nf_bootrom_diag_bss_canary_358": 33591424,
+        "nf_br357_selftest": 33589680,
+        "nf_bootrom_owned_357_ppc_run": 33589744,
+        "nf_bootrom_owned_357_plan": 33567528,
+        "nf_radio_fwdl_init": 33569616,
+        "nf_bootrom_owned_357_stage": 33568476,
+        "nf_bootrom_owned_357_commit": 33568724,
+        "nf_radio_fwdl_prepare": 33577476,
+        "nf_bootrom_owned_357_observe": 33569116,
+        "nf_radio_fwdl_ack": 33580016,
+        "nf_bootrom_owned_357_timeout": 33569504,
+        "nf_br357_test": 33582096,
+        "nf_br357_test_checks": 33591428,
+        "nf_bootrom_diag_stack_bottom_358": 33629760
+      },
+      "undefined_symbols": []
+    },
+    "image": {
+      "path": "build/bootrom-diag-3.358/attempt-c/notfunk-bootrom-core-diag-3.358.mzip",
+      "bytes": 9344,
+      "sha256": "486d801afce41f68495b1f019ba108344c0e2e119cb5cdf89c295557e2fe5eae",
+      "MD5": "44a419477b08af5c6873b43a935dd4cf",
+      "blocks128": 73
+    },
+    "payload": {
+      "path": "build/bootrom-diag-3.358/attempt-c/bootrom-diag-3.358.ppc-fixture",
+      "bytes": 24648,
+      "sha256": "f757da2689278c07643a528ddfe85fe1fb22752c0d54ee2eb6ab42fa3d80728f"
+    },
+    "author_report_sha256": "c72f25350245ea2bcc585f8bc42101891e5381136d223551326c85ace1394927"
+  },
+  "layout": {
+    "saved": 33591360,
+    "bss_start": 33591424,
+    "bss_end": 33629728,
+    "canary": 33591424,
+    "stack_bottom": 33629760,
+    "stack_top": 33695296,
+    "raw_end": 33695296,
+    "ceiling": 33697792,
+    "raw_slack_bytes": 2496,
+    "reserved_extent": 131072,
+    "sections": [
+      {
+        "type": 1,
+        "flags": 6,
+        "base": 33566720,
+        "offset": 12288,
+        "size": 23032,
+        "link": 0,
+        "stride": 0,
+        "name": ".text"
+      },
+      {
+        "type": 1,
+        "flags": 50,
+        "base": 33591296,
+        "offset": 36864,
+        "size": 52,
+        "link": 0,
+        "stride": 0,
+        "name": ".rodata"
+      },
+      {
+        "type": 1,
+        "flags": 3,
+        "base": 33591360,
+        "offset": 36928,
+        "size": 8,
+        "link": 0,
+        "stride": 0,
+        "name": ".data"
+      },
+      {
+        "type": 8,
+        "flags": 3,
+        "base": 33591424,
+        "offset": 36936,
+        "size": 38304,
+        "link": 0,
+        "stride": 0,
+        "name": ".bss"
+      },
+      {
+        "type": 8,
+        "flags": 3,
+        "base": 33629760,
+        "offset": 36936,
+        "size": 65536,
+        "link": 0,
+        "stride": 0,
+        "name": ".stack"
+      }
+    ],
+    "whole_BSS_bytes": 38304,
+    "stack_bytes": 65536
+  },
+  "diagnostic": {
+    "prefix": "NFBRD358:",
+    "format": "9ASCII prefix bytes + five uint32 words as8 uppercase hexadecimal ASCII each + CRLF",
+    "fields": [
+      "overall_status",
+      "C_selftest_status",
+      "C_selftest_count",
+      "default_adapter_result_u32",
+      "BSS_canary_before_calls"
+    ],
+    "bytes": 51,
+    "expected_fields": [
+      0,
+      0,
+      230,
+      4294965486,
+      0
+    ],
+    "expected_frame": "NFBRD358:0000000000000000000000E6FFFFF8EE00000000\r\n",
+    "success_means": "Only own CPU/RAM selftests and expected default-blocked adapter completed; no RF/receiver/firmwareupload success flag."
+  },
+  "author_validation": {
+    "assertions": 81,
+    "C_checks": 230,
+    "whole_boot_model_selftest_executions": 1,
+    "old241_tests_linked_or_run": false,
+    "model_cases": [
+      {
+        "name": "normal",
+        "result": 0,
+        "instruction_steps": 10250396,
+        "inherited_executed_prefix_steps": 0,
+        "from_actual_preUART_snapshot": false,
+        "UART_frame": "NFBRD358:0000000000000000000000E6FFFFF8EE00000000\r\n",
+        "UART_reads": 102,
+        "private_write_operations": 1798545,
+        "selftest_entries": 1,
+        "default_gate_entries": 1,
+        "BSS_zero_at_main": true,
+        "monitor_SP_LR_GPR_CR_restored": true,
+        "misaligned_accesses": 0,
+        "observed_private_stack_SP_drop": 1296,
+        "stack_store_interval": {
+          "begin": 33694000,
+          "end_exclusive": 33695288
+        },
+        "hardware_execution": false
+      },
+      {
+        "name": "guard-LSB-reserved",
+        "result": -381,
+        "instruction_steps": 5,
+        "inherited_executed_prefix_steps": 0,
+        "from_actual_preUART_snapshot": false,
+        "UART_frame": "",
+        "UART_reads": 0,
+        "private_write_operations": 0,
+        "selftest_entries": 0,
+        "default_gate_entries": 0,
+        "BSS_zero_at_main": null,
+        "monitor_SP_LR_GPR_CR_restored": true,
+        "misaligned_accesses": 0,
+        "observed_private_stack_SP_drop": 0,
+        "stack_store_interval": null,
+        "hardware_execution": false
+      },
+      {
+        "name": "guard-EE",
+        "result": -381,
+        "instruction_steps": 5,
+        "inherited_executed_prefix_steps": 0,
+        "from_actual_preUART_snapshot": false,
+        "UART_frame": "",
+        "UART_reads": 0,
+        "private_write_operations": 0,
+        "selftest_entries": 0,
+        "default_gate_entries": 0,
+        "BSS_zero_at_main": null,
+        "monitor_SP_LR_GPR_CR_restored": true,
+        "misaligned_accesses": 0,
+        "observed_private_stack_SP_drop": 0,
+        "stack_store_interval": null,
+        "hardware_execution": false
+      },
+      {
+        "name": "guard-IS",
+        "result": -381,
+        "instruction_steps": 5,
+        "inherited_executed_prefix_steps": 0,
+        "from_actual_preUART_snapshot": false,
+        "UART_frame": "",
+        "UART_reads": 0,
+        "private_write_operations": 0,
+        "selftest_entries": 0,
+        "default_gate_entries": 0,
+        "BSS_zero_at_main": null,
+        "monitor_SP_LR_GPR_CR_restored": true,
+        "misaligned_accesses": 0,
+        "observed_private_stack_SP_drop": 0,
+        "stack_store_interval": null,
+        "hardware_execution": false
+      },
+      {
+        "name": "guard-DS",
+        "result": -381,
+        "instruction_steps": 5,
+        "inherited_executed_prefix_steps": 0,
+        "from_actual_preUART_snapshot": false,
+        "UART_frame": "",
+        "UART_reads": 0,
+        "private_write_operations": 0,
+        "selftest_entries": 0,
+        "default_gate_entries": 0,
+        "BSS_zero_at_main": null,
+        "monitor_SP_LR_GPR_CR_restored": true,
+        "misaligned_accesses": 0,
+        "observed_private_stack_SP_drop": 0,
+        "stack_store_interval": null,
+        "hardware_execution": false
+      },
+      {
+        "name": "guard-PR",
+        "result": -381,
+        "instruction_steps": 5,
+        "inherited_executed_prefix_steps": 0,
+        "from_actual_preUART_snapshot": false,
+        "UART_frame": "",
+        "UART_reads": 0,
+        "private_write_operations": 0,
+        "selftest_entries": 0,
+        "default_gate_entries": 0,
+        "BSS_zero_at_main": null,
+        "monitor_SP_LR_GPR_CR_restored": true,
+        "misaligned_accesses": 0,
+        "observed_private_stack_SP_drop": 0,
+        "stack_store_interval": null,
+        "hardware_execution": false
+      },
+      {
+        "name": "guard-PVR",
+        "result": -381,
+        "instruction_steps": 9,
+        "inherited_executed_prefix_steps": 0,
+        "from_actual_preUART_snapshot": false,
+        "UART_frame": "",
+        "UART_reads": 0,
+        "private_write_operations": 0,
+        "selftest_entries": 0,
+        "default_gate_entries": 0,
+        "BSS_zero_at_main": null,
+        "monitor_SP_LR_GPR_CR_restored": true,
+        "misaligned_accesses": 0,
+        "observed_private_stack_SP_drop": 0,
+        "stack_store_interval": null,
+        "hardware_execution": false
+      },
+      {
+        "name": "UART-DLAB",
+        "result": -388,
+        "instruction_steps": 24,
+        "inherited_executed_prefix_steps": 10249399,
+        "from_actual_preUART_snapshot": true,
+        "UART_frame": "",
+        "UART_reads": 1,
+        "private_write_operations": 0,
+        "selftest_entries": 0,
+        "default_gate_entries": 0,
+        "BSS_zero_at_main": null,
+        "monitor_SP_LR_GPR_CR_restored": true,
+        "misaligned_accesses": 0,
+        "observed_private_stack_SP_drop": 80,
+        "stack_store_interval": null,
+        "hardware_execution": false
+      },
+      {
+        "name": "UART-timeout",
+        "result": -387,
+        "instruction_steps": 6291481,
+        "inherited_executed_prefix_steps": 10249399,
+        "from_actual_preUART_snapshot": true,
+        "UART_frame": "",
+        "UART_reads": 1048577,
+        "private_write_operations": 0,
+        "selftest_entries": 0,
+        "default_gate_entries": 0,
+        "BSS_zero_at_main": null,
+        "monitor_SP_LR_GPR_CR_restored": true,
+        "misaligned_accesses": 0,
+        "observed_private_stack_SP_drop": 80,
+        "stack_store_interval": null,
+        "hardware_execution": false
+      }
+    ],
+    "preUART_snapshot": {
+      "steps": 10249399,
+      "no_callee_return_presets": true,
+      "selftests_repeated_in_UART_variants": false
+    },
+    "container_readback": {
+      "ok": true,
+      "image_bytes": 9344,
+      "payload_bytes": 24648,
+      "extent": 131072,
+      "payload_sha256": "f757da2689278c07643a528ddfe85fe1fb22752c0d54ee2eb6ab42fa3d80728f",
+      "ZIP_members": 1
+    },
+    "default_gate": {
+      "address": 33589744,
+      "words": [
+        945879278,
+        1317011488
+      ],
+      "expected_signed_result": -1810
+    },
+    "SPR_write_destinations": [
+      8,
+      9
+    ],
+    "undefined_symbols": []
+  },
+  "independent_reviews": [
+    {
+      "scope": "Architecture/source/ELF/container plus compile-only six-TU rebuild; no230 replay",
+      "review_sha256": "66f5acc066082c1ecda62d3be71b1c267d0259091b642de6f5cb7601a2fbf814",
+      "checks": 251,
+      "whole_ELF_byte_equal": true,
+      "payload_byte_equal": true,
+      "MZIP_byte_equal": true,
+      "mini_calls": {
+        "calls": 3,
+        "total_steps": 1027,
+        "selftest_entries": 0,
+        "cases": [
+          {
+            "kind": "default-gate",
+            "result": -1810,
+            "steps": 2,
+            "selftest_entries": 0,
+            "gate_entries": 1,
+            "UART_reads": 0,
+            "UART_frame": "",
+            "private_stack_stores": 0,
+            "ABI_restored": true,
+            "misaligned": 0
+          },
+          {
+            "kind": "startup-wrong-PVR",
+            "result": -381,
+            "steps": 9,
+            "selftest_entries": 0,
+            "gate_entries": 0,
+            "UART_reads": 0,
+            "UART_frame": "",
+            "private_stack_stores": 0,
+            "ABI_restored": true,
+            "misaligned": 0
+          },
+          {
+            "kind": "main-nonzero-canary",
+            "result": -859,
+            "steps": 1016,
+            "selftest_entries": 0,
+            "gate_entries": 0,
+            "UART_reads": 102,
+            "UART_frame": "NFBRD358:FFFFFCA5FFFFFFFF00000000FFFFFFFFA5A5A5A5\r\n",
+            "private_stack_stores": 13,
+            "ABI_restored": true,
+            "misaligned": 0
+          }
+        ]
+      },
+      "findings": []
+    },
+    {
+      "scope": "Bounded static Radio/peripheral reachability and ELF-to-MZIP payload audit; no guest execution/build",
+      "review_sha256": "489732724c7cfd8b7eb9bb01d35fa8e790aca7a2c5c077a63d8436adcd34c980",
+      "method": {
+        "source_review": true,
+        "ELF_static_branch_overapproximation": true,
+        "ELF_MZIP_payload_and_container_readback": true,
+        "static_audit_checks": 21292,
+        "additional_bindings": 40,
+        "guest_steps": 0,
+        "C_tests_rerun": 0,
+        "builds": 0,
+        "hardware_access": false,
+        "physical_observation": false,
+        "private_access_helpers_rawlogs_or_configs_read": false
+      },
+      "status": "PASS_BOUNDED_OWN_IMAGE_STATIC_SCOPE",
+      "findings": []
+    }
+  ],
+  "compiler_error_traps": {
+    "word": 2145386504,
+    "semantics": "tw31,r0,r0: unconditional compiler error trap; not a success or return instruction",
+    "static_count": 164,
+    "owners": [
+      {
+        "name": "nf_radio_fwdl_init",
+        "begin": 33569616,
+        "end_exclusive": 33573960,
+        "trap_count": 50,
+        "first_trap_PC": 33569724,
+        "last_trap_PC": 33573904
+      },
+      {
+        "name": "fail",
+        "begin": 33573960,
+        "end_exclusive": 33574340,
+        "trap_count": 6,
+        "first_trap_PC": 33574024,
+        "last_trap_PC": 33574308
+      },
+      {
+        "name": "le32",
+        "begin": 33574340,
+        "end_exclusive": 33575052,
+        "trap_count": 11,
+        "first_trap_PC": 33574444,
+        "last_trap_PC": 33575020
+      },
+      {
+        "name": "crc",
+        "begin": 33575052,
+        "end_exclusive": 33575464,
+        "trap_count": 4,
+        "first_trap_PC": 33575224,
+        "last_trap_PC": 33575352
+      },
+      {
+        "name": "be32",
+        "begin": 33575464,
+        "end_exclusive": 33576176,
+        "trap_count": 11,
+        "first_trap_PC": 33575568,
+        "last_trap_PC": 33576144
+      },
+      {
+        "name": "select_record",
+        "begin": 33576176,
+        "end_exclusive": 33577476,
+        "trap_count": 17,
+        "first_trap_PC": 33576248,
+        "last_trap_PC": 33577404
+      },
+      {
+        "name": "nf_radio_fwdl_prepare",
+        "begin": 33577476,
+        "end_exclusive": 33580016,
+        "trap_count": 34,
+        "first_trap_PC": 33577584,
+        "last_trap_PC": 33579964
+      },
+      {
+        "name": "nf_radio_fwdl_ack",
+        "begin": 33580016,
+        "end_exclusive": 33582096,
+        "trap_count": 31,
+        "first_trap_PC": 33580116,
+        "last_trap_PC": 33582032
+      }
+    ],
+    "executed_in_valid_complete_model": 0,
+    "proof": "The unchanged pinned PPC32 model has no XO4 execution handler. Any executed trap aborts the model; attempt-c completed uninterrupted with expected natural return and frame.",
+    "exception_boundary": "Actual trap/exception handler behavior is inherited hardware context outside this model and return/radio contract."
+  },
+  "history": {
+    "prior_attempts": [
+      {
+        "attempt": "a",
+        "failure_metadata_sha256": "7b761868e868fd7c6151424519fa8444fb952f98416ca4895432e624aed5165f",
+        "builder_snapshot_sha256": "295802f3f13b5add2080cd0fdbca03fe736ad261b738833eb9dd2338694eb950",
+        "ELF_sha256": "f35ceda814aa4cba1f7ea398d08db3d2a5191faf81cfb125d99888291bc315ab",
+        "phase": "Before guest model execution",
+        "type": "Builder oracle: canary fit pre-existing BSS padding; false minimum38308 corrected to38304 with separate canary span.",
+        "production_C_S_LD_or_ELF_changed": false
+      },
+      {
+        "attempt": "b",
+        "failure_metadata_sha256": "b1f4ef1d0c848af8dc52320170a37dc343a02d11fc42200aa69263c218363084",
+        "builder_snapshot_sha256": "d7dd288201bcdc57f75e6438579d99eeee5aecfc1a77238221fbd0a342d5b145",
+        "ELF_sha256": "f35ceda814aa4cba1f7ea398d08db3d2a5191faf81cfb125d99888291bc315ab",
+        "phase": "Before guest model execution",
+        "type": "Builder opcode audit: exact164 pre-existing canonical compiler error traps classified instead of falsely rejected.",
+        "production_C_S_LD_or_ELF_changed": false
+      }
+    ],
+    "PowerShell_keyword_spacing_corrected_before_first_verifier_execution": true,
+    "source_or_ELF_product_fix": false,
+    "all_three_ELFs_byte_equal": true
+  },
+  "limits": [
+    "Known configuredUART is intentional nativeMMIO; no global zeroMMIO claim for a futurehardwareboot.",
+    "Model uses syntheticMSR/PVR/UART; privilegedtrap/cache/IRQ/physicaltiming behavior is not proven. SupervisorBootmonitorentry is prerequisite.",
+    "BSSphysicalcanary zero alone is not everybytephysicaltrace; full dirtyBSSzeroing is verified in softwaremodel.",
+    "Selftest contextreset is syntheticRAM only, not productiveDMAreclaim. Defaultadapter context/code stays separate and blocked.",
+    "UARTcode has no finalTEMTdrain. Creturn/modelbytes do not by themselves prove completed physicalUARTdelivery.",
+    "No A5mode/ARMstart/PCI/Radio/DMA or receiver capability is authorized by this image.",
+    "Supervisor Bootmonitor entry and already coherently loaded executable instructions are prerequisites. No own cache/TLB configuration or loader-cache-flush proof; old356 cache observation is not current IOS/DMA proof.",
+    "Model MSR/PVR/UART are synthetic; privilege, bus/store faults, cache/IRQ timing not modeled. PR software predicate is not a usermode-safe call guard.",
+    "Valid full230boot execution is the separately pinned author result; this reviewer compiled only and ran three small guards with0selftest entries.",
+    "Reported1296B stack drop is an observed software run, not a universal stack-depth guarantee.",
+    "No finalUART TEMT drain; native reception+monitorreturn need actual root observation with fresh APbackup/recovery.",
+    "Testcontext reset is CPU synthetic RAM, no productiveDMAreclaim. No active adapter/PCI/ARM/DMA/RF/provider/receiver proof."
+  ],
+  "execution": {
+    "hardware": false,
+    "COM": false,
+    "network": false,
+    "Git_mutation": false,
+    "install_or_transfer": false,
+    "ARM_start": false,
+    "upload_mode_0xA5_write": false,
+    "active_adapter_execution": false,
+    "old_sources_changed": false
+  },
+  "findings": []
+}

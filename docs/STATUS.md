@@ -1,3 +1,15 @@
+# Native CPU-Diagnose, vollständige Recovery und RX-Metadaten3.358
+
+Neues eigenes Diagnoseimage auf dem AP bestanden:9.344Byte,73CRC16-XMODEM-Blöcke,51-Byte-Frame mit Status0/0/230/FFFFF8EE/0 und frische Monitorrückkehr. Der tatsächlich gelinkte Defaultadapter bleibt bei−1810 gesperrt. Kein aktiver PCI-/Radio-/DMA-/ARM-Pfad wurde gestartet. Das vollständige neue Bootmodell und der unabhängige bytegleiche Neubau sind getrennte Softwarebelege. [Quellen, Image, Nachbau und Recovery](NATIVE-CORE-RX-3.358.md).
+
+Die erste Automationsphase bleibt wegen nachfolgendem IOS-Prompttimeout fehlgeschlagen. Die getrennte31-Abfragen-Recovery bestätigt Original-JK8b, sechsBOOT-Werte, MX-/XX-/neueImage-MD5, beideInterfacesup/up, config.txt0/startupabsent, ursprünglicheDebugflags, CLIoff/TTY24_80/UserEXEC/COMclosed. Exakte22165B-Konfiguration durch448verschiedene Snapshotbytes+pinnedRest+GanzdateiMD5; Kopfzeit und fünf lokal gleichwertige Zugangsdatenkodierungen sind die einzigen Unterschiede. Keine Konfigurationsrückspielung oder Startup-Speicherung nötig. [Hardwarebeleg](../evidence/native-bootrom-diag-3.358.json).
+
+Vor dem Neustart neue RX-CPU-Metadatenphase mit49Abfragen/27×4=108Quellbytes; erster getrennterFehlstopp18×4=72B bleibt erhalten. Hook→N→B/E/Q und256×4-Ringarithmetik/Index108 bestätigt; keine IOMEM-/Ringzellen-/Token-/Paketfolge. Endpunktgleichheit ist kein Lease-/ABA-/Atomizitätsnachweis; Zeiger nach Neustart nicht als aktuell verwenden. [Metadaten](../evidence/ios-rx-done-metadata-3.358.json).
+
+Neue Originalanalysen schließen weder aktuellen IOS-TLB/MAS7/physRAM/Cache/DMA noch P48+8-Füllung oder RX-erhaltende vollständigeTX-Unterdrückung. Sourcekorrekturen S+0x83 und0475A904→0475A8C4 sind unabhängig geprüft; Erstfassungen bleiben erhalten. [Verträge und offene Kanten](../evidence/rx-dma-tx-contracts-3.358.json).
+
+Das Projekt bleibt ohne nachgewiesenen5900MHz-/10MHz-/ITS-G5-/OpenTraffic-Empfang. Kein experimentellerRFwrite ohne vollständigenTX-Sperrnachweis und bestätigten geeignetenHF-Aufbau. Bestehende Hardware- und privateGitHubfreigaben gelten weiter, keinMerge/Force/Publictoggle. Alle Originale,60Checkpoints,256Exporte und eingefrorenen Vorgänger erhalten. Nachfolgende Abschnitte sind historische Stände.
+
 # Eigener BootROM-Core, ARM-Packer und CPU-RX-Beobachtung3.357
 
 Der neue eigene BootROM-Transport besitzt getrennte vorgefüllte Slots, einen Commit vor der Zeigerpublikation und ein konservatives Terminal-ACK-Profil. Sein konkreter PPC-Adapter bleibt im Standardbuild gesperrt und wurde nicht auf dem AP ausgeführt. Der öffentliche Nachbau besteht je 230 C-Prüfungen unter Windows und im PPC-Modell; neue Quellen und alle drei Produktions-ELFs sind unabhängig geprüft. Feste MMIO-Werte oder Callerflags werden dadurch nicht zu gemessenen DMA-/RF-Verträgen.
