@@ -475,6 +475,10 @@ Die unabhängig dekodiertenBytes durchlaufen anschließend184B-PCAPNG und den un
 
 Null-Deskriptorpfad führt Diagnosecallees aus und kehrt in die Deskriptorbehandlung zurück; keine sichere lokale Ablehnung. Keine CPU-/Hardwareausführung, Builds, COM15 oder alte Suiten. Kein aktueller IOS-TLB/MAS7-/PhysRAM-/Cache-/DMA-/Besitznachweis. Firmware bleibt kein nachgewiesener RF-Empfänger.
 
+## Statische Producer-/Requestgrenze 3.362
+
+Zusätzlicher ARM-Pfad bindet `Obj+0x2C` als numerisches Zielwort an `192A4`. Mode-0-Anfrage: W0=`u16[Frame+60]`, G=`u16[state+2E]`, W1=`W0>G?500:W0`, R=`(W1+3)&~3`, N=`R>G?500:R`, N als u16 in A+0. Das ist Anforderungslänge, kein tatsächlicher Schreibumfang; 500 ist Ersatzwert, keine Füllung. 65 Assertions/48 Wortanker/8 Range-/8 Target-Bindungen; unabhängiger Peer 27Checks, sechs Vorgängerpins, neun gemeinsame Wortanker und 30 gespeicherte Mode0-Fälle. 8B ARM-Statusslot, 4B HostDone-Tokenpublikation und geschützter W+8-Längenpfad bleiben verschiedene Domänen. Kein vollständiger Producer→Completion→FilledEnd-Nachweis für denselben ungeschützten RX-Frame bis E+8. [Grenze und Belege](RX-PRODUCER-BOUNDARY-3.362.md), [kuratierter Beleg](../evidence/rx-producer-boundary-3.362.json).
+
 ## Statischer RX-Kopierpfad und offene Enderweiterung 3.361
 
 Neuer privater Quellbefund bindet den echten Copyhelper FILE01DF7D90..01DF7EB7: 296B und74Instruktionen, vier Load→Store-Schleifen mit Byte/Halfword/Word und exakten Resten. Kein Tail-Fill oder FCS-Store. Normaler Bodyrequest ist P48+8; `[E,E+8)` bleibt ungebunden als tatsächlich gefüllte Quelle. Vor Scatterentscheidung wird separat ein2B-Prefix aus Desc+24, bei Null ausDesc+28 gelesen; beide erfordern bereits gefüllte lesbare Quelle. Fallback ändert Quellgeometrie; ein statisches Beispiel bindet6B Differenz. 119 neue Assertions/105 Anker/8 Targets/4skalare Beispiele. Unabhängiger Peer: 25 Grenzchecks bestanden, Autorbericht 105 Anker/9 Fenster bestätigt.

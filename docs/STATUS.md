@@ -1,4 +1,10 @@
-# Statischer RX-Kopier- und Tail-Vertrag 3.361
+# RX-Producer-/Requestgrenze 3.362
+
+Ein zusätzlicher ARM-Callerpfad bindet ein numerisches Zielwort an die Bildung der A-Requeststruktur. Mode 0 setzt `N` über Frame-/State-Längen, Vier-Byte-Rundung und bedingte Ersatzwerte; `N` bleibt die angeforderte Länge, nicht der gemessene Schreibumfang. Der ARM-Statusslot, der 4B-HostDone-Descriptor und die geschützte `W+8`-Längenänderung sind getrennte Pfade. Es fehlt eine durchgehende Producer→Completion-Bindung, die für denselben normalen RX-Frame gefüllte Bytes bis `[E,E+8)` bestätigt. Peerreview: 27 gezielte Prüfungen bestanden. [Befund](RX-PRODUCER-BOUNDARY-3.362.md), [kuratierter Beleg](../evidence/rx-producer-boundary-3.362.json).
+
+Keine Hardware/CPU-Ausführung, COM15 oder alten Suiten. Kein gefüllter MPDU/FCS-, aktiver Mapping-, DMA-/Cache-, Besitz-, TX-Sperr- oder RF-Nachweis.
+
+## Vorheriger Stand: 3.361
 
 Der Originalpfad fordert `P48+8` an; tatsächliches Füllen der acht Bytes am Ende bleibt unbewiesen. Ein Zwei-Byte-Prefix wird vor der Scatterentscheidung aus `Desc+0x24` oder ersatzweise `Desc+0x28` angefordert. Die 296-Byte-Copyroutine kopiert exakt angeforderte Quellbytes und füllt keinen Tail. Scatter-Fallback ändert die Quellgeometrie. Der Headerclamp auf `C` wird von Zielvorlauf und `u16(C-Hdesc)` mit ungekürztem `Hdesc` gefolgt; `Hdesc≤C` bleibt Voraussetzung. Das Unterlaufbeispiel ist kein Liveinput und kein Gerätefehler. [Befund](RX-COPY-TAIL-3.361.md), [kuratierter Beleg](../evidence/rx-copy-tail-contract-3.361.json).
 

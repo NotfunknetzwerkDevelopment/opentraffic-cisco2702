@@ -2,7 +2,11 @@
 
 Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-Firmware für den Cisco AIR-CAP2702I-E-K9. Ein funktionsfähiger RF-Empfänger, die Nutzung von 5,9 GHz bei 10 MHz Kanalbreite und ein physischer Sampletakt sind noch nicht nachgewiesen.
 
-## Aktueller Fortsetzungsstand 3.361
+## Aktueller Fortsetzungsstand 3.362
+
+Statischer Zusatzreport `private/work/rx-producer-boundary-3.362/rx-producer-boundary.3.362.json`, SHA `b1a23f610262e0251f718c293c1e1172a3b2d9c57e0c3cc10c37b4dc79514709`:65neueAssertions,48Wortanker,8Rangepins/8Branchtargets. NeuerARMCaller195AC bindet numerischesObj+2C→192A4; keineAllokations-/FilledEnd-/Completion-/Leasegarantie. Mode0 bildet W0/G, bedingtenErsatz500,4B-AufrundungR undN; N ist nurRequestu16, keinWriteextent. Drei vorherigeDomänen (8BARMstatus,4BHostDone-Tokencopy,geschütztesW+8-Längenhalfword) getrennt. KeinProducer→Completion→FilledEnd bisE+8; derZielbereich bleibt offen. Peer PASS:27Checks/6Vorgängerpins/9gemeinsameAnker/30Mode0-Fälle. KeinHardware-/CPU-/Build-/Suitezugriff. ÖffentlicheZusammenfassung docs/RX-PRODUCER-BOUNDARY-3.362.md und evidence/rx-producer-boundary-3.362.json.
+
+## Früherer Fortsetzungsstand 3.361
 
 Neue statische RX-Copy-/Tailanalyse `private/work/rx-copy-tail-3.361/rx-copy-tail-contract.3.361.json`, SHA `6b2cd6c139eae064f0b6a6ef4680d0c6cd47c939a8c15a503d6d639e6db35124`:119Assertions,105Anker,8Calltargets,4skalare Beispiele,9gehashte Fenster. E+8 ist angefragt, tatsächlicher Fill offen. Vor Fallback separater 2B-Prefix ausDesc+24/null→Desc+28. Scatter-Fallback wechselt Quellgeometrie. memcpy296B ist Byte/Halfword/Word-Quellkopie, kein Tail-Fill/FCS. Headerhelper kopiert min(Hdesc,C), danach Zieladvance+Rest u16(C-Hdesc) anhand ungekürztemHdesc; Hdesc≤C bleibt erforderliche3.356-Bedingung und wird lokal nicht allgemein bewiesen. Rechenbeispiel keinLiveinput/-fehler. Peer PASS:105Anker/9Fenster/25gezielteGrenzchecks. KeinHardware-/CPU-/Build-/Suitezugriff. Öffentliche Zusammenfassung docs/RX-COPY-TAIL-3.361.md und evidence/rx-copy-tail-contract-3.361.json.
 

@@ -3,7 +3,11 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.361
+## Aktuelle Weiterentwicklung: 3.362
+
+Ein zusätzlicher statischer Callerpfad bindet ein numerisches Zielwort an den Mode-0-Request. Die berechnete `N`-Länge ist eine Transferanforderung, kein tatsächlich bestätigter Write-Extent. Die vier Byte Rundung und der bedingte Ersatzwert 500 belegen kein Füllen von `[E,E+8)`. ARM-Statusslot, HostDone-Token und geschützter `W+8`-Längenpfad bleiben getrennte Domänen. [Producergrenze und Beleg](docs/RX-PRODUCER-BOUNDARY-3.362.md).
+
+## Vorheriger Stand: 3.361
 
 Die statische Nachverfolgung des originalen RX-Kopierpfads bindet die Anfrage `P48+8`, ein separates Zwei-Byte-Vorlesen und die echte Byte-/Halfword-/Word-Copyroutine. Der Copyhelper schreibt nur gelesene Quellbytes; eine Füllung von `[E,E+8)` ist nicht nachgewiesen. Scatter-Fallback ändert die Quellgeometrie. Die bestehende Bedingung `Hdesc≤C` wird vom lokalen Clamp nicht allgemein garantiert; ein Unterlaufbeispiel ist rein rechnerisch, kein Livefehler. [Befund und Grenzen](docs/RX-COPY-TAIL-3.361.md).
 
