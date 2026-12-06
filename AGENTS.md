@@ -2,11 +2,17 @@
 
 Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-Firmware für den Cisco AIR-CAP2702I-E-K9. Ein funktionsfähiger RF-Empfänger, die Nutzung von 5,9 GHz bei 10 MHz Kanalbreite und ein physischer Sampletakt sind noch nicht nachgewiesen.
 
-## Aktueller Fortsetzungsstand 3.360
+## Aktueller Fortsetzungsstand 3.361
+
+Neue statische RX-Copy-/Tailanalyse `private/work/rx-copy-tail-3.361/rx-copy-tail-contract.3.361.json`, SHA `6b2cd6c139eae064f0b6a6ef4680d0c6cd47c939a8c15a503d6d639e6db35124`:119Assertions,105Anker,8Calltargets,4skalare Beispiele,9gehashte Fenster. E+8 ist angefragt, tatsächlicher Fill offen. Vor Fallback separater 2B-Prefix ausDesc+24/null→Desc+28. Scatter-Fallback wechselt Quellgeometrie. memcpy296B ist Byte/Halfword/Word-Quellkopie, kein Tail-Fill/FCS. Headerhelper kopiert min(Hdesc,C), danach Zieladvance+Rest u16(C-Hdesc) anhand ungekürztemHdesc; Hdesc≤C bleibt erforderliche3.356-Bedingung und wird lokal nicht allgemein bewiesen. Rechenbeispiel keinLiveinput/-fehler. Peer PASS:105Anker/9Fenster/25gezielteGrenzchecks. KeinHardware-/CPU-/Build-/Suitezugriff. Öffentliche Zusammenfassung docs/RX-COPY-TAIL-3.361.md und evidence/rx-copy-tail-contract-3.361.json.
+
+## Früherer Fortsetzungsstand 3.360
 
 Neue eng begrenzte statische Original-IOS-Prüfung `private/work/ios-tlb-writer-3.360/tlb-writer-contract-v2.3.360.json`: FILE005404CC..0054066B,416B/104Instruktionsanker. MAS0..MAS3-Operanden zweier Selectorpfade gebunden, keinMAS7-Zugriff; F-Bits4..7 nurScratch. Korrigierte Suche trennt AA=0 FILE- von AA=1 VA-Zielen; direkter Branchscan aligned-IText, Pointerliteral- und LIS+ADDI/ORI-Suche ergeben je0 Treffer, keine universelle Unerreichbarkeit. Erstbericht+Fehlerkorrektur bleiben erhalten; Peer:23Korrekturchecks,113Pins/Anker,224Maskenvergleiche/128F-Werte. STWU-Backchain@newSP+0 aufgenommen. Nullpfad führt Diagnosecallees aus und springt zurück, kein sicherer Nullreject. KeinCPU-/Hardwarelauf, keineBuilds/altenSuiten/COM15. AktiveIOS-Zuordnung/MAS7/physRAM/Cache/DMA/Besitz offen. Öffentliche Zusammenfassung: docs/TLB-WRITER-3.360.md und evidence/tlb-writer-contract-3.360.json.
 
 3.359 nach ausdrücklicher Freigabe in bestehendem öffentlichen Draft-PR1 hochgeladen; Head c8219b75a1571c71fa310e9b030bffffae97700a, offen/draft, main unverändert; Fast-Forward, keinMerge/Force/Sichtbarkeitswechsel. Nachweis docs/PUBLICATION.md, evidence/github-publication-3.359.json.
+
+Der 3.360-TLB-Befund wurde ebenfalls als Fast-Forward in denselben PR hochgeladen; bestätigter Head danach 07696304d6c09fd78ca086362016107c2bd8742f, PR offen/draft und unverändert öffentlich/main. evidence/github-publication-3.360.json.
 
 ## Früherer Fortsetzungsstand 3.359
 

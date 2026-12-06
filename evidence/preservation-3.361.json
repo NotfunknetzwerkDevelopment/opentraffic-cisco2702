@@ -1,0 +1,34 @@
+{
+  "schema": "notfunk.preservation.3.361",
+  "created_utc": "2026-12-06T16:04:22Z",
+  "scope": "Statischer RX-Kopierpfad-/Quellintervallbefund; keine Hardwaremessung",
+  "parent_commit": "07696304d6c09fd78ca086362016107c2bd8742f",
+  "previous_preservation": {
+    "path": "evidence/preservation-3.360.json",
+    "sha256": "706fc8385fbef18a53206a6b3b9c6ad69fd585da0b92718e5ac2020e107e76e8",
+    "frozen_checkpoints": 60,
+    "export_snapshots": 256,
+    "previous_mismatches": 0
+  },
+  "historical_document_versions": {
+    "commit": "07696304d6c09fd78ca086362016107c2bd8742f",
+    "paths": ["AGENTS.md", "README.md", "docs/STATUS.md", "docs/PROGRESS.md", "docs/PUBLICATION.md"],
+    "preservation_method": "Git parent retains byte-exact prior versions; current 3.361 updates are subsequent commits"
+  },
+  "new_own_evidence": [
+    "docs/RX-COPY-TAIL-3.361.md",
+    "evidence/rx-copy-tail-contract-3.361.json",
+    "evidence/github-publication-3.360.json"
+  ],
+  "private_static_review": {
+    "path": "private/work/rx-copy-tail-3.361/rx-copy-tail-contract.3.361.json",
+    "sha256": "6b2cd6c139eae064f0b6a6ef4680d0c6cd47c939a8c15a503d6d639e6db35124",
+    "peer_review": "PASS: 105 anchors, 9 source windows and 25 targeted boundary checks"
+  },
+  "policy_files": {
+    ".gitignore": "unchanged",
+    ".gitattributes": "unchanged"
+  },
+  "hardware_access": false,
+  "project_complete": false
+}

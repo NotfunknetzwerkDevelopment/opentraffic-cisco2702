@@ -1,4 +1,10 @@
-# Statische IOS-TLB-Schreiberprüfung 3.360
+# Statischer RX-Kopier- und Tail-Vertrag 3.361
+
+Der Originalpfad fordert `P48+8` an; tatsächliches Füllen der acht Bytes am Ende bleibt unbewiesen. Ein Zwei-Byte-Prefix wird vor der Scatterentscheidung aus `Desc+0x24` oder ersatzweise `Desc+0x28` angefordert. Die 296-Byte-Copyroutine kopiert exakt angeforderte Quellbytes und füllt keinen Tail. Scatter-Fallback ändert die Quellgeometrie. Der Headerclamp auf `C` wird von Zielvorlauf und `u16(C-Hdesc)` mit ungekürztem `Hdesc` gefolgt; `Hdesc≤C` bleibt Voraussetzung. Das Unterlaufbeispiel ist kein Liveinput und kein Gerätefehler. [Befund](RX-COPY-TAIL-3.361.md), [kuratierter Beleg](../evidence/rx-copy-tail-contract-3.361.json).
+
+119 neue statische Prüfungen, 105 Instruktionsanker; Peer bestätigte 25 gezielte Prüfungen. Keine Hardware, CPU-Emulation, COM15, Builds oder alten Suiten. Kein gefüllter MPDU/FCS-, aktiver Mapping-, DMA-/Cache-, Besitz-, TX-Sperr- oder RF-Nachweis. Der veröffentlichte 3.360-Stand bleibt im bestehenden Draft-PR.
+
+## Vorheriger Stand: 3.360
 
 416 Originalbytes und104Instruktionsanker des Writers FILE005404CC–0054066B sind gebunden. Die getrennten Selectorpfade schreiben MAS0–MAS3; F-Bits4–7 werden nur in Scratchwerten abgelegt, MAS7 wird nicht geschrieben/wiederhergestellt. Ein korrigierter direkter Scan für relative FILE- und absolute VA-Sprungziele findet in der festgelegten aligned-IText-Suche null Referenzen; Pointerliteral- und begrenzte LIS-Paar-Suchen ebenfalls null. Das ist keine universelle Unerreichbarkeit. Der Nullpfad geht in Diagnosecallees und zurück in die Deskriptorbehandlung, kein sicherer lokaler Reject. [Befund, Korrekturhistorie und Grenzen](TLB-WRITER-3.360.md), [kuratierter Beleg](../evidence/tlb-writer-contract-3.360.json).
 
