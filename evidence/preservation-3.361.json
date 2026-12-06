@@ -18,7 +18,8 @@
   "new_own_evidence": [
     "docs/RX-COPY-TAIL-3.361.md",
     "evidence/rx-copy-tail-contract-3.361.json",
-    "evidence/github-publication-3.360.json"
+    "evidence/github-publication-3.360.json",
+    "evidence/github-publication-3.361.json"
   ],
   "private_static_review": {
     "path": "private/work/rx-copy-tail-3.361/rx-copy-tail-contract.3.361.json",

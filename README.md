@@ -7,6 +7,8 @@ Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 al
 
 Die statische Nachverfolgung des originalen RX-Kopierpfads bindet die Anfrage `P48+8`, ein separates Zwei-Byte-Vorlesen und die echte Byte-/Halfword-/Word-Copyroutine. Der Copyhelper schreibt nur gelesene Quellbytes; eine Füllung von `[E,E+8)` ist nicht nachgewiesen. Scatter-Fallback ändert die Quellgeometrie. Die bestehende Bedingung `Hdesc≤C` wird vom lokalen Clamp nicht allgemein garantiert; ein Unterlaufbeispiel ist rein rechnerisch, kein Livefehler. [Befund und Grenzen](docs/RX-COPY-TAIL-3.361.md).
 
+Der kuratierte Stand 3.361 ist im bestehenden offenen Entwurfs-PR #1 enthalten; aktueller bestätigter Head `e1032a0aa4ae99473fc77b351691be33f2b2b404`. [Veröffentlichungsbeleg](evidence/github-publication-3.361.json).
+
 ## Vorheriger Stand: 3.360
 
 Eine begrenzte statische Prüfung des originalen IOS-TLB-Schreibers bindet 416 Originalbytes und 104 Instruktionsanker. Die MAS0–MAS3-Operanden für beide lokalen Selectorpfade sind hergeleitet; MAS7 wird nicht geschrieben oder wiederhergestellt. Der korrigierte direkte Referenzscan findet im festgelegten ausgerichteten Quellbereich keinen Aufruf. Indirekte, ausgelagerte oder erzeugte Aufrufe bleiben möglich. Es gibt weiterhin keinen aktuellen IOS-Mapping-, DMA-, Cache-, Pufferbesitz- oder RF-Nachweis. [Befund und Grenzen](docs/TLB-WRITER-3.360.md).

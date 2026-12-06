@@ -2,7 +2,7 @@
 
 Der Originalpfad fordert `P48+8` an; tatsächliches Füllen der acht Bytes am Ende bleibt unbewiesen. Ein Zwei-Byte-Prefix wird vor der Scatterentscheidung aus `Desc+0x24` oder ersatzweise `Desc+0x28` angefordert. Die 296-Byte-Copyroutine kopiert exakt angeforderte Quellbytes und füllt keinen Tail. Scatter-Fallback ändert die Quellgeometrie. Der Headerclamp auf `C` wird von Zielvorlauf und `u16(C-Hdesc)` mit ungekürztem `Hdesc` gefolgt; `Hdesc≤C` bleibt Voraussetzung. Das Unterlaufbeispiel ist kein Liveinput und kein Gerätefehler. [Befund](RX-COPY-TAIL-3.361.md), [kuratierter Beleg](../evidence/rx-copy-tail-contract-3.361.json).
 
-119 neue statische Prüfungen, 105 Instruktionsanker; Peer bestätigte 25 gezielte Prüfungen. Keine Hardware, CPU-Emulation, COM15, Builds oder alten Suiten. Kein gefüllter MPDU/FCS-, aktiver Mapping-, DMA-/Cache-, Besitz-, TX-Sperr- oder RF-Nachweis. Der veröffentlichte 3.360-Stand bleibt im bestehenden Draft-PR.
+119 neue statische Prüfungen, 105 Instruktionsanker; Peer bestätigte 25 gezielte Prüfungen. Keine Hardware, CPU-Emulation, COM15, Builds oder alten Suiten. Kein gefüllter MPDU/FCS-, aktiver Mapping-, DMA-/Cache-, Besitz-, TX-Sperr- oder RF-Nachweis. Stand3.361 ist im bestehenden offenen Draft-PR #1 enthalten; bestätigter Head `e1032a0aa4ae99473fc77b351691be33f2b2b404`. [Uploadbeleg](../evidence/github-publication-3.361.json).
 
 ## Vorheriger Stand: 3.360
 

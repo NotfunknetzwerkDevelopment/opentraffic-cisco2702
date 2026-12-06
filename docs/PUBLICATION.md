@@ -6,6 +6,8 @@ Repository `NotfunknetzwerkDevelopment/opentraffic-cisco2702` ist **öffentlich*
 
 Der statische TLB-Schreiberbefund 3.360 wurde anschließend im selben PR veröffentlicht: Commit/PR-Head `07696304d6c09fd78ca086362016107c2bd8742f`. Die direkte GitHub-Prüfung danach bestätigte PR offen/draft, nicht zusammengeführt, Repository öffentlich und `main` als Standardbranch. Der neue Befund ist eine Quellprüfung ohne Hardwarezugriff. [Uploadbeleg 3.360](../evidence/github-publication-3.360.json).
 
+Der RX-Kopierpfad-/Tail-Befund 3.361 wurde als nächster Fast-Forward übertragen. GitHub bestätigt Head `e1032a0aa4ae99473fc77b351691be33f2b2b404`; PR #1 ist weiterhin offen/draft und ungemergt, Repository öffentlich, Standardbranch `main`. [Uploadbeleg 3.361](../evidence/github-publication-3.361.json).
+
 ## Historischer Veröffentlichungsstand bis 4. Dezember 2026
 
 Das Repository [NotfunknetzwerkDevelopment/opentraffic-cisco2702](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702) ist privat. Die GitHub-Integration hat Sichtbarkeit, Schreibrecht und Standardbranch `main` am 25. November 2026 erneut bestätigt. Die Entwicklung liegt im offenen [Entwurfs-PR #1](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702/pull/1), Branch `codex/rx-pufferbesitz-3.265`.
