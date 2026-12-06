@@ -1,0 +1,221 @@
+{
+  "schema": "notfunk.independent-review.3.359",
+  "milestone": "3.359",
+  "created_utc": "2026-12-06T12:36:00.922Z",
+  "status": "PASS_FOR_LOCAL_OFFLINE_SOFTWARE_MILESTONE",
+  "primary_reviewer": "phy_source_peer",
+  "review_kind": "Eigene unabhängige Quell-, Daten-, Dekodier- und lesende Dokumentationsprüfung; ergänzende unabhängige Peerberichte gesondert zugeordnet.",
+  "reviewed_evidence": {
+    "path": "evidence/offline-cam-phy-3.359.json",
+    "bytes": 23499,
+    "sha256": "fa578e0c4c8e3ed8447504a3c07129d3c6fadbd0f5c4e5492d74bc0c68f95458"
+  },
+  "reviewed_public_artifacts": {
+    "index": "artifacts/offline/phy-3.359/artifact-index.json",
+    "sha256": "caa4afd2ae1ed2fe11ce066c4d9a72cbc9fae7d0172d42395d493d7a6e977f42",
+    "source_snapshots": 7,
+    "synthetic_data_and_manifest": 6,
+    "all13_source_copy_bytes_equal": true,
+    "hardware_IQ_included": false,
+    "Cisco_original_code_included": false,
+    "third_party_runtime_or_generated_hierarchy_included": false
+  },
+  "independent_work_by_primary_reviewer": {
+    "preservation_schema_and_selected_sources": {
+      "checks": 1281,
+      "schema_rows": 302,
+      "selected_source_files_rehashed": 5,
+      "public_immutable_files_rehashed": 15,
+      "full302_contents_rehashed_by_this_reviewer": false,
+      "report_sha256": "18326b49c615e921848518ea1d5f49d8c3ec08c7378f3a85d1893b0f283727bc"
+    },
+    "PHY_source_review": {
+      "checks": 20,
+      "new_sources": 4,
+      "pinned_existing_references": 3,
+      "Python_or_GR_executed_by_reviewer": false,
+      "report_sha256": "f45fe6d888b712db54fc6f89d72fd656bca099e44e12b8a483f780aa9a4afbc9"
+    },
+    "quantizer_source_and_numeric_review": {
+      "checks": 44,
+      "expected_rejects": 16,
+      "small_own_numeric_vectors_executed": true,
+      "report_sha256": "075236851ebea6eb5b2fdecbc0052cdb7622f0a0071223e0f7ef0c2c2723c821"
+    },
+    "actual_PHY_CS8_review": {
+      "checks": 18976,
+      "fresh_noexpected_Node_decodes": 2,
+      "expected_payload_supplied": false,
+      "payload_comparison_only_after_decode": true,
+      "CS8_components_individually_checked": 8922,
+      "reconstruction_bytes_independently_reproduced": 35688,
+      "zero_guard_samples": 1100,
+      "report_sha256": "a0dfb645cfeafb2c6a58fd9bf7277ce4beb93e3a9a0f8c1cf336c9514624e53d"
+    },
+    "collection_review": {
+      "checks": 127,
+      "files": 13,
+      "moved_pure_APIs_checked": true,
+      "CS8_and_reconstruction_byte_identical": true,
+      "snapshot_CLI_paths_portable": false,
+      "report_sha256": "715369a95adcd7d10a20fc94f8b40dbafbfb94811f615890c6982e8b0939c91a"
+    },
+    "repository_checker_source_and_observed_output_review": {
+      "checks": 19,
+      "checker_rerun_by_reviewer": false,
+      "observed_root_checks": 72,
+      "actual_root_output_bytes_rehashed": true,
+      "report_sha256": "5bf54e5005a8d28bfe9df819dd25f0042550a01e62d518966baa2788bdbc9826"
+    },
+    "final_evidence_and_documentation_review": {
+      "checks": 221,
+      "pinned_references_rehashed": 50,
+      "documentation_files": [
+        {
+          "path": "README.md",
+          "bytes": 26535,
+          "sha256": "ad27b658621317c1b1eea53b6f3a4566f1a63ec59078134717a4a1b89e340148"
+        },
+        {
+          "path": "docs/STATUS.md",
+          "bytes": 81939,
+          "sha256": "8689c671405176cc5ce08f28c3b0d3e26ccefe4350f7219021e993e75f1f2eb0"
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "bytes": 76697,
+          "sha256": "ad7da934f1918190b192e0b9446337ac3a03356254f93388a34efae0cad72f1c"
+        },
+        {
+          "path": "AGENTS.md",
+          "bytes": 68426,
+          "sha256": "753caaf569d456855ca6c817fedb79765830c1b0686abf67a7a7e7fa72f7a9fb"
+        },
+        {
+          "path": "docs/OFFLINE-CAM-PHY-3.359.md",
+          "bytes": 6844,
+          "sha256": "2e8e635a3c1dc49d0b915d97f6ca3ccff49be2c0c171a0ea729c0295f1d79090"
+        },
+        {
+          "path": "docs/PUBLICATION.md",
+          "bytes": 7333,
+          "sha256": "6bb148a9148a280f36665f9a650102c5d9fce68ef7bd21ffc36f03533b216e94"
+        }
+      ]
+    }
+  },
+  "other_independent_peer_reports": {
+    "packet_wire_FCS_provenance": {
+      "reviewer": "cam_packet_peer",
+      "checks": 63,
+      "expected_rejects": 11,
+      "author_builder_imported_or_executed": false,
+      "report_sha256": "9b2cfa224275e1f5d12f26addf383ead83f4f46cd5860acdd14f8534d6771e40"
+    },
+    "transport_source_preconditions": {
+      "reviewer": "cam_packet_peer",
+      "checks": 36,
+      "expected_rejects": 14,
+      "author_execute_called": false,
+      "own_C_WASM_calls": 0,
+      "report_sha256": "9c912136fde9610d6a100e2094af95237500891489efdc0066f91b9c6cfc8762"
+    },
+    "transport_observed_root_outputs": {
+      "reviewer": "cam_packet_peer",
+      "checks": 46,
+      "root_C_WASM_calls_observed": 1,
+      "own_C_WASM_calls": 0,
+      "report_sha256": "cc2bb5c9fb72fd7999579c4a5abc1f84cc1045e4065ac386def48ee55997ef6b"
+    }
+  },
+  "author_and_root_executions_distinguished_from_peer_reviews": {
+    "packet_author": {
+      "checks": 51,
+      "expected_rejects": 18
+    },
+    "quantizer_author": {
+      "checks": 65,
+      "expected_rejects": 43
+    },
+    "transport_preparation_author": {
+      "checks": 19,
+      "expected_rejects": 11
+    },
+    "root_python_preflight": {
+      "syntax_sources": 4,
+      "negative_cases": 7,
+      "DSP_imported": false
+    },
+    "root_GR_generation": {
+      "CF32_bytes": 35688,
+      "complex_samples": 4461,
+      "matched_GR_received_bytes_without_FCS": 104,
+      "independent_implementation_from_producer": false
+    },
+    "root_transport": {
+      "actual_C_WASM_calls": 1,
+      "completed_points": 1,
+      "NDJSON_bytes": 106
+    },
+    "root_repository_recheck": {
+      "checks": 72,
+      "decodes_without_expected_payload": 2,
+      "actual_C_WASM_calls": 1,
+      "GNU_Radio_regenerated": false
+    },
+    "no_combined_total_test_count_asserted": true
+  },
+  "confirmed_results": {
+    "PSDU_bytes": 108,
+    "PSDU_sha256": "f74b6bbd688ea91132862ef2d46055de7f5e89e0052ebb391d4107ab3de34bba",
+    "FCS_hex": "8b8ad7ae",
+    "FCS_wire": "aed78a8b",
+    "CS8_bytes": 8922,
+    "CF32_reconstruction_is_quantized_not_byte_equal_to_original": true,
+    "NDJSON_bytes": 106,
+    "NDJSON_sha256": "c9b99ab1441c496b0bda93715ea42e11cf7214ecd69ad5e557bc3859743b913b",
+    "simulation_policy_explicit": true
+  },
+  "corrected_documentation_findings": [
+    {
+      "finding": "AGENTS-Rekonstruktionsformulierung konnte Gleichheit zur ursprünglichenCF32-Datei nahelegen.",
+      "resolution": "Nun vollständig unabhängig geprüfte quantisierte Rekonstruktion."
+    },
+    {
+      "finding": "COM15-Zustandsformulierung konnte eine neue Portzustandsmessung nahelegen.",
+      "resolution": "Nun ausdrücklich: COM15 wurde in3.359 nicht geöffnet."
+    },
+    {
+      "finding": "Historische privateRepositoryaussage als aktuellerVorspann missverständlich.",
+      "resolution": "Aktueller öffentlicherStatus und historischerAbschnitt getrennt; neuerUpload ausgesetzt."
+    }
+  ],
+  "unresolved_findings": [],
+  "boundary_checks": {
+    "software_only": true,
+    "hardware_access_by_this_reviewer": false,
+    "Python_or_GNU_Radio_execution_by_this_reviewer": false,
+    "C_WASM_calls_by_this_reviewer": 0,
+    "physical_RF_or_sample_clock_measurement": false,
+    "real_Cisco_RX_or_live_DMA_cache_ownership_proved": false,
+    "RX_preserving_global_TXsafe_proved": false,
+    "CAM_service_or_sender_security_conformance_proved": false,
+    "actual_OpenTraffic_backend_delivery_proved": false,
+    "project_complete": false
+  },
+  "publication": {
+    "current_visibility_from_reviewed_root_metadata": "public",
+    "independent_remote_API_query_by_this_reviewer": false,
+    "new_upload_performed": false,
+    "public_upload_authorization_resolved": false,
+    "status": "LOCAL_REVIEW_COMPLETE_PUBLIC_UPLOAD_SCOPE_PENDING"
+  },
+  "limits": [
+    "Prüfzahlen bezeichnen unterschiedliche Quell-, Byte-, Ablehnungs- und Beobachtungsumfänge und werden nicht addiert.",
+    "AlleIQ stammen aus eigener synthetischerSoftware; keinCisco-/RF-/Träger-/Bandbreiten-/Taktmessnachweis.",
+    "NodeNachprüfung dekodiert/reproduziert vorhandeneDateien und verwendet vorhandenesC/WASM; sie bautGNU Radio unddessenBursts nicht neu.",
+    "Die bereits vor derPause abgeschlosseneCAM26-Codeckette wurde nicht erneut ausgeführt und ist keine vollständigeCA-Dienstkonformität.",
+    "PrivateRohkonsole/Konfiguration/Zugangsmittel undHardwareIQ sind weder geprüftesArtefakt noch Teil diesesReviewdokuments.",
+    "Trusted lokaleProjektdateien undQuellhashes sind keineSandbox oder Authentisierung gegen absichtlich gleichzeitig geänderteQuellen/Filesystem."
+  ]
+}

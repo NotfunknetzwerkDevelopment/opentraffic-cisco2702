@@ -2,7 +2,17 @@
 
 Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-Firmware für den Cisco AIR-CAP2702I-E-K9. Ein funktionsfähiger RF-Empfänger, die Nutzung von 5,9 GHz bei 10 MHz Kanalbreite und ein physischer Sampletakt sind noch nicht nachgewiesen.
 
-## Aktueller Fortsetzungsstand 3.358
+## Aktueller Fortsetzungsstand 3.359
+
+Nutzer hat die Pause ausdrücklich aufgehoben und Fortsetzung mit allen Agenten angefordert. Neue eigene synthetische108B-QoS/LLC/GNv1-SHB/BTP-B/CAM26/FCS-Komposition tatsächlich offline ausgeführt: GR4461Samples/35688CF32B und MatchedRX104B, unabhängigerNodeDecoder108B/FCS; CS8 mit8922B und vollständig unabhängig geprüfter quantisierterRekonstruktion ebenfalls unabhängig ohne erwartetePayload dekodiert. Actualpeer18976Checks. Neue echteNoexpected-Ausgabe durch unverändertenC/WASM-CLIpfad:1Ccall/1Punkt/106BexakteSimulations-NDJSON, keineBackendzustellung. NeuerNode-Nachprüfer72Checks und13eigeneQuell-/Daten-Snapshots unterartifacts/offline/phy-3.359. SnapshotCLIs/Pythonpfade sindhistorischgebunden; reineNodeAPIs werdenverwendet. Details docs/OFFLINE-CAM-PHY-3.359.md.
+
+302Pausendateien vollständigbytegleich;3.358Manifest8d4b9c77… inCommit8759ca3… mit15Immutable/4historischenDocs,60Checkpoints/256Exporte,.gitignore/.gitattributesunverändert. AlteQuellen/Fehler/Pausenstände erhalten. NeueprivatelokaleFortsetzung private/work/continuation-3.359.json.
+
+KeinHardwarezugriff in3.359;COM15/AP/HackRFnichtbenutzt. AktiverIOS-TLB/MAS7/Cache/DMA/Pufferbesitz/P48+8, vollständigeRX-erhaltendeTX-Sperre, geeigneteHF-Bedingungen, physischer5900MHz/10MHz-Empfang und echteOpenTraffic-Zustellung bleibenoffen. Hardwarefreigabengeltenweiter; keineexperimentellenRFwrites ohnedieseNachweise.
+
+FrischeGitHubprüfung6.Dezember meldetRepositoryöffentlich,main,PR1offen/draft. BestehendeUploadfreigabegiltnurfürprivatenDraft: keinneuerUploadbisgeklärterFreigabefüröffentlicheÜbertragung; keineSichtbarkeitsänderung/keinMerge/Force. Diese konkreteSichtbarkeitsänderungistkeineerneuteRoutinehardwarefrage. LokaleEntwicklung/Prüfung/Sicherungfortsetzen.
+
+## Früherer Fortsetzungsstand 3.358
 
 Neues eigenes CPU-Diagnoseimage9.344B/73CRC16-Blöcke tatsächlich auf dem AP ausgeführt: Frame51B mit Status0/0/230/FFFFF8EE/0, gesperrter realer Defaultadapter−1810 und Monitorrückkehr. Kein aktiver PCI-/DMA-/Radio-/ARM-Code, kein realer Radio-BootROM-Transfer. Modell230 einmal im vollständigen neuen Bootlauf; unabhängiger Neubau ELF/Payload/MZIP bytegleich. Source/Build/Evidence und Grenzen: docs/NATIVE-CORE-RX-3.358.md.
 

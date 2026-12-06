@@ -1,5 +1,11 @@
 # GitHub-Veröffentlichung
 
+## Aktuelle Sichtbarkeitsprüfung vom 6. Dezember 2026
+
+Die GitHub-Integration meldet `NotfunknetzwerkDevelopment/opentraffic-cisco2702` jetzt als **öffentlich**, Standardbranch `main`. [PR #1](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702/pull/1) ist weiterhin offen und ein Entwurf; sein Head bleibt `e93703f8d4ac9cb40e7a307f30a62f365d7fe17c`. Die bisherige Uploadfreigabe bezieht sich auf den privaten Entwurfs-PR. Stand3.359 wird zunächst lokal geprüft und gesichert; vor einer öffentlichen Übertragung ist der Freigabeumfang zu klären. Keine Remote- oder Sichtbarkeitsänderung wurde durch den Agenten vorgenommen. Eigene synthetische Testdaten bleiben ausdrücklich von privater Rohkonsole, Konfigurationen, Zugangsmitteln, Hardware-IQ und Cisco-Originalen getrennt.
+
+## Historischer Veröffentlichungsstand bis 4. Dezember 2026
+
 Das Repository [NotfunknetzwerkDevelopment/opentraffic-cisco2702](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702) ist privat. Die GitHub-Integration hat Sichtbarkeit, Schreibrecht und Standardbranch `main` am 25. November 2026 erneut bestätigt. Die Entwicklung liegt im offenen [Entwurfs-PR #1](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702/pull/1), Branch `codex/rx-pufferbesitz-3.265`.
 
 ## Bestätigter Gesamtstand 3.272

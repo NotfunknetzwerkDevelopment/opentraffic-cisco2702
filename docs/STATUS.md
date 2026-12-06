@@ -1,3 +1,13 @@
+# Offline-CAM/PHY/CS8 und lokale OpenTraffic-Komposition 3.359
+
+Das neue synthetische108B-Paket durchläuft tatsächlich GNU Radio (4461Samples/35688CF32B), getrenntenGR-RX (104BohneFCS), unabhängigeNode-Dekodierung und8922B-CS8. Beide frischen unabhängigenDekodierungen ohne vorgegebenePayload ergeben identische108B einschließlich gültigerFCS. Anschließend erzeugen die tatsächlich dekodiertenBytes überPCAPNG und unverändertesC/WASM exakt einen simulierten106B-NDJSON-Punkt. Öffentliche eigeneQuell-/Daten-Snapshots und ein neuerNode-Checker sind lokal vorhanden; ersterNachprüflauf72Prüfungen. [Nachprüfung und Grenzen](OFFLINE-CAM-PHY-3.359.md).
+
+Unabhängige Prüfungen: Paket63/11Abweisungen, PHY-/CS8-Actual18976Checks, Transport36/14Quellkontrollen und46Actualchecks. Autorprüfungen und unabhängigeReviews bleiben getrennt. KeineAP-/HackRF-/COM15-Nutzung, keineRF-Aussendung. Vollständiger nativerRX-/DMA-/Cache-/Puffervertrag, RX-erhaltendeTX-Sperre, geeigneterHF-Aufbau, physischer5900MHz/10MHz-Empfang und echteOpenTraffic-Zustellung bleiben offen.
+
+302Pausendateien vollständig neu gehasht und unverändert;60Checkpoints/256Exporte erhalten. GitHubmeldet am6.Dezember aktuellöffentlich/main/PR1draft. NeueÜbertragung bleibt bis zur Klärung der bisherigenprivatenUploadfreigabe ausgesetzt; keineRemote-/Sichtbarkeitsänderung durchAgenten. [Kuratierter Softwarebeleg](../evidence/offline-cam-phy-3.359.json).
+
+Nachfolgende Abschnitte beschreiben frühere Stände.
+
 # Native CPU-Diagnose, vollständige Recovery und RX-Metadaten3.358
 
 Neues eigenes Diagnoseimage auf dem AP bestanden:9.344Byte,73CRC16-XMODEM-Blöcke,51-Byte-Frame mit Status0/0/230/FFFFF8EE/0 und frische Monitorrückkehr. Der tatsächlich gelinkte Defaultadapter bleibt bei−1810 gesperrt. Kein aktiver PCI-/Radio-/DMA-/ARM-Pfad wurde gestartet. Das vollständige neue Bootmodell und der unabhängige bytegleiche Neubau sind getrennte Softwarebelege. [Quellen, Image, Nachbau und Recovery](NATIVE-CORE-RX-3.358.md).

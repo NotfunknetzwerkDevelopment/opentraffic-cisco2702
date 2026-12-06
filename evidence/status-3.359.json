@@ -1,0 +1,60 @@
+{
+  "schema": "notfunk.status.3.359",
+  "created_utc": "2026-12-06T12:36:29.575Z",
+  "milestone": "3.359",
+  "scope": "Eigene synthetische CAM/OfflinePHY/CS8 und lokaler C/WASM-OpenTraffic-Punkt",
+  "software_chain_pass": true,
+  "repository_check": {
+    "checks": 72,
+    "report": {
+      "path": "build/offline-cam-phy-3.359/root-a/report.json",
+      "bytes": 8471,
+      "sha256": "646ae13d71925f3d1baa076172349942c3add822cff61cb8a2c16c24c951c1ba"
+    },
+    "source": {
+      "path": "src/analysis/check_offline_cam_phy_3_359.mjs",
+      "bytes": 6776,
+      "sha256": "d89e253c6f622cf96972727c74959872811f0d64075c23c9920af98e83463408"
+    }
+  },
+  "curated_evidence": {
+    "path": "evidence/offline-cam-phy-3.359.json",
+    "bytes": 23499,
+    "sha256": "fa578e0c4c8e3ed8447504a3c07129d3c6fadbd0f5c4e5492d74bc0c68f95458"
+  },
+  "independent_review": {
+    "path": "evidence/independent-review-3.359.json",
+    "bytes": 8752,
+    "sha256": "6e4d253cc4b7a89219a62dd7ebf9ef6cb4a7b1bcfbad08ac5cfb942d06fd1259"
+  },
+  "preservation": {
+    "path": "evidence/preservation-3.359.json",
+    "bytes": 3145,
+    "sha256": "eb2b777efde1e7e0f9937433a74be58448b5b2625c62d7235b2fc4939536318d"
+  },
+  "hardware_access": false,
+  "RF_transmitted": false,
+  "physical_sample_clock_measured": false,
+  "functioning_Cisco_ITS_G5_receiver": false,
+  "actual_OpenTraffic_delivery": false,
+  "open_contracts": [
+    "Native RX/MPDU lifetime and populated spans including P48+8/FCS",
+    "Active IOS mapping/MAS7/cache/DMA",
+    "Complete RX-preserving TX suppression",
+    "Suitable confirmed RF setup",
+    "Calibrated5900MHz/10MHz physical reception",
+    "Real backend delivery"
+  ],
+  "GitHub": {
+    "visibility": "public",
+    "default_branch": "main",
+    "PR": 1,
+    "draft": true,
+    "new_upload": false,
+    "public_upload_scope_confirmation_pending": true
+  },
+  "previous_checkpoint_count": 60,
+  "previous_export_count": 256,
+  "development_paused": false,
+  "project_complete": false
+}
