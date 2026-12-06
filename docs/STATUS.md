@@ -1,10 +1,16 @@
-# Offline-CAM/PHY/CS8 und lokale OpenTraffic-Komposition 3.359
+# Statische IOS-TLB-Schreiberprüfung 3.360
+
+416 Originalbytes und104Instruktionsanker des Writers FILE005404CC–0054066B sind gebunden. Die getrennten Selectorpfade schreiben MAS0–MAS3; F-Bits4–7 werden nur in Scratchwerten abgelegt, MAS7 wird nicht geschrieben/wiederhergestellt. Ein korrigierter direkter Scan für relative FILE- und absolute VA-Sprungziele findet in der festgelegten aligned-IText-Suche null Referenzen; Pointerliteral- und begrenzte LIS-Paar-Suchen ebenfalls null. Das ist keine universelle Unerreichbarkeit. Der Nullpfad geht in Diagnosecallees und zurück in die Deskriptorbehandlung, kein sicherer lokaler Reject. [Befund, Korrekturhistorie und Grenzen](TLB-WRITER-3.360.md), [kuratierter Beleg](../evidence/tlb-writer-contract-3.360.json).
+
+Keine CPU-Ausführung, Hardware, COM15, Builds oder alten Suiten. Aktuelle IOS-TLB-Zuordnung, MAS7, RAM-/Busabbildung, Cache/DMA, Pufferbesitz und RX-erhaltende TX-Unterdrückung bleiben offen. Der GitHub-Upload 3.359 in den bestehenden offenen Draft-PR ist separat bestätigt: [Veröffentlichungsstand](PUBLICATION.md).
+
+## Vorheriger Stand: 3.359
 
 Das neue synthetische108B-Paket durchläuft tatsächlich GNU Radio (4461Samples/35688CF32B), getrenntenGR-RX (104BohneFCS), unabhängigeNode-Dekodierung und8922B-CS8. Beide frischen unabhängigenDekodierungen ohne vorgegebenePayload ergeben identische108B einschließlich gültigerFCS. Anschließend erzeugen die tatsächlich dekodiertenBytes überPCAPNG und unverändertesC/WASM exakt einen simulierten106B-NDJSON-Punkt. Öffentliche eigeneQuell-/Daten-Snapshots und ein neuerNode-Checker sind lokal vorhanden; ersterNachprüflauf72Prüfungen. [Nachprüfung und Grenzen](OFFLINE-CAM-PHY-3.359.md).
 
 Unabhängige Prüfungen: Paket63/11Abweisungen, PHY-/CS8-Actual18976Checks, Transport36/14Quellkontrollen und46Actualchecks. Autorprüfungen und unabhängigeReviews bleiben getrennt. KeineAP-/HackRF-/COM15-Nutzung, keineRF-Aussendung. Vollständiger nativerRX-/DMA-/Cache-/Puffervertrag, RX-erhaltendeTX-Sperre, geeigneterHF-Aufbau, physischer5900MHz/10MHz-Empfang und echteOpenTraffic-Zustellung bleiben offen.
 
-302Pausendateien vollständig neu gehasht und unverändert;60Checkpoints/256Exporte erhalten. GitHubmeldet am6.Dezember aktuellöffentlich/main/PR1draft. NeueÜbertragung bleibt bis zur Klärung der bisherigenprivatenUploadfreigabe ausgesetzt; keineRemote-/Sichtbarkeitsänderung durchAgenten. [Kuratierter Softwarebeleg](../evidence/offline-cam-phy-3.359.json).
+302Pausendateien vollständig neu gehasht und unverändert;60Checkpoints/256Exporte erhalten. Nach ausdrücklicher Freigabe wurde Stand3.359 in den bestehenden PR1 übertragen. GitHub bestätigt Head c8219b75a1571c71fa310e9b030bffffae97700a; PR weiterhin offen/draft, Repository öffentlich, main unverändert. Fast-Forward, kein Merge/Force-Push und keine Sichtbarkeitsänderung. [Veröffentlichungsstand](PUBLICATION.md), [kuratierter Softwarebeleg](../evidence/offline-cam-phy-3.359.json).
 
 Nachfolgende Abschnitte beschreiben frühere Stände.
 

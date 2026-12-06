@@ -2,7 +2,13 @@
 
 Dieses Repository dokumentiert die Entwicklung eigener, experimenteller Notfunk-Firmware für den Cisco AIR-CAP2702I-E-K9. Ein funktionsfähiger RF-Empfänger, die Nutzung von 5,9 GHz bei 10 MHz Kanalbreite und ein physischer Sampletakt sind noch nicht nachgewiesen.
 
-## Aktueller Fortsetzungsstand 3.359
+## Aktueller Fortsetzungsstand 3.360
+
+Neue eng begrenzte statische Original-IOS-Prüfung `private/work/ios-tlb-writer-3.360/tlb-writer-contract-v2.3.360.json`: FILE005404CC..0054066B,416B/104Instruktionsanker. MAS0..MAS3-Operanden zweier Selectorpfade gebunden, keinMAS7-Zugriff; F-Bits4..7 nurScratch. Korrigierte Suche trennt AA=0 FILE- von AA=1 VA-Zielen; direkter Branchscan aligned-IText, Pointerliteral- und LIS+ADDI/ORI-Suche ergeben je0 Treffer, keine universelle Unerreichbarkeit. Erstbericht+Fehlerkorrektur bleiben erhalten; Peer:23Korrekturchecks,113Pins/Anker,224Maskenvergleiche/128F-Werte. STWU-Backchain@newSP+0 aufgenommen. Nullpfad führt Diagnosecallees aus und springt zurück, kein sicherer Nullreject. KeinCPU-/Hardwarelauf, keineBuilds/altenSuiten/COM15. AktiveIOS-Zuordnung/MAS7/physRAM/Cache/DMA/Besitz offen. Öffentliche Zusammenfassung: docs/TLB-WRITER-3.360.md und evidence/tlb-writer-contract-3.360.json.
+
+3.359 nach ausdrücklicher Freigabe in bestehendem öffentlichen Draft-PR1 hochgeladen; Head c8219b75a1571c71fa310e9b030bffffae97700a, offen/draft, main unverändert; Fast-Forward, keinMerge/Force/Sichtbarkeitswechsel. Nachweis docs/PUBLICATION.md, evidence/github-publication-3.359.json.
+
+## Früherer Fortsetzungsstand 3.359
 
 Nutzer hat die Pause ausdrücklich aufgehoben und Fortsetzung mit allen Agenten angefordert. Neue eigene synthetische108B-QoS/LLC/GNv1-SHB/BTP-B/CAM26/FCS-Komposition tatsächlich offline ausgeführt: GR4461Samples/35688CF32B und MatchedRX104B, unabhängigerNodeDecoder108B/FCS; CS8 mit8922B und vollständig unabhängig geprüfter quantisierterRekonstruktion ebenfalls unabhängig ohne erwartetePayload dekodiert. Actualpeer18976Checks. Neue echteNoexpected-Ausgabe durch unverändertenC/WASM-CLIpfad:1Ccall/1Punkt/106BexakteSimulations-NDJSON, keineBackendzustellung. NeuerNode-Nachprüfer72Checks und13eigeneQuell-/Daten-Snapshots unterartifacts/offline/phy-3.359. SnapshotCLIs/Pythonpfade sindhistorischgebunden; reineNodeAPIs werdenverwendet. Details docs/OFFLINE-CAM-PHY-3.359.md.
 
@@ -10,7 +16,7 @@ Nutzer hat die Pause ausdrücklich aufgehoben und Fortsetzung mit allen Agenten 
 
 KeinHardwarezugriff in3.359;COM15/AP/HackRFnichtbenutzt. AktiverIOS-TLB/MAS7/Cache/DMA/Pufferbesitz/P48+8, vollständigeRX-erhaltendeTX-Sperre, geeigneteHF-Bedingungen, physischer5900MHz/10MHz-Empfang und echteOpenTraffic-Zustellung bleibenoffen. Hardwarefreigabengeltenweiter; keineexperimentellenRFwrites ohnedieseNachweise.
 
-FrischeGitHubprüfung6.Dezember meldetRepositoryöffentlich,main,PR1offen/draft. BestehendeUploadfreigabegiltnurfürprivatenDraft: keinneuerUploadbisgeklärterFreigabefüröffentlicheÜbertragung; keineSichtbarkeitsänderung/keinMerge/Force. Diese konkreteSichtbarkeitsänderungistkeineerneuteRoutinehardwarefrage. LokaleEntwicklung/Prüfung/Sicherungfortsetzen.
+ZumdamaligenPausenzeitpunkt: Repositoryöffentlich/main/PR1offen/draft;Uploadfreigabe fürdiesenöffentlichen Standnoch nicht geklärt. FortsetzungundspätererUploadnachausdrücklicherFreigabe sindimNachtrag3.360beschrieben.
 
 ## Früherer Fortsetzungsstand 3.358
 

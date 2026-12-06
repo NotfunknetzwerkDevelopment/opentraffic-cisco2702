@@ -1,0 +1,34 @@
+{
+  "schema": "notfunk.github-publication.3.359",
+  "observed_utc_date": "2026-12-06",
+  "repository": {
+    "full_name": "NotfunknetzwerkDevelopment/opentraffic-cisco2702",
+    "visibility": "public",
+    "default_branch": "main"
+  },
+  "pull_request": {
+    "number": 1,
+    "url": "https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702/pull/1",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "head_branch": "codex/rx-pufferbesitz-3.265",
+    "head_sha": "c8219b75a1571c71fa310e9b030bffffae97700a",
+    "base_branch": "main"
+  },
+  "upload": {
+    "user_authorized": true,
+    "method": "fast-forward",
+    "previous_head": "e93703f8d4ac9cb40e7a307f30a62f365d7fe17c",
+    "force_push": false,
+    "merge_performed": false,
+    "visibility_changed": false,
+    "milestone_manifest_sha256": "ce6595402b189614cafbead6e402cbafce91b63385544a1d55736cfa3e326109"
+  },
+  "scope": {
+    "public_synthetic_software_artifacts_only": true,
+    "hardware_or_console_access": false,
+    "original_firmware_or_private_access_material": false
+  },
+  "source": "GitHub connector live repository and PR metadata; local Git fast-forward history"
+}

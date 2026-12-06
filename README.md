@@ -3,13 +3,19 @@
 Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 als Plattform für einen passiven OpenTraffic-Empfänger nutzen lässt. Entwicklungsziel ist der Empfang bei 5,9 GHz und 10 MHz Kanalbreite.
 **Eine funktionsfähige OpenTraffic-Portierung beziehungsweise ein einsatzfähiger Funkempfänger ist noch nicht vorhanden.**
 
-## Aktuelle Weiterentwicklung: 3.359
+## Aktuelle Weiterentwicklung: 3.360
+
+Eine begrenzte statische Prüfung des originalen IOS-TLB-Schreibers bindet 416 Originalbytes und 104 Instruktionsanker. Die MAS0–MAS3-Operanden für beide lokalen Selectorpfade sind hergeleitet; MAS7 wird nicht geschrieben oder wiederhergestellt. Der korrigierte direkte Referenzscan findet im festgelegten ausgerichteten Quellbereich keinen Aufruf. Indirekte, ausgelagerte oder erzeugte Aufrufe bleiben möglich. Es gibt weiterhin keinen aktuellen IOS-Mapping-, DMA-, Cache-, Pufferbesitz- oder RF-Nachweis. [Befund und Grenzen](docs/TLB-WRITER-3.360.md).
+
+Der vorherige Offline-CAM/PHY-Stand 3.359 ist nach ausdrücklicher Freigabe im offenen Entwurfs-PR #1 enthalten. [Veröffentlichungsstand](docs/PUBLICATION.md).
+
+## Vorheriger Stand: 3.359
 
 Die neue eigene Offline-Komposition verarbeitet ein synthetisches 108-Byte-CAM-Paket durch GNU Radio, einen getrennten GR-Empfänger, einen unabhängigen Node-Decoder und CS8. Beide unabhängigen Dekodierungen liefern identische Paketbytes mit gültiger FCS. Die tatsächlich dekodierten Bytes erzeugen über den unveränderten lokalen C/WASM-Pfad exakt einen vorgegebenen simulierten OpenTraffic-Punkt. Die mitgelieferten eigenen Quellen und Software-IQ lassen sich mit einem Node-Aufruf nachprüfen; der erste Lauf besteht 72 Prüfungen. [Nachprüfung, Belege und Grenzen](docs/OFFLINE-CAM-PHY-3.359.md).
 
 Das ist ein Softwaretest. Ein nachweislich empfangender Cisco-ITS-G5-Empfänger, vollständige RX-erhaltende TX-Sperre, physischer 5900-MHz-/10-MHz-Empfang und tatsächliche OpenTraffic-Zustellung bleiben offen. AP und HackRF wurden für diesen Stand nicht verwendet. Alle 302 gespeicherten Pausendateien sowie 60 Checkpoints und 256 Exporte sind erhalten.
 
-Die frische GitHub-Prüfung meldet das Repository jetzt als öffentlich. Der neue Stand bleibt bis zur Klärung der bisherigen privaten Uploadfreigabe lokal. [Veröffentlichungsstand](docs/PUBLICATION.md).
+Stand 3.359 wurde nach ausdrücklicher Freigabe in den bestehenden offenen Entwurfs-PR #1 hochgeladen; der bestätigte Head ist `c8219b75a1571c71fa310e9b030bffffae97700a`. Das Repository bleibt öffentlich, `main` unverändert, der PR ungemergt. [Veröffentlichungsstand](docs/PUBLICATION.md).
 
 ## Vorheriger Stand: 3.358
 
