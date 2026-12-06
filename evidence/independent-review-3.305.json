@@ -1,0 +1,90 @@
+{
+  "work_milestone": "3.305",
+  "created_utc": "2026-11-25T18:21:44.649Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Neue RSB-Unterklasse, begrenztes Originalmodell, zusätzliche statische Dispatcherbindung, Erhaltung und aktuelle Dokumentation. Keine Vollprüfung der historischen Firmware.",
+  "hardware_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/a32_controls_3_304.mjs": "e8f03c164445a4660e28ebc2581847833e50e39bfe909cba91668807d309ca67",
+    "src/analysis/a32_rsb_3_305.mjs": "8bc35e28ebc358fc4b07f0fddcf10cbbf22d7cd786b0fca33a3071136adf920e",
+    "src/analysis/a32_rsb_controls_3_305.mjs": "84cc910e257875f9036fe386d559542451277849162396d671baf8154aa45821",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "src/analysis/check_arm_completion_3_305.mjs": "b9136156f8be6be382683e323fda88192e2f81a306bceb0ef6a5bad816973ebe",
+    "src/analysis/verify_preservation_3_305.mjs": "f7a200e05e822a243b1dcceba878d9e2e4a1a26fb1d2bf2c5a7755300b9ae261",
+    "AGENTS.md": "a7ee0c0d0f082b4b2864a16bfe5de8f8b6c0546039992e02e5df07566507dd8d",
+    "README.md": "c49e3775b6e0cf3f40a56a8357707b8874b6197720c5146106d2b4955f39dbdb",
+    "docs/STATUS.md": "9c9ded5b51f405a3735c5dbb8423675479a96c7d158c1612a6ab2f86b5a37eb8",
+    "docs/PROGRESS.md": "34aebf0f2f7da56607438e9e045b77f206d3ef29907479a929a9bc7548ca877d",
+    "docs/ARM-COMPLETION.md": "abe39a02cb7b70c36c33715f8053bca1b46339d9f8191363bed8be72de6c5f9e"
+  },
+  "reports": {
+    "evidence/ARM-completion-model-3.305.json": "ce6680f5c70acdd7445facd0f4a4b260283adde738e5172c615bb0611462b144"
+  },
+  "independent_read_only_repeats": {
+    "mode_cases": 120,
+    "request_cases": 54,
+    "injected_completion_cases": 24,
+    "dataflow_assertions": 1198,
+    "control_cases": 502,
+    "control_assertions": 975,
+    "total_assertions": 2173,
+    "original_model_steps": 6660
+  },
+  "additional_QA_checks": {
+    "non_RSB_delegation_equivalence_steps": 7,
+    "scope": "MOVW/T, ADD, STR/LDR, CMP und BX mit identischen Registern, Flags, PC, Schritten, Speicher und Trace."
+  },
+  "separate_ARM_specialist": {
+    "agent": "/root/marvell_rf",
+    "read_only_repeat_passed": true,
+    "scope": "CB1C, Request/Completion, RSB und Statuskodierung; getrennt injizierte Szenarien bleiben explizit.",
+    "review_finding_resolved": "Statusbits passend zu Index und Queue 4 kodiert."
+  },
+  "separate_PPC_IOS_specialist": {
+    "agent": "/root/ppc_ios",
+    "read_only_repeat_passed": true,
+    "additional_B_dispatch_cases": 9,
+    "scope": "B-Callback/Argument unter unveränderter Basisengine, MMIO-Grenze 1A1CC und unbetretenes Submit-DSB. Nextload 1A1E0 nur statisch."
+  },
+  "lifetime_review": {
+    "agent": "/root/rx_lifetime",
+    "read_only_repeat_passed": true,
+    "scope": "Synthetische Helper-/Ringaliase, Wrapgrenze vor Bereinigung und begrenzte MMIO-Präfixe."
+  },
+  "integration_review": {
+    "agent": "/root/its_opentraffic",
+    "independent_report_rows_checked": 120,
+    "report_row_mismatches": 0,
+    "scope": "Null-/Nichtnullgate, Markerretention, numerische Frame-/A-Längen, Callback-Sentinel nur vor 18BB8 und statischer Alternativpfad."
+  },
+  "independent_preservation": {
+    "base_3_300": 256,
+    "work_3_301_current_immutable": 22,
+    "work_3_302_current_immutable": 27,
+    "work_3_303_current_immutable": 15,
+    "work_3_304_current_immutable": 14,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "source_review_findings": [
+    {
+      "finding": "Kohärente Statuskodierung für den übersprungenen Decoder ergänzen.",
+      "resolved": true
+    },
+    {
+      "finding": "Zusätzlichen dokumentierten Dispatcher als Originalbereich binden; Store 0 ohne Registersemantik beschreiben.",
+      "resolved": true
+    }
+  ],
+  "open_concrete_findings": [],
+  "correction_evidence": "evidence/model-corrections-3.305.json",
+  "limits": [
+    "Nur synthetische RAM-/Registervorgaben hinter unbekannten Helfern und MMIO-Grenzen; kein durchgängiger Firmwarelauf.",
+    "Completionstatus und aktiver Request sind unabhängig injiziert. Die Herkunft und echte Ankunft werden nicht bewiesen.",
+    "Aliasfälle sind abstrakte Gegenbeispiele; keine Livealiasmessung oder Quellenstabilität.",
+    "Kein vollständiger ARM-Emulator oder IRQ-/MMU-/Cache-/DMA-/RF-/Zeitmodell; keine C- oder Hardwaretests neu ausgeführt."
+  ]
+}

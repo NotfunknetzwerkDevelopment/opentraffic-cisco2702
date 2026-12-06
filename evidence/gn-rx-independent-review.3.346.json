@@ -1,0 +1,235 @@
+{
+  "ok": true,
+  "work_milestone": "3.346",
+  "component": "independent GN observation C/ELF semantics, memory and public chain review",
+  "created_utc": "2026-12-02T19:44:05.565Z",
+  "reviewer": "/root/model_test_review",
+  "bindings": [
+    {
+      "path": "src/its/notfunk_gn_shb_rx.c",
+      "bytes": 2729,
+      "sha256": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b"
+    },
+    {
+      "path": "src/its/notfunk_gn_shb_rx.h",
+      "bytes": 2545,
+      "sha256": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0"
+    },
+    {
+      "path": "src/analysis/run_gn_shb_rx_3_346.mjs",
+      "bytes": 14363,
+      "sha256": "1a64beeea61d6d04919bb6419e9872762a588a56d7e032544dc6f77c959ab02d"
+    },
+    {
+      "path": "evidence/gn-shb-rx-boundary-final.3.346.json",
+      "bytes": 75988,
+      "sha256": "02250ead7b08b9bf950d0e11445a66449ced90eac91fb6c7d44c98e2c19a5acc"
+    },
+    {
+      "path": "build/gn-shb-rx-3.346/attempt-b/gn-rx-production.elf",
+      "bytes": 66776,
+      "sha256": "43a5dd8dec7357e7febfdb4bd492a025a56d15ad6fcdfb07f57712c9de8400a4"
+    },
+    {
+      "path": "build/gn-shb-rx-3.346/attempt-b/unit-0.o",
+      "bytes": 1516,
+      "sha256": "f98d1ed4bda93b89e0b09c8cd40dd93b0a50bc8f9a81d6960f5a24f94797e61a"
+    },
+    {
+      "path": "build/gn-shb-rx-3.346/attempt-b/gn-rx-production.windows.o",
+      "bytes": 14692,
+      "sha256": "86925e2b05f272aa0d616e2399d10b142762468ff84c3100f4719dad99dc9ad6"
+    },
+    {
+      "path": "src/analysis/check_gn_rx_public_3_346.mjs",
+      "bytes": 9303,
+      "sha256": "d4e48aaed3271f5a710ee4897362b1e24f80b8a73445ede963f7dfe253569fe4"
+    },
+    {
+      "path": "evidence/gn-rx-public-final.3.346.json",
+      "bytes": 23373,
+      "sha256": "81978cd8dfdc00e1f5e7185c0ed62c3b3e0797d5fa447a67ff705e2dbee641f8"
+    },
+    {
+      "path": "evidence/gn-rx-public-independent.3.346.json",
+      "bytes": 23373,
+      "sha256": "8fc7a65df6e79482e4529fca67580189eb892bf589cccb04b3552902cf7a409f"
+    },
+    {
+      "path": "private/work/gn-rx-qa-3.346/independent_norm_calls.mjs",
+      "bytes": 7453,
+      "sha256": "e8c9b6320b5f4daf7a608c91aaaecd7c8e6d074bd844bd8a6ad3c0b846c10c7a"
+    },
+    {
+      "path": "private/work/gn-rx-qa-3.346/norm-calls-final.json",
+      "bytes": 76179,
+      "sha256": "41ad20712f45373fe8a12cb129f84ac8620cd1aa80d392a51002000544758e5e"
+    }
+  ],
+  "binding_checks": 42,
+  "independent_production_oracles": {
+    "cases": 13,
+    "assertions": 161,
+    "PPC_model_steps": 1476,
+    "case_names": [
+      {
+        "id": "Q346-01",
+        "name": "sender-default-hop-fields",
+        "status": 0,
+        "steps": 161
+      },
+      {
+        "id": "Q346-02",
+        "name": "observed-1-10",
+        "status": 0,
+        "steps": 161
+      },
+      {
+        "id": "Q346-03",
+        "name": "zero-hop-observation",
+        "status": 0,
+        "steps": 161
+      },
+      {
+        "id": "Q346-04",
+        "name": "MHL-less-than-RHL",
+        "status": -306,
+        "steps": 87
+      },
+      {
+        "id": "Q346-05",
+        "name": "basic-any-plus-nondefault-hops",
+        "status": 0,
+        "steps": 161
+      },
+      {
+        "id": "Q346-06",
+        "name": "version-before-security",
+        "status": -302,
+        "steps": 52
+      },
+      {
+        "id": "Q346-07",
+        "name": "secured-v1-unhandled",
+        "status": -303,
+        "steps": 56
+      },
+      {
+        "id": "Q346-08",
+        "name": "common-any-is-not-BTP",
+        "status": -304,
+        "steps": 82
+      },
+      {
+        "id": "Q346-09",
+        "name": "BTP-only-empty-application",
+        "status": 0,
+        "steps": 161
+      },
+      {
+        "id": "Q346-10",
+        "name": "three-BTP-bytes-truncated",
+        "status": -301,
+        "steps": 99
+      },
+      {
+        "id": "Q346-11",
+        "name": "exact-payload-length-required",
+        "status": -307,
+        "steps": 96
+      },
+      {
+        "id": "Q346-12",
+        "name": "alias-in-output-capacity-tail",
+        "status": -308,
+        "steps": 37
+      },
+      {
+        "id": "Q346-13",
+        "name": "unsigned-hop255-and-BTP-A",
+        "status": 0,
+        "steps": 162
+      }
+    ],
+    "verified": [
+      "Alle17BE-Worte und exakt17sequenzielle4B-Stores bei Erfolg; ganzer Outcapacitytail und Guards erhalten.",
+      "Bei allen Fehlern kein Outputstore und ganze Ausgabe einschliesslich Tail unveraendert; Tailalias vor Inputreads abgewehrt.",
+      "Ganze Input-/Code-/anderenRO-Regionen unveraendert; nur bekannte Stack-/Linkage- oder Ergebnisstores.",
+      "Exakte Inputread-Offsetmengen: Erfolg nur0..11 und36..43, kein LPV12..35 oder Anwendungsbody ab44. Alle Inputloads1Byte.",
+      "RHL/MHL-Paare1/1,1/10,0/0,2/1 und255/255; roheWerte und Beobachtungsbits exakt.",
+      "BasicNH0 unabhaengig vom CommonNH; CommonANY0 bleibt unsupported. VERSION vor SECURED; Version1/NH2 SECURED.",
+      "PL exakt40+Payload, BTP4 ab40 und App ab44. PL4 erlaubt leereApp, PL3 ist truncated; BTP-A/B-Mappings unabhaengig geprueft.",
+      "invokeOwn prueft echten Ruecklauf, SP/r2/r13..31/CR2..4 und keine ungeraden Modellzugriffe."
+    ]
+  },
+  "corpus_reproduction": {
+    "assertions": 319,
+    "GN_C_calls": 47,
+    "GN_status_counts": {
+      "0": 10,
+      "-302": 37
+    },
+    "actual_GN_to_PDU_C_calls": 10,
+    "GN_model_steps": 3574,
+    "PDU_model_steps": 520,
+    "entire_report_exact": true,
+    "excluded_fields": [
+      "created_utc"
+    ],
+    "report_output_filename_is_not_embedded": true,
+    "normalized_report_sha256": "533fa70a58df8b8bbb913be3e08497c22d6e40953776af3b2df41844e36a5d9e",
+    "private_capture_bindings": [
+      {
+        "path": "private/reference/its-corpus-3.339/attempt-a/etsi-its-cam-unsecured.pcapng",
+        "bytes": 1712,
+        "sha256": "c57b36aac903af20642ba78bb26f3753b553d793f3e67baf777405176efac6c6"
+      },
+      {
+        "path": "private/reference/its-corpus-3.339/attempt-a/etsi-its-cam-secured.pcapng",
+        "bytes": 13368,
+        "sha256": "42a1401f6f90ce7eff7ba11c62cc2aa444f914f91e8c9d2d01c53e416dc4d116"
+      }
+    ],
+    "GN_header_bytes_changed": false,
+    "GN_success_output_supplies_application_span": true,
+    "PDU_call_uses_actual_unchanged_input_span": true,
+    "PDU_profile_explicit": "cdd-1.3.1-uper",
+    "PDU_station_output_word_read_by_host": false,
+    "PDU_body_decoded": false
+  },
+  "provenance_and_privacy": [
+    "Neuer ELF-Hash und66776B sowie Entry40000000 direkt geprueft; Produktionsartefakt ohne Testsymbols/unresolvedSymbols/RW-Abschnitte.",
+    "Buildquelle/Test/Runnerpins und alle vier neuen Buildartefakte geprueft; bestehende GN-/PDU-/Host-/Enginedateien gegen alte Belege erhalten.",
+    "Loader bindet genau zwei feste private oeffentliche Referenzen; Ethernetoffset14 bleibt erhalten, keineFCSentfernung/80211Erfindung.",
+    "GN-Offset/Laenge kommen aus echten privaten Containerspannen, C-Ergebnis bestimmt frisches PDU-Eingangsfenster. Keine ausgedachten JS-Nutzfixtures.",
+    "PDU liest sechs Headerbytes im privaten Modell. Host liest/serialisiert Stationword+12 nicht; Body37B bleibt opaque.",
+    "Oeffentliche Berichte enthalten nur Hashes/Spannen/Status/Schrittzahlen und freigegebene Protokollmetadaten; keine Capturebytes/StationIDs/Positionen."
+  ],
+  "normative_review": {
+    "primary_source": "https://www.etsi.org/deliver/etsi_en/302600_302699/3026360401/01.04.01_60/en_3026360401v010401p.pdf",
+    "revision": "ETSI EN302636-4-1 V1.4.1 (2020-01)",
+    "sections": [
+      "9.6",
+      "9.7",
+      "9.8.4",
+      "10.3.2",
+      "10.3.3",
+      "10.3.4",
+      "10.3.5",
+      "10.3.10.3"
+    ],
+    "conclusion": "Enger passiver Feld-/Spannendecoder: Sender1/1 bleibt von empfangsseitigem MHL>=RHL getrennt, keine volle Receiver-/Senderkonformitaet behauptet."
+  },
+  "open_findings": [],
+  "limitations": [
+    "Eigenes MAX65535-/Range-/Alignment-/Ganzcapacityaliasprofil, keine generelle GN-Groessen- oder Besitzgarantie.",
+    "Keine DAD-/LocT-/PDR-/Puffer-/Weiterleitungsoperationen, daher kein vollstaendiger GeoAdhocReceiver.",
+    "Caller-PDU-Profil ist keine unabhaengig bewiesene externe Schemaherkunft oder CAM-Bodyvalidierung.",
+    "Keine Securitydecap/Signatur-/Frische-/Identitaets-/RF-/Cisco-/OpenTraffic-Zustellungsbehauptung."
+  ],
+  "old_sources_changed": false,
+  "hardware_access": false,
+  "network_access": false,
+  "raw_capture_bytes_published": false,
+  "station_ID_or_position_values_published": false
+}

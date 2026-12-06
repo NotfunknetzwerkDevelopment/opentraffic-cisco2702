@@ -1,0 +1,332 @@
+{
+  "ok": true,
+  "work_milestone": "3.343",
+  "created_utc": "2026-12-02T18:21:54.110Z",
+  "component": "Unabhaengiger eigener Build und Reproduktionslauf des Unicorn-A32-Produktionsscopes",
+  "reviewer": "/root/model_test_review",
+  "open_findings": [],
+  "source_sha256": {
+    "src/analysis/unicorn_arm_status_3_343.c": "107fcffc9344c20502e2de1d7df36b6506cabe4bb70e89e8958543986198670d",
+    "src/analysis/run_arm_rx_status_unicorn_3_343.mjs": "81ee6843169053615e10e9a5ee10a89b68f544eaf3aea548e9e0d47065c860d3",
+    "src/analysis/arm_rx_status_vectors_3_343.json": "9260785ad6072bedf676bac939c6828df8c34ec0af79bd806d8e2ed2ae724ef2",
+    "src/rx/notfunk_arm_rx_status.c": "f9c8b620aaacb111fa8071cca613da695b8572f0a4df5980891e44211c154ab6",
+    "src/rx/notfunk_arm_rx_status.h": "5500b5105c2dbd25db9fb3cbbd3898daf15acd5c0968aae87f0b9c8d2f77746d"
+  },
+  "independent_vector_plan": {
+    "path": "src/analysis/arm_rx_status_vectors_3_343.json",
+    "bytes": 20558,
+    "sha256": "9260785ad6072bedf676bac939c6828df8c34ec0af79bd806d8e2ed2ae724ef2",
+    "pre_execution_oracle_checks": 38,
+    "unchanged_from_independently_prepared_private_plan": true
+  },
+  "reference_run": {
+    "path": "build/unicorn-arm-status-3.343/attempt-c/report.json",
+    "bytes": 176087,
+    "sha256": "36750fbd3dd3f7f13b920351662c787df7e8aa6ceb27337ab84ba423a126595c"
+  },
+  "independent_run": {
+    "path": "build/unicorn-arm-status-3.343/independent-model-review/report.json",
+    "bytes": 176087,
+    "sha256": "ed9843889b66788122add110f9c97a4061e1babe637637c00c14ec7a0df5f901",
+    "host_executable": {
+      "path": "build/unicorn-arm-status-3.343/independent-model-review/unicorn-arm-status.exe",
+      "bytes": 163328,
+      "sha256": "7fe213959d220ee0704ac0a61e33d5e91ff3e6fa3148d1c06c07264b796b74db"
+    },
+    "command": [
+      "node",
+      "src/analysis/run_arm_rx_status_unicorn_3_343.mjs",
+      "--zig",
+      "../tools-local-2.24/zig-windows-x86_64-0.13.0/zig.exe",
+      "--out",
+      "build/unicorn-arm-status-3.343/independent-model-review",
+      "--elf",
+      "build/arm-rx-status-a32-3.342/attempt-b/arm-rx-status.elf"
+    ],
+    "all_generated_cache_and_work_files_in_project": true
+  },
+  "comparison": {
+    "excluded_fields": [
+      "created_utc"
+    ],
+    "all_remaining_report_fields_exactly_equal": true,
+    "full_case_objects_exactly_equal": true,
+    "full_control_objects_exactly_equal": true,
+    "normalized_report_sha256": "075fac36082c3073f2f09687727d780629bb63257f14969e914172cb07b78839",
+    "results_sha256": "686d1aa687862260f57060e701803ede6fa32124a97f88121ad9d9769a149edf",
+    "controls_sha256": "83acf71bd76b21c486404def21851faac0ab1dfb1c98f3a35c8f6be40a2c4bad"
+  },
+  "counts": {
+    "production_cases": 16,
+    "harness_controls": 2,
+    "runner_assertions": 247,
+    "production_guest_instruction_steps": 2511
+  },
+  "case_summaries": [
+    {
+      "case_id": 1,
+      "case_key": "U343-01",
+      "name": "fields-match-128",
+      "signed_C_result": 0,
+      "guest_instruction_steps": 203,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 2,
+      "case_key": "U343-02",
+      "name": "fields-match-zero",
+      "signed_C_result": 0,
+      "guest_instruction_steps": 203,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 3,
+      "case_key": "U343-03",
+      "name": "fields-match-limit-8192-two-byte-copy",
+      "signed_C_result": 0,
+      "guest_instruction_steps": 203,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 4,
+      "case_key": "U343-04",
+      "name": "not-ready-only-four-bytes-ignores-all-frame-fields",
+      "signed_C_result": 1,
+      "guest_instruction_steps": 89,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 5,
+      "case_key": "U343-05",
+      "name": "limit-mismatch-8193-after-frame-read",
+      "signed_C_result": -1008,
+      "guest_instruction_steps": 192,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 6,
+      "case_key": "U343-06",
+      "name": "length-mismatch-128-vs129",
+      "signed_C_result": -1008,
+      "guest_instruction_steps": 195,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 7,
+      "case_key": "U343-07",
+      "name": "numeric-frame-zero",
+      "signed_C_result": 0,
+      "guest_instruction_steps": 203,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 8,
+      "case_key": "U343-08",
+      "name": "numeric-last-two-byte-window",
+      "signed_C_result": 0,
+      "guest_instruction_steps": 203,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 9,
+      "case_key": "U343-09",
+      "name": "length-copy-offset-one-with-odd-CPU-copy",
+      "signed_C_result": 0,
+      "guest_instruction_steps": 203,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 10,
+      "case_key": "U343-10",
+      "name": "only-one-valid-byte-despite-two-byte-capacity",
+      "signed_C_result": -1007,
+      "guest_instruction_steps": 183,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 11,
+      "case_key": "U343-11",
+      "name": "numeric-frame-plus60-wrap",
+      "signed_C_result": -1001,
+      "guest_instruction_steps": 171,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 12,
+      "case_key": "U343-12",
+      "name": "numeric-window-end-wrap",
+      "signed_C_result": -1001,
+      "guest_instruction_steps": 163,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 13,
+      "case_key": "U343-13",
+      "name": "output-capacity19",
+      "signed_C_result": -1006,
+      "guest_instruction_steps": 82,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 14,
+      "case_key": "U343-14",
+      "name": "slot-aliases-unused-output-tail",
+      "signed_C_result": -1003,
+      "guest_instruction_steps": 71,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 15,
+      "case_key": "U343-15",
+      "name": "null-request",
+      "signed_C_result": -1000,
+      "guest_instruction_steps": 11,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    },
+    {
+      "case_id": 16,
+      "case_key": "U343-16",
+      "name": "frame-copy-aliases-unused-output-tail",
+      "signed_C_result": -1003,
+      "guest_instruction_steps": 136,
+      "natural_return": true,
+      "ABI_preserved": true,
+      "whole_inputs_preserved": true,
+      "output_and_stack_guards_preserved": true
+    }
+  ],
+  "harness_controls": [
+    {
+      "case_id": 17,
+      "expected_Unicorn_error": "UC_ERR_READ_UNMAPPED",
+      "error_enum": 6,
+      "expected_invalid_memory": "UC_MEM_READ_UNMAPPED",
+      "memory_enum": 19,
+      "address": 2147525376,
+      "natural_return": false,
+      "no_MMIO_mapping_or_device_value": true
+    },
+    {
+      "case_id": 18,
+      "instruction_budget": 1,
+      "Unicorn_error": "UC_ERR_OK",
+      "error_enum": 0,
+      "natural_return": false,
+      "observed_instruction_steps": 1,
+      "API_OK_is_not_C_return": true
+    }
+  ],
+  "private_tool_bindings": {
+    "private/tools/unicorn-2.1.4/unicorn-2.1.4-py2-none-win_amd64.whl": {
+      "bytes": 15943079,
+      "sha256": "c1d53d2416d270cf8a6a6e38c2530ca436494d6c7f4377a03d5eb07b25d8dc27"
+    },
+    "private/tools/unicorn-2.1.4/core/unicorn.dll": {
+      "bytes": 9598976,
+      "sha256": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1"
+    },
+    "private/tools/unicorn-2.1.4/core/include/unicorn/unicorn.h": {
+      "bytes": 54032,
+      "sha256": "0414b3948a8bdd3f28451f7f2ae03b5c790d08ea93e6e02b2e4db19a0de49507"
+    },
+    "private/tools/unicorn-2.1.4/core/include/unicorn/arm.h": {
+      "bytes": 5614,
+      "sha256": "7746a8a6714ddfce7036a3d41c4d26c59b3edaf532458f8a8a35127eb61b0381"
+    }
+  },
+  "production_ELF": {
+    "path": "build/arm-rx-status-a32-3.342/attempt-b/arm-rx-status.elf",
+    "bytes": 66948,
+    "sha256": "7756756b79b1687ff62b3f1ff727a6f2ca486871134b11a54c482ff714ad5ea3",
+    "loads": [
+      {
+        "address": 1090519040,
+        "bytes": 864,
+        "flags": 5,
+        "offset": 65536
+      },
+      {
+        "address": 1090519904,
+        "bytes": 16,
+        "flags": 4,
+        "offset": 66400
+      }
+    ],
+    "text_bytes": 864,
+    "code_page_sha256": "d5d379c32b2e752894cc764c6ebf5d81ace61d449eb31baaade4ff649bece4db"
+  },
+  "software_CPU": {
+    "engine": "Unicorn2.1.4",
+    "selected_model": "Cortex-A7",
+    "set_and_get_verified": true,
+    "model_enum": 14,
+    "ARM_mode": true,
+    "little_endian": true,
+    "user_mode": true,
+    "Cortex_A5_silicon_or_emulation_proven": false
+  },
+  "reviewed_properties": [
+    "Offizielle lokale Unicorn-Header statt geschaetzter API-/Registerkonstanten; SP/LR/PC ausdruecklich statt R0+13/14/15.",
+    "Nur eigene hashgebundene A32-Produktionsinstruktionen, manuelle28Byte-LE32-Requestpackung und20Byte-View; kein Win64-Pointerlayout als Gastrequest.",
+    "Natuerliche LR-Rueckkehr, r4..r11 und SP erhalten; CPSR-Modus/A32/LE geprueft, keine NZCV-Erhaltung behauptet.",
+    "Ganze Eingaberegionen, Code und Guards erhalten; Erfolg schreibt genau20Viewbytes, Fehler/NotReady erhalten die gesamte Ausgabe. Stackstores bleiben im beobachteten aktiven Stackbereich.",
+    "Originaler unabh?ngiger16Faelleplan: NotReady4B ohne Frame-Request-/Slot+4-/Framedatenreads; Vergleichsfehler erst nach zwei Framebytes; Numeric0/Endfenster/Offset1 sowie eigenstaendige Spannenregeln.",
+    "Normaler Memory-Readhook bezeichnet pre-access-Versuche. Read-value wird nicht als gelesener Inhalt interpretiert; ungueltige Zugaenge sind separat erfasst und stoppen ohne Deviceersatz.",
+    "Frueher gemeldeter SP-JSON-Keyfehler ist im getesteten Quellhash korrigiert; eindeutige CaseIDs und praeziser Read-Unmapped-Kontrollgrund sind enthalten."
+  ],
+  "hardware_access": false,
+  "network_access": false,
+  "physical_AP_or_COM_access": false,
+  "third_party_binary_or_capture_bytes_copied_to_public_evidence": false,
+  "limits": [
+    "Dies ist Software-CPU-Emulation eines Cortex-A5-Targetbuilds auf einem ausdruecklich gewaehlten Cortex-A7-Unicorn-Modell, kein Cortex-A5-Siliziumtest oder vollstaendigerCPUbeweis.",
+    "Kein AP-Bootimage, MMIO-/Cache-/IRQ-/DMA-/Timingmodell, echter RX, TXsafe-, Frequenz-/Bandbreiten- oder OpenTraffic-Zustellnachweis.",
+    "FIELDS_MATCH bleibt nur der numerische Feldvergleich; weder zeitlicheKohaerenz, Frameverfuegbarkeit, Identitaet, FCS, Livelease noch RF-Gueltigkeit wird bewiesen.",
+    "Private Wheel-/DLL-/Headerbytes werden nicht als oeffentliche Artefakte kopiert. Der Beleg enthaelt ausschliesslich Bindungen und eigene synthetische Testergebnisse."
+  ]
+}

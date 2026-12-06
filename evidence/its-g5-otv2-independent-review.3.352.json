@@ -1,0 +1,674 @@
+{
+  "ok": true,
+  "work_milestone": "3.352",
+  "created_utc": "2026-12-03T05:44:06.448Z",
+  "review": "Independent native own-MPDU to RawFormatter JSON composition; bounded source and12 separately prepared production calls.",
+  "independent_production_calls": 12,
+  "production_assertions": 229,
+  "production_model_steps": 21687,
+  "tracked_native_stage_entries": 25,
+  "tracked_native_stage_returns": 25,
+  "single_CPU_context_per_case": true,
+  "no_host_services_or_fake_returns": true,
+  "author_report": {
+    "path": "evidence/its-g5-otv2-json-final.3.352.json",
+    "bytes": 1681579,
+    "sha256": "857833e764e9676c280d056a1a815743d7b54dd613eed1ee99e75f2cb363445d"
+  },
+  "production_ELF": {
+    "path": "artifacts/offline/its-g5-otv2-json-production-3.352.elf",
+    "bytes": 74744,
+    "sha256": "8e46b21dd3d569a2910df5ed8733e728cc73fea969ac5bc9e5dd4063bfaea76c",
+    "symbols": {
+      "nf_its_g5_otv2_json": 1073741824,
+      "nf_its_g5_classify": 1073742988,
+      "nf_gn_shb_rx_decode": 1073743884,
+      "nf_otv2_location_json": 1073744628,
+      "nf_gn_lpv_raw_decode": 1073747200
+    },
+    "undefined_symbols": [],
+    "no_writable_sections": true,
+    "no_test_or_PDU_schema_or_strict_sender_GN_symbols": true
+  },
+  "source_sha256": {
+    "src/its/notfunk_its_g5_otv2_json.c": "7901b6766d8cb1dd58c935a7f458f2d3d37e28d75572a5dc013280df07f0c6a1",
+    "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+    "src/its/notfunk_gn_shb_rx.c": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b",
+    "src/its/notfunk_otv2_location_json.c": "960818c30a6ccabbbf5b646a48276bf074908fd15b08f43129fd595eba8e46ec",
+    "src/its/notfunk_gn_lpv_raw.c": "a4a60dce6e5aa524878d9adea40d42f0a2e63c2f7d7168cc048c471e50988bf1",
+    "src/its/test_its_g5_otv2_json.c": "11306b23077855d8f69db5cfa46b38b39e75083a0625d3842cf67dda7b120578",
+    "src/its/notfunk_its_g5_otv2_json.h": "ebf02d211f92956b172c4ad53785f82dfdf4836532c7d65ef0149418d91a885d",
+    "src/its/notfunk_its_g5.h": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+    "src/its/notfunk_gn_shb_rx.h": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/its/notfunk_otv2_location_json.h": "b527f2e9b7915c7a336581cb65a516967c94319c46f34ea2507e764e94b84e8c",
+    "src/its/notfunk_gn_lpv_raw.h": "20169244aa7615a267a26eae2bcc87520aa32634157b955cbe55215afa85e38d",
+    "src/analysis/run_its_g5_otv2_json_3_352.mjs": "f7eddb6be668041103b7bed57da6021edec82a770b7f7c2d74dc87fdc93ad126",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "preserved_dependencies": {
+    "evidence/otv2-location-json-final.3.351.json": "87b3c7717a0b20f871383bd0927f4085a01f506fa8b7d3a01dd584c410405db8",
+    "src/its/notfunk_otv2_location_json.c": "960818c30a6ccabbbf5b646a48276bf074908fd15b08f43129fd595eba8e46ec",
+    "src/its/notfunk_gn_lpv_raw.c": "a4a60dce6e5aa524878d9adea40d42f0a2e63c2f7d7168cc048c471e50988bf1",
+    "src/its/test_otv2_location_json.c": "942d15f1a63c0b09fd45dbb7ec400c6154de6807a6c64485205381cd770f18d5",
+    "src/its/notfunk_otv2_location_json.h": "b527f2e9b7915c7a336581cb65a516967c94319c46f34ea2507e764e94b84e8c",
+    "src/its/notfunk_gn_lpv_raw.h": "20169244aa7615a267a26eae2bcc87520aa32634157b955cbe55215afa85e38d",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "evidence/gn-shb-rx-boundary-final.3.346.json": "02250ead7b08b9bf950d0e11445a66449ced90eac91fb6c7d44c98e2c19a5acc",
+    "src/its/notfunk_gn_shb_rx.c": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b",
+    "src/its/test_gn_shb_rx.c": "acdbc2556da9fff78eeec767433145e83989b96b1b67537445131c6782e92a5b",
+    "src/its/notfunk_gn_shb_rx.h": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/its/notfunk_its_g5.h": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+    "src/its/notfunk_gn_shb.c": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+    "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+    "evidence/mpdu-rx-pdu-ingress-final.3.348.json": "4c6c637aff5c67f561fb9db4426bfb63ceb4c725be36c65342e6718a650d40e4",
+    "src/rx/notfunk_mpdu_rx_pdu_ingress.c": "06a26b9c549d98bc3de6708708891ba0fb6c7b1123cd01fec038957ae7bd6881",
+    "src/its/notfunk_gn_rx_pdu.c": "2f20e3e216e4eab9c7e746958656ed108c8852655b2034fb898219682194a352",
+    "src/its/notfunk_its_pdu_header.c": "5b42419f596d913860cef1018279473f16f1198b449ef98db63ef5175b164651",
+    "src/rx/notfunk_mpdu_ingress.c": "e68c8500b6152ebd2346efb6dcc9b6dfd720e9a233055ae37b281c9934ee0b09",
+    "src/export/notfunk_pcapng.c": "28b9fda4616ee5ab8da5d5420bb1ba32e9e2598ac601b1d3fd65e614821c18f6",
+    "src/export/notfunk_stream_sink.c": "696988b233a68ebaecb79c294afb3cb454e24eca3d35e0efef06b76a11e8d607",
+    "src/rx/test_mpdu_rx_pdu_ingress.c": "21a64a3f3ada5f95a66cca6475d7b439718d6d21341753df128a8be6a4ead36f",
+    "src/rx/notfunk_mpdu_rx_pdu_ingress.h": "18e17567dae317f27705f143b58ec4a6d7b83af10b584b4dfa5d1ca0d96d2d80",
+    "src/its/notfunk_gn_rx_pdu.h": "deb31a048c6077ba7a0b240e805126a0e2874d3dc317c972305e3c4aa3b0f324",
+    "src/its/notfunk_its_pdu_header.h": "6c2af53886e0c8c4e64b43181c4b2c325660a67a7f8dc3c7b27c1b04f0bf40bd",
+    "src/rx/notfunk_mpdu_ingress.h": "d61748dbcaafb19b3f57e5c5724940db0540623ecbec05bff614241401d53495",
+    "src/export/notfunk_pcapng.h": "792b695a75c0b2755e9478b8bc8321bc56c5427a6b527effe0a875371ae2235e",
+    "src/export/notfunk_stream_sink.h": "1f69f7b76dbb7c2e311d3621fc3a71a856661c2a38ab6a16f53ad589d881304d"
+  },
+  "source_bindings_checked": 18,
+  "frozen_dependency_bindings_checked": 29,
+  "independent_private_trace": {
+    "path": "private/work/mpdu-otv2-qa-3.352/independent-final.json",
+    "bytes": 1123123,
+    "sha256": "d801b4e9acb9822b85c7199605572725eb838341fd94fda1cf9930af7c105d4a"
+  },
+  "prepared_before_author_freeze": {
+    "plan": {
+      "path": "private/work/mpdu-otv2-qa-3.352/prepared-plan.json",
+      "sha256": "a157f93044770de579dc76ab189fb40b9042273d81a13789a2e736f282825219"
+    },
+    "runner": {
+      "path": "private/work/mpdu-otv2-qa-3.352/independent_calls.mjs",
+      "sha256": "bdfd6924d0ff5e5d3b47adc95aefe7e603383d6a46f8d2d28a6f48b75d7b0af3"
+    },
+    "unchanged_between_preparation_and_execution": true
+  },
+  "frozen349_image": {
+    "path": "firmware/notfunk-mpdu-rx-pdu-diag-3.349.mzip",
+    "bytes": 9088,
+    "sha256": "95dc2d0bfa44d18ba4092c053a43139ccfb00a62f44ea2e4a91ba7f0674ecd3e",
+    "checked_before_and_after_calls": true
+  },
+  "max_observed_SP_drop": 592,
+  "cases": [
+    {
+      "name": "Data-BTPB-RHL1-MHL10-exact-capacity-UUID-adjacent",
+      "expected_return": 0,
+      "actual_return": 0,
+      "steps": 2794,
+      "observed_SP_drop": 592,
+      "whole_memory_oracles": true,
+      "own_synthetic_MPDU": true,
+      "format": 2,
+      "frame_bytes": 76,
+      "GN_MPDUrelative_offset": 32,
+      "LPV_MPDUrelative_offset": 44,
+      "BTP_application_bytes": 0,
+      "actual_stage_entries": [
+        {
+          "name": "nf_its_g5_classify",
+          "address": 1073742988,
+          "return_PC": 1073742800,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "address": 1073743884,
+          "return_PC": 1073742908,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_otv2_location_json",
+          "address": 1073744628,
+          "return_PC": 1073742980,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_gn_lpv_raw_decode",
+          "address": 1073747200,
+          "return_PC": 1073745828,
+          "same_CPU": true
+        }
+      ],
+      "actual_stage_returns": [
+        {
+          "name": "nf_its_g5_classify",
+          "result": 0,
+          "PC": 1073742800
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "result": 0,
+          "PC": 1073742908
+        },
+        {
+          "name": "nf_gn_lpv_raw_decode",
+          "result": 0,
+          "PC": 1073745828
+        },
+        {
+          "name": "nf_otv2_location_json",
+          "result": 0,
+          "PC": 1073742980
+        }
+      ],
+      "json_bytes": 92,
+      "JSON_sha256": "22f0581fa53533c0ac9f4950847e8ce1589ec4730aa9625903764d8d4e9a8fd7",
+      "actual_C_JSON_parsed": true
+    },
+    {
+      "name": "QoS-BTPA-BasicNH0-validFCS-minusE7-known-zero-policy",
+      "expected_return": 0,
+      "actual_return": 0,
+      "steps": 5277,
+      "observed_SP_drop": 592,
+      "whole_memory_oracles": true,
+      "own_synthetic_MPDU": true,
+      "format": 1,
+      "frame_bytes": 82,
+      "GN_MPDUrelative_offset": 34,
+      "LPV_MPDUrelative_offset": 46,
+      "BTP_application_bytes": 0,
+      "actual_stage_entries": [
+        {
+          "name": "nf_its_g5_classify",
+          "address": 1073742988,
+          "return_PC": 1073742800,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "address": 1073743884,
+          "return_PC": 1073742908,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_otv2_location_json",
+          "address": 1073744628,
+          "return_PC": 1073742980,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_gn_lpv_raw_decode",
+          "address": 1073747200,
+          "return_PC": 1073745828,
+          "same_CPU": true
+        }
+      ],
+      "actual_stage_returns": [
+        {
+          "name": "nf_its_g5_classify",
+          "result": 0,
+          "PC": 1073742800
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "result": 0,
+          "PC": 1073742908
+        },
+        {
+          "name": "nf_gn_lpv_raw_decode",
+          "result": 0,
+          "PC": 1073745828
+        },
+        {
+          "name": "nf_otv2_location_json",
+          "result": 0,
+          "PC": 1073742980
+        }
+      ],
+      "json_bytes": 81,
+      "JSON_sha256": "dfa8c9d5426958f8b5239ab95201c0dabfd738630d5d54a41406744771aa4019",
+      "actual_C_JSON_parsed": true
+    },
+    {
+      "name": "maximum216-128UUID-negative-endpoints",
+      "expected_return": 0,
+      "actual_return": 0,
+      "steps": 5719,
+      "observed_SP_drop": 592,
+      "whole_memory_oracles": true,
+      "own_synthetic_MPDU": true,
+      "format": 2,
+      "frame_bytes": 76,
+      "GN_MPDUrelative_offset": 32,
+      "LPV_MPDUrelative_offset": 44,
+      "BTP_application_bytes": 0,
+      "actual_stage_entries": [
+        {
+          "name": "nf_its_g5_classify",
+          "address": 1073742988,
+          "return_PC": 1073742800,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "address": 1073743884,
+          "return_PC": 1073742908,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_otv2_location_json",
+          "address": 1073744628,
+          "return_PC": 1073742980,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_gn_lpv_raw_decode",
+          "address": 1073747200,
+          "return_PC": 1073745828,
+          "same_CPU": true
+        }
+      ],
+      "actual_stage_returns": [
+        {
+          "name": "nf_its_g5_classify",
+          "result": 0,
+          "PC": 1073742800
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "result": 0,
+          "PC": 1073742908
+        },
+        {
+          "name": "nf_gn_lpv_raw_decode",
+          "result": 0,
+          "PC": 1073745828
+        },
+        {
+          "name": "nf_otv2_location_json",
+          "result": 0,
+          "PC": 1073742980
+        }
+      ],
+      "json_bytes": 216,
+      "JSON_sha256": "c7116e89398fee3fee411162dcd077316c6137a77d004e1764472e52502d78d0",
+      "actual_C_JSON_parsed": true
+    },
+    {
+      "name": "outcap31-after-all-native-decoders",
+      "expected_return": -1610,
+      "actual_return": -1610,
+      "steps": 2510,
+      "observed_SP_drop": 592,
+      "whole_memory_oracles": true,
+      "own_synthetic_MPDU": true,
+      "format": 2,
+      "frame_bytes": 76,
+      "GN_MPDUrelative_offset": 32,
+      "LPV_MPDUrelative_offset": 44,
+      "BTP_application_bytes": 0,
+      "actual_stage_entries": [
+        {
+          "name": "nf_its_g5_classify",
+          "address": 1073742988,
+          "return_PC": 1073742800,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "address": 1073743884,
+          "return_PC": 1073742908,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_otv2_location_json",
+          "address": 1073744628,
+          "return_PC": 1073742980,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_gn_lpv_raw_decode",
+          "address": 1073747200,
+          "return_PC": 1073745828,
+          "same_CPU": true
+        }
+      ],
+      "actual_stage_returns": [
+        {
+          "name": "nf_its_g5_classify",
+          "result": 0,
+          "PC": 1073742800
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "result": 0,
+          "PC": 1073742908
+        },
+        {
+          "name": "nf_gn_lpv_raw_decode",
+          "result": 0,
+          "PC": 1073745828
+        },
+        {
+          "name": "nf_otv2_location_json",
+          "result": -1610,
+          "PC": 1073742980
+        }
+      ],
+      "json_bytes": null,
+      "JSON_sha256": null,
+      "actual_C_JSON_parsed": false
+    },
+    {
+      "name": "missing-policy-no-invented-point",
+      "expected_return": -1607,
+      "actual_return": -1607,
+      "steps": 734,
+      "observed_SP_drop": 528,
+      "whole_memory_oracles": true,
+      "own_synthetic_MPDU": true,
+      "format": 2,
+      "frame_bytes": 76,
+      "GN_MPDUrelative_offset": 32,
+      "LPV_MPDUrelative_offset": 44,
+      "BTP_application_bytes": 0,
+      "actual_stage_entries": [
+        {
+          "name": "nf_its_g5_classify",
+          "address": 1073742988,
+          "return_PC": 1073742800,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "address": 1073743884,
+          "return_PC": 1073742908,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_otv2_location_json",
+          "address": 1073744628,
+          "return_PC": 1073742980,
+          "same_CPU": true
+        }
+      ],
+      "actual_stage_returns": [
+        {
+          "name": "nf_its_g5_classify",
+          "result": 0,
+          "PC": 1073742800
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "result": 0,
+          "PC": 1073742908
+        },
+        {
+          "name": "nf_otv2_location_json",
+          "result": -1607,
+          "PC": 1073742980
+        }
+      ],
+      "json_bytes": null,
+      "JSON_sha256": null,
+      "actual_C_JSON_parsed": false
+    },
+    {
+      "name": "badFCS-stops-at-link",
+      "expected_return": -206,
+      "actual_return": -206,
+      "steps": 3240,
+      "observed_SP_drop": 208,
+      "whole_memory_oracles": true,
+      "own_synthetic_MPDU": true,
+      "format": 1,
+      "frame_bytes": 80,
+      "GN_MPDUrelative_offset": 32,
+      "LPV_MPDUrelative_offset": 44,
+      "BTP_application_bytes": 0,
+      "actual_stage_entries": [
+        {
+          "name": "nf_its_g5_classify",
+          "address": 1073742988,
+          "return_PC": 1073742800,
+          "same_CPU": true
+        }
+      ],
+      "actual_stage_returns": [
+        {
+          "name": "nf_its_g5_classify",
+          "result": -206,
+          "PC": 1073742800
+        }
+      ],
+      "json_bytes": null,
+      "JSON_sha256": null,
+      "actual_C_JSON_parsed": false
+    },
+    {
+      "name": "Protected-stops-at-link",
+      "expected_return": -203,
+      "actual_return": -203,
+      "steps": 266,
+      "observed_SP_drop": 192,
+      "whole_memory_oracles": true,
+      "own_synthetic_MPDU": true,
+      "format": 2,
+      "frame_bytes": 76,
+      "GN_MPDUrelative_offset": 32,
+      "LPV_MPDUrelative_offset": 44,
+      "BTP_application_bytes": 0,
+      "actual_stage_entries": [
+        {
+          "name": "nf_its_g5_classify",
+          "address": 1073742988,
+          "return_PC": 1073742800,
+          "same_CPU": true
+        }
+      ],
+      "actual_stage_returns": [
+        {
+          "name": "nf_its_g5_classify",
+          "result": -203,
+          "PC": 1073742800
+        }
+      ],
+      "json_bytes": null,
+      "JSON_sha256": null,
+      "actual_C_JSON_parsed": false
+    },
+    {
+      "name": "securedGN-stops-before-LPVpoint",
+      "expected_return": -303,
+      "actual_return": -303,
+      "steps": 408,
+      "observed_SP_drop": 192,
+      "whole_memory_oracles": true,
+      "own_synthetic_MPDU": true,
+      "format": 2,
+      "frame_bytes": 76,
+      "GN_MPDUrelative_offset": 32,
+      "LPV_MPDUrelative_offset": 44,
+      "BTP_application_bytes": 0,
+      "actual_stage_entries": [
+        {
+          "name": "nf_its_g5_classify",
+          "address": 1073742988,
+          "return_PC": 1073742800,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "address": 1073743884,
+          "return_PC": 1073742908,
+          "same_CPU": true
+        }
+      ],
+      "actual_stage_returns": [
+        {
+          "name": "nf_its_g5_classify",
+          "result": 0,
+          "PC": 1073742800
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "result": -303,
+          "PC": 1073742908
+        }
+      ],
+      "json_bytes": null,
+      "JSON_sha256": null,
+      "actual_C_JSON_parsed": false
+    },
+    {
+      "name": "RHL-greater-MHL-stops-before-LPVpoint",
+      "expected_return": -306,
+      "actual_return": -306,
+      "steps": 439,
+      "observed_SP_drop": 192,
+      "whole_memory_oracles": true,
+      "own_synthetic_MPDU": true,
+      "format": 2,
+      "frame_bytes": 76,
+      "GN_MPDUrelative_offset": 32,
+      "LPV_MPDUrelative_offset": 44,
+      "BTP_application_bytes": 0,
+      "actual_stage_entries": [
+        {
+          "name": "nf_its_g5_classify",
+          "address": 1073742988,
+          "return_PC": 1073742800,
+          "same_CPU": true
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "address": 1073743884,
+          "return_PC": 1073742908,
+          "same_CPU": true
+        }
+      ],
+      "actual_stage_returns": [
+        {
+          "name": "nf_its_g5_classify",
+          "result": 0,
+          "PC": 1073742800
+        },
+        {
+          "name": "nf_gn_shb_rx_decode",
+          "result": -306,
+          "PC": 1073742908
+        }
+      ],
+      "json_bytes": null,
+      "JSON_sha256": null,
+      "actual_C_JSON_parsed": false
+    },
+    {
+      "name": "written-in-MACheader-wholeMPDUguard",
+      "expected_return": -1703,
+      "actual_return": -1703,
+      "steps": 115,
+      "observed_SP_drop": 144,
+      "whole_memory_oracles": true,
+      "own_synthetic_MPDU": true,
+      "format": 2,
+      "frame_bytes": 76,
+      "GN_MPDUrelative_offset": 32,
+      "LPV_MPDUrelative_offset": 44,
+      "BTP_application_bytes": 0,
+      "actual_stage_entries": [],
+      "actual_stage_returns": [],
+      "json_bytes": null,
+      "JSON_sha256": null,
+      "actual_C_JSON_parsed": false
+    },
+    {
+      "name": "output-overlaps-only-last-MPDUbyte",
+      "expected_return": -1703,
+      "actual_return": -1703,
+      "steps": 85,
+      "observed_SP_drop": 144,
+      "whole_memory_oracles": true,
+      "own_synthetic_MPDU": true,
+      "format": 2,
+      "frame_bytes": 76,
+      "GN_MPDUrelative_offset": 32,
+      "LPV_MPDUrelative_offset": 44,
+      "BTP_application_bytes": 0,
+      "actual_stage_entries": [],
+      "actual_stage_returns": [],
+      "json_bytes": null,
+      "JSON_sha256": null,
+      "actual_C_JSON_parsed": false
+    },
+    {
+      "name": "originalPolicy-in-outputtail-before-memberreads",
+      "expected_return": -1703,
+      "actual_return": -1703,
+      "steps": 100,
+      "observed_SP_drop": 144,
+      "whole_memory_oracles": true,
+      "own_synthetic_MPDU": true,
+      "format": 2,
+      "frame_bytes": 76,
+      "GN_MPDUrelative_offset": 32,
+      "LPV_MPDUrelative_offset": 44,
+      "BTP_application_bytes": 0,
+      "actual_stage_entries": [],
+      "actual_stage_returns": [],
+      "json_bytes": null,
+      "JSON_sha256": null,
+      "actual_C_JSON_parsed": false
+    }
+  ],
+  "source_review": {
+    "whole_MPDU_policy_output_written_alias_matrix_before_policy_or_MPDU_reads": true,
+    "UUID_alias_before_MPDU_reads_after_only_required_policy_metadata": true,
+    "network_span_ends_exactly_before_declared_FCS": true,
+    "LPV24_subtraction_bounds_after_successful_GN": true,
+    "OriginalPolicy_pointer_forwarded_to351": true,
+    "profile_or_identity_accuracy_time_defaults_invented": false,
+    "defensive_SPAN_error_paths_dynamically_forced": false,
+    "defensive_SPAN_note": "With unchanged honest callees, classifier binds exact network end and346 binds offset12 inGN>=44; no return/view stubs were introduced."
+  },
+  "positive_oracles": [
+    "Data/BTPB/RHL1-MHL10, exact output capacity with UUID immediately adjacent accepted.",
+    "QoS/BTPA/BasicNH0, valid independent table-CRC FCS, negative1E7 and explicitly known zero caller time/accuracy accepted.",
+    "128-byte restricted UUID, negative geographic endpoints and maximum policy integers produce exactly216 bytes.",
+    "All applications are intentionally empty: no PDU schema/CAM header is necessary to serialize GN LPV."
+  ],
+  "negative_oracles": [
+    "31-byte output returns351 Capacity only after all4 native stages; both output spans preserved.",
+    "Missing availability mask reaches351 Policy error before350; no invented point.",
+    "BadFCS/Protected stop at link; securedGN andRHL>MHL stop at346.",
+    "written inMACheader, one-byte MPDU-tail overlap andOriginalPolicy inunusedOuttail reject before MPDU orPolicyreads."
+  ],
+  "privacy_and_scope": {
+    "own_synthetic_frames_only": true,
+    "public_Ethernet_reframing": false,
+    "raw_source_or_capture_bytes_exported": false,
+    "actual_station_or_position_data_exported": false,
+    "upstream_Java_or_Reporter_execution": false,
+    "external_backend_URL_observed": false,
+    "network_payloads": false,
+    "hardware": false,
+    "MMIO": false,
+    "Git_operations": false,
+    "old_sources_changed": false,
+    "raw348_export_unchanged_and_separate": true
+  },
+  "limits": [
+    "Explicit complete immutable own MPDU copies and caller-known sourceUUID/Unixseconds/accuracy/position availability remain preconditions, not proven RF/GPS/identity/authenticity/freshness.",
+    "A point-format failure is not a claim of raw348 filtering; raw export remains separate and unchanged.",
+    "Actual C output is compared byte-for-byte and JSON.parsed, but the upstream Formatter/Reporter/server is not run. Target coordinates are float32 downstream.",
+    "Only software CPU/memory behavior is demonstrated; no AP, DMA/cache/lease, capture, mapmatching or delivery proof."
+  ]
+}

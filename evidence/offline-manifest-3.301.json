@@ -1,0 +1,140 @@
+{
+    "work_milestone":  "3.301",
+    "new_full_checkpoint":  false,
+    "last_frozen_checkpoint":  "3.300",
+    "frozen_checkpoint_count":  60,
+    "base_inventory_sha256":  "9327b60f99bb77bf96eae83425efae6bca3966a9d26411931dedab4439e544cd",
+    "files":  [
+                  {
+                      "path":  ".gitignore",
+                      "bytes":  106,
+                      "sha256":  "51ee5ffb09a4f2d0abe1066b2f130c08ba23dbfc0d621e8da0024c5c0a998c6a"
+                  },
+                  {
+                      "path":  "AGENTS.md",
+                      "bytes":  14233,
+                      "sha256":  "125407d62afea5e8987349cba17c2a80dc353576a29dea0815ea626d8f7338cc"
+                  },
+                  {
+                      "path":  "docs/OFFLINE-ITS-G5.md",
+                      "bytes":  7484,
+                      "sha256":  "9c5b12eb924360357612bf0933cc8733900861c1623d0b35a99d6e0abda60a3f"
+                  },
+                  {
+                      "path":  "docs/PROGRESS.md",
+                      "bytes":  11973,
+                      "sha256":  "5336cf111593ade7ff79256b51b1a66295660ec943b165abe823d1b58d29cf88"
+                  },
+                  {
+                      "path":  "docs/RF-EVIDENCE.md",
+                      "bytes":  3240,
+                      "sha256":  "6e23425caa47d2347c5b6f9dfd9b5c7a368196fa095169b12d6b3d56915aabbf"
+                  },
+                  {
+                      "path":  "docs/STATUS.md",
+                      "bytes":  9267,
+                      "sha256":  "7a1dfb4adc81ffbae1d31f09f38e40d07c6764230f6f46c1036bd5f0d82b828c"
+                  },
+                  {
+                      "path":  "evidence/independent-review-3.301.json",
+                      "bytes":  8272,
+                      "sha256":  "8da2d022f4ad61ca98c444f2739081a0aa6afea6652e3ef4048cd1bf79f89ab5"
+                  },
+                  {
+                      "path":  "evidence/offline-failure-a-3.301.json",
+                      "bytes":  15686,
+                      "sha256":  "61e86025977594cf7c652a3086e85475e4514ef6ce1082e138832a79e7a01618"
+                  },
+                  {
+                      "path":  "evidence/offline-failure-b-3.301.json",
+                      "bytes":  18447,
+                      "sha256":  "eb092e1026f70dce4664f4a9533675ad69fa90cb5c61fe478ae75e4472621bf6"
+                  },
+                  {
+                      "path":  "evidence/offline-test-correction-3.301.json",
+                      "bytes":  4428,
+                      "sha256":  "f0daba91a49f1d5ff05c2ba6ed32736d5d0eb8ee27b5fe3f04dcec6bd56b3c71"
+                  },
+                  {
+                      "path":  "evidence/offline-tests-3.301.json",
+                      "bytes":  22644,
+                      "sha256":  "d4326d1c224a222c51d1c500726363fb7b0a6514fbfb15a52477609a6c3c2955"
+                  },
+                  {
+                      "path":  "evidence/status-3.301.json",
+                      "bytes":  1319,
+                      "sha256":  "9b9bb807c8b24511a53f40394b743ca819dc7aa2f05b7d34c626e5ad47bdd525"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  6181,
+                      "sha256":  "246c845def03494f3dc8e6e5d3e57115c16dd5ef43e034e89dc57a0faa651d42"
+                  },
+                  {
+                      "path":  "src/analysis/native_offline_entry.c",
+                      "bytes":  519,
+                      "sha256":  "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267"
+                  },
+                  {
+                      "path":  "src/analysis/ppc32_integer_model.mjs",
+                      "bytes":  19452,
+                      "sha256":  "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+                  },
+                  {
+                      "path":  "src/analysis/run_offline_3_301.mjs",
+                      "bytes":  12468,
+                      "sha256":  "e848119279f462476762dec2004a031b217feee668355ee92fae6c9bfdb219e3"
+                  },
+                  {
+                      "path":  "src/analysis/verify_preservation_3_301.mjs",
+                      "bytes":  2447,
+                      "sha256":  "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+                  },
+                  {
+                      "path":  "src/its/notfunk_its_g5.c",
+                      "bytes":  2440,
+                      "sha256":  "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746"
+                  },
+                  {
+                      "path":  "src/its/notfunk_its_g5.h",
+                      "bytes":  1260,
+                      "sha256":  "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954"
+                  },
+                  {
+                      "path":  "src/its/test_its_g5.c",
+                      "bytes":  6569,
+                      "sha256":  "95480ec089bd6f1e88e5eadfd09810423c7657279c2e445d561851ec4cfbf343"
+                  },
+                  {
+                      "path":  "src/rx/notfunk_rx_layout.c",
+                      "bytes":  1828,
+                      "sha256":  "23fd0bdbbeb0964f19fb50d328b1e90ad4c12668b95be4b6e51d6c087240d0e5"
+                  },
+                  {
+                      "path":  "src/rx/notfunk_rx_layout.h",
+                      "bytes":  1118,
+                      "sha256":  "b1185e2c1cfdf845311abf9362f98af64468e9adad5a07a7a8b971c77478af08"
+                  },
+                  {
+                      "path":  "src/rx/notfunk_rx_snapshot.c",
+                      "bytes":  3641,
+                      "sha256":  "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4"
+                  },
+                  {
+                      "path":  "src/rx/notfunk_rx_snapshot.h",
+                      "bytes":  1703,
+                      "sha256":  "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03"
+                  },
+                  {
+                      "path":  "src/rx/test_rx_layout.c",
+                      "bytes":  4041,
+                      "sha256":  "857bcf406cae9289d030177eb32a4ea9d650a70023e6b0b0308eec4ab556eddb"
+                  },
+                  {
+                      "path":  "src/rx/test_rx_snapshot.c",
+                      "bytes":  7162,
+                      "sha256":  "8086592933ab3829675c1fa31fd2632c7b0ad5d1fae91429bc6a52bcdecc1c85"
+                  }
+              ],
+    "scope":  "Ergaenzungsmanifest eigener Quellen, aktueller Dokumentation und neuer Offline-Belege; kein Ersatz fuer Gesamtcheckpoint3.300."
+}

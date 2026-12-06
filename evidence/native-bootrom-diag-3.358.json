@@ -1,0 +1,101 @@
+{
+  "ok": true,
+  "created_utc": "2026-12-04T13:49:38.279Z",
+  "milestone": "3.358",
+  "kind": "Echte native CPU-Diagnose mit synthetischen RAMfällen und gesperrtem PPC-Adapter; getrennte vollständige Original-Recovery",
+  "physical_observer": "Nur root; unabhängige Reviewer prüfen eigene Quellen/Bytes und kuratierte Attestationen, keine zweite Hardwarebeobachtung",
+  "native_image": {
+    "path": "firmware/notfunk-bootrom-core-diag-3.358.mzip",
+    "bytes": 9344,
+    "sha256": "486d801afce41f68495b1f019ba108344c0e2e119cb5cdf89c295557e2fe5eae",
+    "MD5": "44a419477b08af5c6873b43a935dd4cf",
+    "transfer_mode": "crc16",
+    "acknowledged_128_byte_blocks": 73,
+    "actual_AP_MD5_verified": "44a419477b08af5c6873b43a935dd4cf"
+  },
+  "actual_own_frame": {
+    "ASCII": "NFBRD358:0000000000000000000000E6FFFFF8EE00000000\r\n",
+    "bytes": 51,
+    "sha256": "741fb709fc1ec17c7a90998f841c42caec9da80f06034127e1572892d5675ac5",
+    "words_be_hex": [
+      "00000000",
+      "00000000",
+      "000000E6",
+      "FFFFF8EE",
+      "00000000"
+    ],
+    "overall_status": 0,
+    "C_selftest_status": 0,
+    "synthetic_C_checks": 230,
+    "real_linked_default_adapter_return": -1810,
+    "pre_selftest_BSS_canary": 0,
+    "returned_to_bootmonitor": true
+  },
+  "first_native_automation": {
+    "phase_ok": false,
+    "native_test_passed": true,
+    "reason": "Original-Reset bestätigt, danach Timeout bei automatischer IOS-Prompterkennung; kein Return-Fallback. Fehlerbeleg bleibt fehlgeschlagen.",
+    "private_receipt_SHA256": "d492d89b55f46d37b5be797ab78bbbaffaf5003632d821fc0bd3c0ca6fc51245"
+  },
+  "separate_original_recovery": {
+    "phase_ok": true,
+    "private_receipt_SHA256": "7705707a5603e829e5fa23e9b32fbaad430a4b0e92746b0f5ce321cf3c2f4dc6",
+    "original_model_and_mx_xx_MD5": true,
+    "original_MX_MD5": "b62ba30680caf70990624445cc0138e5",
+    "original_XX_MD5": "6b2934406a25b787f6898d6f5489dfd6",
+    "all_six_original_BOOT_settings": true,
+    "config_txt_zero_and_startup_absent": true,
+    "both_original_radio_interfaces_up_up": true,
+    "original_debug_flags_restored": true,
+    "local_console_CLI_gate_off": true,
+    "terminal24_80": true,
+    "user_EXEC": true,
+    "COM15_closed": true,
+    "exact_configuration": {
+      "pre_bytes": 22165,
+      "post_bytes": 22165,
+      "pre_SHA256": "18368d95ea13048fa6a59436eacd1a3a846c931a3de73023d44531ffaa4a5779",
+      "post_SHA256": "5a9210e9fab28f94d440446865c24bfdb89d54dab2be9e962efbda2317dbf518",
+      "post_device_MD5": "c893a5ea3fdc4ea67854b6b91022bea5",
+      "post_sparse_distinct_rows": 28,
+      "post_sparse_distinct_source_bytes": 448,
+      "post_whole_file_MD5_proof": true,
+      "all_file_bytes_read_from_AP": false,
+      "unchanged_bytes_from_pinned_exact_baseline": true,
+      "semantic_comparison_SHA256": "8fb70e79237db6dd1e8063fddfedc50a096199d04bb832579e92e6e67d3e3cc1",
+      "only_header_timestamp_and_five_equivalent_credential_encodings": true,
+      "credential_values_or_encodings_published": false,
+      "configuration_restoration_or_startup_write_needed": false,
+      "noncredential_configuration_bytes_identical_except_header_timestamp": true
+    }
+  },
+  "independent_own_frame_review": {
+    "sha256": "2f020992381dac485c917becc99825f2ad817892b9d4cd64687d49510f7f52e5",
+    "checks": 59,
+    "hardware_access": false,
+    "scope": "Eigene51B/ELF/Main/Gate-Bindung und Rootattestation, Recovery zu diesem Peerzeitpunkt noch offen"
+  },
+  "effects": {
+    "own_UART_output": true,
+    "own_RAM_synthetic_tests": true,
+    "default_adapter_called_and_blocked": true,
+    "active_adapter_or_radio_BootROM_transfer": false,
+    "PCI_Radio_DMA_or_ARM_access_in_own_image": false,
+    "upload_mode_0xA5": false,
+    "experimental_RF_parameter_changes": false,
+    "original_firmware_or_BOOT_environment_overwritten": false
+  },
+  "actual_RF_reception": false,
+  "actual_ITS_G5_packets": 0,
+  "TX_suppression_proven": false,
+  "actual_OpenTraffic_delivery": false,
+  "hardware_diagnostic_task_complete": true,
+  "project_complete": false,
+  "limits": [
+    "CPU-/RAM-Selbsttests mit echten AP-Instruktionen sind kein realer Radio-BootROM-, ACK-, DMA-, RX- oder RF-Test.",
+    "BSS-Canarynull ist ein einzelner physischer Prüfwert; vollständige Dirty-BSS-Nullung ist ein Softwaremodellnachweis.",
+    "Keine universelle Trap-/Ausnahme-/Cache-/IRQ-/physische UART-Timing- oder RF-Ruhegarantie.",
+    "Original-Recovery startet vorhandenes IOS mit ursprünglichen Radiointerfaces; das ist kein TX-Sperrnachweis.",
+    "RX-IOMEM-Livemapping, gefüllte MPDU-Spannen samt P48+8/FCS, stabile Cache-/DMA-/Pufferbesitzverträge, vollständige RX-erhaltende TX-Sperre, HF-Testbedingungen und5900MHz/10MHz/OpenTraffic bleiben offen."
+  ]
+}

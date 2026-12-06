@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T15:51:07.035Z",
+  "hardware_access": false,
+  "evidence_kind": "Drei synthetische RAM-Zustaende;ein begrenzter originaler PPC-Storeblock im eigenen Ganzzahlmodell",
+  "original_host_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "original_block_FILE": [
+    9619580,
+    9619712
+  ],
+  "original_block_sha256": "885d7f06ed3447676b07972e209bc5f0b6ab58544980374048b66766286114f5",
+  "original_block_exported": false,
+  "original_callee_invoked": false,
+  "cases": [
+    {
+      "synthetic_shared_CPU_base": 16777216,
+      "request_hex": "0300040000000000000000007c3100217c350021000000010000000000000000000000000000000000000000",
+      "free_bus": 553660796,
+      "done_bus": 553661820,
+      "ARM_LE16_slots": 256,
+      "PPC_BE16_stored_value": 1,
+      "ARM_last_slot_inclusive": 553662840,
+      "PPC_end_exclusive": 553662844,
+      "instruction_steps": 33,
+      "misaligned": 0
+    },
+    {
+      "synthetic_shared_CPU_base": 0,
+      "request_hex": "0300040000000000000000007c3100207c350020000000010000000000000000000000000000000000000000",
+      "free_bus": 536883580,
+      "done_bus": 536884604,
+      "ARM_LE16_slots": 256,
+      "PPC_BE16_stored_value": 1,
+      "ARM_last_slot_inclusive": 536885624,
+      "PPC_end_exclusive": 536885628,
+      "instruction_steps": 33,
+      "misaligned": 0
+    },
+    {
+      "synthetic_shared_CPU_base": 3758081664,
+      "request_hex": "030004000000000000000000fcf7fffffcfbffff000000010000000000000000000000000000000000000000",
+      "free_bus": 4294965244,
+      "done_bus": 4294966268,
+      "ARM_LE16_slots": 256,
+      "PPC_BE16_stored_value": 1,
+      "ARM_last_slot_inclusive": 4294967288,
+      "PPC_end_exclusive": 4294967292,
+      "instruction_steps": 33,
+      "misaligned": 0
+    }
+  ],
+  "model_sha256": "7a06afe1497aabf9bef56bb847f82b9e43488f85ba81c7158b1b7d41ce534644",
+  "limits": [
+    "Keine reale Host-/ARM-Adresse oder native Ausfuehrung gemessen.",
+    "Die ARM-Interpretation wird aus geprueften Original-Leseoffsets abgeleitet,nicht als vollstaendiger ARM-Initialisiererlauf simuliert.",
+    "Der Block endet vor dem Refillaufruf;andere Startup-Schritte und ihre Hardwarewirkungen sind nicht modelliert.",
+    "Numerische Grenzfaelle sind keine Freigabe dieser Adressen fuer echteHardware."
+  ]
+}

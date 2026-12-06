@@ -1,0 +1,437 @@
+{
+  "ok": true,
+  "work_milestone": "3.336",
+  "component": "generic dry-run / explicit TLS MQTT3.1.1 raw-frame publish with loopback-only tests",
+  "created_utc": "2026-12-02T14:10:51.681Z",
+  "source_sha256": {
+    "src/bridge/mqtt_frame_publish.mjs": "cd0141d3225281164478cce99a978befda2b80aa13ee05b0c2835da621c0f453",
+    "src/analysis/check_mqtt_frame_publish_3_336.mjs": "051a1bb54206ac67482abc2ec697c0acde31cb8112a1b5e009c7726a12132271",
+    "src/bridge/pcapng_frames.mjs": "2bd771a6d8dcfec06078bd7b98464adccfe8435294e7ed0bc066ca53f234a4cd"
+  },
+  "binding_sha256": {
+    "evidence/export-chain-final.3.333.json": "aea227c180389a0b8b81f99966bb9f0ff717344bd0641ff1eb0e6bba7e1be2f1"
+  },
+  "assertions": 150,
+  "dry_runs": [
+    {
+      "fixture": "secured-GN-without-FCS",
+      "fcs": "preserve",
+      "payload_sha256": "9b58ba969c66696dc81f9da6bfed91ded7d2f1498d060fdaf899483e91338093"
+    },
+    {
+      "fixture": "secured-GN-without-FCS",
+      "fcs": "strip-declared4",
+      "payload_sha256": "9b58ba969c66696dc81f9da6bfed91ded7d2f1498d060fdaf899483e91338093"
+    },
+    {
+      "fixture": "secured-GN-with-FCS",
+      "fcs": "preserve",
+      "payload_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5"
+    },
+    {
+      "fixture": "secured-GN-with-FCS",
+      "fcs": "strip-declared4",
+      "payload_sha256": "9b58ba969c66696dc81f9da6bfed91ded7d2f1498d060fdaf899483e91338093"
+    },
+    {
+      "fixture": "management-without-FCS",
+      "fcs": "preserve",
+      "payload_sha256": "d798391c74b18c3a6341809b14fce05fe30f64416bd4b423183885540c9b5806"
+    },
+    {
+      "fixture": "management-without-FCS",
+      "fcs": "strip-declared4",
+      "payload_sha256": "d798391c74b18c3a6341809b14fce05fe30f64416bd4b423183885540c9b5806"
+    },
+    {
+      "fixture": "management-with-FCS",
+      "fcs": "preserve",
+      "payload_sha256": "bf38f5f7c19dc1c318ae3d8eca122c7676e5a964dd6b5ffbb68eb10431da0ecc"
+    },
+    {
+      "fixture": "management-with-FCS",
+      "fcs": "strip-declared4",
+      "payload_sha256": "d798391c74b18c3a6341809b14fce05fe30f64416bd4b423183885540c9b5806"
+    },
+    {
+      "fixture": "opaque-MAC-without-FCS",
+      "fcs": "preserve",
+      "payload_sha256": "fd4596486a1bce0c74de54e76bdb725fa903b42c6a53c4b2c37a7d90595b2de4"
+    },
+    {
+      "fixture": "opaque-MAC-without-FCS",
+      "fcs": "strip-declared4",
+      "payload_sha256": "fd4596486a1bce0c74de54e76bdb725fa903b42c6a53c4b2c37a7d90595b2de4"
+    },
+    {
+      "fixture": "opaque-MAC-with-FCS",
+      "fcs": "preserve",
+      "payload_sha256": "73622672fc9ce22fdfe4f635de13aa8ac419c4d384f2b5aafa12254c8fe0bd6e"
+    },
+    {
+      "fixture": "opaque-MAC-with-FCS",
+      "fcs": "strip-declared4",
+      "payload_sha256": "fd4596486a1bce0c74de54e76bdb725fa903b42c6a53c4b2c37a7d90595b2de4"
+    },
+    {
+      "fixture": "opaque-corrupt-FCS-preserved",
+      "fcs": "preserve",
+      "payload_sha256": "8fe0b92480b5b0059daaf6d55bd3b549a75896b0a63b68e42b618431e7b245dd"
+    },
+    {
+      "fixture": "opaque-corrupt-FCS-preserved",
+      "fcs": "strip-declared4",
+      "payload_sha256": "fd4596486a1bce0c74de54e76bdb725fa903b42c6a53c4b2c37a7d90595b2de4"
+    }
+  ],
+  "local_broker_cases": [
+    {
+      "case": "actual333-file",
+      "fixture": "secured-GN-without-FCS",
+      "fcs": "preserve",
+      "payload_bytes": 92,
+      "payload_sha256": "9b58ba969c66696dc81f9da6bfed91ded7d2f1498d060fdaf899483e91338093",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "secured-GN-without-FCS",
+      "fcs": "strip-declared4",
+      "payload_bytes": 92,
+      "payload_sha256": "9b58ba969c66696dc81f9da6bfed91ded7d2f1498d060fdaf899483e91338093",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "secured-GN-with-FCS",
+      "fcs": "preserve",
+      "payload_bytes": 96,
+      "payload_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "secured-GN-with-FCS",
+      "fcs": "strip-declared4",
+      "payload_bytes": 92,
+      "payload_sha256": "9b58ba969c66696dc81f9da6bfed91ded7d2f1498d060fdaf899483e91338093",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "management-without-FCS",
+      "fcs": "preserve",
+      "payload_bytes": 45,
+      "payload_sha256": "d798391c74b18c3a6341809b14fce05fe30f64416bd4b423183885540c9b5806",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "management-without-FCS",
+      "fcs": "strip-declared4",
+      "payload_bytes": 45,
+      "payload_sha256": "d798391c74b18c3a6341809b14fce05fe30f64416bd4b423183885540c9b5806",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "management-with-FCS",
+      "fcs": "preserve",
+      "payload_bytes": 49,
+      "payload_sha256": "bf38f5f7c19dc1c318ae3d8eca122c7676e5a964dd6b5ffbb68eb10431da0ecc",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "management-with-FCS",
+      "fcs": "strip-declared4",
+      "payload_bytes": 45,
+      "payload_sha256": "d798391c74b18c3a6341809b14fce05fe30f64416bd4b423183885540c9b5806",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "opaque-MAC-without-FCS",
+      "fcs": "preserve",
+      "payload_bytes": 37,
+      "payload_sha256": "fd4596486a1bce0c74de54e76bdb725fa903b42c6a53c4b2c37a7d90595b2de4",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "opaque-MAC-without-FCS",
+      "fcs": "strip-declared4",
+      "payload_bytes": 37,
+      "payload_sha256": "fd4596486a1bce0c74de54e76bdb725fa903b42c6a53c4b2c37a7d90595b2de4",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "opaque-MAC-with-FCS",
+      "fcs": "preserve",
+      "payload_bytes": 41,
+      "payload_sha256": "73622672fc9ce22fdfe4f635de13aa8ac419c4d384f2b5aafa12254c8fe0bd6e",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "opaque-MAC-with-FCS",
+      "fcs": "strip-declared4",
+      "payload_bytes": 37,
+      "payload_sha256": "fd4596486a1bce0c74de54e76bdb725fa903b42c6a53c4b2c37a7d90595b2de4",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "opaque-corrupt-FCS-preserved",
+      "fcs": "preserve",
+      "payload_bytes": 41,
+      "payload_sha256": "8fe0b92480b5b0059daaf6d55bd3b549a75896b0a63b68e42b618431e7b245dd",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "actual333-file",
+      "fixture": "opaque-corrupt-FCS-preserved",
+      "fcs": "strip-declared4",
+      "payload_bytes": 37,
+      "payload_sha256": "fd4596486a1bce0c74de54e76bdb725fa903b42c6a53c4b2c37a7d90595b2de4",
+      "CONNACK_fragment_writes": 4
+    },
+    {
+      "case": "mixed-sections-multi-publish",
+      "frames": 7,
+      "backpressure_events": 7
+    },
+    {
+      "case": "valid-Unicode-topic",
+      "packets": 1
+    },
+    {
+      "case": "CA-preflight-only-BEGIN",
+      "connections": 0
+    },
+    {
+      "case": "CA-preflight-invalid-base64",
+      "connections": 0
+    },
+    {
+      "case": "CA-preflight-invalid-DER",
+      "connections": 0
+    },
+    {
+      "case": "CA-preflight-wrong-END",
+      "connections": 0
+    },
+    {
+      "case": "CA-preflight-text-prefix",
+      "connections": 0
+    },
+    {
+      "case": "CA-preflight-text-suffix",
+      "connections": 0
+    },
+    {
+      "case": "CA-preflight-bad-second-block",
+      "connections": 0
+    },
+    {
+      "case": "CA-preflight-DER-trailing-byte",
+      "connections": 0
+    },
+    {
+      "case": "preflight-before-network",
+      "connections": 0
+    },
+    {
+      "case": "valid-multiple-PEM-blocks",
+      "publications": 1
+    },
+    {
+      "case": "rejected",
+      "error": "CONNACK_rejected_5",
+      "publications": 0,
+      "connections": 1
+    },
+    {
+      "case": "session-present",
+      "error": "CONNACK_flags_or_code",
+      "publications": 0,
+      "connections": 1
+    },
+    {
+      "case": "reserved-flags",
+      "error": "CONNACK_flags_or_code",
+      "publications": 0,
+      "connections": 1
+    },
+    {
+      "case": "bad-header",
+      "error": "CONNACK_header",
+      "publications": 0,
+      "connections": 1
+    },
+    {
+      "case": "bad-length",
+      "error": "CONNACK_length",
+      "publications": 0,
+      "connections": 1
+    },
+    {
+      "case": "extra-packet",
+      "error": "CONNACK_length",
+      "publications": 0,
+      "connections": 1
+    },
+    {
+      "case": "silence",
+      "error": "deadline_exceeded",
+      "publications": 0,
+      "connections": 1
+    },
+    {
+      "case": "early-close",
+      "error": "premature_server_end",
+      "publications": 0,
+      "connections": 1
+    },
+    {
+      "case": "truncated-ACK",
+      "error": "premature_server_end",
+      "publications": 0,
+      "connections": 1
+    },
+    {
+      "case": "untrusted",
+      "error": "TLS_or_socket_error",
+      "CONNECT": false
+    },
+    {
+      "case": "wrong-name",
+      "error": "TLS_or_socket_error",
+      "CONNECT": false
+    }
+  ],
+  "OpenSSL_commands": [
+    {
+      "program": "local Git OpenSSL",
+      "arguments": [
+        "req",
+        "-x509",
+        "-newkey",
+        "rsa:2048",
+        "-sha256",
+        "-nodes",
+        "-days",
+        "2",
+        "-config",
+        "ca.cnf",
+        "-keyout",
+        "ca.key",
+        "-out",
+        "ca.pem"
+      ],
+      "exit": 0
+    },
+    {
+      "program": "local Git OpenSSL",
+      "arguments": [
+        "req",
+        "-newkey",
+        "rsa:2048",
+        "-nodes",
+        "-config",
+        "server.cnf",
+        "-keyout",
+        "server.key",
+        "-out",
+        "server.csr"
+      ],
+      "exit": 0
+    },
+    {
+      "program": "local Git OpenSSL",
+      "arguments": [
+        "x509",
+        "-req",
+        "-in",
+        "server.csr",
+        "-CA",
+        "ca.pem",
+        "-CAkey",
+        "ca.key",
+        "-CAcreateserial",
+        "-sha256",
+        "-days",
+        "2",
+        "-extfile",
+        "server.cnf",
+        "-extensions",
+        "server",
+        "-out",
+        "server.pem"
+      ],
+      "exit": 0
+    },
+    {
+      "program": "local Git OpenSSL",
+      "arguments": [
+        "req",
+        "-new",
+        "-key",
+        "server.key",
+        "-config",
+        "wrong.cnf",
+        "-out",
+        "wrong.csr"
+      ],
+      "exit": 0
+    },
+    {
+      "program": "local Git OpenSSL",
+      "arguments": [
+        "x509",
+        "-req",
+        "-in",
+        "wrong.csr",
+        "-CA",
+        "ca.pem",
+        "-CAkey",
+        "ca.key",
+        "-CAserial",
+        "ca.srl",
+        "-sha256",
+        "-days",
+        "2",
+        "-extfile",
+        "wrong.cnf",
+        "-extensions",
+        "server",
+        "-out",
+        "wrong.pem"
+      ],
+      "exit": 0
+    }
+  ],
+  "ephemeral_test_material": "project/private/work/mqtt-3.336; ignored and never included in this report",
+  "certificate_validity": {
+    "from": "Dec  2 14:10:50 2026 GMT",
+    "to": "Dec  4 14:10:50 2026 GMT"
+  },
+  "certificate_or_private_key_bytes_published": false,
+  "Windows_truststore_changed": false,
+  "test_network_bind_host": "127.0.0.1",
+  "public_broker_connections": 0,
+  "AP_or_COM_access": false,
+  "old_C_builds_or_suites_reexecuted": false,
+  "publish_requires_explicit_flag_and_mqtts_URI": true,
+  "TLS_verification_disabled": false,
+  "remote_commands_or_subscriptions": false,
+  "OpenTrafficMap_target_confirmed": false,
+  "legacy_8byte_bug_normalized": false,
+  "primary_source": "https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html",
+  "limits": [
+    "Only local synthetic fixture publication was observed.",
+    "QoS0 write completion does not acknowledge broker delivery.",
+    "No OpenTrafficMap compatibility/profile claim; legacy topic/tail version remains unresolved."
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "work_milestone": "3.355",
+  "created_utc": "2026-12-03T16:42:27.238Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "project_completed": false,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 57979,
+      "sha256": "ea2aa5fd517bcd15b63862eeee5d7514b43a1f005b0d8f1a303fc1319f0abc0d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 17108,
+      "sha256": "b5a90949ea7869de0439b6d0bae55c9a2b811e68410aa4c6f7fb36e37902ed02"
+    },
+    {
+      "path": "docs/NATIVE-HARDWARE-3.355.md",
+      "bytes": 9221,
+      "sha256": "7b1a0466623cdc67a2d786b2730c577f1427d5ee552109519d6e6550b798e740"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 67245,
+      "sha256": "87095fcd1af3bffbce9445a98c1f2d37196336988f99c8c7aac6cc30d7df20fc"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 72025,
+      "sha256": "1d7df0d361e5a8f34e9f0c1ad81c5b85a22fdc69e9e9ee2935d63b30128674ce"
+    },
+    {
+      "path": "evidence/github-publication-3.354.json",
+      "bytes": 1413,
+      "sha256": "01fd475c6a706c19403c4c02e1d94d50fe3bc1d80a1c342007e14aedaccb27ef"
+    },
+    {
+      "path": "evidence/hardware-original-baseline-3.355.json",
+      "bytes": 5201,
+      "sha256": "868bd6441714ef2959645f851f453a220fad78636e8750a2a661cdd98d504af6"
+    },
+    {
+      "path": "evidence/independent-review-3.355.json",
+      "bytes": 4233,
+      "sha256": "1e229c80dd75e1dbb14c60838e7d7019abeb26af73b6cbc25b516c7f7a1961c7"
+    },
+    {
+      "path": "evidence/native-pipeline-frame-3.355.bin",
+      "bytes": 75,
+      "sha256": "e6ae67a7ab652e29cc92ff7a92da05f7e5f7f1a232d1407d6db8ae21fb706608"
+    },
+    {
+      "path": "evidence/native-pipeline-hardware-3.355.json",
+      "bytes": 5901,
+      "sha256": "916607193641d0573ed2117f8b2e5d713690bab4f598f0224ecbfd4b1a3edbf0"
+    },
+    {
+      "path": "evidence/preservation-3.355.json",
+      "bytes": 74688,
+      "sha256": "2c188374bd7a7bd954a901a2b04ccef3a2bf91bdcbe2807ad80be19d834a7e49"
+    },
+    {
+      "path": "evidence/radio-status-3.355.json",
+      "bytes": 2147,
+      "sha256": "a0e5403818370ab9f4fab271253c5e44819b02bed71037eb4f324a8766135e1c"
+    },
+    {
+      "path": "evidence/status-3.355.json",
+      "bytes": 1257,
+      "sha256": "84a57061e9249e078f06656fcea62532d2c44b6234b469eabff9505cfc2ea3fc"
+    },
+    {
+      "path": "src/analysis/test_xmodem_packet_3_355.mjs",
+      "bytes": 4264,
+      "sha256": "996827f0f37091c99626dd7851efe8362f921a702d5a6b7382050a43bebf7b5d"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_355.mjs",
+      "bytes": 2215,
+      "sha256": "fad3f7efb639ee96aabe674740ba840b284c9a90a7136db79c03350e467cd8a4"
+    },
+    {
+      "path": "src/analysis/xmodem_packet_3_355.mjs",
+      "bytes": 2744,
+      "sha256": "b836f3608542c9bcced0102ee17bf9d3b6a96bee46f96c82f69262fb8cf5bcdb"
+    }
+  ],
+  "current_document_wording_amendment_utc": "2026-12-03T16:45:50.714Z"
+}

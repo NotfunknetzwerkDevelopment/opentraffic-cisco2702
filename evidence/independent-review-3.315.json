@@ -1,0 +1,72 @@
+{
+  "work_milestone": "3.315",
+  "created_utc": "2026-11-26T08:46:10.884Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Eigenständiger synthetischer Done-Eingang und direkter Originalconsumerpräfix bis vor Nachfüller-BL, Store-/Fehlerfolgen, Erhaltung und Dokumente.",
+  "hardware_access": false,
+  "network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_ppc_done_tracking_3_315.mjs": "0b3d7affad1baf66fb4115fb6b204d45a5f38936d63644dfa2affa8d3f43451f",
+    "src/analysis/verify_preservation_3_315.mjs": "3bdb4eff7ae2558b63ab9d8f602d0c96c09386455d4ddbd454553bd9efb9162c",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/ppc32_isel_3_275.mjs": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54",
+    "src/analysis/ppc32_scalar_msr_3_303.mjs": "f50e3019140f644fc843c66ae440c5cbac33183a9691dbcfed60fe03b45af660",
+    "AGENTS.md": "7ed2c578b988b19b3941e28f1f9d9152ead84693ff3216a85aabc0799297e779",
+    "README.md": "729d2336821e3279d04856017baa8b19d171ef17ae287c7c78517329d35b156e",
+    "docs/STATUS.md": "8d6417e90e496f6c9593b76a7bc3126bb603d4d074ae90a8fe89a7910e2bea64",
+    "docs/PROGRESS.md": "5abeb269e01dfac1591fdda5397962efff746087259fd806c78139097676e57e",
+    "docs/RX-DONE-TRACKING.md": "4365e43208c2b18a0e88ce5fd4e821382cc74127c7c8be8d14d6cb7e4ecd5f61"
+  },
+  "reports": {
+    "evidence/PPC-done-tracking-model-3.315.json": "08087d6b9064bbb9fdd16c07c81579dd3a8fd6dd17f8e67f4c158e47c3759c27",
+    "evidence/preservation-3.315.json": "5fcb8f76e3543e58305a567bceeb6b7024674dc0d3a93393ea76e495fb6f4eab",
+    "evidence/status-3.315.json": "8ebc002793508428ac1a55718d4c87e2e9c42515d972ef2c3c5ed9314572f453"
+  },
+  "independent_read_only_repeat": {
+    "revision": "a",
+    "prefixes": 96,
+    "boundaries": 16,
+    "corrupt_controls": 2,
+    "assertions": 1209,
+    "original_model_steps": 9646,
+    "final_added_fixed_scope_assertion_source_reviewed": true,
+    "final_result_groups_equal_independently_repeated_revision": true,
+    "final_source_bindings_verified": true
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "read_only_a_repeat": true,
+      "additional_independent_checks": 515,
+      "final_binding_checks": 14,
+      "scope": "Originalanker, Store-/Fehlerstufen, numerische T-/D-Grenzen und aktiver Frame am Stopp."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "read_only_a_repeat": true,
+      "scope": "Vollständige RAM-Bytevergleiche, frühe T-Rückgabe bei Ref1, getrennte korrumpierte Kontrollen und fehlende Live-Lease."
+    }
+  ],
+  "parallel_specialist_work": {
+    "marvell_rf": "RF-/DMA-/v7-ABI-Recherche statt zusätzlicher CPU-Fallvarianten.",
+    "its_opentraffic": "Read-only Messfragen und getrennte Transport-/Frame-/RF-Erfolgskriterien vorbereitet."
+  },
+  "independent_preservation": {
+    "base_3_300": 256,
+    "work_3_314_current_immutable": 10,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "open_concrete_findings": [],
+  "limits": [
+    "Done-Metadaten eigenständig injiziert; keine Free→Done-, Firmwarecompletion- oder RF-Provenienz.",
+    "D/Payload ungemappt, nur zwei eigene Guardwörter. Halt vor92A274 lässt den Stack aktiv; kein Refill/Consumerabschluss.",
+    "Vollvergleiche gelten allen Gruppen, genaue Storewhitelist den durchlaufenden Haupt-/Korruptfällen.",
+    "T-Rückgabe und Kennung beweisen keine Paketgeneration, Payloadstabilität, Livekopie oder DMA-Kohärenz.",
+    "Keine C-/nativen Tests oder Hardwareaktionen. Alte Checkpoints und Belege bleiben erhalten."
+  ]
+}

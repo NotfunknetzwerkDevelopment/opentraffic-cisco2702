@@ -1,0 +1,5268 @@
+{
+  "ok": true,
+  "work_milestone": "3.339",
+  "created_utc": "2026-12-02T14:42:00.031Z",
+  "original_ARM_sha256": "961bf05fc0e599bcd61022fd598ed7121b40b7c3fa363fa094b720346e759a89",
+  "record_validation": {
+    "records": 4327,
+    "payload_records": 4326,
+    "total_CRC_checks": 8653,
+    "payload_bytes": 1089564,
+    "unique_mapped_bytes": 1089356,
+    "identical_overlap_bytes": 208,
+    "exact_end": true
+  },
+  "source_sha256": {
+    "src/analysis/check_rx_ring_init_3_339.mjs": "95aa1aa7a27cca377e5cf41602cdbcebbc9943517d190897efbf8b5268b19943",
+    "src/analysis/a32_ring_store_3_339.mjs": "e67585a8db25772460c906cae9eec8b3520c12603b3e8403c7e14622fc514837",
+    "src/analysis/a32_ring_store_controls_3_339.mjs": "e578090a8325e8fbd197c5e3adc145f4d67ff8224252db289afad0ddb712de1e",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/a32_register_halfword_3_317.mjs": "7adbec9c4c9fc432bc56bb89288c4e1ef8adff5e25b38ee8f242db1683d4229e",
+    "src/analysis/a32_divide_ops_3_326.mjs": "8491e93704f7dfa3188632b94af15570ee36333ed6d315ecf09df817608633ee",
+    "src/analysis/a32_apply_ops_3_321.mjs": "9ab65a663ac04db9b974b21f20fff9869b26169656210eebb6d4746d84d57c52",
+    "src/analysis/a32_rsb_3_305.mjs": "8bc35e28ebc358fc4b07f0fddcf10cbbf22d7cd786b0fca33a3071136adf920e",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+  },
+  "preserved_338_sha256": {
+    "src/analysis/check_rx_status_source_3_338.mjs": "b4d5fb489868c63d8240e9cc97dae8e948e4a41fc3258fbad6430cb68c624183",
+    "src/analysis/a32_ubfx_3_338.mjs": "07a69ca5e3abc3efe90b320c7d1b246793cd761d1ecbc28a8127c509ae20d2c9",
+    "src/analysis/a32_ubfx_controls_3_338.mjs": "d74f4b794bfc55f96289abd98b75dd7556a11aa33043236a567cc7942c6bd844",
+    "evidence/rx-status-source-final.3.338.json": "bc201d4335f0c49f40ff1936383c974f48a16c336f158329c3827a86aa910e1f",
+    "evidence/rx-address-correction.3.338.json": "0281ea6a0e775a9c5a20613358ea529c54020e14306fb8a3233a26c11453f22c",
+    "docs/RX-STATUS-SOURCE-3.338.md": "097d03cd35467f4af554042e1f480004169c13bc07c3e1319efd5011aed140c6"
+  },
+  "ranges": {
+    "loop": [
+      3506577844,
+      3506577952,
+      "1151a9c081774312c31e6c5a3653cbba6cbb2a63fdc8c5e21c27e3fc1f225a48"
+    ],
+    "records": [
+      178052,
+      178092,
+      "3d7b4bd40897891665aea2bf471a0ce645664d9edc8bc65e3d3d3c829729d21d"
+    ],
+    "allocation_request": [
+      3506577584,
+      3506577692,
+      "d3ddc6397592f35c6c83b56a54a189e62291c4c06dc4e4a5108ed1ba1c47ab85"
+    ]
+  },
+  "controls": {
+    "cases": 270,
+    "assertions": 787,
+    "exact_original_word": 3833790472,
+    "bigint_byte_oracle": true,
+    "all_NZCV_combinations": true,
+    "failed_store_PC_observer_metadata_may_change": true
+  },
+  "allocation_request_cases": [
+    {
+      "record_index": 4,
+      "record": [
+        191084,
+        0,
+        8,
+        257,
+        8
+      ],
+      "requested_bytes": 2056,
+      "requested_alignment": 8,
+      "output_pointer_slot": 191084,
+      "original_callee": 13044,
+      "steps": 19,
+      "allocation_executed": false
+    },
+    {
+      "record_index": 5,
+      "record": [
+        191080,
+        1,
+        2097152,
+        1,
+        32
+      ],
+      "requested_bytes": 2097152,
+      "requested_alignment": 32,
+      "output_pointer_slot": 191080,
+      "original_callee": 12912,
+      "steps": 21,
+      "allocation_executed": false
+    }
+  ],
+  "conditional_RAM_chains": [
+    {
+      "ring_base": 1610612736,
+      "own_ring_capacity": 2056,
+      "nominal_slots": 256,
+      "sentinel_record_index": 256,
+      "frame_pool_base": 1677721600,
+      "requested_frame_pool_bytes": 2097152,
+      "prepared_frame_addresses": 255,
+      "first_frame_pointer": 1677721600,
+      "last_frame_pointer": 1679802368,
+      "unreferenced_final_nominal_frame": 1679810560,
+      "final_state80": 1610614776,
+      "sentinel_word": 1610612736,
+      "sentinel_word4_untouched": true,
+      "CPU_contexts": 256,
+      "separate_post_MMIO_starts": 255,
+      "continuous_single_CPU_loop": false,
+      "unexecuted_MMIO_gaps": 255,
+      "Original_RAM_stores": 512,
+      "iterations": [
+        {
+          "frame_index": 0,
+          "frame_pointer": 1677721600,
+          "slot_address": 1610612736,
+          "slot_pointer_after_store": 1610612744,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 1,
+          "frame_pointer": 1677729792,
+          "slot_address": 1610612744,
+          "slot_pointer_after_store": 1610612752,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 2,
+          "frame_pointer": 1677737984,
+          "slot_address": 1610612752,
+          "slot_pointer_after_store": 1610612760,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 3,
+          "frame_pointer": 1677746176,
+          "slot_address": 1610612760,
+          "slot_pointer_after_store": 1610612768,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 4,
+          "frame_pointer": 1677754368,
+          "slot_address": 1610612768,
+          "slot_pointer_after_store": 1610612776,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 5,
+          "frame_pointer": 1677762560,
+          "slot_address": 1610612776,
+          "slot_pointer_after_store": 1610612784,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 6,
+          "frame_pointer": 1677770752,
+          "slot_address": 1610612784,
+          "slot_pointer_after_store": 1610612792,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 7,
+          "frame_pointer": 1677778944,
+          "slot_address": 1610612792,
+          "slot_pointer_after_store": 1610612800,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 8,
+          "frame_pointer": 1677787136,
+          "slot_address": 1610612800,
+          "slot_pointer_after_store": 1610612808,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 9,
+          "frame_pointer": 1677795328,
+          "slot_address": 1610612808,
+          "slot_pointer_after_store": 1610612816,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 10,
+          "frame_pointer": 1677803520,
+          "slot_address": 1610612816,
+          "slot_pointer_after_store": 1610612824,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 11,
+          "frame_pointer": 1677811712,
+          "slot_address": 1610612824,
+          "slot_pointer_after_store": 1610612832,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 12,
+          "frame_pointer": 1677819904,
+          "slot_address": 1610612832,
+          "slot_pointer_after_store": 1610612840,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 13,
+          "frame_pointer": 1677828096,
+          "slot_address": 1610612840,
+          "slot_pointer_after_store": 1610612848,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 14,
+          "frame_pointer": 1677836288,
+          "slot_address": 1610612848,
+          "slot_pointer_after_store": 1610612856,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 15,
+          "frame_pointer": 1677844480,
+          "slot_address": 1610612856,
+          "slot_pointer_after_store": 1610612864,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 16,
+          "frame_pointer": 1677852672,
+          "slot_address": 1610612864,
+          "slot_pointer_after_store": 1610612872,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 17,
+          "frame_pointer": 1677860864,
+          "slot_address": 1610612872,
+          "slot_pointer_after_store": 1610612880,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 18,
+          "frame_pointer": 1677869056,
+          "slot_address": 1610612880,
+          "slot_pointer_after_store": 1610612888,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 19,
+          "frame_pointer": 1677877248,
+          "slot_address": 1610612888,
+          "slot_pointer_after_store": 1610612896,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 20,
+          "frame_pointer": 1677885440,
+          "slot_address": 1610612896,
+          "slot_pointer_after_store": 1610612904,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 21,
+          "frame_pointer": 1677893632,
+          "slot_address": 1610612904,
+          "slot_pointer_after_store": 1610612912,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 22,
+          "frame_pointer": 1677901824,
+          "slot_address": 1610612912,
+          "slot_pointer_after_store": 1610612920,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 23,
+          "frame_pointer": 1677910016,
+          "slot_address": 1610612920,
+          "slot_pointer_after_store": 1610612928,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 24,
+          "frame_pointer": 1677918208,
+          "slot_address": 1610612928,
+          "slot_pointer_after_store": 1610612936,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 25,
+          "frame_pointer": 1677926400,
+          "slot_address": 1610612936,
+          "slot_pointer_after_store": 1610612944,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 26,
+          "frame_pointer": 1677934592,
+          "slot_address": 1610612944,
+          "slot_pointer_after_store": 1610612952,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 27,
+          "frame_pointer": 1677942784,
+          "slot_address": 1610612952,
+          "slot_pointer_after_store": 1610612960,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 28,
+          "frame_pointer": 1677950976,
+          "slot_address": 1610612960,
+          "slot_pointer_after_store": 1610612968,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 29,
+          "frame_pointer": 1677959168,
+          "slot_address": 1610612968,
+          "slot_pointer_after_store": 1610612976,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 30,
+          "frame_pointer": 1677967360,
+          "slot_address": 1610612976,
+          "slot_pointer_after_store": 1610612984,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 31,
+          "frame_pointer": 1677975552,
+          "slot_address": 1610612984,
+          "slot_pointer_after_store": 1610612992,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 32,
+          "frame_pointer": 1677983744,
+          "slot_address": 1610612992,
+          "slot_pointer_after_store": 1610613000,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 33,
+          "frame_pointer": 1677991936,
+          "slot_address": 1610613000,
+          "slot_pointer_after_store": 1610613008,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 34,
+          "frame_pointer": 1678000128,
+          "slot_address": 1610613008,
+          "slot_pointer_after_store": 1610613016,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 35,
+          "frame_pointer": 1678008320,
+          "slot_address": 1610613016,
+          "slot_pointer_after_store": 1610613024,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 36,
+          "frame_pointer": 1678016512,
+          "slot_address": 1610613024,
+          "slot_pointer_after_store": 1610613032,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 37,
+          "frame_pointer": 1678024704,
+          "slot_address": 1610613032,
+          "slot_pointer_after_store": 1610613040,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 38,
+          "frame_pointer": 1678032896,
+          "slot_address": 1610613040,
+          "slot_pointer_after_store": 1610613048,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 39,
+          "frame_pointer": 1678041088,
+          "slot_address": 1610613048,
+          "slot_pointer_after_store": 1610613056,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 40,
+          "frame_pointer": 1678049280,
+          "slot_address": 1610613056,
+          "slot_pointer_after_store": 1610613064,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 41,
+          "frame_pointer": 1678057472,
+          "slot_address": 1610613064,
+          "slot_pointer_after_store": 1610613072,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 42,
+          "frame_pointer": 1678065664,
+          "slot_address": 1610613072,
+          "slot_pointer_after_store": 1610613080,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 43,
+          "frame_pointer": 1678073856,
+          "slot_address": 1610613080,
+          "slot_pointer_after_store": 1610613088,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 44,
+          "frame_pointer": 1678082048,
+          "slot_address": 1610613088,
+          "slot_pointer_after_store": 1610613096,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 45,
+          "frame_pointer": 1678090240,
+          "slot_address": 1610613096,
+          "slot_pointer_after_store": 1610613104,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 46,
+          "frame_pointer": 1678098432,
+          "slot_address": 1610613104,
+          "slot_pointer_after_store": 1610613112,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 47,
+          "frame_pointer": 1678106624,
+          "slot_address": 1610613112,
+          "slot_pointer_after_store": 1610613120,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 48,
+          "frame_pointer": 1678114816,
+          "slot_address": 1610613120,
+          "slot_pointer_after_store": 1610613128,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 49,
+          "frame_pointer": 1678123008,
+          "slot_address": 1610613128,
+          "slot_pointer_after_store": 1610613136,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 50,
+          "frame_pointer": 1678131200,
+          "slot_address": 1610613136,
+          "slot_pointer_after_store": 1610613144,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 51,
+          "frame_pointer": 1678139392,
+          "slot_address": 1610613144,
+          "slot_pointer_after_store": 1610613152,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 52,
+          "frame_pointer": 1678147584,
+          "slot_address": 1610613152,
+          "slot_pointer_after_store": 1610613160,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 53,
+          "frame_pointer": 1678155776,
+          "slot_address": 1610613160,
+          "slot_pointer_after_store": 1610613168,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 54,
+          "frame_pointer": 1678163968,
+          "slot_address": 1610613168,
+          "slot_pointer_after_store": 1610613176,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 55,
+          "frame_pointer": 1678172160,
+          "slot_address": 1610613176,
+          "slot_pointer_after_store": 1610613184,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 56,
+          "frame_pointer": 1678180352,
+          "slot_address": 1610613184,
+          "slot_pointer_after_store": 1610613192,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 57,
+          "frame_pointer": 1678188544,
+          "slot_address": 1610613192,
+          "slot_pointer_after_store": 1610613200,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 58,
+          "frame_pointer": 1678196736,
+          "slot_address": 1610613200,
+          "slot_pointer_after_store": 1610613208,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 59,
+          "frame_pointer": 1678204928,
+          "slot_address": 1610613208,
+          "slot_pointer_after_store": 1610613216,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 60,
+          "frame_pointer": 1678213120,
+          "slot_address": 1610613216,
+          "slot_pointer_after_store": 1610613224,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 61,
+          "frame_pointer": 1678221312,
+          "slot_address": 1610613224,
+          "slot_pointer_after_store": 1610613232,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 62,
+          "frame_pointer": 1678229504,
+          "slot_address": 1610613232,
+          "slot_pointer_after_store": 1610613240,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 63,
+          "frame_pointer": 1678237696,
+          "slot_address": 1610613240,
+          "slot_pointer_after_store": 1610613248,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 64,
+          "frame_pointer": 1678245888,
+          "slot_address": 1610613248,
+          "slot_pointer_after_store": 1610613256,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 65,
+          "frame_pointer": 1678254080,
+          "slot_address": 1610613256,
+          "slot_pointer_after_store": 1610613264,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 66,
+          "frame_pointer": 1678262272,
+          "slot_address": 1610613264,
+          "slot_pointer_after_store": 1610613272,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 67,
+          "frame_pointer": 1678270464,
+          "slot_address": 1610613272,
+          "slot_pointer_after_store": 1610613280,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 68,
+          "frame_pointer": 1678278656,
+          "slot_address": 1610613280,
+          "slot_pointer_after_store": 1610613288,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 69,
+          "frame_pointer": 1678286848,
+          "slot_address": 1610613288,
+          "slot_pointer_after_store": 1610613296,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 70,
+          "frame_pointer": 1678295040,
+          "slot_address": 1610613296,
+          "slot_pointer_after_store": 1610613304,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 71,
+          "frame_pointer": 1678303232,
+          "slot_address": 1610613304,
+          "slot_pointer_after_store": 1610613312,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 72,
+          "frame_pointer": 1678311424,
+          "slot_address": 1610613312,
+          "slot_pointer_after_store": 1610613320,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 73,
+          "frame_pointer": 1678319616,
+          "slot_address": 1610613320,
+          "slot_pointer_after_store": 1610613328,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 74,
+          "frame_pointer": 1678327808,
+          "slot_address": 1610613328,
+          "slot_pointer_after_store": 1610613336,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 75,
+          "frame_pointer": 1678336000,
+          "slot_address": 1610613336,
+          "slot_pointer_after_store": 1610613344,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 76,
+          "frame_pointer": 1678344192,
+          "slot_address": 1610613344,
+          "slot_pointer_after_store": 1610613352,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 77,
+          "frame_pointer": 1678352384,
+          "slot_address": 1610613352,
+          "slot_pointer_after_store": 1610613360,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 78,
+          "frame_pointer": 1678360576,
+          "slot_address": 1610613360,
+          "slot_pointer_after_store": 1610613368,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 79,
+          "frame_pointer": 1678368768,
+          "slot_address": 1610613368,
+          "slot_pointer_after_store": 1610613376,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 80,
+          "frame_pointer": 1678376960,
+          "slot_address": 1610613376,
+          "slot_pointer_after_store": 1610613384,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 81,
+          "frame_pointer": 1678385152,
+          "slot_address": 1610613384,
+          "slot_pointer_after_store": 1610613392,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 82,
+          "frame_pointer": 1678393344,
+          "slot_address": 1610613392,
+          "slot_pointer_after_store": 1610613400,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 83,
+          "frame_pointer": 1678401536,
+          "slot_address": 1610613400,
+          "slot_pointer_after_store": 1610613408,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 84,
+          "frame_pointer": 1678409728,
+          "slot_address": 1610613408,
+          "slot_pointer_after_store": 1610613416,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 85,
+          "frame_pointer": 1678417920,
+          "slot_address": 1610613416,
+          "slot_pointer_after_store": 1610613424,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 86,
+          "frame_pointer": 1678426112,
+          "slot_address": 1610613424,
+          "slot_pointer_after_store": 1610613432,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 87,
+          "frame_pointer": 1678434304,
+          "slot_address": 1610613432,
+          "slot_pointer_after_store": 1610613440,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 88,
+          "frame_pointer": 1678442496,
+          "slot_address": 1610613440,
+          "slot_pointer_after_store": 1610613448,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 89,
+          "frame_pointer": 1678450688,
+          "slot_address": 1610613448,
+          "slot_pointer_after_store": 1610613456,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 90,
+          "frame_pointer": 1678458880,
+          "slot_address": 1610613456,
+          "slot_pointer_after_store": 1610613464,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 91,
+          "frame_pointer": 1678467072,
+          "slot_address": 1610613464,
+          "slot_pointer_after_store": 1610613472,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 92,
+          "frame_pointer": 1678475264,
+          "slot_address": 1610613472,
+          "slot_pointer_after_store": 1610613480,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 93,
+          "frame_pointer": 1678483456,
+          "slot_address": 1610613480,
+          "slot_pointer_after_store": 1610613488,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 94,
+          "frame_pointer": 1678491648,
+          "slot_address": 1610613488,
+          "slot_pointer_after_store": 1610613496,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 95,
+          "frame_pointer": 1678499840,
+          "slot_address": 1610613496,
+          "slot_pointer_after_store": 1610613504,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 96,
+          "frame_pointer": 1678508032,
+          "slot_address": 1610613504,
+          "slot_pointer_after_store": 1610613512,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 97,
+          "frame_pointer": 1678516224,
+          "slot_address": 1610613512,
+          "slot_pointer_after_store": 1610613520,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 98,
+          "frame_pointer": 1678524416,
+          "slot_address": 1610613520,
+          "slot_pointer_after_store": 1610613528,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 99,
+          "frame_pointer": 1678532608,
+          "slot_address": 1610613528,
+          "slot_pointer_after_store": 1610613536,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 100,
+          "frame_pointer": 1678540800,
+          "slot_address": 1610613536,
+          "slot_pointer_after_store": 1610613544,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 101,
+          "frame_pointer": 1678548992,
+          "slot_address": 1610613544,
+          "slot_pointer_after_store": 1610613552,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 102,
+          "frame_pointer": 1678557184,
+          "slot_address": 1610613552,
+          "slot_pointer_after_store": 1610613560,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 103,
+          "frame_pointer": 1678565376,
+          "slot_address": 1610613560,
+          "slot_pointer_after_store": 1610613568,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 104,
+          "frame_pointer": 1678573568,
+          "slot_address": 1610613568,
+          "slot_pointer_after_store": 1610613576,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 105,
+          "frame_pointer": 1678581760,
+          "slot_address": 1610613576,
+          "slot_pointer_after_store": 1610613584,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 106,
+          "frame_pointer": 1678589952,
+          "slot_address": 1610613584,
+          "slot_pointer_after_store": 1610613592,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 107,
+          "frame_pointer": 1678598144,
+          "slot_address": 1610613592,
+          "slot_pointer_after_store": 1610613600,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 108,
+          "frame_pointer": 1678606336,
+          "slot_address": 1610613600,
+          "slot_pointer_after_store": 1610613608,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 109,
+          "frame_pointer": 1678614528,
+          "slot_address": 1610613608,
+          "slot_pointer_after_store": 1610613616,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 110,
+          "frame_pointer": 1678622720,
+          "slot_address": 1610613616,
+          "slot_pointer_after_store": 1610613624,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 111,
+          "frame_pointer": 1678630912,
+          "slot_address": 1610613624,
+          "slot_pointer_after_store": 1610613632,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 112,
+          "frame_pointer": 1678639104,
+          "slot_address": 1610613632,
+          "slot_pointer_after_store": 1610613640,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 113,
+          "frame_pointer": 1678647296,
+          "slot_address": 1610613640,
+          "slot_pointer_after_store": 1610613648,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 114,
+          "frame_pointer": 1678655488,
+          "slot_address": 1610613648,
+          "slot_pointer_after_store": 1610613656,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 115,
+          "frame_pointer": 1678663680,
+          "slot_address": 1610613656,
+          "slot_pointer_after_store": 1610613664,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 116,
+          "frame_pointer": 1678671872,
+          "slot_address": 1610613664,
+          "slot_pointer_after_store": 1610613672,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 117,
+          "frame_pointer": 1678680064,
+          "slot_address": 1610613672,
+          "slot_pointer_after_store": 1610613680,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 118,
+          "frame_pointer": 1678688256,
+          "slot_address": 1610613680,
+          "slot_pointer_after_store": 1610613688,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 119,
+          "frame_pointer": 1678696448,
+          "slot_address": 1610613688,
+          "slot_pointer_after_store": 1610613696,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 120,
+          "frame_pointer": 1678704640,
+          "slot_address": 1610613696,
+          "slot_pointer_after_store": 1610613704,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 121,
+          "frame_pointer": 1678712832,
+          "slot_address": 1610613704,
+          "slot_pointer_after_store": 1610613712,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 122,
+          "frame_pointer": 1678721024,
+          "slot_address": 1610613712,
+          "slot_pointer_after_store": 1610613720,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 123,
+          "frame_pointer": 1678729216,
+          "slot_address": 1610613720,
+          "slot_pointer_after_store": 1610613728,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 124,
+          "frame_pointer": 1678737408,
+          "slot_address": 1610613728,
+          "slot_pointer_after_store": 1610613736,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 125,
+          "frame_pointer": 1678745600,
+          "slot_address": 1610613736,
+          "slot_pointer_after_store": 1610613744,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 126,
+          "frame_pointer": 1678753792,
+          "slot_address": 1610613744,
+          "slot_pointer_after_store": 1610613752,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 127,
+          "frame_pointer": 1678761984,
+          "slot_address": 1610613752,
+          "slot_pointer_after_store": 1610613760,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 128,
+          "frame_pointer": 1678770176,
+          "slot_address": 1610613760,
+          "slot_pointer_after_store": 1610613768,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 129,
+          "frame_pointer": 1678778368,
+          "slot_address": 1610613768,
+          "slot_pointer_after_store": 1610613776,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 130,
+          "frame_pointer": 1678786560,
+          "slot_address": 1610613776,
+          "slot_pointer_after_store": 1610613784,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 131,
+          "frame_pointer": 1678794752,
+          "slot_address": 1610613784,
+          "slot_pointer_after_store": 1610613792,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 132,
+          "frame_pointer": 1678802944,
+          "slot_address": 1610613792,
+          "slot_pointer_after_store": 1610613800,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 133,
+          "frame_pointer": 1678811136,
+          "slot_address": 1610613800,
+          "slot_pointer_after_store": 1610613808,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 134,
+          "frame_pointer": 1678819328,
+          "slot_address": 1610613808,
+          "slot_pointer_after_store": 1610613816,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 135,
+          "frame_pointer": 1678827520,
+          "slot_address": 1610613816,
+          "slot_pointer_after_store": 1610613824,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 136,
+          "frame_pointer": 1678835712,
+          "slot_address": 1610613824,
+          "slot_pointer_after_store": 1610613832,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 137,
+          "frame_pointer": 1678843904,
+          "slot_address": 1610613832,
+          "slot_pointer_after_store": 1610613840,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 138,
+          "frame_pointer": 1678852096,
+          "slot_address": 1610613840,
+          "slot_pointer_after_store": 1610613848,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 139,
+          "frame_pointer": 1678860288,
+          "slot_address": 1610613848,
+          "slot_pointer_after_store": 1610613856,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 140,
+          "frame_pointer": 1678868480,
+          "slot_address": 1610613856,
+          "slot_pointer_after_store": 1610613864,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 141,
+          "frame_pointer": 1678876672,
+          "slot_address": 1610613864,
+          "slot_pointer_after_store": 1610613872,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 142,
+          "frame_pointer": 1678884864,
+          "slot_address": 1610613872,
+          "slot_pointer_after_store": 1610613880,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 143,
+          "frame_pointer": 1678893056,
+          "slot_address": 1610613880,
+          "slot_pointer_after_store": 1610613888,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 144,
+          "frame_pointer": 1678901248,
+          "slot_address": 1610613888,
+          "slot_pointer_after_store": 1610613896,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 145,
+          "frame_pointer": 1678909440,
+          "slot_address": 1610613896,
+          "slot_pointer_after_store": 1610613904,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 146,
+          "frame_pointer": 1678917632,
+          "slot_address": 1610613904,
+          "slot_pointer_after_store": 1610613912,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 147,
+          "frame_pointer": 1678925824,
+          "slot_address": 1610613912,
+          "slot_pointer_after_store": 1610613920,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 148,
+          "frame_pointer": 1678934016,
+          "slot_address": 1610613920,
+          "slot_pointer_after_store": 1610613928,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 149,
+          "frame_pointer": 1678942208,
+          "slot_address": 1610613928,
+          "slot_pointer_after_store": 1610613936,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 150,
+          "frame_pointer": 1678950400,
+          "slot_address": 1610613936,
+          "slot_pointer_after_store": 1610613944,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 151,
+          "frame_pointer": 1678958592,
+          "slot_address": 1610613944,
+          "slot_pointer_after_store": 1610613952,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 152,
+          "frame_pointer": 1678966784,
+          "slot_address": 1610613952,
+          "slot_pointer_after_store": 1610613960,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 153,
+          "frame_pointer": 1678974976,
+          "slot_address": 1610613960,
+          "slot_pointer_after_store": 1610613968,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 154,
+          "frame_pointer": 1678983168,
+          "slot_address": 1610613968,
+          "slot_pointer_after_store": 1610613976,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 155,
+          "frame_pointer": 1678991360,
+          "slot_address": 1610613976,
+          "slot_pointer_after_store": 1610613984,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 156,
+          "frame_pointer": 1678999552,
+          "slot_address": 1610613984,
+          "slot_pointer_after_store": 1610613992,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 157,
+          "frame_pointer": 1679007744,
+          "slot_address": 1610613992,
+          "slot_pointer_after_store": 1610614000,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 158,
+          "frame_pointer": 1679015936,
+          "slot_address": 1610614000,
+          "slot_pointer_after_store": 1610614008,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 159,
+          "frame_pointer": 1679024128,
+          "slot_address": 1610614008,
+          "slot_pointer_after_store": 1610614016,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 160,
+          "frame_pointer": 1679032320,
+          "slot_address": 1610614016,
+          "slot_pointer_after_store": 1610614024,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 161,
+          "frame_pointer": 1679040512,
+          "slot_address": 1610614024,
+          "slot_pointer_after_store": 1610614032,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 162,
+          "frame_pointer": 1679048704,
+          "slot_address": 1610614032,
+          "slot_pointer_after_store": 1610614040,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 163,
+          "frame_pointer": 1679056896,
+          "slot_address": 1610614040,
+          "slot_pointer_after_store": 1610614048,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 164,
+          "frame_pointer": 1679065088,
+          "slot_address": 1610614048,
+          "slot_pointer_after_store": 1610614056,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 165,
+          "frame_pointer": 1679073280,
+          "slot_address": 1610614056,
+          "slot_pointer_after_store": 1610614064,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 166,
+          "frame_pointer": 1679081472,
+          "slot_address": 1610614064,
+          "slot_pointer_after_store": 1610614072,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 167,
+          "frame_pointer": 1679089664,
+          "slot_address": 1610614072,
+          "slot_pointer_after_store": 1610614080,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 168,
+          "frame_pointer": 1679097856,
+          "slot_address": 1610614080,
+          "slot_pointer_after_store": 1610614088,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 169,
+          "frame_pointer": 1679106048,
+          "slot_address": 1610614088,
+          "slot_pointer_after_store": 1610614096,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 170,
+          "frame_pointer": 1679114240,
+          "slot_address": 1610614096,
+          "slot_pointer_after_store": 1610614104,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 171,
+          "frame_pointer": 1679122432,
+          "slot_address": 1610614104,
+          "slot_pointer_after_store": 1610614112,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 172,
+          "frame_pointer": 1679130624,
+          "slot_address": 1610614112,
+          "slot_pointer_after_store": 1610614120,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 173,
+          "frame_pointer": 1679138816,
+          "slot_address": 1610614120,
+          "slot_pointer_after_store": 1610614128,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 174,
+          "frame_pointer": 1679147008,
+          "slot_address": 1610614128,
+          "slot_pointer_after_store": 1610614136,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 175,
+          "frame_pointer": 1679155200,
+          "slot_address": 1610614136,
+          "slot_pointer_after_store": 1610614144,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 176,
+          "frame_pointer": 1679163392,
+          "slot_address": 1610614144,
+          "slot_pointer_after_store": 1610614152,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 177,
+          "frame_pointer": 1679171584,
+          "slot_address": 1610614152,
+          "slot_pointer_after_store": 1610614160,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 178,
+          "frame_pointer": 1679179776,
+          "slot_address": 1610614160,
+          "slot_pointer_after_store": 1610614168,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 179,
+          "frame_pointer": 1679187968,
+          "slot_address": 1610614168,
+          "slot_pointer_after_store": 1610614176,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 180,
+          "frame_pointer": 1679196160,
+          "slot_address": 1610614176,
+          "slot_pointer_after_store": 1610614184,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 181,
+          "frame_pointer": 1679204352,
+          "slot_address": 1610614184,
+          "slot_pointer_after_store": 1610614192,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 182,
+          "frame_pointer": 1679212544,
+          "slot_address": 1610614192,
+          "slot_pointer_after_store": 1610614200,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 183,
+          "frame_pointer": 1679220736,
+          "slot_address": 1610614200,
+          "slot_pointer_after_store": 1610614208,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 184,
+          "frame_pointer": 1679228928,
+          "slot_address": 1610614208,
+          "slot_pointer_after_store": 1610614216,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 185,
+          "frame_pointer": 1679237120,
+          "slot_address": 1610614216,
+          "slot_pointer_after_store": 1610614224,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 186,
+          "frame_pointer": 1679245312,
+          "slot_address": 1610614224,
+          "slot_pointer_after_store": 1610614232,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 187,
+          "frame_pointer": 1679253504,
+          "slot_address": 1610614232,
+          "slot_pointer_after_store": 1610614240,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 188,
+          "frame_pointer": 1679261696,
+          "slot_address": 1610614240,
+          "slot_pointer_after_store": 1610614248,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 189,
+          "frame_pointer": 1679269888,
+          "slot_address": 1610614248,
+          "slot_pointer_after_store": 1610614256,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 190,
+          "frame_pointer": 1679278080,
+          "slot_address": 1610614256,
+          "slot_pointer_after_store": 1610614264,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 191,
+          "frame_pointer": 1679286272,
+          "slot_address": 1610614264,
+          "slot_pointer_after_store": 1610614272,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 192,
+          "frame_pointer": 1679294464,
+          "slot_address": 1610614272,
+          "slot_pointer_after_store": 1610614280,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 193,
+          "frame_pointer": 1679302656,
+          "slot_address": 1610614280,
+          "slot_pointer_after_store": 1610614288,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 194,
+          "frame_pointer": 1679310848,
+          "slot_address": 1610614288,
+          "slot_pointer_after_store": 1610614296,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 195,
+          "frame_pointer": 1679319040,
+          "slot_address": 1610614296,
+          "slot_pointer_after_store": 1610614304,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 196,
+          "frame_pointer": 1679327232,
+          "slot_address": 1610614304,
+          "slot_pointer_after_store": 1610614312,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 197,
+          "frame_pointer": 1679335424,
+          "slot_address": 1610614312,
+          "slot_pointer_after_store": 1610614320,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 198,
+          "frame_pointer": 1679343616,
+          "slot_address": 1610614320,
+          "slot_pointer_after_store": 1610614328,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 199,
+          "frame_pointer": 1679351808,
+          "slot_address": 1610614328,
+          "slot_pointer_after_store": 1610614336,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 200,
+          "frame_pointer": 1679360000,
+          "slot_address": 1610614336,
+          "slot_pointer_after_store": 1610614344,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 201,
+          "frame_pointer": 1679368192,
+          "slot_address": 1610614344,
+          "slot_pointer_after_store": 1610614352,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 202,
+          "frame_pointer": 1679376384,
+          "slot_address": 1610614352,
+          "slot_pointer_after_store": 1610614360,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 203,
+          "frame_pointer": 1679384576,
+          "slot_address": 1610614360,
+          "slot_pointer_after_store": 1610614368,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 204,
+          "frame_pointer": 1679392768,
+          "slot_address": 1610614368,
+          "slot_pointer_after_store": 1610614376,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 205,
+          "frame_pointer": 1679400960,
+          "slot_address": 1610614376,
+          "slot_pointer_after_store": 1610614384,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 206,
+          "frame_pointer": 1679409152,
+          "slot_address": 1610614384,
+          "slot_pointer_after_store": 1610614392,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 207,
+          "frame_pointer": 1679417344,
+          "slot_address": 1610614392,
+          "slot_pointer_after_store": 1610614400,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 208,
+          "frame_pointer": 1679425536,
+          "slot_address": 1610614400,
+          "slot_pointer_after_store": 1610614408,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 209,
+          "frame_pointer": 1679433728,
+          "slot_address": 1610614408,
+          "slot_pointer_after_store": 1610614416,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 210,
+          "frame_pointer": 1679441920,
+          "slot_address": 1610614416,
+          "slot_pointer_after_store": 1610614424,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 211,
+          "frame_pointer": 1679450112,
+          "slot_address": 1610614424,
+          "slot_pointer_after_store": 1610614432,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 212,
+          "frame_pointer": 1679458304,
+          "slot_address": 1610614432,
+          "slot_pointer_after_store": 1610614440,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 213,
+          "frame_pointer": 1679466496,
+          "slot_address": 1610614440,
+          "slot_pointer_after_store": 1610614448,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 214,
+          "frame_pointer": 1679474688,
+          "slot_address": 1610614448,
+          "slot_pointer_after_store": 1610614456,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 215,
+          "frame_pointer": 1679482880,
+          "slot_address": 1610614456,
+          "slot_pointer_after_store": 1610614464,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 216,
+          "frame_pointer": 1679491072,
+          "slot_address": 1610614464,
+          "slot_pointer_after_store": 1610614472,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 217,
+          "frame_pointer": 1679499264,
+          "slot_address": 1610614472,
+          "slot_pointer_after_store": 1610614480,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 218,
+          "frame_pointer": 1679507456,
+          "slot_address": 1610614480,
+          "slot_pointer_after_store": 1610614488,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 219,
+          "frame_pointer": 1679515648,
+          "slot_address": 1610614488,
+          "slot_pointer_after_store": 1610614496,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 220,
+          "frame_pointer": 1679523840,
+          "slot_address": 1610614496,
+          "slot_pointer_after_store": 1610614504,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 221,
+          "frame_pointer": 1679532032,
+          "slot_address": 1610614504,
+          "slot_pointer_after_store": 1610614512,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 222,
+          "frame_pointer": 1679540224,
+          "slot_address": 1610614512,
+          "slot_pointer_after_store": 1610614520,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 223,
+          "frame_pointer": 1679548416,
+          "slot_address": 1610614520,
+          "slot_pointer_after_store": 1610614528,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 224,
+          "frame_pointer": 1679556608,
+          "slot_address": 1610614528,
+          "slot_pointer_after_store": 1610614536,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 225,
+          "frame_pointer": 1679564800,
+          "slot_address": 1610614536,
+          "slot_pointer_after_store": 1610614544,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 226,
+          "frame_pointer": 1679572992,
+          "slot_address": 1610614544,
+          "slot_pointer_after_store": 1610614552,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 227,
+          "frame_pointer": 1679581184,
+          "slot_address": 1610614552,
+          "slot_pointer_after_store": 1610614560,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 228,
+          "frame_pointer": 1679589376,
+          "slot_address": 1610614560,
+          "slot_pointer_after_store": 1610614568,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 229,
+          "frame_pointer": 1679597568,
+          "slot_address": 1610614568,
+          "slot_pointer_after_store": 1610614576,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 230,
+          "frame_pointer": 1679605760,
+          "slot_address": 1610614576,
+          "slot_pointer_after_store": 1610614584,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 231,
+          "frame_pointer": 1679613952,
+          "slot_address": 1610614584,
+          "slot_pointer_after_store": 1610614592,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 232,
+          "frame_pointer": 1679622144,
+          "slot_address": 1610614592,
+          "slot_pointer_after_store": 1610614600,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 233,
+          "frame_pointer": 1679630336,
+          "slot_address": 1610614600,
+          "slot_pointer_after_store": 1610614608,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 234,
+          "frame_pointer": 1679638528,
+          "slot_address": 1610614608,
+          "slot_pointer_after_store": 1610614616,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 235,
+          "frame_pointer": 1679646720,
+          "slot_address": 1610614616,
+          "slot_pointer_after_store": 1610614624,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 236,
+          "frame_pointer": 1679654912,
+          "slot_address": 1610614624,
+          "slot_pointer_after_store": 1610614632,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 237,
+          "frame_pointer": 1679663104,
+          "slot_address": 1610614632,
+          "slot_pointer_after_store": 1610614640,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 238,
+          "frame_pointer": 1679671296,
+          "slot_address": 1610614640,
+          "slot_pointer_after_store": 1610614648,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 239,
+          "frame_pointer": 1679679488,
+          "slot_address": 1610614648,
+          "slot_pointer_after_store": 1610614656,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 240,
+          "frame_pointer": 1679687680,
+          "slot_address": 1610614656,
+          "slot_pointer_after_store": 1610614664,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 241,
+          "frame_pointer": 1679695872,
+          "slot_address": 1610614664,
+          "slot_pointer_after_store": 1610614672,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 242,
+          "frame_pointer": 1679704064,
+          "slot_address": 1610614672,
+          "slot_pointer_after_store": 1610614680,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 243,
+          "frame_pointer": 1679712256,
+          "slot_address": 1610614680,
+          "slot_pointer_after_store": 1610614688,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 244,
+          "frame_pointer": 1679720448,
+          "slot_address": 1610614688,
+          "slot_pointer_after_store": 1610614696,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 245,
+          "frame_pointer": 1679728640,
+          "slot_address": 1610614696,
+          "slot_pointer_after_store": 1610614704,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 246,
+          "frame_pointer": 1679736832,
+          "slot_address": 1610614704,
+          "slot_pointer_after_store": 1610614712,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 247,
+          "frame_pointer": 1679745024,
+          "slot_address": 1610614712,
+          "slot_pointer_after_store": 1610614720,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 248,
+          "frame_pointer": 1679753216,
+          "slot_address": 1610614720,
+          "slot_pointer_after_store": 1610614728,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 249,
+          "frame_pointer": 1679761408,
+          "slot_address": 1610614728,
+          "slot_pointer_after_store": 1610614736,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 250,
+          "frame_pointer": 1679769600,
+          "slot_address": 1610614736,
+          "slot_pointer_after_store": 1610614744,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 251,
+          "frame_pointer": 1679777792,
+          "slot_address": 1610614744,
+          "slot_pointer_after_store": 1610614752,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 252,
+          "frame_pointer": 1679785984,
+          "slot_address": 1610614752,
+          "slot_pointer_after_store": 1610614760,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 253,
+          "frame_pointer": 1679794176,
+          "slot_address": 1610614760,
+          "slot_pointer_after_store": 1610614768,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 254,
+          "frame_pointer": 1679802368,
+          "slot_address": 1610614768,
+          "slot_pointer_after_store": 1610614776,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577952,
+          "last_by_original_equality": true,
+          "MMIO_gap_executed": false
+        }
+      ],
+      "host_RAM_writes_after_initialization": 0,
+      "allocation_or_frame54_or_live_lease_proven": false
+    },
+    {
+      "ring_base": 1610678272,
+      "own_ring_capacity": 2056,
+      "nominal_slots": 256,
+      "sentinel_record_index": 256,
+      "frame_pool_base": 1711276032,
+      "requested_frame_pool_bytes": 2097152,
+      "prepared_frame_addresses": 255,
+      "first_frame_pointer": 1711276032,
+      "last_frame_pointer": 1713356800,
+      "unreferenced_final_nominal_frame": 1713364992,
+      "final_state80": 1610680312,
+      "sentinel_word": 1610612736,
+      "sentinel_word4_untouched": true,
+      "CPU_contexts": 256,
+      "separate_post_MMIO_starts": 255,
+      "continuous_single_CPU_loop": false,
+      "unexecuted_MMIO_gaps": 255,
+      "Original_RAM_stores": 512,
+      "iterations": [
+        {
+          "frame_index": 0,
+          "frame_pointer": 1711276032,
+          "slot_address": 1610678272,
+          "slot_pointer_after_store": 1610678280,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 1,
+          "frame_pointer": 1711284224,
+          "slot_address": 1610678280,
+          "slot_pointer_after_store": 1610678288,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 2,
+          "frame_pointer": 1711292416,
+          "slot_address": 1610678288,
+          "slot_pointer_after_store": 1610678296,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 3,
+          "frame_pointer": 1711300608,
+          "slot_address": 1610678296,
+          "slot_pointer_after_store": 1610678304,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 4,
+          "frame_pointer": 1711308800,
+          "slot_address": 1610678304,
+          "slot_pointer_after_store": 1610678312,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 5,
+          "frame_pointer": 1711316992,
+          "slot_address": 1610678312,
+          "slot_pointer_after_store": 1610678320,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 6,
+          "frame_pointer": 1711325184,
+          "slot_address": 1610678320,
+          "slot_pointer_after_store": 1610678328,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 7,
+          "frame_pointer": 1711333376,
+          "slot_address": 1610678328,
+          "slot_pointer_after_store": 1610678336,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 8,
+          "frame_pointer": 1711341568,
+          "slot_address": 1610678336,
+          "slot_pointer_after_store": 1610678344,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 9,
+          "frame_pointer": 1711349760,
+          "slot_address": 1610678344,
+          "slot_pointer_after_store": 1610678352,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 10,
+          "frame_pointer": 1711357952,
+          "slot_address": 1610678352,
+          "slot_pointer_after_store": 1610678360,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 11,
+          "frame_pointer": 1711366144,
+          "slot_address": 1610678360,
+          "slot_pointer_after_store": 1610678368,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 12,
+          "frame_pointer": 1711374336,
+          "slot_address": 1610678368,
+          "slot_pointer_after_store": 1610678376,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 13,
+          "frame_pointer": 1711382528,
+          "slot_address": 1610678376,
+          "slot_pointer_after_store": 1610678384,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 14,
+          "frame_pointer": 1711390720,
+          "slot_address": 1610678384,
+          "slot_pointer_after_store": 1610678392,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 15,
+          "frame_pointer": 1711398912,
+          "slot_address": 1610678392,
+          "slot_pointer_after_store": 1610678400,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 16,
+          "frame_pointer": 1711407104,
+          "slot_address": 1610678400,
+          "slot_pointer_after_store": 1610678408,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 17,
+          "frame_pointer": 1711415296,
+          "slot_address": 1610678408,
+          "slot_pointer_after_store": 1610678416,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 18,
+          "frame_pointer": 1711423488,
+          "slot_address": 1610678416,
+          "slot_pointer_after_store": 1610678424,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 19,
+          "frame_pointer": 1711431680,
+          "slot_address": 1610678424,
+          "slot_pointer_after_store": 1610678432,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 20,
+          "frame_pointer": 1711439872,
+          "slot_address": 1610678432,
+          "slot_pointer_after_store": 1610678440,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 21,
+          "frame_pointer": 1711448064,
+          "slot_address": 1610678440,
+          "slot_pointer_after_store": 1610678448,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 22,
+          "frame_pointer": 1711456256,
+          "slot_address": 1610678448,
+          "slot_pointer_after_store": 1610678456,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 23,
+          "frame_pointer": 1711464448,
+          "slot_address": 1610678456,
+          "slot_pointer_after_store": 1610678464,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 24,
+          "frame_pointer": 1711472640,
+          "slot_address": 1610678464,
+          "slot_pointer_after_store": 1610678472,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 25,
+          "frame_pointer": 1711480832,
+          "slot_address": 1610678472,
+          "slot_pointer_after_store": 1610678480,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 26,
+          "frame_pointer": 1711489024,
+          "slot_address": 1610678480,
+          "slot_pointer_after_store": 1610678488,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 27,
+          "frame_pointer": 1711497216,
+          "slot_address": 1610678488,
+          "slot_pointer_after_store": 1610678496,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 28,
+          "frame_pointer": 1711505408,
+          "slot_address": 1610678496,
+          "slot_pointer_after_store": 1610678504,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 29,
+          "frame_pointer": 1711513600,
+          "slot_address": 1610678504,
+          "slot_pointer_after_store": 1610678512,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 30,
+          "frame_pointer": 1711521792,
+          "slot_address": 1610678512,
+          "slot_pointer_after_store": 1610678520,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 31,
+          "frame_pointer": 1711529984,
+          "slot_address": 1610678520,
+          "slot_pointer_after_store": 1610678528,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 32,
+          "frame_pointer": 1711538176,
+          "slot_address": 1610678528,
+          "slot_pointer_after_store": 1610678536,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 33,
+          "frame_pointer": 1711546368,
+          "slot_address": 1610678536,
+          "slot_pointer_after_store": 1610678544,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 34,
+          "frame_pointer": 1711554560,
+          "slot_address": 1610678544,
+          "slot_pointer_after_store": 1610678552,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 35,
+          "frame_pointer": 1711562752,
+          "slot_address": 1610678552,
+          "slot_pointer_after_store": 1610678560,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 36,
+          "frame_pointer": 1711570944,
+          "slot_address": 1610678560,
+          "slot_pointer_after_store": 1610678568,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 37,
+          "frame_pointer": 1711579136,
+          "slot_address": 1610678568,
+          "slot_pointer_after_store": 1610678576,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 38,
+          "frame_pointer": 1711587328,
+          "slot_address": 1610678576,
+          "slot_pointer_after_store": 1610678584,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 39,
+          "frame_pointer": 1711595520,
+          "slot_address": 1610678584,
+          "slot_pointer_after_store": 1610678592,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 40,
+          "frame_pointer": 1711603712,
+          "slot_address": 1610678592,
+          "slot_pointer_after_store": 1610678600,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 41,
+          "frame_pointer": 1711611904,
+          "slot_address": 1610678600,
+          "slot_pointer_after_store": 1610678608,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 42,
+          "frame_pointer": 1711620096,
+          "slot_address": 1610678608,
+          "slot_pointer_after_store": 1610678616,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 43,
+          "frame_pointer": 1711628288,
+          "slot_address": 1610678616,
+          "slot_pointer_after_store": 1610678624,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 44,
+          "frame_pointer": 1711636480,
+          "slot_address": 1610678624,
+          "slot_pointer_after_store": 1610678632,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 45,
+          "frame_pointer": 1711644672,
+          "slot_address": 1610678632,
+          "slot_pointer_after_store": 1610678640,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 46,
+          "frame_pointer": 1711652864,
+          "slot_address": 1610678640,
+          "slot_pointer_after_store": 1610678648,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 47,
+          "frame_pointer": 1711661056,
+          "slot_address": 1610678648,
+          "slot_pointer_after_store": 1610678656,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 48,
+          "frame_pointer": 1711669248,
+          "slot_address": 1610678656,
+          "slot_pointer_after_store": 1610678664,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 49,
+          "frame_pointer": 1711677440,
+          "slot_address": 1610678664,
+          "slot_pointer_after_store": 1610678672,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 50,
+          "frame_pointer": 1711685632,
+          "slot_address": 1610678672,
+          "slot_pointer_after_store": 1610678680,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 51,
+          "frame_pointer": 1711693824,
+          "slot_address": 1610678680,
+          "slot_pointer_after_store": 1610678688,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 52,
+          "frame_pointer": 1711702016,
+          "slot_address": 1610678688,
+          "slot_pointer_after_store": 1610678696,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 53,
+          "frame_pointer": 1711710208,
+          "slot_address": 1610678696,
+          "slot_pointer_after_store": 1610678704,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 54,
+          "frame_pointer": 1711718400,
+          "slot_address": 1610678704,
+          "slot_pointer_after_store": 1610678712,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 55,
+          "frame_pointer": 1711726592,
+          "slot_address": 1610678712,
+          "slot_pointer_after_store": 1610678720,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 56,
+          "frame_pointer": 1711734784,
+          "slot_address": 1610678720,
+          "slot_pointer_after_store": 1610678728,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 57,
+          "frame_pointer": 1711742976,
+          "slot_address": 1610678728,
+          "slot_pointer_after_store": 1610678736,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 58,
+          "frame_pointer": 1711751168,
+          "slot_address": 1610678736,
+          "slot_pointer_after_store": 1610678744,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 59,
+          "frame_pointer": 1711759360,
+          "slot_address": 1610678744,
+          "slot_pointer_after_store": 1610678752,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 60,
+          "frame_pointer": 1711767552,
+          "slot_address": 1610678752,
+          "slot_pointer_after_store": 1610678760,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 61,
+          "frame_pointer": 1711775744,
+          "slot_address": 1610678760,
+          "slot_pointer_after_store": 1610678768,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 62,
+          "frame_pointer": 1711783936,
+          "slot_address": 1610678768,
+          "slot_pointer_after_store": 1610678776,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 63,
+          "frame_pointer": 1711792128,
+          "slot_address": 1610678776,
+          "slot_pointer_after_store": 1610678784,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 64,
+          "frame_pointer": 1711800320,
+          "slot_address": 1610678784,
+          "slot_pointer_after_store": 1610678792,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 65,
+          "frame_pointer": 1711808512,
+          "slot_address": 1610678792,
+          "slot_pointer_after_store": 1610678800,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 66,
+          "frame_pointer": 1711816704,
+          "slot_address": 1610678800,
+          "slot_pointer_after_store": 1610678808,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 67,
+          "frame_pointer": 1711824896,
+          "slot_address": 1610678808,
+          "slot_pointer_after_store": 1610678816,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 68,
+          "frame_pointer": 1711833088,
+          "slot_address": 1610678816,
+          "slot_pointer_after_store": 1610678824,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 69,
+          "frame_pointer": 1711841280,
+          "slot_address": 1610678824,
+          "slot_pointer_after_store": 1610678832,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 70,
+          "frame_pointer": 1711849472,
+          "slot_address": 1610678832,
+          "slot_pointer_after_store": 1610678840,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 71,
+          "frame_pointer": 1711857664,
+          "slot_address": 1610678840,
+          "slot_pointer_after_store": 1610678848,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 72,
+          "frame_pointer": 1711865856,
+          "slot_address": 1610678848,
+          "slot_pointer_after_store": 1610678856,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 73,
+          "frame_pointer": 1711874048,
+          "slot_address": 1610678856,
+          "slot_pointer_after_store": 1610678864,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 74,
+          "frame_pointer": 1711882240,
+          "slot_address": 1610678864,
+          "slot_pointer_after_store": 1610678872,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 75,
+          "frame_pointer": 1711890432,
+          "slot_address": 1610678872,
+          "slot_pointer_after_store": 1610678880,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 76,
+          "frame_pointer": 1711898624,
+          "slot_address": 1610678880,
+          "slot_pointer_after_store": 1610678888,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 77,
+          "frame_pointer": 1711906816,
+          "slot_address": 1610678888,
+          "slot_pointer_after_store": 1610678896,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 78,
+          "frame_pointer": 1711915008,
+          "slot_address": 1610678896,
+          "slot_pointer_after_store": 1610678904,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 79,
+          "frame_pointer": 1711923200,
+          "slot_address": 1610678904,
+          "slot_pointer_after_store": 1610678912,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 80,
+          "frame_pointer": 1711931392,
+          "slot_address": 1610678912,
+          "slot_pointer_after_store": 1610678920,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 81,
+          "frame_pointer": 1711939584,
+          "slot_address": 1610678920,
+          "slot_pointer_after_store": 1610678928,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 82,
+          "frame_pointer": 1711947776,
+          "slot_address": 1610678928,
+          "slot_pointer_after_store": 1610678936,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 83,
+          "frame_pointer": 1711955968,
+          "slot_address": 1610678936,
+          "slot_pointer_after_store": 1610678944,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 84,
+          "frame_pointer": 1711964160,
+          "slot_address": 1610678944,
+          "slot_pointer_after_store": 1610678952,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 85,
+          "frame_pointer": 1711972352,
+          "slot_address": 1610678952,
+          "slot_pointer_after_store": 1610678960,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 86,
+          "frame_pointer": 1711980544,
+          "slot_address": 1610678960,
+          "slot_pointer_after_store": 1610678968,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 87,
+          "frame_pointer": 1711988736,
+          "slot_address": 1610678968,
+          "slot_pointer_after_store": 1610678976,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 88,
+          "frame_pointer": 1711996928,
+          "slot_address": 1610678976,
+          "slot_pointer_after_store": 1610678984,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 89,
+          "frame_pointer": 1712005120,
+          "slot_address": 1610678984,
+          "slot_pointer_after_store": 1610678992,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 90,
+          "frame_pointer": 1712013312,
+          "slot_address": 1610678992,
+          "slot_pointer_after_store": 1610679000,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 91,
+          "frame_pointer": 1712021504,
+          "slot_address": 1610679000,
+          "slot_pointer_after_store": 1610679008,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 92,
+          "frame_pointer": 1712029696,
+          "slot_address": 1610679008,
+          "slot_pointer_after_store": 1610679016,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 93,
+          "frame_pointer": 1712037888,
+          "slot_address": 1610679016,
+          "slot_pointer_after_store": 1610679024,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 94,
+          "frame_pointer": 1712046080,
+          "slot_address": 1610679024,
+          "slot_pointer_after_store": 1610679032,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 95,
+          "frame_pointer": 1712054272,
+          "slot_address": 1610679032,
+          "slot_pointer_after_store": 1610679040,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 96,
+          "frame_pointer": 1712062464,
+          "slot_address": 1610679040,
+          "slot_pointer_after_store": 1610679048,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 97,
+          "frame_pointer": 1712070656,
+          "slot_address": 1610679048,
+          "slot_pointer_after_store": 1610679056,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 98,
+          "frame_pointer": 1712078848,
+          "slot_address": 1610679056,
+          "slot_pointer_after_store": 1610679064,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 99,
+          "frame_pointer": 1712087040,
+          "slot_address": 1610679064,
+          "slot_pointer_after_store": 1610679072,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 100,
+          "frame_pointer": 1712095232,
+          "slot_address": 1610679072,
+          "slot_pointer_after_store": 1610679080,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 101,
+          "frame_pointer": 1712103424,
+          "slot_address": 1610679080,
+          "slot_pointer_after_store": 1610679088,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 102,
+          "frame_pointer": 1712111616,
+          "slot_address": 1610679088,
+          "slot_pointer_after_store": 1610679096,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 103,
+          "frame_pointer": 1712119808,
+          "slot_address": 1610679096,
+          "slot_pointer_after_store": 1610679104,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 104,
+          "frame_pointer": 1712128000,
+          "slot_address": 1610679104,
+          "slot_pointer_after_store": 1610679112,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 105,
+          "frame_pointer": 1712136192,
+          "slot_address": 1610679112,
+          "slot_pointer_after_store": 1610679120,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 106,
+          "frame_pointer": 1712144384,
+          "slot_address": 1610679120,
+          "slot_pointer_after_store": 1610679128,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 107,
+          "frame_pointer": 1712152576,
+          "slot_address": 1610679128,
+          "slot_pointer_after_store": 1610679136,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 108,
+          "frame_pointer": 1712160768,
+          "slot_address": 1610679136,
+          "slot_pointer_after_store": 1610679144,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 109,
+          "frame_pointer": 1712168960,
+          "slot_address": 1610679144,
+          "slot_pointer_after_store": 1610679152,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 110,
+          "frame_pointer": 1712177152,
+          "slot_address": 1610679152,
+          "slot_pointer_after_store": 1610679160,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 111,
+          "frame_pointer": 1712185344,
+          "slot_address": 1610679160,
+          "slot_pointer_after_store": 1610679168,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 112,
+          "frame_pointer": 1712193536,
+          "slot_address": 1610679168,
+          "slot_pointer_after_store": 1610679176,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 113,
+          "frame_pointer": 1712201728,
+          "slot_address": 1610679176,
+          "slot_pointer_after_store": 1610679184,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 114,
+          "frame_pointer": 1712209920,
+          "slot_address": 1610679184,
+          "slot_pointer_after_store": 1610679192,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 115,
+          "frame_pointer": 1712218112,
+          "slot_address": 1610679192,
+          "slot_pointer_after_store": 1610679200,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 116,
+          "frame_pointer": 1712226304,
+          "slot_address": 1610679200,
+          "slot_pointer_after_store": 1610679208,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 117,
+          "frame_pointer": 1712234496,
+          "slot_address": 1610679208,
+          "slot_pointer_after_store": 1610679216,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 118,
+          "frame_pointer": 1712242688,
+          "slot_address": 1610679216,
+          "slot_pointer_after_store": 1610679224,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 119,
+          "frame_pointer": 1712250880,
+          "slot_address": 1610679224,
+          "slot_pointer_after_store": 1610679232,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 120,
+          "frame_pointer": 1712259072,
+          "slot_address": 1610679232,
+          "slot_pointer_after_store": 1610679240,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 121,
+          "frame_pointer": 1712267264,
+          "slot_address": 1610679240,
+          "slot_pointer_after_store": 1610679248,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 122,
+          "frame_pointer": 1712275456,
+          "slot_address": 1610679248,
+          "slot_pointer_after_store": 1610679256,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 123,
+          "frame_pointer": 1712283648,
+          "slot_address": 1610679256,
+          "slot_pointer_after_store": 1610679264,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 124,
+          "frame_pointer": 1712291840,
+          "slot_address": 1610679264,
+          "slot_pointer_after_store": 1610679272,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 125,
+          "frame_pointer": 1712300032,
+          "slot_address": 1610679272,
+          "slot_pointer_after_store": 1610679280,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 126,
+          "frame_pointer": 1712308224,
+          "slot_address": 1610679280,
+          "slot_pointer_after_store": 1610679288,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 127,
+          "frame_pointer": 1712316416,
+          "slot_address": 1610679288,
+          "slot_pointer_after_store": 1610679296,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 128,
+          "frame_pointer": 1712324608,
+          "slot_address": 1610679296,
+          "slot_pointer_after_store": 1610679304,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 129,
+          "frame_pointer": 1712332800,
+          "slot_address": 1610679304,
+          "slot_pointer_after_store": 1610679312,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 130,
+          "frame_pointer": 1712340992,
+          "slot_address": 1610679312,
+          "slot_pointer_after_store": 1610679320,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 131,
+          "frame_pointer": 1712349184,
+          "slot_address": 1610679320,
+          "slot_pointer_after_store": 1610679328,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 132,
+          "frame_pointer": 1712357376,
+          "slot_address": 1610679328,
+          "slot_pointer_after_store": 1610679336,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 133,
+          "frame_pointer": 1712365568,
+          "slot_address": 1610679336,
+          "slot_pointer_after_store": 1610679344,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 134,
+          "frame_pointer": 1712373760,
+          "slot_address": 1610679344,
+          "slot_pointer_after_store": 1610679352,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 135,
+          "frame_pointer": 1712381952,
+          "slot_address": 1610679352,
+          "slot_pointer_after_store": 1610679360,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 136,
+          "frame_pointer": 1712390144,
+          "slot_address": 1610679360,
+          "slot_pointer_after_store": 1610679368,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 137,
+          "frame_pointer": 1712398336,
+          "slot_address": 1610679368,
+          "slot_pointer_after_store": 1610679376,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 138,
+          "frame_pointer": 1712406528,
+          "slot_address": 1610679376,
+          "slot_pointer_after_store": 1610679384,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 139,
+          "frame_pointer": 1712414720,
+          "slot_address": 1610679384,
+          "slot_pointer_after_store": 1610679392,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 140,
+          "frame_pointer": 1712422912,
+          "slot_address": 1610679392,
+          "slot_pointer_after_store": 1610679400,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 141,
+          "frame_pointer": 1712431104,
+          "slot_address": 1610679400,
+          "slot_pointer_after_store": 1610679408,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 142,
+          "frame_pointer": 1712439296,
+          "slot_address": 1610679408,
+          "slot_pointer_after_store": 1610679416,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 143,
+          "frame_pointer": 1712447488,
+          "slot_address": 1610679416,
+          "slot_pointer_after_store": 1610679424,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 144,
+          "frame_pointer": 1712455680,
+          "slot_address": 1610679424,
+          "slot_pointer_after_store": 1610679432,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 145,
+          "frame_pointer": 1712463872,
+          "slot_address": 1610679432,
+          "slot_pointer_after_store": 1610679440,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 146,
+          "frame_pointer": 1712472064,
+          "slot_address": 1610679440,
+          "slot_pointer_after_store": 1610679448,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 147,
+          "frame_pointer": 1712480256,
+          "slot_address": 1610679448,
+          "slot_pointer_after_store": 1610679456,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 148,
+          "frame_pointer": 1712488448,
+          "slot_address": 1610679456,
+          "slot_pointer_after_store": 1610679464,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 149,
+          "frame_pointer": 1712496640,
+          "slot_address": 1610679464,
+          "slot_pointer_after_store": 1610679472,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 150,
+          "frame_pointer": 1712504832,
+          "slot_address": 1610679472,
+          "slot_pointer_after_store": 1610679480,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 151,
+          "frame_pointer": 1712513024,
+          "slot_address": 1610679480,
+          "slot_pointer_after_store": 1610679488,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 152,
+          "frame_pointer": 1712521216,
+          "slot_address": 1610679488,
+          "slot_pointer_after_store": 1610679496,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 153,
+          "frame_pointer": 1712529408,
+          "slot_address": 1610679496,
+          "slot_pointer_after_store": 1610679504,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 154,
+          "frame_pointer": 1712537600,
+          "slot_address": 1610679504,
+          "slot_pointer_after_store": 1610679512,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 155,
+          "frame_pointer": 1712545792,
+          "slot_address": 1610679512,
+          "slot_pointer_after_store": 1610679520,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 156,
+          "frame_pointer": 1712553984,
+          "slot_address": 1610679520,
+          "slot_pointer_after_store": 1610679528,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 157,
+          "frame_pointer": 1712562176,
+          "slot_address": 1610679528,
+          "slot_pointer_after_store": 1610679536,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 158,
+          "frame_pointer": 1712570368,
+          "slot_address": 1610679536,
+          "slot_pointer_after_store": 1610679544,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 159,
+          "frame_pointer": 1712578560,
+          "slot_address": 1610679544,
+          "slot_pointer_after_store": 1610679552,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 160,
+          "frame_pointer": 1712586752,
+          "slot_address": 1610679552,
+          "slot_pointer_after_store": 1610679560,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 161,
+          "frame_pointer": 1712594944,
+          "slot_address": 1610679560,
+          "slot_pointer_after_store": 1610679568,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 162,
+          "frame_pointer": 1712603136,
+          "slot_address": 1610679568,
+          "slot_pointer_after_store": 1610679576,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 163,
+          "frame_pointer": 1712611328,
+          "slot_address": 1610679576,
+          "slot_pointer_after_store": 1610679584,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 164,
+          "frame_pointer": 1712619520,
+          "slot_address": 1610679584,
+          "slot_pointer_after_store": 1610679592,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 165,
+          "frame_pointer": 1712627712,
+          "slot_address": 1610679592,
+          "slot_pointer_after_store": 1610679600,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 166,
+          "frame_pointer": 1712635904,
+          "slot_address": 1610679600,
+          "slot_pointer_after_store": 1610679608,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 167,
+          "frame_pointer": 1712644096,
+          "slot_address": 1610679608,
+          "slot_pointer_after_store": 1610679616,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 168,
+          "frame_pointer": 1712652288,
+          "slot_address": 1610679616,
+          "slot_pointer_after_store": 1610679624,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 169,
+          "frame_pointer": 1712660480,
+          "slot_address": 1610679624,
+          "slot_pointer_after_store": 1610679632,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 170,
+          "frame_pointer": 1712668672,
+          "slot_address": 1610679632,
+          "slot_pointer_after_store": 1610679640,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 171,
+          "frame_pointer": 1712676864,
+          "slot_address": 1610679640,
+          "slot_pointer_after_store": 1610679648,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 172,
+          "frame_pointer": 1712685056,
+          "slot_address": 1610679648,
+          "slot_pointer_after_store": 1610679656,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 173,
+          "frame_pointer": 1712693248,
+          "slot_address": 1610679656,
+          "slot_pointer_after_store": 1610679664,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 174,
+          "frame_pointer": 1712701440,
+          "slot_address": 1610679664,
+          "slot_pointer_after_store": 1610679672,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 175,
+          "frame_pointer": 1712709632,
+          "slot_address": 1610679672,
+          "slot_pointer_after_store": 1610679680,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 176,
+          "frame_pointer": 1712717824,
+          "slot_address": 1610679680,
+          "slot_pointer_after_store": 1610679688,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 177,
+          "frame_pointer": 1712726016,
+          "slot_address": 1610679688,
+          "slot_pointer_after_store": 1610679696,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 178,
+          "frame_pointer": 1712734208,
+          "slot_address": 1610679696,
+          "slot_pointer_after_store": 1610679704,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 179,
+          "frame_pointer": 1712742400,
+          "slot_address": 1610679704,
+          "slot_pointer_after_store": 1610679712,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 180,
+          "frame_pointer": 1712750592,
+          "slot_address": 1610679712,
+          "slot_pointer_after_store": 1610679720,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 181,
+          "frame_pointer": 1712758784,
+          "slot_address": 1610679720,
+          "slot_pointer_after_store": 1610679728,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 182,
+          "frame_pointer": 1712766976,
+          "slot_address": 1610679728,
+          "slot_pointer_after_store": 1610679736,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 183,
+          "frame_pointer": 1712775168,
+          "slot_address": 1610679736,
+          "slot_pointer_after_store": 1610679744,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 184,
+          "frame_pointer": 1712783360,
+          "slot_address": 1610679744,
+          "slot_pointer_after_store": 1610679752,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 185,
+          "frame_pointer": 1712791552,
+          "slot_address": 1610679752,
+          "slot_pointer_after_store": 1610679760,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 186,
+          "frame_pointer": 1712799744,
+          "slot_address": 1610679760,
+          "slot_pointer_after_store": 1610679768,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 187,
+          "frame_pointer": 1712807936,
+          "slot_address": 1610679768,
+          "slot_pointer_after_store": 1610679776,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 188,
+          "frame_pointer": 1712816128,
+          "slot_address": 1610679776,
+          "slot_pointer_after_store": 1610679784,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 189,
+          "frame_pointer": 1712824320,
+          "slot_address": 1610679784,
+          "slot_pointer_after_store": 1610679792,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 190,
+          "frame_pointer": 1712832512,
+          "slot_address": 1610679792,
+          "slot_pointer_after_store": 1610679800,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 191,
+          "frame_pointer": 1712840704,
+          "slot_address": 1610679800,
+          "slot_pointer_after_store": 1610679808,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 192,
+          "frame_pointer": 1712848896,
+          "slot_address": 1610679808,
+          "slot_pointer_after_store": 1610679816,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 193,
+          "frame_pointer": 1712857088,
+          "slot_address": 1610679816,
+          "slot_pointer_after_store": 1610679824,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 194,
+          "frame_pointer": 1712865280,
+          "slot_address": 1610679824,
+          "slot_pointer_after_store": 1610679832,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 195,
+          "frame_pointer": 1712873472,
+          "slot_address": 1610679832,
+          "slot_pointer_after_store": 1610679840,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 196,
+          "frame_pointer": 1712881664,
+          "slot_address": 1610679840,
+          "slot_pointer_after_store": 1610679848,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 197,
+          "frame_pointer": 1712889856,
+          "slot_address": 1610679848,
+          "slot_pointer_after_store": 1610679856,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 198,
+          "frame_pointer": 1712898048,
+          "slot_address": 1610679856,
+          "slot_pointer_after_store": 1610679864,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 199,
+          "frame_pointer": 1712906240,
+          "slot_address": 1610679864,
+          "slot_pointer_after_store": 1610679872,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 200,
+          "frame_pointer": 1712914432,
+          "slot_address": 1610679872,
+          "slot_pointer_after_store": 1610679880,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 201,
+          "frame_pointer": 1712922624,
+          "slot_address": 1610679880,
+          "slot_pointer_after_store": 1610679888,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 202,
+          "frame_pointer": 1712930816,
+          "slot_address": 1610679888,
+          "slot_pointer_after_store": 1610679896,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 203,
+          "frame_pointer": 1712939008,
+          "slot_address": 1610679896,
+          "slot_pointer_after_store": 1610679904,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 204,
+          "frame_pointer": 1712947200,
+          "slot_address": 1610679904,
+          "slot_pointer_after_store": 1610679912,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 205,
+          "frame_pointer": 1712955392,
+          "slot_address": 1610679912,
+          "slot_pointer_after_store": 1610679920,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 206,
+          "frame_pointer": 1712963584,
+          "slot_address": 1610679920,
+          "slot_pointer_after_store": 1610679928,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 207,
+          "frame_pointer": 1712971776,
+          "slot_address": 1610679928,
+          "slot_pointer_after_store": 1610679936,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 208,
+          "frame_pointer": 1712979968,
+          "slot_address": 1610679936,
+          "slot_pointer_after_store": 1610679944,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 209,
+          "frame_pointer": 1712988160,
+          "slot_address": 1610679944,
+          "slot_pointer_after_store": 1610679952,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 210,
+          "frame_pointer": 1712996352,
+          "slot_address": 1610679952,
+          "slot_pointer_after_store": 1610679960,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 211,
+          "frame_pointer": 1713004544,
+          "slot_address": 1610679960,
+          "slot_pointer_after_store": 1610679968,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 212,
+          "frame_pointer": 1713012736,
+          "slot_address": 1610679968,
+          "slot_pointer_after_store": 1610679976,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 213,
+          "frame_pointer": 1713020928,
+          "slot_address": 1610679976,
+          "slot_pointer_after_store": 1610679984,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 214,
+          "frame_pointer": 1713029120,
+          "slot_address": 1610679984,
+          "slot_pointer_after_store": 1610679992,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 215,
+          "frame_pointer": 1713037312,
+          "slot_address": 1610679992,
+          "slot_pointer_after_store": 1610680000,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 216,
+          "frame_pointer": 1713045504,
+          "slot_address": 1610680000,
+          "slot_pointer_after_store": 1610680008,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 217,
+          "frame_pointer": 1713053696,
+          "slot_address": 1610680008,
+          "slot_pointer_after_store": 1610680016,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 218,
+          "frame_pointer": 1713061888,
+          "slot_address": 1610680016,
+          "slot_pointer_after_store": 1610680024,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 219,
+          "frame_pointer": 1713070080,
+          "slot_address": 1610680024,
+          "slot_pointer_after_store": 1610680032,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 220,
+          "frame_pointer": 1713078272,
+          "slot_address": 1610680032,
+          "slot_pointer_after_store": 1610680040,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 221,
+          "frame_pointer": 1713086464,
+          "slot_address": 1610680040,
+          "slot_pointer_after_store": 1610680048,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 222,
+          "frame_pointer": 1713094656,
+          "slot_address": 1610680048,
+          "slot_pointer_after_store": 1610680056,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 223,
+          "frame_pointer": 1713102848,
+          "slot_address": 1610680056,
+          "slot_pointer_after_store": 1610680064,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 224,
+          "frame_pointer": 1713111040,
+          "slot_address": 1610680064,
+          "slot_pointer_after_store": 1610680072,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 225,
+          "frame_pointer": 1713119232,
+          "slot_address": 1610680072,
+          "slot_pointer_after_store": 1610680080,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 226,
+          "frame_pointer": 1713127424,
+          "slot_address": 1610680080,
+          "slot_pointer_after_store": 1610680088,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 227,
+          "frame_pointer": 1713135616,
+          "slot_address": 1610680088,
+          "slot_pointer_after_store": 1610680096,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 228,
+          "frame_pointer": 1713143808,
+          "slot_address": 1610680096,
+          "slot_pointer_after_store": 1610680104,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 229,
+          "frame_pointer": 1713152000,
+          "slot_address": 1610680104,
+          "slot_pointer_after_store": 1610680112,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 230,
+          "frame_pointer": 1713160192,
+          "slot_address": 1610680112,
+          "slot_pointer_after_store": 1610680120,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 231,
+          "frame_pointer": 1713168384,
+          "slot_address": 1610680120,
+          "slot_pointer_after_store": 1610680128,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 232,
+          "frame_pointer": 1713176576,
+          "slot_address": 1610680128,
+          "slot_pointer_after_store": 1610680136,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 233,
+          "frame_pointer": 1713184768,
+          "slot_address": 1610680136,
+          "slot_pointer_after_store": 1610680144,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 234,
+          "frame_pointer": 1713192960,
+          "slot_address": 1610680144,
+          "slot_pointer_after_store": 1610680152,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 235,
+          "frame_pointer": 1713201152,
+          "slot_address": 1610680152,
+          "slot_pointer_after_store": 1610680160,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 236,
+          "frame_pointer": 1713209344,
+          "slot_address": 1610680160,
+          "slot_pointer_after_store": 1610680168,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 237,
+          "frame_pointer": 1713217536,
+          "slot_address": 1610680168,
+          "slot_pointer_after_store": 1610680176,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 238,
+          "frame_pointer": 1713225728,
+          "slot_address": 1610680176,
+          "slot_pointer_after_store": 1610680184,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 239,
+          "frame_pointer": 1713233920,
+          "slot_address": 1610680184,
+          "slot_pointer_after_store": 1610680192,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 240,
+          "frame_pointer": 1713242112,
+          "slot_address": 1610680192,
+          "slot_pointer_after_store": 1610680200,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 241,
+          "frame_pointer": 1713250304,
+          "slot_address": 1610680200,
+          "slot_pointer_after_store": 1610680208,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 242,
+          "frame_pointer": 1713258496,
+          "slot_address": 1610680208,
+          "slot_pointer_after_store": 1610680216,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 243,
+          "frame_pointer": 1713266688,
+          "slot_address": 1610680216,
+          "slot_pointer_after_store": 1610680224,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 244,
+          "frame_pointer": 1713274880,
+          "slot_address": 1610680224,
+          "slot_pointer_after_store": 1610680232,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 245,
+          "frame_pointer": 1713283072,
+          "slot_address": 1610680232,
+          "slot_pointer_after_store": 1610680240,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 246,
+          "frame_pointer": 1713291264,
+          "slot_address": 1610680240,
+          "slot_pointer_after_store": 1610680248,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 247,
+          "frame_pointer": 1713299456,
+          "slot_address": 1610680248,
+          "slot_pointer_after_store": 1610680256,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 248,
+          "frame_pointer": 1713307648,
+          "slot_address": 1610680256,
+          "slot_pointer_after_store": 1610680264,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 249,
+          "frame_pointer": 1713315840,
+          "slot_address": 1610680264,
+          "slot_pointer_after_store": 1610680272,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 250,
+          "frame_pointer": 1713324032,
+          "slot_address": 1610680272,
+          "slot_pointer_after_store": 1610680280,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 251,
+          "frame_pointer": 1713332224,
+          "slot_address": 1610680280,
+          "slot_pointer_after_store": 1610680288,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 252,
+          "frame_pointer": 1713340416,
+          "slot_address": 1610680288,
+          "slot_pointer_after_store": 1610680296,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 253,
+          "frame_pointer": 1713348608,
+          "slot_address": 1610680296,
+          "slot_pointer_after_store": 1610680304,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577876,
+          "last_by_original_equality": false,
+          "MMIO_gap_executed": false
+        },
+        {
+          "frame_index": 254,
+          "frame_pointer": 1713356800,
+          "slot_address": 1610680304,
+          "slot_pointer_after_store": 1610680312,
+          "stop_before_MMIO": 3506577888,
+          "post_MMIO_stop": 3506577952,
+          "last_by_original_equality": true,
+          "MMIO_gap_executed": false
+        }
+      ],
+      "host_RAM_writes_after_initialization": 0,
+      "allocation_or_frame54_or_live_lease_proven": false
+    }
+  ],
+  "extra_slot_controls": [
+    {
+      "synthetic_slot_index": 255,
+      "entry_frame_pointer_equals_nominal_limit": true,
+      "first_MMIO_boundary": 3506577900,
+      "post_MMIO_stop": 3506577876,
+      "next_frame_pointer": 1679818752,
+      "slot_cursor_restored": 1610612736,
+      "not_reachable_by_nominal_previous_BNE": true,
+      "original_live_bug_claim": false
+    }
+  ],
+  "assertions": 3607,
+  "original_steps": 3646,
+  "hardware_access": false,
+  "network_access": false,
+  "limits": [
+    "Allokationsrequestprefixe bis32F4/3270 laufen echt; Callees und Rueckgaben bleiben unbetreten. Die eigenen Ring-/Framebasen und RAMkapazitaeten sind separate Postallocatorvorgaben.",
+    "Originalslotstores enden vorMMIOread21E0/21EC an8000A390. Jeder Nachlauf beginnt in frischem eigenem CPU-Kontext bei21FC; vorherige MMIOausfuehrung und Rueckkehr werden nicht behauptet.",
+    "Gleicher eigener Ring-RAM und nur Originalstores ueber die bedingten Segmente. Uebergebene benoetigte Register/Flags sind eigene Post-MMIO-Vorgaben; toteR5-Werte synthetisch variiert. Keine durchgehende CPU-/MMIO-/Hardwareloop.",
+    "255 vorbereiteteFrameadressen entstehen aus ausgefuehrtem Increment/CMP/BNE unter diesen Vorgaben. 256.Slot bleibt unbeschrieben; einziges Sentinelwort liegt beiR+800 im257.Record. Keine reale DMApublikation oder urspruenglich nullige Leerslotbytes angenommen.",
+    "Ein Extra-Slot ist explizit korrumpierter Einstieg jenseits des nominalen vorherigen Gleichheitsendes, kein gueltiger Livezustand oder Originalfehlernachweis.",
+    "Framepool komplett ungemappt, kein Frame54-/Flag80-Writer oder Payloadread. Allokations-/Backing-/Cache-/DMA-/IRQ-/TXsafe-/RF-/FCS-/MPDU-/Live-Leasegrenzen bleiben offen. Alte338Dateien und Engines unveraendert."
+  ]
+}

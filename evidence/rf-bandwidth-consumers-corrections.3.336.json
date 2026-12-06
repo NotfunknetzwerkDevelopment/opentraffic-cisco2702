@@ -1,0 +1,8 @@
+{
+  "initial_source": "evidence/rf-bandwidth-consumers-initial-source.3.336.txt",
+  "initial_source_sha256": "9a7f8adc8631c4da0b1a979bea75dd44b5859d3cfb52b12006ea46b2497e2bb9",
+  "first_error": "0/0/9/0 aktiver echter Callerframe",
+  "cause": "Own oracle decoded original PUSH E92D4038 as three registers; actual list contains r3,r4,r5,LR (four registers,16bytes).",
+  "correction": "Expect 16byte active frame and exact four-register stack sequence; original/model ISA unchanged.",
+  "hardware_access": false
+}

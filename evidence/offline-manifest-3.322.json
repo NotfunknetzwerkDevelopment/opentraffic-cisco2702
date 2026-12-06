@@ -1,0 +1,83 @@
+{
+  "work_milestone": "3.322",
+  "created_utc": "2026-11-26T13:05:10.757Z",
+  "new_full_checkpoint": false,
+  "prior_checkpoint_count": 60,
+  "files": [
+    {
+      "path": "src/analysis/check_context_domains_3_322.mjs",
+      "bytes": 11664,
+      "sha256": "6b4541507a775657b861a631f741ae2a10a3fcde4048cc8b551a0fb8efc9cbf0"
+    },
+    {
+      "path": "src/analysis/a32_signed_byte_3_322.mjs",
+      "bytes": 2090,
+      "sha256": "ad762b1d7fb232ee2976550204f141e34ad8ba99efe0a92e1f11b47cdd88bc64"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_322.mjs",
+      "bytes": 1758,
+      "sha256": "0b0a31e1e9cab26024b6fd49d98b2a346e71f55af8f5b2845aae1ead8955bbbb"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 29898,
+      "sha256": "2ddb38bf02d665e5ca41d432ef3c8664607beb886d86d50ece9a108e0cd39a54"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7329,
+      "sha256": "f977c1eca3cb1c9ba4077b4a0ff830d96f0067796ab21e64a440bda7b2ea654a"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 34944,
+      "sha256": "629165e70388f362c06549abd4d4cb0cbdb87b3a2327051b2fdc5880ccc82001"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 32773,
+      "sha256": "c38bcf6bdb34c4148b02e9008eeb0653ce546ebdfe714bcf4a627d9704ba6faf"
+    },
+    {
+      "path": "docs/CONTEXT-DOMAINS.md",
+      "bytes": 7748,
+      "sha256": "af31895524c1deecc95c7701892b73d261194c309f806aa65f6b2c9d9eede2eb"
+    },
+    {
+      "path": "evidence/context-domains-final-3.322.json",
+      "bytes": 65859,
+      "sha256": "8cd10dfb0a162ccd36bfe78bb5683e5886ba032768736bdbe56a517e5f1f0d51"
+    },
+    {
+      "path": "evidence/context-domains-3.322.json",
+      "bytes": 64955,
+      "sha256": "7fe95f23042c457b95a57e17f13c34575a0b3dd4879838be4c2e17eb5eb4814d"
+    },
+    {
+      "path": "evidence/context-initial-runner-3.322.mjs.snapshot",
+      "bytes": 11143,
+      "sha256": "8579703b2a6ed40b55aa0103f6dba181059849262a1fce7075d8524baa167896"
+    },
+    {
+      "path": "evidence/context-review-correction-3.322.json",
+      "bytes": 1421,
+      "sha256": "bcfd11970b3b82b5edc93c993664a69e92dd433ffc771f5d2206489a8a331975"
+    },
+    {
+      "path": "evidence/preservation-3.322.json",
+      "bytes": 36279,
+      "sha256": "5fe23035d5c2b6f409aa1263fe2e799daebd572a29b068df862044976a662c10"
+    },
+    {
+      "path": "evidence/status-3.322.json",
+      "bytes": 2281,
+      "sha256": "b8a35ea3e3c8700507b2d1c206bf3e6f289f6e65431e9c3fb2bf14ec59d2f95e"
+    },
+    {
+      "path": "evidence/independent-review-3.322.json",
+      "bytes": 5854,
+      "sha256": "e63fb40a5f22f797040951251b29980129ff22babf01306ae08ad346d5693ead"
+    }
+  ]
+}

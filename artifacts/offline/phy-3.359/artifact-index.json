@@ -1,0 +1,108 @@
+{
+  "schema": "notfunk-own-offline-cam-phy-artifacts-v1",
+  "origin": "own-synthetic",
+  "software_only": true,
+  "hardware_access": false,
+  "RF_transmitted": false,
+  "physical_sample_clock_measured": false,
+  "payload_bytes_including_FCS": 108,
+  "samples": 4461,
+  "sample_rate_declared": 10000000,
+  "files": [
+    {
+      "path": "sources/decode_mcs0.mjs",
+      "bytes": 16276,
+      "sha256": "0d4a66914f577b2621b41dacd157d64e5d8434fe3d1cd50fbb3597ba2d1d38e8",
+      "kind": "own-code-snapshot"
+    },
+    {
+      "path": "sources/quantize_cf32_cs8_v2.mjs",
+      "bytes": 18773,
+      "sha256": "1b9b202c04fb3234bb30e14a8617cdd95d0cc1ef18801117fb3b53fee2579fbc",
+      "kind": "own-code-snapshot"
+    },
+    {
+      "path": "sources/build_packet.mjs",
+      "bytes": 10770,
+      "sha256": "a00cdb9dd48b271c1a2802e4a460375b5b43e467c6345cac05fe7df41f59dbf3",
+      "kind": "own-code-snapshot"
+    },
+    {
+      "path": "sources/offline_iq_template_v6.py",
+      "bytes": 13813,
+      "sha256": "2be20e4abb65e02b039408526a0a21674268744b44dd076acb1e8d07e1ef154b",
+      "kind": "own-code-snapshot"
+    },
+    {
+      "path": "sources/run_finite_iq_and_rx_v5.py",
+      "bytes": 9869,
+      "sha256": "1db46716a7ffb8181fe52c3f69acd2ef25a278a0589fcd88c240521592dafdb3",
+      "kind": "own-code-snapshot"
+    },
+    {
+      "path": "sources/runtime_paths_v4.py",
+      "bytes": 2877,
+      "sha256": "04982cab91763b23d59d637c15e0355622ff98da8b76062ed0fa43fcee14d9d5",
+      "kind": "own-code-snapshot"
+    },
+    {
+      "path": "sources/graph_check_v1.py",
+      "bytes": 3427,
+      "sha256": "ec2bb5509e9a267ed80ccdb2320bf164eb8663d2c8a15e26cc7187c9d44c5dc0",
+      "kind": "own-code-snapshot"
+    },
+    {
+      "path": "cam.uper",
+      "bytes": 26,
+      "sha256": "4988e72002102430ad870dcd6f592e7d461ec1ec4d59802565a9056293472759",
+      "kind": "own-synthetic-CAM"
+    },
+    {
+      "path": "own-rsu-cam.mpdu.bin",
+      "bytes": 108,
+      "sha256": "f74b6bbd688ea91132862ef2d46055de7f5e89e0052ebb391d4107ab3de34bba",
+      "kind": "own-synthetic-MPDU"
+    },
+    {
+      "path": "synthetic.cf32le",
+      "bytes": 35688,
+      "sha256": "d87cc43dfbdaa3a09f63135c404382c72c7744b44087b51e2c2821054fd4148e",
+      "kind": "own-synthetic-IQ-CF32LE"
+    },
+    {
+      "path": "synthetic.cs8",
+      "bytes": 8922,
+      "sha256": "376c94fdc157e533387e4eabdb3ee4382e5052dadb01377ac1bb0520c20cb27f",
+      "kind": "own-synthetic-IQ-CS8"
+    },
+    {
+      "path": "reconstructed.cf32le",
+      "bytes": 35688,
+      "sha256": "b2a009fd0ee0d6ef5cc584e168df19f7f16b94ea4f9544d0a3f193bf114dc3af",
+      "kind": "own-synthetic-CS8-reconstruction"
+    },
+    {
+      "path": "software-waveform.json",
+      "bytes": 2167,
+      "sha256": "15345c93192bf3ff1ed311e9afb39c864b2791dc497ebfa2af12bec98124bb4c",
+      "kind": "own-synthetic-generator-manifest"
+    }
+  ],
+  "source_usage": {
+    "Node_pure_exports": [
+      "buildOwnRsuCamPacket",
+      "decodeCF32LE",
+      "quantizeCF32LE",
+      "validateOwnManifest",
+      "shapeForLength"
+    ],
+    "source_files_are_byte_exact_experimental_snapshots": true,
+    "snapshot_CLI_paths_portable": false,
+    "note": "Node-only repository checker imports pure buffer APIs. Historical CLI and Python runtime paths remain bound to their original project work layout."
+  },
+  "limits": [
+    "Finite own synthetic one-burst MCS0 software fixture; no hardware IQ or original Cisco code.",
+    "No general RF receiver, physical 5900MHz/10MHz/sampleclock, native Cisco RX, CAM-service conformity or OpenTraffic delivery claim.",
+    "Original waveform manifest retains its original relative own-source provenance and pending-independent-decoding flag; later evidence is separate."
+  ]
+}

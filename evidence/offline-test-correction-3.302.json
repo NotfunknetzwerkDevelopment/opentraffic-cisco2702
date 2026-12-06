@@ -1,0 +1,22 @@
+{
+    "work_milestone":  "3.302",
+    "hardware_access":  false,
+    "failed_report":  "evidence/offline-failure-a-3.302.json",
+    "failed_source_snapshot": "evidence/gn-shb-before-copy-correction-3.302.c.snapshot",
+    "failed_source_snapshot_sha256": "7d5a77d184ab50a9054b5c18c588292767ec07016ec320acd8d7a5127aaeda7d",
+    "snapshot_reconstructed_from_correction_and_matched_original_build_hash": true,
+    "failed_report_sha256":  "fd410f69c43edf33b772df14b08c174ce52ba34ee55ee030c78a6e3dfe95bc4e",
+    "observed_failure":  "PPC-Linker: undefined symbol memcpy in nf_its_g5_shb_decode fuer die 96-Byte-Strukturkopie.",
+    "failed_PPC_link_pass_claimed":  false,
+    "failed_AP_execution":  false,
+    "resolution":  "Nach vollstaendig erfolgreicher Pruefung werden alle 24 uint32-Ausgabefelder explizit volatil gespeichert. Keine libc ergaenzt, keine Atomizitaet zugesichert.",
+    "successful_report":  "evidence/offline-tests-3.302.json",
+    "successful_report_sha256":  "d93b49c98a0cb10f71cf0f14ddc024f4192cde2d07e67f3528f304e01f15a960",
+    "corrected_source_sha256":  "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+    "corrected_GN_C_checks":  2247,
+    "corrected_GN_guard_cases":  843,
+    "misaligned_accesses":  0,
+    "first_draft_PowerShell_audit_executed":  false,
+    "PowerShell_execution_policy_changed":  false,
+    "nominal_audit_runtime":  "Node; keine Abhaengigkeit von der lokal deaktivierten Ausfuehrung von PowerShell-Skriptdateien."
+}

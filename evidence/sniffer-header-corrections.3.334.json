@@ -1,0 +1,6 @@
+{
+  "work_milestone": "3.334",
+  "initial_error": "Negativfall base-above-body erwartete faelschlich zwei vollstaendige Descriptorabfragen.",
+  "correction": "Nach der ersten echten Predicateabfrage scheitert der Bereichsguard vor Kopie und zweiter Predicateabfrage. Nur eine Abfrage ist im Negativfall zu erwarten.",
+  "hardware_access": false
+}

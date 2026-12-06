@@ -1,0 +1,16 @@
+{
+  "ok": false,
+  "corrected_before_freeze": true,
+  "hardware_access": false,
+  "first_native_Windows_C_checks": 2085,
+  "first_PPC_C_result": 0,
+  "first_PPC_C_checks": 2085,
+  "first_PPC_misaligned_writes": 1,
+  "first_PPC_model_address": "0x4400fe59",
+  "first_PPC_PC": "0x40000448",
+  "first_PPC_word": "b0810049",
+  "old_ELF_sha256": "3d2960d835a37c785c20df86573f3b8dedb6d75f6ba6e1159b1936c7043d7065",
+  "cause": "Compiler fasste normale Testheader-Bytewrites am absichtlich ungeraden Anfragepuffer zu STH zusammen.",
+  "fix": "Testheader mit expliziten volatile-Bytewrites initialisieren. Produktionsdecoder unveraendert;dessen Byte-Leser waren bereits volatile.",
+  "unsafe_candidate_executed_on_AP": false
+}

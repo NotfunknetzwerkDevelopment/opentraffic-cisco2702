@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "work_milestone": "3.333",
+  "own_opcode": 3838590977,
+  "cases": 1082,
+  "assertions": 5357,
+  "groups": {
+    "values_addresses_flags": 1056,
+    "PC_wrap": 1,
+    "denied_stores": 5,
+    "denied_fetches": 4,
+    "neighbour_forms": 11,
+    "predicated_neighbours": 2,
+    "delegation": 3
+  },
+  "hardware_access": false,
+  "network_access": false
+}

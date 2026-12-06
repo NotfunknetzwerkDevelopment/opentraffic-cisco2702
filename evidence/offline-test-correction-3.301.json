@@ -1,0 +1,27 @@
+{
+    "work_milestone":  "3.301",
+    "hardware_access":  false,
+    "historical_files_overwritten":  false,
+    "successful_report":  "evidence/offline-tests-3.301.json",
+    "successful_report_sha256":  "d4326d1c224a222c51d1c500726363fb7b0a6514fbfb15a52477609a6c3c2955",
+    "failed_attempts":  [
+                            {
+                                "report":  "evidence/offline-failure-a-3.301.json",
+                                "sha256":  "61e86025977594cf7c652a3086e85475e4514ef6ce1082e138832a79e7a01618",
+                                "accepted":  false
+                            },
+                            {
+                                "report":  "evidence/offline-failure-b-3.301.json",
+                                "sha256":  "eb092e1026f70dce4664f4a9533675ad69fa90cb5c61fe478ae75e4472621bf6",
+                                "accepted":  false
+                            }
+                        ],
+    "observed_failure":  "PPC-Register-/CR-/Alignmentkontrolle fehlgeschlagen {\"SP\":1140915968,\"CR\":609899610,\"changed_registers\":[],\"misaligned_accesses\":1562,\"samples\":[{\"address\":\"0x4400fe21\",\"width\":2,\"operation\":\"w\",\"PC\":\"0x400018f8\"},{\"address\":\"0x4400fe27\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000190c\"},{\"address\":\"0x4400fe2b\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000191c\"},{\"address\":\"0x4400fe21\",\"width\":2,\"operation\":\"w\",\"PC\":\"0x400018f8\"},{\"address\":\"0x4400fe27\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000190c\"},{\"address\":\"0x4400fe2b\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000191c\"},{\"address\":\"0x4400fe21\",\"width\":2,\"operation\":\"w\",\"PC\":\"0x400018f8\"},{\"address\":\"0x4400fe27\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000190c\"},{\"address\":\"0x4400fe2b\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000191c\"},{\"address\":\"0x4400fe21\",\"width\":2,\"operation\":\"w\",\"PC\":\"0x400018f8\"},{\"address\":\"0x4400fe27\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000190c\"},{\"address\":\"0x4400fe2b\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000191c\"},{\"address\":\"0x4400fe21\",\"width\":2,\"operation\":\"w\",\"PC\":\"0x400018f8\"},{\"address\":\"0x4400fe27\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000190c\"},{\"address\":\"0x4400fe2b\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000191c\"},{\"address\":\"0x4400fe21\",\"width\":2,\"operation\":\"w\",\"PC\":\"0x400018f8\"},{\"address\":\"0x4400fe27\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000190c\"},{\"address\":\"0x4400fe2b\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000191c\"},{\"address\":\"0x4400fe21\",\"width\":2,\"operation\":\"w\",\"PC\":\"0x400018f8\"},{\"address\":\"0x4400fe27\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000190c\"},{\"address\":\"0x4400fe2b\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000191c\"},{\"address\":\"0x4400fe21\",\"width\":2,\"operation\":\"w\",\"PC\":\"0x400018f8\"},{\"address\":\"0x4400fe27\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000190c\"},{\"address\":\"0x4400fe2b\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000191c\"},{\"address\":\"0x4400fe21\",\"width\":2,\"operation\":\"w\",\"PC\":\"0x400018f8\"},{\"address\":\"0x4400fe27\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000190c\"},{\"address\":\"0x4400fe2b\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000191c\"},{\"address\":\"0x4400fe21\",\"width\":2,\"operation\":\"w\",\"PC\":\"0x400018f8\"},{\"address\":\"0x4400fe27\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000190c\"},{\"address\":\"0x4400fe2b\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000191c\"},{\"address\":\"0x4400fe21\",\"width\":2,\"operation\":\"w\",\"PC\":\"0x400018f8\"},{\"address\":\"0x4400fe27\",\"width\":4,\"operation\":\"w\",\"PC\":\"0x4000190c\"}]}",
+    "diagnosis":  "Compiler fasste nicht-volatile Test-Fixture-Zuweisungen an absichtlich ungeradem Puffer zu Halfword-/Word-Stores zusammen. Kein Produktionsdecoderfehler daraus abgeleitet.",
+    "correction":  "Test-Wirewrites auf explizite volatile Bytezugriffe umgestellt; storage vollstaendig initialisiert. Produktionsdecoder unveraendert byteweise.",
+    "corrected_test_sha256":  "95480ec089bd6f1e88e5eadfd09810423c7657279c2e445d561851ec4cfbf343",
+    "corrected_C_checks":  1019,
+    "corrected_misaligned_accesses":  0,
+    "corrected_guarded_input_cases":  168,
+    "failed_PPC_selftest_pass_claimed":  false
+}

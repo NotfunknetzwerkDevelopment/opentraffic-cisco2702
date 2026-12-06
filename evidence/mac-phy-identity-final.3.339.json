@@ -1,0 +1,278 @@
+{
+  "ok": true,
+  "work_milestone": "3.339",
+  "created_utc": "2026-12-02T14:40:35.039Z",
+  "original_PPC_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "source_sha256": {
+    "src/analysis/check_ppc_mac_phy_identity_3_339.mjs": "1cad8c0d6ec4efd624bbc94a1d2af300cfb131b10d450eb8d8c0c2a38c5bd8bb",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "ranges": {
+    "context_origin": [
+      31922100,
+      31922132,
+      "8e4bd81c3f946de25585065370859a2e27d33cd3dda593c265e6f8a7a4030867"
+    ],
+    "MAC_writer": [
+      31913648,
+      31913700,
+      "b7178447b80eca4eda27f26fefa5340db8a7b968889e556eec1c62b873cfbaad"
+    ],
+    "MAC_call_context": [
+      31914584,
+      31914748,
+      "5183704e7652bf71f87420013a89442569eed0b5f56a498d657a4a8e12596aa2"
+    ],
+    "constructor_inputs": [
+      31913344,
+      31913432,
+      "b97e3293f19cc9b4cda21bf3b0f409c94b164ef25bc0b1bab02c6cf83cf90aee"
+    ],
+    "first_port_call": [
+      31915464,
+      31915488,
+      "8ca213df6ef10d92f342610358fbb9b00ad9953be4b023682095a4a89579fb92"
+    ],
+    "second_port_call": [
+      31915588,
+      31915624,
+      "b98d95050890574918b7a7e92e6bc22ffc35639de6d88a287ef36539d5cdbd1c"
+    ],
+    "MAC_getter": [
+      31879592,
+      31879612,
+      "2b925e663d8c020ced489582692ab041a777968be87b985cc901e7283e77e90f"
+    ],
+    "MAC_indexed_getter": [
+      31879632,
+      31879660,
+      "89a5c4b2e2797b1fd33fb9a6eaf880d118a528c1f4a313e6db6291fb03d99e76"
+    ],
+    "init_registration": [
+      6425524,
+      6425544,
+      "14e08ddf106a2ddd7697ece26fec0f206b286599a390dff1fd515bd58dd2b5c3"
+    ],
+    "PHY_init_adapter": [
+      6425744,
+      6425796,
+      "67eea2a33d3555e78424a67b074187577bd7e5fd388e8559b66da15ddaf24b47"
+    ],
+    "PHY_index_helper": [
+      5454264,
+      5454280,
+      "d811453de4664b3e90012c83e754e4e83760ae91679e4676f1fdba2649ae9b40"
+    ],
+    "PHY_field_writer": [
+      6422832,
+      6422996,
+      "7177d26e97a8e055dcd8241341b5b1186f5a1c9b99c0f42c755bc2a55b789069"
+    ],
+    "PHY_context_source": [
+      6432424,
+      6432452,
+      "6266737aa29aadced165a6bb7412cc8790fcc75819d58a937d1154a7f2a74838"
+    ],
+    "link_PHY_consumer": [
+      6432600,
+      6432668,
+      "72df00170e35797e08984766c644c606ba28705d719db1607bf0b9a49a71cdc4"
+    ],
+    "status_read_adapter": [
+      6426044,
+      6426112,
+      "182d12b1a30ebf38bf5bed228300ca5386e95eb11d625f964f867c7a3deca655"
+    ]
+  },
+  "assertions": 109,
+  "original_helper_model_steps": 28,
+  "helper_cases": [
+    {
+      "input_init_index": 0,
+      "adapter_index_low8": 0,
+      "actual_helper_result": 0,
+      "steps": 4,
+      "resulting_PHY_field_value": 0,
+      "physical_PHY_address_verified": false
+    },
+    {
+      "input_init_index": 1,
+      "adapter_index_low8": 1,
+      "actual_helper_result": 1,
+      "steps": 4,
+      "resulting_PHY_field_value": 1,
+      "physical_PHY_address_verified": false
+    },
+    {
+      "input_init_index": 2,
+      "adapter_index_low8": 2,
+      "actual_helper_result": 0,
+      "steps": 4,
+      "resulting_PHY_field_value": 0,
+      "physical_PHY_address_verified": false
+    },
+    {
+      "input_init_index": 255,
+      "adapter_index_low8": 255,
+      "actual_helper_result": 0,
+      "steps": 4,
+      "resulting_PHY_field_value": 0,
+      "physical_PHY_address_verified": false
+    },
+    {
+      "input_init_index": 256,
+      "adapter_index_low8": 0,
+      "actual_helper_result": 0,
+      "steps": 4,
+      "resulting_PHY_field_value": 0,
+      "physical_PHY_address_verified": false
+    },
+    {
+      "input_init_index": 257,
+      "adapter_index_low8": 1,
+      "actual_helper_result": 1,
+      "steps": 4,
+      "resulting_PHY_field_value": 1,
+      "physical_PHY_address_verified": false
+    },
+    {
+      "input_init_index": 4294967295,
+      "adapter_index_low8": 255,
+      "actual_helper_result": 0,
+      "steps": 4,
+      "resulting_PHY_field_value": 0,
+      "physical_PHY_address_verified": false
+    }
+  ],
+  "outer_initialization_paths_executed": false,
+  "call_edges": [
+    {
+      "FILE": 31923188,
+      "target_FILE": 31914584,
+      "link": true
+    },
+    {
+      "FILE": 31915484,
+      "target_FILE": 31913344,
+      "link": true
+    },
+    {
+      "FILE": 31915620,
+      "target_FILE": 31913344,
+      "link": true
+    },
+    {
+      "FILE": 31913648,
+      "target_FILE": 32091760,
+      "link": true
+    },
+    {
+      "FILE": 6425540,
+      "target_FILE": 14996892,
+      "link": true
+    },
+    {
+      "FILE": 6425776,
+      "target_FILE": 5454264,
+      "link": true
+    },
+    {
+      "FILE": 6425792,
+      "target_FILE": 6422832,
+      "link": true
+    },
+    {
+      "FILE": 6432664,
+      "target_FILE": 6426044,
+      "link": true
+    },
+    {
+      "FILE": 6426088,
+      "target_FILE": 6419704,
+      "link": true
+    },
+    {
+      "FILE": 6426104,
+      "target_FILE": 6419704,
+      "link": true
+    },
+    {
+      "FILE": 6432612,
+      "target_FILE": 6419616,
+      "link": true
+    }
+  ],
+  "MAC_global_writer": {
+    "FILE": 31913692,
+    "source_register": 3,
+    "source_is_constructor_return": true,
+    "constructor_call_FILE": 31913648,
+    "constructor_dispatch_FILE": 32091760,
+    "context_origin": 85735824,
+    "context_argument_1e6f580_register": 3,
+    "group_argument_register": 4,
+    "slot_argument_register": 6,
+    "formula": "context+base_offset+group_coefficient*group+slot_coefficient*slot",
+    "base_offset": 4674268,
+    "group_coefficient": 220,
+    "slot_coefficient": 4,
+    "MAC0_slot": 90410092,
+    "MAC1_slot": 90410096,
+    "getter_MAC0_slot": 90410092,
+    "indexed_getter_FILE": 31879632,
+    "null_constructor_return_also_stored": true,
+    "only_possible_runtime_writer_proven": false,
+    "live_slot_contents_proven": false
+  },
+  "PHY_argument_source": {
+    "registered_adapter_FILE": 6425744,
+    "registry_call_FILE": 6425540,
+    "registry_numeric_key": 5,
+    "incoming_uninterpreted_index_register": 5,
+    "index_normalization_bits": 8,
+    "helper_FILE": 5454264,
+    "rule": "PHY field=1 iff Low8(init_argument_r5)==1, else0",
+    "initializer_FILE": 6422832,
+    "allocated_context_parent_store_FILE": 6422960,
+    "parent_field_offset": 512,
+    "original_index_store_FILE": 6422984,
+    "original_index_halfword_offset": 1180,
+    "PHY_field_store_FILE": 6422988,
+    "PHY_field_halfword_offset": 1182,
+    "later_context_load_FILE": 6432448,
+    "later_PHY_load_FILE": 6432660,
+    "status_reader_FILE": 6426044,
+    "actual_read_adapter_FILE": 6419704,
+    "actual_status_register_argument": 1,
+    "repeated_status_read_calls": [
+      6426088,
+      6426104
+    ],
+    "init_index_proven_equal_to_MAC_port_slot": false,
+    "live_init_argument_or_PHY_field_proven": false
+  },
+  "link_caller_contains_PHY_write": {
+    "call_FILE": 6432612,
+    "adapter_FILE": 6419616,
+    "PHY_from_context_offset": 1182,
+    "PHY_register_argument": 18,
+    "value_argument": 1024,
+    "executed": false,
+    "whole_link_caller_read_only": false
+  },
+  "hardware_access": false,
+  "network_access": false,
+  "MMIO_access": false,
+  "MAC_constructor_or_allocator_executed": false,
+  "PHY_register_access_executed": false,
+  "helper_returns_injected": false,
+  "limits": [
+    "Fester MAC0-Globalslot ist ein Konstruktorergebnis-Slot; sein aktueller Inhalt und spaetere Writer/Lebensdauer bleiben offen.",
+    "MAC0/1-Konstruktorportslots, MAC0-MDIO-Controllerwahl und PHYadresse sind verschiedene Identitaeten.",
+    "Das eingehende Initialisierungsargument r5 ist bis zur registrierten Callbackgrenze gebunden. Eine Gleichsetzung mit dem FMan-Portslot ist nicht bewiesen.",
+    "Nur der vier Instruktionen lange Indexhelper wurde in eigenem RAM ausgefuehrt; keine Allokation oder Initialisiererrueckkehr vorgegeben.",
+    "Die spaetere Linkroutine enthaelt schon vor dem Statusreader einen PHYregister-Schreibcall; sie ist kein unveraendert nutzbarer readonly-Bestandshelfer.",
+    "337/338-Hardwaregates (SVR/Revision,LivePort/PHY-ID,Clock/Pinmux,MMU/Cache/DMAzustand) bleiben bestehen."
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "schema": "notfunk.offline-cam-phy.3.359",
+  "milestone": "3.359",
+  "created_utc": "2026-12-06T12:33:24.461Z",
+  "status": "OFFLINE_SOFTWARE_CHAIN_AND_PREPARED_REPOSITORY_CHECK_PASS",
+  "title": "Eigene synthetische RSU-CAM über endliche Offline-PHY, CS8 und unverändertes C/WASM bis zum lokalen OpenTraffic-v2-Punkt",
+  "evidence_scope": "Neue eigene Softwareausführungen und getrennte lesende Reviews; keine neue AP-/HackRF-/Funkmessung.",
+  "previous_completed_codec_evidence": {
+    "milestone": "3.358",
+    "rerun_in_3_359": false,
+    "CAM": {
+      "path": "private/work/its-cam-source-next/rsu-encode-root-a/cam.uper",
+      "bytes": 26,
+      "sha256": "4988e72002102430ad870dcd6f592e7d461ec1ec4d59802565a9056293472759"
+    },
+    "first_codec": {
+      "name": "Pycrate0.7.11/UPER",
+      "checks": 20,
+      "expected_rejects": 18,
+      "report": {
+        "path": "private/work/its-cam-source-next/rsu-encode-root-a/report.json",
+        "bytes": 5725,
+        "sha256": "566f80bb525c035eaa30f087cf648f5b30f7f9c7755dc9714f7631d65dd9ef9f"
+      }
+    },
+    "second_codec": {
+      "name": "asn1tools0.169.0/UPER",
+      "checks": 14,
+      "expected_rejects": 9,
+      "full_expected_tree_equal": true,
+      "reencoded_bytes_equal": true,
+      "report": {
+        "path": "private/work/its-cam-source-next/asn1tools-second-codec/run-root-a/report.json",
+        "bytes": 5054,
+        "sha256": "f437f1d5a56f5fb1c8a70a5c39c7c5209d9ce8467dde9102ddca99f7a4f7d883"
+      }
+    },
+    "simulation_ledger": {
+      "path": "private/work/its-cam-source-next/rsu-preparation/synthetic-values.json",
+      "bytes": 3388,
+      "sha256": "d823b17155b380fb026cefb4765088a20d1e0b90212de9780c1bc5632a98c31a"
+    },
+    "schema_origin": "Vanetza-v26.02 commit0f3ce17539e46a8f45d8a9050a450ad9cacd9f3e, unveraenderte Spiegel-ASN-Dateien",
+    "official_ETSI_raw_files_retrieved_or_regenerated": false,
+    "complete_CAM_service_or_standard_conformance_proved": false
+  },
+  "preservation": {
+    "user_requested_resume": true,
+    "user_requested_all_agents": true,
+    "previous_pause_files": 302,
+    "root_files_rehashed": 302,
+    "root_mismatches": 0,
+    "pause_manifest": {
+      "path": "private/work/pause-files-3.358-20261204T182641961Z.json",
+      "sha256": "b2a49bd7b340dd1e5e2d1f64e68bcc36af6c3999daeb3b4b68f46562988baa1c"
+    },
+    "independent_peer": {
+      "checks": 1281,
+      "schema_rows": 302,
+      "unique_relative_paths": 302,
+      "selected_own_sources_rehashed": 5,
+      "public_immutable_3_358_files_rehashed": 15,
+      "full302_content_rehash_by_this_peer": false
+    },
+    "preserved_export_files": 256,
+    "preserved_full_checkpoints": 60,
+    "new_full_checkpoint": false,
+    "previous_manifest": {
+      "path": "evidence/offline-manifest-3.358.json",
+      "sha256": "8d4b9c7714d3a476fa6766bcfdb30a470608d7dc26631f916f99af001f676bf2",
+      "commit": "8759ca33468faa3dae77ea14c446a564fb25d3d6"
+    },
+    "old_test_suites_replayed": false,
+    "old_sources_reports_images_and_failures_preserved": true
+  },
+  "new_packet": {
+    "bytes": 108,
+    "sha256": "f74b6bbd688ea91132862ef2d46055de7f5e89e0052ebb391d4107ab3de34bba",
+    "layout": "MAC26+LLC/SNAP8+GN-SHB40+BTP-B4+CAM26+FCS4",
+    "CAM_reused_unchanged": true,
+    "FCS_uint32": 2341132206,
+    "FCS_hex": "8b8ad7ae",
+    "FCS_wire_octets": "aed78a8b",
+    "FCS_included_once": true,
+    "author": {
+      "checks": 51,
+      "expected_rejects": 18
+    },
+    "independent_wire_peer": {
+      "checks": 63,
+      "expected_rejects": 11,
+      "author_builder_imported_or_executed": false
+    },
+    "GN": {
+      "version": 1,
+      "SHB": true,
+      "address_hex": "bc00020000000001",
+      "country_code_field": false,
+      "lifetime_ms": 1000,
+      "hops": "1/1",
+      "LPV_time_simulated": true,
+      "latitude_1e7": 123456789,
+      "longitude_1e7": -987654321,
+      "PAI_declared_assumption": true
+    },
+    "BTP_B_destination_port": 2001,
+    "QoS_UP": 0,
+    "QoS_NoAck_encoded": true,
+    "QoS_NoAck_is_hardware_TX_gate": false
+  },
+  "new_PHY_sources_and_runtime": {
+    "independent_source_peer_checks": 20,
+    "actual_root_Python_preflight": {
+      "syntax_sources": 4,
+      "negative_cases": 7,
+      "DSP_imported": false
+    },
+    "exporter_revision": 6,
+    "runtime_helper_revision": 5,
+    "Python": "3.11.18",
+    "GNU_Radio": "3.10.12.0",
+    "runtime_note": "Bereits3.358 projektlokal aufgebaute Laufzeit verwendet; kein neuer Installations-/Downloadbeleg.",
+    "project_local_runtime": true,
+    "root_outer_deadline_ms": 90000,
+    "process_exit": 0,
+    "timed_out": false,
+    "bound_hierarchy_edges": 32,
+    "exact_upstream_edges": true,
+    "PSDU_admission": {
+      "minimum_bytes_including_FCS": 4,
+      "closed_mapper_and_matched_RX_maximum_bytes": 1528,
+      "maximum_DATA_symbols": 511,
+      "mapper_only_MCS0_arithmetic_maximum_bytes": 1530,
+      "LSIG_length_field_maximum_bytes": 4095
+    },
+    "waveform": {
+      "MCS": 0,
+      "modulation": "BPSK1/2",
+      "sample_rate_declared": 10000000,
+      "physical_sample_clock_measured": false,
+      "DATA_symbols": 37,
+      "pad_bits": 2,
+      "nominal_core_samples": 3360,
+      "tagged_burst_samples": 3361,
+      "front_zero_samples": 100,
+      "tail_zero_samples": 1000,
+      "total_samples": 4461,
+      "CF32LE_bytes": 35688,
+      "CF32LE_sha256": "d87cc43dfbdaa3a09f63135c404382c72c7744b44087b51e2c2821054fd4148e"
+    },
+    "matched_GR": {
+      "frames": 1,
+      "PSDU_input_bytes_including_FCS": 108,
+      "received_bytes_without_FCS": 104,
+      "received_sha256": "91f9b136c587aee1c5fc627518d48e9f767c6d148979a2dc98310436652ab90c",
+      "received_bytes_equal": true,
+      "implementation_independent_from_producer": false
+    },
+    "stage_local_pending_flags_preserved": "Exporter/GR/quantizer reports retain their original stage-local independent-decoder-pending flags; later noexpected reports are separate evidence."
+  },
+  "quantization": {
+    "author_checks": 65,
+    "author_rejection_cases": 43,
+    "independent_source_checks": 44,
+    "independent_source_rejects": 16,
+    "output_bytes": 8922,
+    "complex_samples": 4461,
+    "CS8_sha256": "376c94fdc157e533387e4eabdb3ee4382e5052dadb01377ac1bb0520c20cb27f",
+    "scale": 240,
+    "requested_headroom_counts": 4,
+    "independently_checked_components": 8922,
+    "integer_min": -117,
+    "integer_max": 117,
+    "lower_reserve_counts": 11,
+    "upper_reserve_counts": 10,
+    "maximum_component_reconstruction_error": 0.002083197236061096,
+    "rms_component_reconstruction_error": 0.0010392078309274012,
+    "reconstructed_CF32LE_bytes": 35688,
+    "reconstructed_CF32LE_sha256": "b2a009fd0ee0d6ef5cc584e168df19f7f16b94ea4f9544d0a3f193bf114dc3af",
+    "all_reconstructed_bytes_independently_checked": true,
+    "rounding": "nearest, exact ties to even",
+    "clipping": false,
+    "RF_power_or_gain_calibration": false
+  },
+  "independent_PHY_decoding": {
+    "actual_chain_peer_checks": 18976,
+    "checks_are_not_an_additional_hardware_test": true,
+    "fresh_noexpected_runs": 2,
+    "expected_payload_supplied_to_decoder": false,
+    "payload_compared_only_after_decoding": true,
+    "results": [
+      {
+        "name": "cf32",
+        "PSDU_bytes": 108,
+        "PSDU_sha256": "f74b6bbd688ea91132862ef2d46055de7f5e89e0052ebb391d4107ab3de34bba",
+        "FCS_uint32": 2341132206,
+        "FCS_verified": true,
+        "expected_comparison": null
+      },
+      {
+        "name": "cs8",
+        "PSDU_bytes": 108,
+        "PSDU_sha256": "f74b6bbd688ea91132862ef2d46055de7f5e89e0052ebb391d4107ab3de34bba",
+        "FCS_uint32": 2341132206,
+        "FCS_verified": true,
+        "expected_comparison": null
+      }
+    ],
+    "implementation": "Own finite Node FFT/Viterbi/descrambler/CRC decoder; no GR receiver import",
+    "applicability": "Endliches synthetisches MCS0/Integer-Timing-Profil mit geringer Verzerrung; kein allgemeiner Funkempfänger."
+  },
+  "transport": {
+    "preparation_author_checks": 19,
+    "preparation_author_expected_rejects": 11,
+    "source_peer_checks": 36,
+    "source_peer_expected_rejects": 14,
+    "runtime_peer": {
+      "status": "PASS",
+      "checks": 46,
+      "own_C_WASM_calls": 0
+    },
+    "root_status": "PASS",
+    "actual_cli_exit_status": 0,
+    "frozen_source_and_artifact_pins": 19,
+    "new_C_or_WASM_build": false,
+    "actual_C_WASM_calls": 1,
+    "completed_points": 1,
+    "native_rejections": 0,
+    "host_rejections": 0,
+    "policy_skips": 0,
+    "PCAPNG": {
+      "bytes": 184,
+      "sha256": "00fde0d7860f9e4ceb010d39a04ae4561d66c0e26d1cce0dd34f35de581ce69e",
+      "LinkType": 105,
+      "SPB": 1,
+      "if_fcslen_bits": 32,
+      "time_metadata_present": false
+    },
+    "explicit_simulation_policy": {
+      "sourceUUID": "own:cam-rsu-simulation-3.359",
+      "unixSeconds": 1234567890,
+      "accuracyMetres": 3,
+      "knownMask": 15,
+      "real_GPS_clock_identity_or_accuracy": false
+    },
+    "position_origin": "Deklarierte synthetische GN-LPV-Koordinaten, mit CAM-Ledger gleich; C/WASM validiert hierbei keinen CAM-UPER-Body.",
+    "source_EOF": true,
+    "source_cleanup_completed": true,
+    "whole_input_sha256": "00fde0d7860f9e4ceb010d39a04ae4561d66c0e26d1cce0dd34f35de581ce69e",
+    "C_JSON_bytes": 105,
+    "NDJSON_bytes": 106,
+    "NDJSON_sha256": "c9b99ab1441c496b0bda93715ea42e11cf7214ecd69ad5e557bc3859743b913b",
+    "exact_simulation_ledger_oracle": true,
+    "whole_stream_atomicity": false,
+    "late_failure_may_leave_NDJSON_prefix": true,
+    "delivery_confirmed": false
+  },
+  "source_pins": {
+    "packet_builder": {
+      "path": "private/work/resume-3.359/packet-builder/build_packet.mjs",
+      "bytes": 10770,
+      "sha256": "a00cdb9dd48b271c1a2802e4a460375b5b43e467c6345cac05fe7df41f59dbf3"
+    },
+    "PHY_exporter": {
+      "path": "private/work/resume-3.359/phy-generator/offline_iq_template_v6.py",
+      "bytes": 13813,
+      "sha256": "2be20e4abb65e02b039408526a0a21674268744b44dd076acb1e8d07e1ef154b"
+    },
+    "matched_runner": {
+      "path": "private/work/resume-3.359/phy-generator/run_finite_iq_and_rx_v5.py",
+      "bytes": 9869,
+      "sha256": "1db46716a7ffb8181fe52c3f69acd2ef25a278a0589fcd88c240521592dafdb3"
+    },
+    "runtime_paths": {
+      "path": "private/work/resume-3.359/phy-generator/runtime_paths_v4.py",
+      "bytes": 2877,
+      "sha256": "04982cab91763b23d59d637c15e0355622ff98da8b76062ed0fa43fcee14d9d5"
+    },
+    "graph_check": {
+      "path": "private/work/resume-3.359/phy-generator/graph_check_v1.py",
+      "bytes": 3427,
+      "sha256": "ec2bb5509e9a267ed80ccdb2320bf164eb8663d2c8a15e26cc7187c9d44c5dc0"
+    },
+    "independent_decoder": {
+      "path": "private/work/hackrf-next-3.358/independent-phy-decoder/decode_mcs0.mjs",
+      "bytes": 16276,
+      "sha256": "0d4a66914f577b2621b41dacd157d64e5d8434fe3d1cd50fbb3597ba2d1d38e8"
+    },
+    "quantizer": {
+      "path": "private/work/resume-3.359/quantizer/quantize_cf32_cs8_v2.mjs",
+      "bytes": 18773,
+      "sha256": "1b9b202c04fb3234bb30e14a8617cdd95d0cc1ef18801117fb3b53fee2579fbc"
+    },
+    "transport": {
+      "path": "private/work/resume-3.359/transport/decoded_psdu_to_otv2.mjs",
+      "bytes": 10721,
+      "sha256": "5b514534a0c534c0c89045a021aa664b0a1fa62e45e552b8b5492e55c2351f45"
+    }
+  },
+  "own_artifact_pins": {
+    "input_packet": {
+      "path": "private/work/resume-3.359/packet-builder/run-a/own-rsu-cam.mpdu.bin",
+      "bytes": 108,
+      "sha256": "f74b6bbd688ea91132862ef2d46055de7f5e89e0052ebb391d4107ab3de34bba"
+    },
+    "input_manifest": {
+      "path": "private/work/resume-3.359/packet-builder/run-a/own-rsu-cam.manifest.json",
+      "bytes": 3671,
+      "sha256": "97aacfdcbb5fafa5f0f5f12c51018c67253c92c41e5cbfda3fc6ceabe29a2bbe"
+    },
+    "simulation_ledger": {
+      "path": "private/work/resume-3.359/packet-builder/run-a/test-ledger.json",
+      "bytes": 2305,
+      "sha256": "5b49b05fab558ac6b7003257b19d5231657a96532ff88913a1cec20ede52b811"
+    },
+    "CF32": {
+      "path": "private/work/resume-3.359/phy-generator/generated/cam108-a/synthetic-10MHz.sigmf-data",
+      "bytes": 35688,
+      "sha256": "d87cc43dfbdaa3a09f63135c404382c72c7744b44087b51e2c2821054fd4148e"
+    },
+    "CS8": {
+      "path": "private/work/resume-3.359/quantizer/generated-v2/cam108-a/synthetic-10MHz.cs8",
+      "bytes": 8922,
+      "sha256": "376c94fdc157e533387e4eabdb3ee4382e5052dadb01377ac1bb0520c20cb27f"
+    },
+    "reconstructed_CF32": {
+      "path": "private/work/resume-3.359/quantizer/generated-v2/cam108-a/reconstructed.cf32le",
+      "bytes": 35688,
+      "sha256": "b2a009fd0ee0d6ef5cc584e168df19f7f16b94ea4f9544d0a3f193bf114dc3af"
+    },
+    "decoded_CF32": {
+      "path": "private/work/resume-3.359/phy-peer/cf32-decoded.bin",
+      "bytes": 108,
+      "sha256": "f74b6bbd688ea91132862ef2d46055de7f5e89e0052ebb391d4107ab3de34bba"
+    },
+    "decoded_CS8": {
+      "path": "private/work/resume-3.359/phy-peer/cs8-decoded.bin",
+      "bytes": 108,
+      "sha256": "f74b6bbd688ea91132862ef2d46055de7f5e89e0052ebb391d4107ab3de34bba"
+    },
+    "PCAPNG": {
+      "path": "private/work/resume-3.359/transport/root-a/decoded.pcapng",
+      "bytes": 184,
+      "sha256": "00fde0d7860f9e4ceb010d39a04ae4561d66c0e26d1cce0dd34f35de581ce69e"
+    },
+    "policy": {
+      "path": "private/work/resume-3.359/transport/root-a/policy.json",
+      "bytes": 339,
+      "sha256": "260818b89a12d5eed10dcd5a9e5eaf30e989349869604994841a19574c2b28fc"
+    },
+    "NDJSON": {
+      "path": "private/work/resume-3.359/transport/root-a/points.ndjson",
+      "bytes": 106,
+      "sha256": "c9b99ab1441c496b0bda93715ea42e11cf7214ecd69ad5e557bc3859743b913b"
+    }
+  },
+  "local_report_bindings": {
+    "root_resume": {
+      "path": "private/work/resume-3.359/resume-check.json",
+      "bytes": 890,
+      "sha256": "987befc4ae5b7949beafeef19609e89fcff30b740c76a870c8cee350d6832f91",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "independent_preservation": {
+      "path": "private/work/resume-3.359/phy-peer/preservation-review.json",
+      "bytes": 6091,
+      "sha256": "18326b49c615e921848518ea1d5f49d8c3ec08c7378f3a85d1893b0f283727bc",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "preservation_chain": {
+      "path": "private/work/resume-3.359/preservation/preservation.json",
+      "bytes": 81645,
+      "sha256": "5766abe10d6f60b14b71498c0834c79d8bebf58efa5b93399474a8544e654661",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "packet_author": {
+      "path": "private/work/resume-3.359/packet-builder/author-checks.json",
+      "bytes": 2384,
+      "sha256": "c3d91869640bd655a7e4782f24e4057c643d20cb2219f9d0d65c8bedb0257486",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "packet_peer": {
+      "path": "private/work/resume-3.359/packet-peer/review-final.json",
+      "bytes": 10311,
+      "sha256": "9b2cfa224275e1f5d12f26addf383ead83f4f46cd5860acdd14f8534d6771e40",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "PHY_source_peer": {
+      "path": "private/work/resume-3.359/phy-peer/phy-source-review.json",
+      "bytes": 3005,
+      "sha256": "f45fe6d888b712db54fc6f89d72fd656bca099e44e12b8a483f780aa9a4afbc9",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "root_Python_preflight": {
+      "path": "private/work/resume-3.359/launcher/preflight-cam108-a/preflight-report.json",
+      "bytes": 2151,
+      "sha256": "dd277ababf9536ce8c33aa312c03d55220cc48dc7d4267afaa4d58df7e324aac",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "root_Python_generation": {
+      "path": "private/work/resume-3.359/launcher/generate-cam108-a/result.json",
+      "bytes": 1057,
+      "sha256": "f6ec334f5e6b386b96561ae9eefc68973a32d0a0153b8cc30a2820a286eee503",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "matched_GR": {
+      "path": "private/work/resume-3.359/phy-generator/runs/cam108-a/report.json",
+      "bytes": 3130,
+      "sha256": "b59e1ef42e8903922e092e74395d6381ec5cb9bc5c6d80750b9afa404660972a",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "quantizer_author": {
+      "path": "private/work/resume-3.359/quantizer/generated-v2/author-a/author-check-report.json",
+      "bytes": 905,
+      "sha256": "9b80d30a8f5e4424f32ad0b370a819137ea4b1b77e0d69357b0150102793fea7",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "quantizer_source_peer": {
+      "path": "private/work/resume-3.359/phy-peer/quantizer-source-review.json",
+      "bytes": 1531,
+      "sha256": "075236851ebea6eb5b2fdecbc0052cdb7622f0a0071223e0f7ef0c2c2723c821",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "quantization": {
+      "path": "private/work/resume-3.359/quantizer/generated-v2/cam108-a/manifest.json",
+      "bytes": 3101,
+      "sha256": "95a09123a1c06ca49e7bdc3201bbb725656f583fc3df21a4b102db520580215f",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "actual_PHY_chain_peer": {
+      "path": "private/work/resume-3.359/phy-peer/actual-chain-review.json",
+      "bytes": 3568,
+      "sha256": "a0dfb645cfeafb2c6a58fd9bf7277ce4beb93e3a9a0f8c1cf336c9514624e53d",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "noexpected_CF32": {
+      "path": "private/work/resume-3.359/phy-peer/cf32-decode.json",
+      "bytes": 2616,
+      "sha256": "f52ef72eec86374ffaa94b9055c3fc42d7d44b6bf23110b737a696123adf9e29",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "noexpected_CS8": {
+      "path": "private/work/resume-3.359/phy-peer/cs8-decode.json",
+      "bytes": 2575,
+      "sha256": "8231aaa495f705c6e799080724af8da0322f0b4ba6476bf4db7adc7a02373ccc",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "transport_author_preflight": {
+      "path": "private/work/resume-3.359/transport/preparation-checks-v2.json",
+      "bytes": 1547,
+      "sha256": "e1861938ffd73c277fe5e3662ed711ab06edb7877d412372913039fddfe1f399",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "transport_source_peer": {
+      "path": "private/work/resume-3.359/packet-peer/transport-source-review.json",
+      "bytes": 5637,
+      "sha256": "9c912136fde9610d6a100e2094af95237500891489efdc0066f91b9c6cfc8762",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "root_transport": {
+      "path": "private/work/resume-3.359/transport/root-a/report.json",
+      "bytes": 6979,
+      "sha256": "12cab794d245b6f4d62dfb2203405306b4309b09b453f08d15857abc36a6cc8f",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "prepared_repository_checker": {
+      "path": "build/offline-cam-phy-3.359/root-a/report.json",
+      "bytes": 8471,
+      "sha256": "646ae13d71925f3d1baa076172349942c3add822cff61cb8a2c16c24c951c1ba",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "GitHub_visibility": {
+      "path": "private/work/resume-3.359/github-visibility-check.json",
+      "bytes": 900,
+      "sha256": "b31234a31c4af568c1ff9bdb0590825f7fdb9214e12f1ebf05889091fd4286bc",
+      "availability": "local_only_own_report; contents not embedded"
+    },
+    "transport_runtime_peer": {
+      "path": "private/work/resume-3.359/packet-peer/transport-runtime-review.json",
+      "bytes": 10790,
+      "sha256": "cc2bb5c9fb72fd7999579c4a5abc1f84cc1045e4065ac386def48ee55997ef6b",
+      "availability": "local_only_own_report; contents not embedded"
+    }
+  },
+  "prepared_repository_check": {
+    "status": "PASS",
+    "executed": true,
+    "checks": 72,
+    "checker_source": {
+      "path": "src/analysis/check_offline_cam_phy_3_359.mjs",
+      "bytes": 6776,
+      "sha256": "d89e253c6f622cf96972727c74959872811f0d64075c23c9920af98e83463408"
+    },
+    "report": {
+      "path": "build/offline-cam-phy-3.359/root-a/report.json",
+      "bytes": 8471,
+      "sha256": "646ae13d71925f3d1baa076172349942c3add822cff61cb8a2c16c24c951c1ba"
+    },
+    "artifact_index": {
+      "path": "artifacts/offline/phy-3.359/artifact-index.json",
+      "bytes": 3734,
+      "sha256": "caa4afd2ae1ed2fe11ce066c4d9a72cbc9fae7d0172d42395d493d7a6e977f42"
+    },
+    "artifact_index_sha256": "caa4afd2ae1ed2fe11ce066c4d9a72cbc9fae7d0172d42395d493d7a6e977f42",
+    "prepared_collection_members": 13,
+    "independent_decodes_without_expected_payload": 2,
+    "actual_C_WASM_calls": 1,
+    "completed_points": 1,
+    "NDJSON_bytes": 106,
+    "NDJSON_sha256": "c9b99ab1441c496b0bda93715ea42e11cf7214ecd69ad5e557bc3859743b913b",
+    "GNU_Radio_regenerated": false,
+    "hardware_access": false,
+    "publication_performed": false,
+    "note": "Separater neuer Node-Nachlauf der vorbereiteten eigenen Repositoryartefakte; nicht zu den vorigen Laufzahlen addieren."
+  },
+  "GitHub": {
+    "repository": "NotfunknetzwerkDevelopment/opentraffic-cisco2702",
+    "current_visibility": "public",
+    "default_branch": "main",
+    "checked_utc": "2026-12-06T12:32:15.585Z",
+    "read_only_metadata_record": {
+      "path": "private/work/resume-3.359/github-visibility-check.json",
+      "bytes": 900,
+      "sha256": "b31234a31c4af568c1ff9bdb0590825f7fdb9214e12f1ebf05889091fd4286bc"
+    },
+    "existing_PR": {
+      "number": 1,
+      "state": "open",
+      "draft": true,
+      "base": "main"
+    },
+    "visibility_was_not_changed_by_this_work": true,
+    "upload_status": "PENDING_EXPLICIT_PUBLIC_SCOPE_AUTHORIZATION",
+    "previous_private_upload_authorization_does_not_establish_public_upload_scope": true,
+    "new_upload_performed": false,
+    "no_push_by_this_curator": true,
+    "no_merge_or_force_push": true
+  },
+  "claims": {
+    "own_synthetic_software_only": true,
+    "new_hardware_access": false,
+    "COM15_opened": false,
+    "AP_changed": false,
+    "HackRF_started": false,
+    "RF_transmitted": false,
+    "physical_RF_frequency_or_bandwidth_measured": false,
+    "physical_sample_clock_measured": false,
+    "functioning_Cisco_RX_firmware": false,
+    "real_ITS_G5_Cisco_receive_proved": false,
+    "live_DMA_cache_or_MPDU_ownership_bound": false,
+    "RX_preserving_complete_TX_suppression_proved": false,
+    "complete_CAM_service_security_or_sender_conformance": false,
+    "actual_OpenTraffic_backend_delivery": false,
+    "project_complete": false
+  },
+  "limits": [
+    "Source-/Wire-/Modell-/Laufzeit-/Codec-/Hardwareaussagen bleiben getrennt; die verschiedenen Prüfzahlen werden nicht zu einer Gesamttestzahl addiert.",
+    "CAM26-Codecresultate stammen aus3.358 und wurden für3.359 weder neu ausgeführt noch nachträglich als Normdienstkonformität ausgegeben.",
+    "Caller-SHA, Ledger und Reports binden ausgewählte eigene Bytes; sie authentisieren keine reale Quelle, Station, Uhr, Genauigkeit oder Funkherkunft.",
+    "MatchedGR104B ohneFCS und beide unabhängigen108B-Dekodierungen mitFCS sind verschiedene Schnittstellen.",
+    "CS8-Erfolg und deklarierte10Msps liefern keinen DAC-/RF-/5900MHz-/10MHz-/Sampletaktnachweis.",
+    "Kein AP-/Funkempfang und keine Zustellung an einen laufenden OpenTrafficdienst wurden in diesem Meilenstein ausgeführt oder belegt.",
+    "Projektlokale Laufzeit, Roh-IQ und private Reports werden nicht als vollständige öffentliche Laufzeitinstallation oder Hardwarebelege eingebettet."
+  ]
+}

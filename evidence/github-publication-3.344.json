@@ -1,0 +1,29 @@
+{
+  "work_milestone": "3.344",
+  "verified_utc": "2026-12-02 19:14:05 UTC",
+  "repository": "https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702",
+  "visibility": "private",
+  "commit": "1a1290c982f6c016147f8ec11735aba90e47a938",
+  "local_commit": "5f8ca7f92bac0b8fc21f130a066c85484af45dc2",
+  "tree": "8e1d7b6dcfc8194fae62a5722973f63929142fed",
+  "parents": [
+    "40a7fa56444cf528ded3810e1c2bd59469508b59",
+    "5f8ca7f92bac0b8fc21f130a066c85484af45dc2"
+  ],
+  "verified_blobs": 995,
+  "verified_bytes": 150467176,
+  "all_server_files_match_local": true,
+  "PR": "https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702/pull/1",
+  "draft": true,
+  "base": "4e31909375869525167d677968b3bd90668ca6d7",
+  "PR_title": "Nativen MPDU-Datenpfad und geprüfte Hostweiterleitung ergänzen (3.344)",
+  "default_branch": "main",
+  "no_force_push": true,
+  "new_local_development_commits_this_increment": 1,
+  "local_development_commits_preserved_since_previous_300_publication": 51,
+  "changed_files_this_increment": 33,
+  "original_firmware_private_data_or_vendor_tools_published": false,
+  "physical_AP_access": false,
+  "actual_Cisco_RF_packets": 0,
+  "actual_OpenTraffic_delivery": false
+}

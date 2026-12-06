@@ -1,0 +1,66 @@
+Gesicherter eigener Decoder der RX-Ringbeschreibung ohne neueAP-Ausführung.
+
+OpenTraffic auf Cisco Aironet2702: Entwicklungsstand3.272
+
+Die zuvor offene Parameterverbindung ist im normalen Original-Startpfad
+statisch belegt. HostB=[H+1054],inr21 beiFILE92B54C. Builderaufruf
+92C650..660:Command3,44Requestbytes,4Replybytes. DerselbeB-Puffer wird
+mit LE32(B+317C+20000000) beiRequest+C und LE32(B+357C+20000000) bei
+Request+10 gefüllt. STH des PPC-Wertes1 beiRequest+16 erzeugtBytes00,01;
+ARM liest diese alsLE16=256. Requeststatus/Replylänge sind getrennteFelder.
+Alle genanntenOffsets sind hexadezimal,Byteanzahlen dezimal.
+
+ARM-Dispatch3 führt zu1D44,danach114AC und1A324. 114AC ist im untersuchten
+Bereich einBlatt mit Stores nur in globalenZustand30CD4;ein davon getrennter
+Anfragepuffer wird nicht direkt verändert. WeitereCallees sind nicht als
+vollständig kohärent/nebenwirkungsfrei bewiesen. 1A324 liestRequest+10/+16
+und setzt State2E9CC+64/+6C aufBeginn,sowie+68 aufBeginn-4+4*Count.
+ARM verwendet das inklusiveletzteSlotende,PPC einexklusivesRingende.
+20PPC- und20ARM-Anker binden dieseZuordnung. Drei synthetischeRAM-Zustände
+führen nur den begrenzten Original-PPC-Storeblock92C87C..92C900 offline
+im eigenenGanzzahlmodell aus,insgesamt99Instruktionen. KeineOriginalfunktion
+aufHardware aufgerufen und keine Originalfunktion in vollerLänge exportiert.
+
+Neuer eigener C-Baustein nf_rx_layout_decode liest nur exklusive
+unveränderliche44Byte-Kopien. Er prüft Profil8006,Opcode3,Statusbyte0/1,
+Replylänge4,Slotzahl256,Adresse/Alignment,32Bit-Grenzen,Ringrelation und
+Ausgabealias. Fehler lassen dieAusgabe unverändert. Er berechnet numerisch
+dieCPU-/Busanfänge,exklusiveEnden und das inklusiveARM-Ende. Keine
+Anfrageerzeugung oder Sendefunktion,keine numerischenDereferenzen,
+keineDMA-/RF-Konfiguration. AndereFelder,besondersTX,werden nichtvalidiert;
+Status1 ist nur dekodierteInformation und keinInitialisierungsbeweis.
+
+2085CHECKs nativunterWindows bestanden;ein separaterZählerbuild liefert
+2085alsExitcode und kontrolliert zugleich dieRückgabecodeauswertung.
+Ein kompilierterPPC-C-Modelllauf besteht dieselben2085CHECKs in120098
+Instruktionsschritten,0ungeradeZugriffe. DieTests prüfen auchunaligned
+Eingabebytes,Alias,unveränderteFehlerausgaben,alleCountwerte0..257,
+untere/oberearithmetischeAdressgrenzen undalle256Donecursor bei3Basen.
+Inklusive/exklusiveGrenzen werden gegen den eingefrorenen vorhandenen
+Ringcursorhelfer abgeglichen. Das alteHilfsobjekt bleibt bytegenau erhalten.
+
+Der ersteModelllauf deckte einen ungeradenSTH imTestheader auf. DerCompiler
+hatte zwei gewöhnlicheTestbytewrites zusammengefasst;Produktionsdecoder-
+Bytezugriffe waren bereitsvolatile. VorFreeze wurden nur dieTestwrites
+explizitbytebreit gemacht undbeideArchitekturprüfungen wiederholt. Der
+Vorläufer wurde nie aufdemAP ausgeführt;Fehlerbeleg undHash bleiben erhalten.
+NeueWindows-Testexes liegen nur außerhalb deröffentlichenArchivverzeichnisse.
+
+EigeneQuellen-/Artefaktprüfung3.271 abgeschlossen,kein neuerunabhängiger
+Agentenreview. DerfrühereReview3.261 wirdnichtalsReviewdiesesneuenCodes
+ausgegeben. DerunveränderteArbeitsbefund3.266 bleibt mitseiner früheren
+offenenHostbindung erhalten;die neueZuordnung3.268 präzisiertihn.
+
+NurOfflinearbeit undWindows-C-Ausführung. KeinAP-Zugriff,keinneuesAP-Image,
+keinBoot/Reset/Install in diesemMeilenstein. Letzter eigener nativerAP-C-Test
+bleibt3.255(14132synthetischeCHECKs),letztesOriginal-IOS-Inventar3.265.
+KeineechtenRF-Samples,keine5,9GHz/10MHz-/Sampletaktmessung.
+Paketlebensdauer,hoherSpeicher,Registersemantik undKohärenz bleibenoffen.
+
+GitHub:Stand3.265 istüberAPI imprivatenRepo alsEntwurfs-PR1bestätigt,
+229Dateiblobsbytegleichgeprüft. CLI-Fetch bleibtPort443-blockiert.
+NeueVersion soll denselbenEntwurfsbranch ohneForcePush fortschreiben;
+vorherRemote/Privatsicht frischprüfen. LokaleundAPI-Commit-SHAs können
+unterschiedlichsein;entscheidendistgeprüfteridentischerDateibaum.
+Alle58vorherigenCheckpoints bleibenunverändert,privateLogs/Serialhelper
+undvolleOriginalimages bleibenlokal. NochkeinfunktionsfähigerEmpfänger.

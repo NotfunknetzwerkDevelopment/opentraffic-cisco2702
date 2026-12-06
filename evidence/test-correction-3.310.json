@@ -1,0 +1,33 @@
+{
+  "work_milestone": "3.310",
+  "created_utc": "2026-11-25T21:33:21.071Z",
+  "hardware_access": false,
+  "first_attempt": {
+    "failure_report": "evidence/offline-failure-a-3.310.json",
+    "failure_sha256": "e6cfa2e45559370e5a1f3868b9e432bbaf38566ebe96f052fa11071fab1c2562",
+    "initial_test_snapshot": "evidence/test-snapshot-shb-initial-3.310.c.snapshot",
+    "initial_test_sha256": "ac3e0db9c30e217f52a17d76b1e09214f38c0077491c2b2e070ac50ce7f474bb",
+    "own_initial_ELF_sha256": "a8b0af6796f7b763d385ac9f59f68fc5618479adfa7941bced180b9f19a0a275",
+    "native_Windows_test_exit": 0,
+    "PPC_selftest_completed": false,
+    "observed_model_error": "Unsupported opcode31:662"
+  },
+  "independent_initial_diagnosis": {
+    "agent": "/root/ppc_ios",
+    "PC": "40003A14",
+    "word": "7C801D2C",
+    "function": "refresh_fcs",
+    "model_misaligned_accesses_before_stop": 42,
+    "hardware_bus_fault_measured": false
+  },
+  "correction": "Die eigenen Wire-Fixturehilfen und direkten Wirestores verwenden jetzt explizite volatile Bytezugriffe. Die begrenzte alte Engine bleibt unverändert; kein neuer Hardwarezugriff oder Befehl wird ergänzt.",
+  "final_C_checks_per_platform": 447,
+  "final_model_misaligned_accesses": 0,
+  "final_report_sha256": "e5e943ff2816cfc11bfdf1b0f50e2a9f371d969faa4292b04d3923b82bd0654c",
+  "additional_review_changes": [
+    "NULL-Scratch bei Kapazität0 und Alias nur im unbenutzten Kapazitätsende explizit getestet.",
+    "ABI-Testabfrage liefert jetzt ausdrücklich uint32-Status0; das Rückgaberegister einer void-Funktion wird nicht als Status bewertet.",
+    "Count-EXE-Hash und feste447-Erwartung im Runner,79 Guardfälle mit festem Umfang."
+  ],
+  "limits": "Eigener Offline-Testfehler und eigene Modellstatistik, kein AP-Test, realer Alignmentfault oder RF-/DMA-Nachweis. Defensive COPY/RANGE-Zweige sind nicht durch gültige Standardfixtures abgedeckt."
+}

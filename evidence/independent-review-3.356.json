@@ -1,0 +1,403 @@
+{
+  "ok": true,
+  "work_milestone": "3.356",
+  "created_utc": "2026-12-03T19:41:03.090Z",
+  "review_stage": "component_reviews_passed_package_review_pending",
+  "meaning_of_ok": "Nur hier gebundene tatsaechlich bestandene Komponentenpruefungen und Erhaltung; kein vorweggenommener finaler Paket-PASS.",
+  "final_package_review_passed": false,
+  "final_package_review_pending": true,
+  "current_public_source_bindings": [
+    {
+      "path": "src/analysis/build_cache_status_3_356.mjs",
+      "bytes": 22074,
+      "sha256": "4b2fecade165205577156aaa5652bb208a7c8eb2f38509984d32486ecd720da4"
+    },
+    {
+      "path": "src/analysis/build_otv2_wasm_3_356.mjs",
+      "bytes": 6271,
+      "sha256": "ee5c5b75d02c56ac3747a17a6534b439a275d26e763f83c5775343fbcb06ae14"
+    },
+    {
+      "path": "src/analysis/check_pcapng_otv2_points_3_356.mjs",
+      "bytes": 15669,
+      "sha256": "59fc02e9f422ce8d1d4654e7a63d3364a8c129639b543c90262eb3beb814de36"
+    },
+    {
+      "path": "src/analysis/pcapng_to_otv2_json_3_356.mjs",
+      "bytes": 6154,
+      "sha256": "c3bdd00c68fca1f908084d37127400bed40377ca88d3bd128584252aaa3421bb"
+    },
+    {
+      "path": "src/analysis/ppc_boot_cache_model_3_356.mjs",
+      "bytes": 1125,
+      "sha256": "8815cae011cac1be82674a697d5211fc97e89f830ba0e4df34694b79953a2186"
+    },
+    {
+      "path": "src/analysis/ppc_boot_diag_model_3_349.mjs",
+      "bytes": 1067,
+      "sha256": "2397e8b9d1dcf0b0cc4e60784ede2b51d69aa4de7d6768c8f374d2eea55b95da"
+    },
+    {
+      "path": "src/analysis/ppc32_integer_model.mjs",
+      "bytes": 19452,
+      "sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d"
+    },
+    {
+      "path": "src/analysis/read_ppc_build_3_310.mjs",
+      "bytes": 1552,
+      "sha256": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_301.mjs",
+      "bytes": 2447,
+      "sha256": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+    },
+    {
+      "path": "src/bridge/otv2_wasm_point.mjs",
+      "bytes": 6630,
+      "sha256": "c9e87d3c7d0d3eb9090934b97ec51f368a5f19f1949cce4e5498ba939ce59616"
+    },
+    {
+      "path": "src/bridge/pcapng_frames.mjs",
+      "bytes": 6452,
+      "sha256": "2bd771a6d8dcfec06078bd7b98464adccfe8435294e7ed0bc066ca53f234a4cd"
+    },
+    {
+      "path": "src/bridge/pcapng_otv2_points.mjs",
+      "bytes": 12377,
+      "sha256": "28861ceedad897defc7e51b6b9616181c8146fef75eb32866216e792e02ca1c2"
+    },
+    {
+      "path": "src/bridge/pcapng_stream.mjs",
+      "bytes": 7817,
+      "sha256": "6c025c48e47066e77114571f392ebd002f7c282dedff1f1d576ff7f37375f9b5"
+    },
+    {
+      "path": "src/host/notfunk_boot_cache_main.c",
+      "bytes": 1116,
+      "sha256": "2971f6ab736329ee4acb3267acd2d50e678a9765abc1b2ddb29cc8e5917a4288"
+    },
+    {
+      "path": "src/host/notfunk_boot_cache_probe.h",
+      "bytes": 1252,
+      "sha256": "77a42f583dae64692408f2d4dbee3374778d666c7949a73444c29c97059898bd"
+    },
+    {
+      "path": "src/host/notfunk_boot_cache_probe.S",
+      "bytes": 1141,
+      "sha256": "c0b7d44183bd7ba3092590ca48037f38cc60a7f3d9c2ecaf982bd66f0eadae72"
+    },
+    {
+      "path": "src/host/notfunk_rx_combined.ld",
+      "bytes": 439,
+      "sha256": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea"
+    },
+    {
+      "path": "src/host/notfunk_rx_combined.S",
+      "bytes": 1721,
+      "sha256": "88441af6d7db8ce41c069dd489b4a95edf5e3b55a6328e013775a2be2519036d"
+    },
+    {
+      "path": "src/its/notfunk_gn_lpv_raw.c",
+      "bytes": 2878,
+      "sha256": "a4a60dce6e5aa524878d9adea40d42f0a2e63c2f7d7168cc048c471e50988bf1"
+    },
+    {
+      "path": "src/its/notfunk_gn_lpv_raw.h",
+      "bytes": 3111,
+      "sha256": "20169244aa7615a267a26eae2bcc87520aa32634157b955cbe55215afa85e38d"
+    },
+    {
+      "path": "src/its/notfunk_gn_shb_rx.c",
+      "bytes": 2729,
+      "sha256": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b"
+    },
+    {
+      "path": "src/its/notfunk_gn_shb_rx.h",
+      "bytes": 2545,
+      "sha256": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0"
+    },
+    {
+      "path": "src/its/notfunk_gn_shb.h",
+      "bytes": 1868,
+      "sha256": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c"
+    },
+    {
+      "path": "src/its/notfunk_its_g5_otv2_json.c",
+      "bytes": 2464,
+      "sha256": "7901b6766d8cb1dd58c935a7f458f2d3d37e28d75572a5dc013280df07f0c6a1"
+    },
+    {
+      "path": "src/its/notfunk_its_g5_otv2_json.h",
+      "bytes": 2926,
+      "sha256": "ebf02d211f92956b172c4ad53785f82dfdf4836532c7d65ef0149418d91a885d"
+    },
+    {
+      "path": "src/its/notfunk_its_g5.c",
+      "bytes": 2440,
+      "sha256": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746"
+    },
+    {
+      "path": "src/its/notfunk_its_g5.h",
+      "bytes": 1260,
+      "sha256": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954"
+    },
+    {
+      "path": "src/its/notfunk_otv2_location_json.c",
+      "bytes": 4970,
+      "sha256": "960818c30a6ccabbbf5b646a48276bf074908fd15b08f43129fd595eba8e46ec"
+    },
+    {
+      "path": "src/its/notfunk_otv2_location_json.h",
+      "bytes": 3986,
+      "sha256": "b527f2e9b7915c7a336581cb65a516967c94319c46f34ea2507e764e94b84e8c"
+    }
+  ],
+  "current_source_binding_events": 45,
+  "current_unique_source_bindings": 29,
+  "component_report_bindings": [
+    {
+      "role": "host_author_final",
+      "path": "private/work/pipeline-next-3.356/final.json",
+      "bytes": 7141,
+      "sha256": "6f33b1130b3a12755f944d77c38d0f8bd32db892388af624964ae621e6f2f72a",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "host_author_test",
+      "path": "build/otv2-points-3.356/attempt-b/report.json",
+      "bytes": 4354,
+      "sha256": "b7b65cabe20af979175e7c9b1084d30054ce0540734d4aee5d086edc40940dac",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "host_build",
+      "path": "build/otv2-wasm-3.356/attempt-b/manifest.json",
+      "bytes": 3883,
+      "sha256": "221fde87bc4348c9f7821166b516f6556d3dc511fec355db9b3bb6827767d9f2",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "host_peer_runtime",
+      "path": "private/work/quality-next-3.356/wasm-point-independent.json",
+      "bytes": 3455,
+      "sha256": "6591e9f550a8c5a34a365b5e5d6f8d17d08eca42e47356b5632cf3ab32c2f295",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "host_peer_header_preflight",
+      "path": "private/work/quality-next-3.356/builder-independent.json",
+      "bytes": 1766,
+      "sha256": "ddcc2c7520ddab1f944853896cb1c21ad4cbfd1046faac0845f083b4e30d38e8",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "host_root_integration",
+      "path": "private/work/root-integration-3.356/report.json",
+      "bytes": 515,
+      "sha256": "a985976cfb5863d39e5918c216558419555ac285dc75bcc261dda1f7d8055545",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "host_draft_corrections",
+      "path": "private/work/pipeline-next-3.356/development-history.json",
+      "bytes": 3249,
+      "sha256": "3b95af223b890ea3a67c5a7053b00cf624502a49675766154c50fa9834ec9086",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "cache_author_build",
+      "path": "private/work/platform-next-3.356/build-final.json",
+      "bytes": 3060,
+      "sha256": "1f919c4cfee96e5c944d901d47752b8f2ae7c524fec959d0b96baf094c421eb1",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "cache_source_peer",
+      "path": "private/work/cache-probe-review-3.356/source-review.json",
+      "bytes": 8545,
+      "sha256": "311f7780f3d1da6f0b1009d439484e2c2519b5de0e2eafc3fe646dbcfd8f08f0",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "cache_binary_peer",
+      "path": "private/work/cache-probe-review-3.356/binary-review.json",
+      "bytes": 4561,
+      "sha256": "f714edeef0904fce50c5ab578425d6bb26635afaaf41cc714f91029c6470303b",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "cache_stored_frame_peer",
+      "path": "private/work/cache-native-3.356/independent-frame-review.json",
+      "bytes": 4864,
+      "sha256": "73839d227f05286c596cb044bd864fc5d9638a2806157afd47d59166c7d08534",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "cache_final_root_recovery",
+      "path": "private/work/cache-native-3.356/final-hardware-recovery.json",
+      "bytes": 2926,
+      "sha256": "5efaa1ccb47cd79aaef35140b117943aed4d8783e2ed0c3273fc68fa26465a30",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "cache_public_build_full",
+      "path": "build/cache-status3.356/public-rebuild/report.json",
+      "bytes": 47800,
+      "sha256": "a85062d4a5138d77d75a20340a20164c56f5077bbe1676de8c963107ba908a94",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "cache_curation_check",
+      "path": "private/work/quality-next-3.356/cache-curation-check.json",
+      "bytes": 1234,
+      "sha256": "36d8c8cb7356738d595dba54922b951b054c17515a81e1d333f525ac6dc58afe",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "transfer_author",
+      "path": "private/work/native-init-next-3.356/transfer-contract/final-contract-reviewed.json",
+      "bytes": 7608,
+      "sha256": "9aeed0389901cf8c7d8e4abe62e02712103b0a9bd91c33a8bb42cc0cb282faee",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "transfer_peer",
+      "path": "private/work/transfer-independent-3.356/review.json",
+      "bytes": 8633,
+      "sha256": "70e58db727c6b0995f6b982b9437ea30606d0f19553cfdf866d01dc6e5c6d934",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "provider_boundary",
+      "path": "private/work/bootrom-production-3.356/native-provider-boundary.json",
+      "bytes": 5531,
+      "sha256": "aadcef6ded8ffc4adf827a8596114e7f496d78329b17be65c0fbf10b7caab962",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "RX_geometry_author",
+      "path": "private/work/rx-geometry-next-3.356/geometry-contract-final.3.356.json",
+      "bytes": 25372,
+      "sha256": "50c8bf08746bbc5c550b94898cfe0f16b35470c131153d876f1962a6f490fef5",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    },
+    {
+      "role": "RX_geometry_peer",
+      "path": "private/work/quality-next-3.356/rx-geometry-independent.json",
+      "bytes": 6087,
+      "sha256": "c6f9705468ad9661d3b0e25dee6084f77e28c75e84c7e06a2ba01d3ddf1fa526",
+      "availability": "local_only_own_report_or_curated_numeric_metadata"
+    }
+  ],
+  "public_component_reports": [
+    {
+      "path": "evidence/cache-status-build-3.356.json",
+      "bytes": 6625,
+      "sha256": "25d0d2ace00a8eb1988c2b5f2d93750f0ecebf2ad5cd003dafbf79a046f7d962"
+    },
+    {
+      "path": "evidence/cache-status-hardware-3.356.json",
+      "bytes": 11610,
+      "sha256": "cb2963f396446f61f5ca8ba356bb9e296d5de42ed2c8706112c3fe6dd9d0ac21"
+    },
+    {
+      "path": "evidence/pcapng-otv2-host-3.356.json",
+      "bytes": 10739,
+      "sha256": "27a945f894de74b330754bf5e77a89d335a1b8c6aab32f5e0ba697047e4ca1c8"
+    },
+    {
+      "path": "evidence/radio-driver-contract-3.356.json",
+      "bytes": 3265,
+      "sha256": "ccc62b603a427592e3bdd1587915761e6560e9eda2cd54a1e7cf26354b45a3af"
+    }
+  ],
+  "host_validation": {
+    "author_cases": 16,
+    "author_assertions": 70,
+    "peer_groups": 11,
+    "peer_assertions": 169,
+    "peer_direct_or_stream_observed_C_WASM_calls": 48,
+    "peer_CLI_child_checks_separate": true,
+    "header_negative_minimal_clones": 6,
+    "header_peer_assertions": 26,
+    "header_negative_compiler_invocations": 0,
+    "root_CLI_actual_C_WASM_calls": 2,
+    "root_CLI_exact_independent_ASCII_oracle": true
+  },
+  "cache_software_validation": {
+    "private_author_builds": 2,
+    "private_author_assertions_per_build": 121,
+    "public_rebuild_assertions": 120,
+    "public_model_boot_cases": 12,
+    "public_model_leaf_cases": 13,
+    "public_opcode_controls": 5,
+    "binary_peer_assertions": 2363,
+    "binary_peer_synthetic_executions": 2,
+    "stored_own_frame_peer_checks": 24,
+    "private_preboot_and_public_image_ELF_byteequal": true,
+    "public_S_and_main_comments_differ_noncomment_tokens_equal": true,
+    "public_header_byteequal": true,
+    "native_full_nonvolatile_ABI_independently_measured": false
+  },
+  "static_driver_validation": {
+    "transfer_author_static_checks": 127,
+    "transfer_peer_static_checks": 1695,
+    "geometry_author_static_checks": 118,
+    "geometry_peer_static_checks": 134,
+    "CPU_models_or_builds_for_static_contracts": 0,
+    "new_active_driver_or_provider": false
+  },
+  "hardware_scope": {
+    "physical_origin_and_monitor_return": "Rootbeobachtung; nicht von anderen Agenten physisch beobachtet.",
+    "stored_own_frame": {
+      "path": "evidence/cache-status-frame-3.356.bin",
+      "bytes": 43,
+      "sha256": "91f3cc5bc7d5b240f7f45af78e1e68185a6a6836cd0d04516f22df476d88402d"
+    },
+    "root_recovery_metadata": {
+      "path": "private/work/cache-native-3.356/final-hardware-recovery.json",
+      "bytes": 2926,
+      "sha256": "5efaa1ccb47cd79aaef35140b117943aed4d8783e2ed0c3273fc68fa26465a30"
+    },
+    "configuration_or_rawlog_contents_read_by_other_reviewers": false,
+    "all_six_BOOT_Debug_TTY_UserEXEC_configuration_semantics": "Ausschliesslich Rootattestation aus getrennten Pruefungen.",
+    "first_phase_ok_false_preserved": true,
+    "RF_receiver_proven": false
+  },
+  "preservation": {
+    "report": {
+      "path": "evidence/preservation-3.356.json",
+      "bytes": 75747,
+      "sha256": "915713b7a6112c7151127964b0dfd9089602e3fc5e9bfdbab81ec49664cfb3dd"
+    },
+    "prior_manifest_sha256": "bc120dfe23f5d2eba257f30d280086aa50881837573e78a89b3ff703fdd3cdeb",
+    "historical_commit": "0ac738723e7e9490b9f045c6674bf1f62843d548",
+    "immutable_prior_files": 12,
+    "historical_document_versions": 4,
+    "frozen_checkpoints": 60,
+    "exports": 256,
+    "mismatches": 0
+  },
+  "historical_source_binding_scope": "Fruehe Draft-/Fehler-/Privatquellpins bleiben gegen ihre erhaltenen eigenen Snapshots gebunden. PublicS/Main wurden nur in Kopfkommentaren angepasst; keine historische Sourcepin wird faelschlich gegen deren heutigen Publicclone erzwungen.",
+  "previous_publication": {
+    "path": "evidence/github-publication-3.355.json",
+    "bytes": 1711,
+    "sha256": "2a0c13b7f40d34871144b4b095721e2129f90a0a000cc8107f1e846e63edbbf2"
+  },
+  "current_milestone_upload_verified": false,
+  "component_open_findings": [],
+  "remaining_product_gates": [
+    "Vollstaendiger echter MPDU-Provider mit nachweislich gefuellter Normalgeometrie, eigener stabiler Kopie und Cache-/DMA-/Ownershipvertrag",
+    "Sichere Laufzeitinstallation/reserviertes RAM im laufenden IOS; ein Monitor-Diagnoseimage liefert diesen Vertrag nicht",
+    "Frische BootROM-Transferannahmen, Staging-/FutureFetch-/Reclaimbindung; keine Freigabe aus RuntimeReturn1 oder ACK allein",
+    "Vollstaendige RX-erhaltende TX-/ACK-/CTS-/Beaconunterdrueckung und geeignete bestaetigte HF-Bedingungen",
+    "Physischer5900MHz-/10MHz-Empfang und echte OpenTraffic-Zustellung"
+  ],
+  "limits": [
+    "Keine Addition verschiedener Autoren-/Peer-/Software-/Hardwarepruefumfaenge zu einer erfundenen Gesamtsuite.",
+    "Keine neue Ausfuehrung von Tests, Compiler, CPU-Modellen oder Hardware durch diesen Finalisierer; nur Hash-/Metadaten-/Gitshow-Lesen.",
+    "Private CLI-Hilfe, Zugriffsskripte, Konfigurationen und Rohaufnahmen bleiben ausserhalb des Publikationspakets.",
+    "Ein finaler unabhängiger Paketreview und anschliessender echter privater Upload-/Serverbaumvergleich stehen noch aus."
+  ]
+}

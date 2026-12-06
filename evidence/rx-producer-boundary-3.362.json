@@ -1,0 +1,54 @@
+{
+  "schema": "notfunk.rx-producer-boundary.3.362",
+  "kind": "bounded static caller/request contract; initialized destination extent remains open",
+  "original": {
+    "ARM_bytes": 1176356,
+    "ARM_sha256": "961bf05fc0e599bcd61022fd598ed7121b40b7c3fa363fa094b720346e759a89",
+    "PPC_bytes": 44866296,
+    "PPC_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db"
+  },
+  "private_report": {
+    "path": "private/work/rx-producer-boundary-3.362/rx-producer-boundary.3.362.json",
+    "bytes": 13748,
+    "sha256": "b1a23f610262e0251f718c293c1e1172a3b2d9c57e0c3cc10c37b4dc79514709"
+  },
+  "peer_review": {
+    "result": "PASS",
+    "review_checks": 27,
+    "six_predecessor_range_pins_checked": true,
+    "nine_shared_word_anchors_checked": true,
+    "thirty_saved_mode0_cases_checked": true,
+    "scope": "Request arithmetic and caller binding, not actual device writes"
+  },
+  "new_caller_binding": {
+    "ARM_file_range": ["000195ac", "0001960f"],
+    "range_sha256": "0478d432dd02a00826a69bd7a4f094613ae22de18da8f91ef0b389c097820e29",
+    "chain": "195B4 passes [Obj+0x30] to 19080; 195BC stores returned numeric word at Obj+0x2C; nonzero return reaches 19608 and calls 192A4 to form the request.",
+    "does_not_bind": ["current free-ring origin", "valid live destination backing", "bytes written", "completion", "cache/DMA coherency", "lease or ownership"]
+  },
+  "mode0_request": {
+    "G": "u16[state+0x2E]",
+    "W0": "u16[Frame+0x60]",
+    "W1": "W0 > G ? 500 : W0",
+    "R": "(W1 + 3) & ~3",
+    "N": "R > G ? 500 : R",
+    "stored_N": "u16 at A+0",
+    "meaning": "N is a requested transfer length only; actual initialized destination extent is unknown.",
+    "rounding_without_replacement": "ceil4(W0), adding 0 to 3 bytes; no general eight-byte fill follows.",
+    "replacement_500": "A replacement value under the coded comparisons, not a saturation clamp or fill operation."
+  },
+  "kept_separate": [
+    "ARM 8-byte RX status slot: status/length/frame pointer observations do not describe eight payload tail bytes.",
+    "PPC 4-byte HostDone descriptor: publishes a numeric token/word; it is not a frame copy or filled extent.",
+    "Guarded protected W+8 path: changes length halfwords under phase/guard assumptions; it does not write [E,E+8) payload bytes."
+  ],
+  "conclusion": "No continuous producer-to-completion proof of initialized bytes through E+8 was found in these bounded windows and pinned predecessor reports.",
+  "execution": {
+    "hardware": false,
+    "COM15": false,
+    "CPU_execution_or_model": false,
+    "builds_or_old_suites": false,
+    "network": false,
+    "private_console_material": false
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "work_milestone": "3.328",
+  "created_utc": "2026-11-26T17:41:27.017Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "reviewer_file_writes": false,
+  "hardware_access": false,
+  "network_access": false,
+  "reviewed_source_sha256": {
+    "src/rx/notfunk_rx_snapshot.c": "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+    "src/rx/test_rx_snapshot.c": "8086592933ab3829675c1fa31fd2632c7b0ad5d1fae91429bc6a52bcdecc1c85",
+    "src/rx/notfunk_rx_layout.c": "23fd0bdbbeb0964f19fb50d328b1e90ad4c12668b95be4b6e51d6c087240d0e5",
+    "src/rx/test_rx_layout.c": "857bcf406cae9289d030177eb32a4ea9d650a70023e6b0b0308eec4ab556eddb",
+    "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+    "src/its/test_its_g5.c": "95480ec089bd6f1e88e5eadfd09810423c7657279c2e445d561851ec4cfbf343",
+    "src/its/notfunk_gn_shb.c": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+    "src/its/test_gn_shb.c": "7a95b89f7eefe188e5c976c2995649787fab68a14801ab1398a034a6bc97072d",
+    "src/its/notfunk_snapshot_shb.c": "6c9a6fe432fe0c737c0dc7622c98858631e8c89e676c8510034318c728b2dbad",
+    "src/its/test_snapshot_shb.c": "eacdbcf0cf27843c1abc5e7616df92360ef16b04aeea8658e2d4a75441261351",
+    "src/its/notfunk_its_pdu_header.c": "5b42419f596d913860cef1018279473f16f1198b449ef98db63ef5175b164651",
+    "src/its/test_its_pdu_header.c": "a07af0b3fe79b7ce8637303fcb00413da05c8d54914a1a3f15966224c72ee1e1",
+    "src/analysis/combined_offline_selftest_3_328.c": "5b4a57a171f5cc235f3123e9a02016185728a252834c456f26dc34bf11e3346e",
+    "src/rx/notfunk_rx_snapshot.h": "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03",
+    "src/rx/notfunk_rx_layout.h": "b1185e2c1cfdf845311abf9362f98af64468e9adad5a07a7a8b971c77478af08",
+    "src/its/notfunk_its_g5.h": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/its/notfunk_snapshot_shb.h": "8b83ee71d469f8065b0cda14195d653b13fca7f8d61d43dc1e21cdbaa4aeaa67",
+    "src/its/notfunk_its_pdu_header.h": "6c2af53886e0c8c4e64b43181c4b2c325660a67a7f8dc3c7b27c1b04f0bf40bd",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/observe_combined_3_328.mjs": "077f7f537a8e9efe058cbf995274f28e4025b682b29332f98206f244ea356faf",
+    "src/analysis/verify_preservation_3_328.mjs": "32473088b2b7e57f3a653bd2d7db3c2e45505e007e9e59d156944b6e691c3ac6",
+    "src/analysis/run_offline_3_328.mjs": "02984ae5e92eb78c59c6a73a2cabdba0a795aa7d04dae6dd6c7fc67049da41c8"
+  },
+  "reviewed_document_sha256": {
+    "AGENTS.md": "736399637a0a308047e426778345ec3bdf9b35bf659cbbf71058e99c1b55abd7",
+    "README.md": "8724df2538d2999dd9cf02cf2354482364b6a1f38dec59ab0ad0490c40a1d99b",
+    "docs/STATUS.md": "8811ebf8ccc5276a1d79aad261094aff0ab54640f0a7a9e41b1c8c787ba2ccf3",
+    "docs/PROGRESS.md": "1626829753e94d8ae8c9354e663a408c8fe62c7dbb629af7843015bfe02002fd",
+    "docs/OFFLINE-COMBINED.md": "8f0ba8a4fea10e08e9e1cdc8714d44498e563fed2206c9994cb1b39092577b9d"
+  },
+  "reports": {
+    "evidence/combined-offline-3.328.json": "5c8a92087d247a51ee53894e88d30ba7ecc6166da6ba011754a901d454164df6",
+    "evidence/combined-alignment-3.328.json": "3d2e3dfb6defed905dc4ce63343deb0586b50ed74f16bd8d91060bd186cf8961",
+    "evidence/preservation-3.328.json": "8e2543613472419f3754ed34357e1c78ca02fa16c833693806729ccd910ff2c5",
+    "evidence/status-3.328.json": "02bb6202e633b2dfa643b1c14e4c61df23956be531288d36908c528978ddfb94"
+  },
+  "own_ELF_sha256": "0aa3e07d6957968287af216b8411f908ccf5e05f862383f9521f13eddb3705ba",
+  "independent_read_only_repeat": {
+    "entire_observation_exactly_matches_report": true,
+    "PPC_passes": 2,
+    "existing_C_checks_per_run": 21145,
+    "combined_entry_steps_per_pass": 7620068,
+    "query_steps_per_pass": 52,
+    "maximum_observed_SP_drop_bytes": 2336,
+    "observer_assertions": 73,
+    "alignment_postchecks": 29,
+    "suite_entries_and_real_returns_per_pass": 6,
+    "one_memory_instance_without_host_BSS_reset": true,
+    "outer_and_per_suite_GPR_CR_SP_restoration": true,
+    "misaligned_accesses": 0,
+    "source_bindings_checked": 26,
+    "undefined_symbols": [],
+    "Windows_existing_program_exits": [
+      0,
+      21145,
+      17
+    ],
+    "Windows_program_hashes_checked_before_and_after": true,
+    "fresh_compiler_build_by_reviewer": false
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "scope": "C-Suiteprototypen,direkteCalls,ELF/Symbole/26Sourcepins,ABIbeobachtung und Schrittzahlen;kein eigenerBuild."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "scope": "EinRAM,zweiPasses,BSS/Stack/Resultatdisjunkt,Endbyteoracles undgenaueSP-Aussagegrenzen."
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "scope": "GetrennteZaehler/Sequenz,alteTUsbytegleich,Zustands-/Fehlerzweige nurstatisch,Windowsprozesse getrennt."
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "scope": "KeineAP/UART/MSR/Geraete-I/O-Kante;keineRF-/Takt-/DMAfolgerungausC-Gesamttest."
+    }
+  ],
+  "additional_quantitative_binding": {
+    "historical_suite_steps": [
+      2516225,
+      120098,
+      1013663,
+      2431354,
+      693495,
+      845058
+    ],
+    "suite_steps_sum": 7619893,
+    "coordinator_overhead_steps": 175,
+    "query_steps_excluded_from_combined_entry": true
+  },
+  "final_preservation_review": {
+    "fresh_preservation_equals_verifier": true,
+    "build_report_preserved": true,
+    "differences_only_current_running_document_metadata": true,
+    "base_exports_3_300": 256,
+    "full_checkpoints_preserved": 60,
+    "work_3_327_current_immutable": 18,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "explicit_limits": [
+    "Fehler-/Zaehlerabweichungszweige undstate1nichtdynamischgeprueft;finalesstate4undinitialeNOBITS-Nullbytesgeprueft.",
+    "SP-Absenkungkein kompletterStack-Schreibfootprint;ErgebnisendbyteskeineStoreWhitelistoderTransientenfreiheit.",
+    "mod16-Postchecks nurgespeicherteGrenzwerte,keinNachweisfuerjedeZwischeninstruktion.",
+    "KeineallgemeineReentranz/Parallelitaet/beliebigeReihenfolge;keineAP-Ausfuehrung/RF-/MHz-/Takt-/Lease-/DMAvalidierung."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "created_utc": "2026-12-03T06:14:17.783Z",
+  "milestone": "3.353",
+  "repository": "NotfunknetzwerkDevelopment/opentraffic-cisco2702",
+  "local_commit": "4843f08ba743b7d659fafe47a29a18dc967aba0f",
+  "publication_commit": "c30e9d1bddbed724cff3f80ae6f0e04391d4ed20",
+  "publication_parents": [
+    "39cb02b0813da621d1d8c373df467e52d9cda81b",
+    "4843f08ba743b7d659fafe47a29a18dc967aba0f"
+  ],
+  "tree": "c89729fc2aa772a18cd5b5483a095c7e66a1c789",
+  "verified_file_blobs": 1128,
+  "verified_file_bytes": 160251085,
+  "all_paths_SHA1_bytes_modes_equal": true,
+  "remote_tree_truncated": false,
+  "main_unchanged": "4e31909375869525167d677968b3bd90668ca6d7",
+  "manifest_sha256": "3a05f9b525dd0de86777525680dcb2adee2820198ad310b4f06a0e55f3a40d54",
+  "final_independent_package_review_sha256": "74edcb0ff9adca60ce5917ba54126d5c43936ebf03905da5ed524672b1a133df",
+  "no_force_push": true,
+  "original_or_private_hardware_files_uploaded": false,
+  "hardware_success_claimed": false,
+  "visibility": "private",
+  "draft": true,
+  "PR_url": "https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702/pull/1",
+  "PR_title": "Nativer ITS-G5-Punktpfad für OpenTraffic und reproduzierbares Diagnoseimage (3.353)",
+  "PR_body_verified_exact": true,
+  "working_tree_clean": true,
+  "final_verified_utc": "2026-12-03T06:14:44.341Z",
+  "project_completed": false,
+  "actual_Cisco_ITS_G5_packets_proven": 0
+}

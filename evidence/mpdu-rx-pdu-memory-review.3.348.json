@@ -1,0 +1,194 @@
+{
+  "ok": true,
+  "work_milestone": "3.348",
+  "reviewer": "rx_dma_review",
+  "review_date": "2026-12-02",
+  "scope": "Unabhaengiger lesender C/H-/OuterFullSpan-/35Wort-/Callback-/Rawpipeline-Review sowie Audit aller25 gespeicherten Produktionsereignisse",
+  "source_sha256": {
+    "src/rx/notfunk_mpdu_rx_pdu_ingress.c": "06a26b9c549d98bc3de6708708891ba0fb6c7b1123cd01fec038957ae7bd6881",
+    "src/its/notfunk_gn_rx_pdu.c": "2f20e3e216e4eab9c7e746958656ed108c8852655b2034fb898219682194a352",
+    "src/its/notfunk_gn_shb_rx.c": "aec3e41d23f4c429db2bbd5bdf9a3aa30e7d82ff03e0de957a1778f74260840b",
+    "src/its/notfunk_its_pdu_header.c": "5b42419f596d913860cef1018279473f16f1198b449ef98db63ef5175b164651",
+    "src/rx/notfunk_mpdu_ingress.c": "e68c8500b6152ebd2346efb6dcc9b6dfd720e9a233055ae37b281c9934ee0b09",
+    "src/its/notfunk_its_g5.c": "354c6ecf6063089fbcf607acf8e0661e5b4e131f9eb663458e7f727cd99b1746",
+    "src/its/notfunk_gn_shb.c": "d0bcc7c46f35cc6e12fb41e7b204a81fb0c159559eddc350dcd9a6ee357e9ce9",
+    "src/export/notfunk_pcapng.c": "28b9fda4616ee5ab8da5d5420bb1ba32e9e2598ac601b1d3fd65e614821c18f6",
+    "src/export/notfunk_stream_sink.c": "696988b233a68ebaecb79c294afb3cb454e24eca3d35e0efef06b76a11e8d607",
+    "src/rx/test_mpdu_rx_pdu_ingress.c": "21a64a3f3ada5f95a66cca6475d7b439718d6d21341753df128a8be6a4ead36f",
+    "src/rx/notfunk_mpdu_rx_pdu_ingress.h": "18e17567dae317f27705f143b58ec4a6d7b83af10b584b4dfa5d1ca0d96d2d80",
+    "src/its/notfunk_gn_rx_pdu.h": "deb31a048c6077ba7a0b240e805126a0e2874d3dc317c972305e3c4aa3b0f324",
+    "src/its/notfunk_gn_shb_rx.h": "94875885fa00ce0d45157490fde48b0c1f6dd280bd61017a506c16af8559feb0",
+    "src/its/notfunk_its_pdu_header.h": "6c2af53886e0c8c4e64b43181c4b2c325660a67a7f8dc3c7b27c1b04f0bf40bd",
+    "src/rx/notfunk_mpdu_ingress.h": "d61748dbcaafb19b3f57e5c5724940db0540623ecbec05bff614241401d53495",
+    "src/its/notfunk_its_g5.h": "2e1b1af93155f7343aa2bc847919c0d76e3c812084d78f28080949e68a3cb954",
+    "src/its/notfunk_gn_shb.h": "83b445a2d491711fa7b1f1e436cbf13f0b048368db29cd348636fa3280b6096c",
+    "src/export/notfunk_pcapng.h": "792b695a75c0b2755e9478b8bc8321bc56c5427a6b527effe0a875371ae2235e",
+    "src/export/notfunk_stream_sink.h": "1f69f7b76dbb7c2e311d3621fc3a71a856661c2a38ab6a16f53ad589d881304d",
+    "src/analysis/run_mpdu_rx_pdu_ingress_3_348.mjs": "4ec911f2f1c9f2ae8e5a09df0b33faf33a3e2187c06dda57af851546ddf5b49b",
+    "src/analysis/native_offline_entry.c": "7a15f7eea6f71060081aa2f4d213e58bea368d232e3bc83253ee73422f8b5267",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf",
+    "src/bridge/pcapng_frames.mjs": "2bd771a6d8dcfec06078bd7b98464adccfe8435294e7ed0bc066ca53f234a4cd",
+    "src/bridge/pcapng_stream.mjs": "6c025c48e47066e77114571f392ebd002f7c282dedff1f1d576ff7f37375f9b5"
+  },
+  "reviewed_report": {
+    "path": "evidence/mpdu-rx-pdu-ingress-final.3.348.json",
+    "bytes": 3193570,
+    "sha256": "4c6c637aff5c67f561fb9db4426bfb63ceb4c725be36c65342e6718a650d40e4"
+  },
+  "production_ELF": {
+    "path": "build/mpdu-rx-pdu-ingress-3.348/attempt-c/ingress-production.elf",
+    "bytes": 79156,
+    "sha256": "7d6156c3dc9994e48e3fb6bc04d8822d79e268973e6a890c3f40c1d397f93dc9",
+    "entry_symbol": "nf_mpdu_rx_pdu_ingress_run",
+    "undefined_symbols": []
+  },
+  "typed_test_callback_ELF": {
+    "path": "build/mpdu-rx-pdu-ingress-3.348/attempt-c/capture-callback.elf",
+    "sha256": "487f360033de85233680e2bd08e91a32080328a349697f5af093dbe1f9035f51",
+    "bytes": 66124,
+    "symbol": "nf_mpdu_rx_pdu_capture_byte",
+    "entry": 1090519040,
+    "context_layout": {
+      "bytes": 524,
+      "used_BE32": 0,
+      "attempts_BE32": 4,
+      "fail_at_BE32": 8,
+      "captured_bytes": 12,
+      "capture_capacity": 512
+    }
+  },
+  "author_run_reviewed_without_reexecution": {
+    "C_checks_per_Windows_and_PPC": 52,
+    "production_cases": 25,
+    "observer_assertions": 277,
+    "PPC_steps": 108281
+  },
+  "own_event_audit": {
+    "current_source_bindings_verified": 27,
+    "production_and_callback_ELFs_rehashed": true,
+    "completed_transfer_stage_cases": 11,
+    "preflight_rejections": 14,
+    "exact_unique_result_word_addresses_per_transfer": 35,
+    "result_bytes": 140,
+    "total_result_word_stores": 385,
+    "every_result_word_value_matches_own_synthetic_fixture_oracle": true,
+    "external_output_reads": 0,
+    "outer_result_commit_only_after_actual344return0_or_SINK_ERROR": true,
+    "total_prepared_record_byte_stores": 1748,
+    "total_confirmed_callback_bytes": 1747,
+    "total_actual_callback_attempts": 1748,
+    "actual_callback_prefix_reconstructed_from_typed_C_context_byte_stores": true,
+    "callback_attempt_and_used_counters_exact": true,
+    "noncallback_relative_BLs_independently_redecoded_from_ELF": 72,
+    "actual_entry_counts": {
+      "nf_its_g5_classify": 10,
+      "nf_gn_rx_pdu_decode": 7,
+      "nf_gn_shb_rx_decode": 6,
+      "nf_its_pdu_header_decode": 5,
+      "nf_mpdu_ingress_run": 11,
+      "nf_gn_shb_decode": 0,
+      "nf_pcapng_begin": 11,
+      "nf_pcapng_packet": 11,
+      "nf_stream_send": 11,
+      "callback": 1748
+    },
+    "actual347_diagnostics_finish_before344entry": true,
+    "all_calls_same_CPU_context": true,
+    "host_services": 0,
+    "local344request_and112Bresult_are_disjoint_inside_stack": true,
+    "preflight_external_mutable_stores": 0,
+    "preflight_dependency_or_callback_entries": 0,
+    "preflight_MPDU_reads": 0,
+    "selected_cases": [
+      {
+        "name": "unknown-profile",
+        "return": 0,
+        "link": 0,
+        "packet": -501,
+        "record": 168,
+        "sent": 168,
+        "attempts": 168
+      },
+      {
+        "name": "PDU-truncated5",
+        "return": 0,
+        "link": 0,
+        "packet": -502,
+        "record": 160,
+        "sent": 160,
+        "attempts": 160
+      },
+      {
+        "name": "analysis-disabled-profile-ignored",
+        "return": 0,
+        "link": 1,
+        "packet": 1,
+        "record": 168,
+        "sent": 168,
+        "attempts": 168
+      },
+      {
+        "name": "readonly-request-in-MPDU-capacity-tail",
+        "return": 0,
+        "link": 0,
+        "packet": 0,
+        "record": 168,
+        "sent": 168,
+        "attempts": 168
+      },
+      {
+        "name": "partial-last-byte",
+        "return": -704,
+        "link": 0,
+        "packet": 0,
+        "record": 168,
+        "sent": 167,
+        "attempts": 168
+      }
+    ],
+    "observed_max_SP_drop": 704,
+    "no_additional_CPU_suite_or_build_run_by_reviewer": true
+  },
+  "C_contract_review": [
+    "Neue PPC-Request40B/header_profile@36 (Win64:56B); Result140B/35u32, Linkview@16, kombinierte347View@48. Native C-Strukturen, keine neue WireABI.",
+    "Drei aeussere lesende Spannen: Originalrequest mit sizeof(*in), gesamteMPDUkapazitaet und Sinkdescriptor. Mutable Record-/Out-/Kontextkapazitaeten werden paarweise und gegen alle lesenden Spannen einschliesslich Tails geprueft, bevor Analyse oder externe Stores beginnen.",
+    "Diese aeussere Matrix ist erforderlich, da die unveraenderte344API nur eine lokaleRequestkopie (PPC32:36B, Win64:56B) und ein lokales112BResult sieht. Context gegen Originalrequest-/Outtail ist damit nicht an deren inneren Guard delegiert.",
+    "Readonly-Request im ungenutzten MPDUkapazitaetstail bleibt zulaessig und unveraendert; readonly/readonly-Ueberlappung wird nicht irrtuemlich abgewiesen.",
+    "analysis0 ignoriert den Wert von header_profile und startet keine Analyse; kein physischer Nichtleseclaim fuer das gewoehnliche skalare Requestmember.",
+    "analysis1 klassifiziert frisch. LinkOK wird bei347Fehler erhalten, die gesamte347View bleibt dann genullt. Unbekanntes PDUheaderprofil ergibt Diagnose-501 und verhindert keinen Rawtransfer. FCSinputformat und sonstige APIkonfiguration bleiben eigene Preflightbedingungen.",
+    "Eine lokale344Request mitanalysis0 verhindert zweiten Classifier-/alten strikten GNdecode. Das Link-/347-Ergebnis ist kein Exportfilter.",
+    "Lokaler uninitialisierter344Transfer wird im C-Quellpfad nur nach Return0 oder-704 ausgewertet. Andere344Returns erhalten das aeussere Result; unerwarteter Serializerfehler kann Recordscratchprefix hinterlassen.",
+    "Callback darf nur die deklarierte eigene Kontextspanne veraendern; diese ist vollstaendig von Originalrequest, gesamterMPDUcap, Sink, Record und Result getrennt. Keine Reentranz mit denselben Objekten.",
+    "GN/PDU-only-Lesephase bleibt auf ihre Header-/Portfelder begrenzt. Classifier-CRC, Serialization und Stream lesen legitimerweise den ganzen deklarierten Frame/Record; daraus wird kein allgemeiner NoBodyReadclaim gemacht.",
+    "Bei-704 bleiben voll vorbereiteter Record und bestaetigter Prefix getrennt: hier168Recordbytes/167bestaetigteBytes/168Callbackversuche. Der fehlgeschlagene Callback kann externe Wirkung gehabt haben; kein Retry, Rollback oder automatisches FolgeSection-Recovery.",
+    "35volatilenativeWortstores sind keine atomare Publikation oder zugesicherte physische Storereihenfolge. Bytebudget ist kein Zeitlimit fuer einen fremden Callback."
+  ],
+  "defensive_unexecuted_boundaries": [
+    "Unexpected honest-callee Link/GN span inconsistency",
+    "Unexpected344 preflight/serializer/stream-preflight failures after complete outer preflight; nonzero/non704 status never reads local transfer result or commits outer result"
+  ],
+  "guard_case_focus": [
+    "Context gegen aeusserenOuttail",
+    "Context gegen letztesByte des aeusseren40BRequests",
+    "Context gegen Recordtail",
+    "Record gegen aeusserenRequesttail",
+    "MPDU gegen Outtail vor Laengenguard",
+    "Resultkapazitaet139",
+    "Endwrap/Outalignment/Alias/Budget/Analysisflag"
+  ],
+  "limits": [
+    "Alle Frame-/Header-/Stationzahlen stammen aus eigenen synthetischen C-Fixtures, keine umgerahmten oeffentlichen Ethernetcaptures.",
+    "Erfolg0 bedeutet Transferabschluss im Callbackvertrag, nicht erfolgreiche GN-/PDUanalyse oder Frame-/Senderkonformitaet.",
+    "Volle exklusive immutable MPDU, FCSdeklaration und alle C-Objektspannen bleiben Eingabevoraussetzungen; kein ARM-/Token-/D62-/D80adapter oder neuer Cisco-RXprovider.",
+    "Keine Live-Lease-, Sourcegeneration-, Cache-/DMA-/IRQ-, FCS-/RF-/5900-/10MHz-, CAMbody-/Schemaherkunfts- oder OpenTraffic-Zustellbehauptung.",
+    "Beobachtete Stackabsenkung704 gilt nur fuer diese Testpfade und ist kein allgemeiner WorstCase."
+  ],
+  "open_findings": [],
+  "old_C_or_header_or_engine_changes_by_reviewer": false,
+  "hardware_access": false,
+  "network_access": false,
+  "original_vendor_or_private_capture_bytes_included": false
+}

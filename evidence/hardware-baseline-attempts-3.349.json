@@ -1,0 +1,113 @@
+{
+  "ok": true,
+  "work_milestone": "3.349",
+  "created_utc": "2026-12-03T05:17:58.914Z",
+  "kind": "Kuratierte tatsaechliche Hardware-Transportversuche; kein erfolgreicher IOS-/Firmware-/RX-Test",
+  "hardware_test_passed": false,
+  "ok_is_evidence_validation_not_hardware_success": true,
+  "network_access": true,
+  "authorization": "Benutzer hat Hardwarezugriff und anschliessend jegliche AP-Hardwareaenderungen ausdruecklich freigegeben",
+  "test_environment": "AP und Konsole; keine HF-isolierte Referenz-/Emissionsmesstechnik bestaetigt",
+  "hardware_access": true,
+  "serial_port": "COM15",
+  "baud": 9600,
+  "attempts": [
+    {
+      "attempt": 1,
+      "created_utc": "2026-12-02T21:23:21.4269423Z",
+      "report_bytes": 666,
+      "report_sha256": "9aab57be4044a5d62347c5657bb00ef3818db8d231fa5a985769fec089730c09",
+      "private_log_file_bytes": 17,
+      "private_log_file_sha256": "8112396b638ba293996ca85e1173e1b6994dbea86ef5f42d587ee46c81620a53",
+      "serial_adapter_identity_verified": true,
+      "port_opened": true,
+      "queries_completed": 0,
+      "full_EXEC_confirmed": false,
+      "port_closed": true,
+      "stop_reason": "No exact command-correlated IOS prompt before deadline; no CR fallback",
+      "initial_strategy": "XON and redraw",
+      "known_controller_DNS_escape_requested": false,
+      "DNS_cancellation_effect_proven": false
+    },
+    {
+      "attempt": 2,
+      "created_utc": "2026-12-03T05:03:24.3437057Z",
+      "report_bytes": 714,
+      "report_sha256": "5b97d529e6e5300f02c003d6b562a5dc1bb675ecf2ec08b783a22377095e3706",
+      "private_log_file_bytes": 315,
+      "private_log_file_sha256": "00eb753cc6eca86f1a6c3229150fb08367746ba6061215a5270f951f8b6d5ee3",
+      "serial_adapter_identity_verified": true,
+      "port_opened": true,
+      "queries_completed": 0,
+      "full_EXEC_confirmed": false,
+      "port_closed": true,
+      "stop_reason": "No exact command-correlated IOS prompt before deadline; no CR fallback",
+      "initial_strategy": "XON and one cancellation without CR",
+      "known_controller_DNS_escape_requested": false,
+      "DNS_cancellation_effect_proven": false
+    },
+    {
+      "attempt": 3,
+      "created_utc": "2026-12-03T05:09:42.9676554Z",
+      "report_bytes": 768,
+      "report_sha256": "e590df3b69b3620037134c421f3c75926047a5dd7664d59f04f9228ad639b48c",
+      "private_log_file_bytes": 74,
+      "private_log_file_sha256": "b271ba1fbde58ac89bdfba98beb3c87c8ed332542eea01fa2424f3b03595c8fc",
+      "serial_adapter_identity_verified": true,
+      "port_opened": true,
+      "queries_completed": 0,
+      "full_EXEC_confirmed": false,
+      "port_closed": true,
+      "stop_reason": "No exact command-correlated IOS prompt before deadline; no CR fallback",
+      "initial_strategy": "XON and one IOS escape without CR",
+      "known_controller_DNS_escape_requested": true,
+      "DNS_cancellation_effect_proven": false
+    }
+  ],
+  "passive_flow_control": {
+    "private_report_sha256": "a2e894f476f1d88ea7846834d099961146744ba21866299421248f9e6e11077d",
+    "serial_bytes_sent": 0,
+    "closed": true,
+    "stages": [
+      {
+        "RTS": false,
+        "DTR": false,
+        "CTS": false,
+        "DSR": false,
+        "characters_received": 14,
+        "full_EXEC_prompt_seen": false,
+        "explicit_start_prompt_seen": false
+      },
+      {
+        "RTS": true,
+        "DTR": false,
+        "CTS": false,
+        "DSR": false,
+        "characters_received": 0,
+        "full_EXEC_prompt_seen": false,
+        "explicit_start_prompt_seen": false
+      }
+    ]
+  },
+  "observations": [
+    "Physische serielle Sitzung empfing Cisco-CAPWAP-/DHCP-Meldungen und eine BVI1-Adresszuweisungsmeldung. Dies ist kein authentifizierter EXEC- oder Recoverybeweis.",
+    "Ein isoliertes IPv4-Klammerfragment wurde zunaechst als Netzkandidat untersucht. SSH/HTTP-Metadaten zeigten einen TP-Link-/Dropbear-Host; dort wurden weder Anmeldedaten noch Verwaltungsbefehle gesendet. Diese Adresse gilt nicht als AP-Zuordnung.",
+    "Die aus der physischen BVI1-DHCP-Meldung entnommene spaetere AP-Adresse erhielt vier begrenzte TCP-Verbindungspruefungen; alle endeten ohne Verbindung. Daraus folgt kein allgemeiner Nichterreichbarkeitsbeweis.",
+    "Eine DNS-Unterbrechungssequenz wurde nach erkannter Controller-Suche gesendet. Eine Flagbezeichnung im privaten Helfer ist kein Beweis fuer einen erfolgreichen Abbruch."
+  ],
+  "total_IOS_queries_completed": 0,
+  "original_state_backup_freshly_confirmed": false,
+  "current_original_configuration_verified": false,
+  "actual_native_diag_boot": false,
+  "firmware_transfer": false,
+  "AP_restart": false,
+  "configuration_change": false,
+  "RF_change": false,
+  "actual_Cisco_ITS_G5_packets_proven": 0,
+  "physical_5900MHz_10MHz_proven": false,
+  "total_TX_suppression_proven": false,
+  "serial_ports_closed": true,
+  "personal_participation_requested": "Benutzer wurde um manuelle Pruefung/Aktivierung der Konsole und anschliessenden Portschluss gebeten; keine erneute Hardwarefreigabe verlangt.",
+  "raw_console_addresses_credentials_or_access_scripts_exported": false,
+  "project_completed": false
+}

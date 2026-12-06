@@ -1,0 +1,85 @@
+{
+  "work_milestone": "3.337",
+  "created_utc": "2026-12-02T14:29:15.162Z",
+  "components": [
+    {
+      "name": "Bounded incremental PCAPNG stream",
+      "source": "src/bridge/pcapng_stream.mjs",
+      "report": "evidence/pcapng-stream-final.3.337.json",
+      "reviewer": "model_test_review",
+      "validated": "1259Assertions/535erwarteteFehler;17860752Bytes/153972Callbacks;Promise-Species-Korrektur",
+      "source_binding": {
+        "path": "src/bridge/pcapng_stream.mjs",
+        "bytes": 7817,
+        "sha256": "6c025c48e47066e77114571f392ebd002f7c282dedff1f1d576ff7f37375f9b5"
+      },
+      "report_binding": {
+        "path": "evidence/pcapng-stream-final.3.337.json",
+        "bytes": 8803,
+        "sha256": "e05b5dba4481252bd1141d0670f174922d5f5be0ea962582e0aa3f13810c6f8e"
+      }
+    },
+    {
+      "name": "Original 80/index division and first ratio consumer",
+      "source": "src/analysis/check_rf_ratio_3_337.mjs",
+      "report": "evidence/rf-ratio-final.3.337.json",
+      "reviewer": "model_test_review",
+      "validated": "88Faelle/1666Assertions/3942Schritte;1257Opcodekontrollen/4715Assertions;288zusaetzlicheRSBMI-Reviewfaelle",
+      "source_binding": {
+        "path": "src/analysis/check_rf_ratio_3_337.mjs",
+        "bytes": 11505,
+        "sha256": "8f4dd38ac0d8cb9b92f292b3a4dff039a2bd237e05f77de4c4810b6739e4bab5"
+      },
+      "report_binding": {
+        "path": "evidence/rf-ratio-final.3.337.json",
+        "bytes": 125371,
+        "sha256": "0ed04cd32519c06215fcc5d421009e84ee43f942bd1d95f748790f8eb32d9936"
+      }
+    },
+    {
+      "name": "Original RX status routing and writer100",
+      "source": "src/analysis/check_rx_status_route_3_337.mjs",
+      "report": "evidence/rx-status-route-final.3.337.json",
+      "reviewer": "root",
+      "validated": "672Faelle/8741Assertions/13488Schritte;vierunbetreteneStopgrenzen;MMIO-Adresskorrekturseparatbestaetigt",
+      "review_evidence": "evidence/rx-status-route-independent-review-final.3.337.json",
+      "source_binding": {
+        "path": "src/analysis/check_rx_status_route_3_337.mjs",
+        "bytes": 10209,
+        "sha256": "aa3090e844367abd66de18dae77b84b0fead1983c426321f59735911cf38764f"
+      },
+      "report_binding": {
+        "path": "evidence/rx-status-route-final.3.337.json",
+        "bytes": 496724,
+        "sha256": "8ed1b35bbf8219d83d64fe0ad3f6fefee7079c263aeb595d2ef3f85d88eff460"
+      }
+    },
+    {
+      "name": "Static original platform resource and MDIO binding",
+      "source": "src/analysis/check_ppc_platform_binding_3_337.mjs",
+      "report": "evidence/platform-binding-final.3.337.json",
+      "reviewer": "model_test_review",
+      "validated": "99statischeAssertions/9BL-Kanten/59Tabellenzeilen;constructor000503E8→BEHalfword1000zusaetzlichmanuellbestaetigt",
+      "source_binding": {
+        "path": "src/analysis/check_ppc_platform_binding_3_337.mjs",
+        "bytes": 11030,
+        "sha256": "cdbc9b977eb762ceb4c69901293c5a59d78bf283e219173abacec7e09a403b51"
+      },
+      "report_binding": {
+        "path": "evidence/platform-binding-final.3.337.json",
+        "bytes": 8653,
+        "sha256": "dbc6dd2ae14515074ea40d7673061eaeca5f2437f305f75ee92dc683eea7c4ed"
+      }
+    }
+  ],
+  "current_report_source_bindings_checked": 23,
+  "findings_resolved": [
+    "Promise-Species failure handled after sticky async_callback failure and buffer/timer release; observer remains best effort",
+    "Historical MMIO address transcription corrected in current note; old336 files and337 document predecessor retained"
+  ],
+  "open_findings": [],
+  "physical_AP_access": false,
+  "MMIO_access": false,
+  "network_access": false,
+  "RF_receiver_working": false
+}

@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-23T22:32:25.575081+00:00",
+  "hardware_access": false,
+  "model_kind": "Eigene abstrakte Lebensdauer-/ABA-Gegenbeispiele;kein CPU-/DMA-/Originaltreibermodell",
+  "cases": [
+    {
+      "name": "tracking_reuse_does_not_imply_old_packet_buffer_reuse",
+      "tracking_packet_changed": true,
+      "old_packet_payload_unchanged": true
+    },
+    {
+      "name": "same_token_can_hide_interleaved_payload",
+      "hypothetical_external_lifecycle": [
+        "old_completion_observed",
+        "copy_first_half",
+        "original_consumer_finishes",
+        "old_packet_later_released",
+        "same_address_reallocated",
+        "new_completion_published",
+        "copy_second_half"
+      ],
+      "before_equals_after": true,
+      "captured_hex": "11122324",
+      "old_hex": "11121314",
+      "new_hex": "21222324",
+      "consistent_generation": false,
+      "real_hardware_schedule_proven": false
+    },
+    {
+      "name": "different_token_is_detectable",
+      "before_equals_after": false
+    },
+    {
+      "name": "exclusive_lease_prevents_update_during_copy_in_own_model",
+      "copied_one_generation": true,
+      "external_production_lease_implemented": false
+    },
+    {
+      "name": "32bit_tag_is_not_permanently_unique",
+      "same_after_full_wrap": true,
+      "actual_full_wrap_executed": false
+    }
+  ],
+  "case_count": 5,
+  "source_reference_sha256": "ac782e949e11ec4d656f39251578e7da98f9cb23456f8716a9e82542b64e4e7d",
+  "model_sha256": "d9d8151de9a0352976ae215683538733b6098a2317301b5da3c48fe920b00556",
+  "production_code_changed": false,
+  "real_RF_reception_proven": false,
+  "limits": [
+    "Nur Tracking-Wiederverwendungsreihenfolge ist aus Originalankern abgeleitet;weitere Ereignisse sind ausdrücklich hypothetisch.",
+    "Keine Behauptung einer sofortigen D-Wiederverwendung beim Refill;altes Paket muss zunächst wirklich freigegeben sein.",
+    "Kein Fehler des vorhandenen Snapshotparsers;dieser verlangt bereits exklusive unveränderliche Eingaben.",
+    "Eine echte Lease-/Kopierstelle im Originaltreiber oder eigener RX-DMA-Besitzvertrag ist nicht implementiert."
+  ]
+}

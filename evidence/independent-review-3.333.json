@@ -1,0 +1,155 @@
+{
+  "work_milestone": "3.333",
+  "created_utc": "2026-12-02T13:18:20.574Z",
+  "read_only_code_reviews": true,
+  "open_findings": [],
+  "components": [
+    {
+      "name": "OTSH-v1 C encoder",
+      "author": "ppc_ios_review",
+      "reviewer": "preservation_docs_review",
+      "source": "src/export/notfunk_otsh_export.c",
+      "report": "evidence/otsh-export-final.3.333.json",
+      "validated": "526799 C-CHECKs je Windows/PPC;12tatsaechlichePPC-C-Records/25Abweisungen",
+      "source_binding": {
+        "path": "src/export/notfunk_otsh_export.c",
+        "bytes": 2519,
+        "sha256": "f1a30f6e88b4b8970447370f6127189a365957cf7a4e459774e2f91bed03c313"
+      },
+      "report_binding": {
+        "path": "evidence/otsh-export-final.3.333.json",
+        "bytes": 32856,
+        "sha256": "b8e08a28bc56b9992f74113f94f84f502f62f4f5ab0679c2ce5c68811efaa470"
+      }
+    },
+    {
+      "name": "PCAPNG C serializer",
+      "author": "preservation_docs_review",
+      "reviewer": "ppc_ios_review",
+      "source": "src/export/notfunk_pcapng.c",
+      "report": "evidence/pcapng-build.3.333.json",
+      "validated": "1708 C-CHECKs je Windows/PPC;188Guardfaelle/1484Assertions;native/PPC92Bytesgleich",
+      "source_binding": {
+        "path": "src/export/notfunk_pcapng.c",
+        "bytes": 2860,
+        "sha256": "28b9fda4616ee5ab8da5d5420bb1ba32e9e2598ac601b1d3fd65e614821c18f6"
+      },
+      "report_binding": {
+        "path": "evidence/pcapng-build.3.333.json",
+        "bytes": 52991,
+        "sha256": "99d43b0e8c5733d0adbbe825fae67118fb7f00ae304c32b30208de5a0a44b4f5"
+      }
+    },
+    {
+      "name": "C export composition",
+      "author": "ppc_ios_review",
+      "reviewer": "model_test_review",
+      "source": "src/analysis/check_export_chain_3_333.mjs",
+      "report": "evidence/export-chain-final.3.333.json",
+      "validated": "7Positive/15Negative/264Assertions/72C-Aufrufe;127zusaetzlicheunabhaengigeDateichecks",
+      "source_binding": {
+        "path": "src/analysis/check_export_chain_3_333.mjs",
+        "bytes": 17789,
+        "sha256": "040f5ef9629c5a5307ad2324268656f6eab5ea4ea42fe338ed2cb7d4df837c4f"
+      },
+      "report_binding": {
+        "path": "evidence/export-chain-final.3.333.json",
+        "bytes": 33343,
+        "sha256": "aea227c180389a0b8b81f99966bb9f0ff717344bd0641ff1eb0e6bba7e1be2f1"
+      }
+    },
+    {
+      "name": "local PCAPNG opaque frame reader",
+      "author": "preservation_docs_review",
+      "reviewer": "model_test_review",
+      "source": "src/bridge/pcapng_frames.mjs",
+      "report": "evidence/pcapng-reader-final.3.333.json",
+      "validated": "283Assertions/211Abweisungen/15positiveParses/5CLI-Faelle",
+      "source_binding": {
+        "path": "src/bridge/pcapng_frames.mjs",
+        "bytes": 6452,
+        "sha256": "2bd771a6d8dcfec06078bd7b98464adccfe8435294e7ed0bc066ca53f234a4cd"
+      },
+      "report_binding": {
+        "path": "evidence/pcapng-reader-final.3.333.json",
+        "bytes": 2107,
+        "sha256": "b359e39e64f39d31c6a191032dde9fda2ec50be87deedd3f6624f06a1bacd249"
+      }
+    },
+    {
+      "name": "bounded original STRB opcode",
+      "author": "model_test_review",
+      "reviewer": "rx_dma_review",
+      "source": "src/analysis/a32_builder_store_3_333.mjs",
+      "report": "evidence/opcode-controls.3.333.json",
+      "validated": "1082Faelle/5357Assertions;ObservercurrentPCvonCPU/RAMgarantiengetrennt",
+      "source_binding": {
+        "path": "src/analysis/a32_builder_store_3_333.mjs",
+        "bytes": 650,
+        "sha256": "bdd037ff17728e93d11e33a566cb1848dfe48a2c14424a6384a9160c70639b35"
+      },
+      "report_binding": {
+        "path": "evidence/opcode-controls.3.333.json",
+        "bytes": 369,
+        "sha256": "2e61feac5abf6f3c3068405f5a67732fcccc69017aed4c6a657a644282aa95ef"
+      }
+    },
+    {
+      "name": "continuous original builder and validator",
+      "author": "root",
+      "reviewer": "rx_dma_review",
+      "source": "src/analysis/check_builder_validator_3_333.mjs",
+      "report": "evidence/builder-validator-final.3.333.json",
+      "validated": "32Faelle/624Assertions/21120Schritte;6Kopierbytes/echt36Helpersteps",
+      "source_binding": {
+        "path": "src/analysis/check_builder_validator_3_333.mjs",
+        "bytes": 12535,
+        "sha256": "ca55c992da7b5b7ced880572b9a52c70f04ef0947645f92aa2601a37ddcdc72e"
+      },
+      "report_binding": {
+        "path": "evidence/builder-validator-final.3.333.json",
+        "bytes": 109058,
+        "sha256": "27f95b97d59f25f0c242231df69a082072c48d1bfdd95181b2218ca3c3d2ad87"
+      }
+    },
+    {
+      "name": "original RX packet view",
+      "author": "rx_dma_review",
+      "reviewer": "model_test_review",
+      "source": "src/analysis/check_rx_packet_view_3_333.mjs",
+      "report": "evidence/rx-packet-view-final.3.333.json",
+      "validated": "72Faelle/1171Assertions/10854Schritte;0Payloadkopien",
+      "source_binding": {
+        "path": "src/analysis/check_rx_packet_view_3_333.mjs",
+        "bytes": 11246,
+        "sha256": "d6c26a534f61f79545f2b7985b6a2ff6ca2c790e4a6b3d6be0b7aba3471a717b"
+      },
+      "report_binding": {
+        "path": "evidence/rx-packet-view-final.3.333.json",
+        "bytes": 346020,
+        "sha256": "a041acfe81da387a05e2b5e5acf63af28e559affb57f5606554622db2020e0fd"
+      }
+    }
+  ],
+  "additional_package_review": {
+    "agent": "model_test_review",
+    "artifact_copies": 22,
+    "artifact_bytes": 456355,
+    "original_range_hashes_checked": 26,
+    "old_C_selftests_repeated": false
+  },
+  "RF_analysis_specialist": "marvell_radio_review",
+  "fresh_preservation": {
+    "path": "evidence/preservation-final.3.333.json",
+    "bytes": 54921,
+    "sha256": "0b255ccac32c4a5aed1448196d8170ecb48b0b1a6e061b677c0e51afc29fdfc8"
+  },
+  "resolved_document_findings": [
+    "SecurityprofilealsDeklaration,nichtalsvalidierterGN-Umschlagbeschrieben.",
+    "Adressen/MaskenhexvonFall-/Schrittzahlendezimalgetrennt."
+  ],
+  "hardware_access": false,
+  "network_access_for_code_tests": false,
+  "native_AP_execution": false,
+  "RF_receiver_working": false
+}

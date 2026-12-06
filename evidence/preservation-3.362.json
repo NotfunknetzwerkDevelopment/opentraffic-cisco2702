@@ -1,0 +1,34 @@
+{
+  "schema": "notfunk.preservation.3.362",
+  "created_utc": "2026-12-06T16:37:48Z",
+  "scope": "Statische Request-/Callerergänzung; kein Geräte-/Funknachweis",
+  "parent_commit": "7f65b1a2db0b57d82a9f598fa97db590ba59073c",
+  "previous_preservation": {
+    "path": "evidence/preservation-3.361.json",
+    "sha256": "5d563042f4cdc01c179835940b8880985358cf452697ef20317f001c65a9defb",
+    "frozen_checkpoints": 60,
+    "export_snapshots": 256,
+    "previous_mismatches": 0
+  },
+  "historical_document_versions": {
+    "commit": "7f65b1a2db0b57d82a9f598fa97db590ba59073c",
+    "paths": ["AGENTS.md", "README.md", "docs/STATUS.md", "docs/PROGRESS.md", "docs/PUBLICATION.md"],
+    "preservation_method": "Git parent retains byte-exact prior versions; current 3.362 updates are subsequent commits"
+  },
+  "new_own_evidence": [
+    "docs/RX-PRODUCER-BOUNDARY-3.362.md",
+    "evidence/rx-producer-boundary-3.362.json",
+    "evidence/github-publication-3.362.json"
+  ],
+  "private_static_review": {
+    "path": "private/work/rx-producer-boundary-3.362/rx-producer-boundary.3.362.json",
+    "sha256": "b1a23f610262e0251f718c293c1e1172a3b2d9c57e0c3cc10c37b4dc79514709",
+    "peer_review": "PASS: 27 targeted checks; request length distinguished from written extent"
+  },
+  "policy_files": {
+    ".gitignore": "unchanged",
+    ".gitattributes": "unchanged"
+  },
+  "hardware_access": false,
+  "project_complete": false
+}

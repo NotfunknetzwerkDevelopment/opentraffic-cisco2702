@@ -1,0 +1,41 @@
+{
+  "work_milestone": "3.336",
+  "created_utc": "2026-12-02T14:09:59.206Z",
+  "files": [
+    {
+      "path": "artifacts/offline/stream-sink-3.334.elf",
+      "bytes": 74668,
+      "sha256": "3dcccdc3c2095e27f344df142680172457fa2b48112cd78b5cb4ba0a151620ca",
+      "source_build": "build/stream-sink-3.334/attempt-a/stream-sink.elf",
+      "own_code_only": true,
+      "AP_boot_image": false
+    },
+    {
+      "path": "artifacts/offline/uart-stream-3.334.elf",
+      "bytes": 70316,
+      "sha256": "a73c56051e4bf4b1179ab8dd0c3a749e6ae6c666ed48d3ec8b1b5021cf2aaa00",
+      "source_build": "build/stream-sink-3.334/attempt-a/uart-link-only.elf",
+      "own_code_only": true,
+      "AP_boot_image": false
+    },
+    {
+      "path": "artifacts/offline/fman-qef-production-3.335.elf",
+      "bytes": 67356,
+      "sha256": "30c7289bd03e7b937b064b6021bbb7de6d6051fe5e057edc3827e3e01d20749f",
+      "source_build": "build/fman-qef-3.335/attempt-c/qef-production.elf",
+      "own_code_only": true,
+      "AP_boot_image": false
+    },
+    {
+      "path": "artifacts/offline/fman-txbd-production-3.336.elf",
+      "bytes": 66604,
+      "sha256": "dc1ae36f505f330345a93ba95cc17113d409f4dec5f258fb71ae2f351d0e6eb7",
+      "source_build": "build/fman-txbd-3.336/root-review/txbd-production.elf",
+      "own_code_only": true,
+      "AP_boot_image": false
+    }
+  ],
+  "vendor_test_ELFs_exported": false,
+  "QEF_vendor_bytes_exported": false,
+  "hardware_execution": false
+}

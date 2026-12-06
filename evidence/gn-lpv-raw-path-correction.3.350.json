@@ -1,0 +1,100 @@
+{
+  "ok": true,
+  "work_milestone": "3.350",
+  "kind": "Own build runner fresh-directory correction; no C decoder behavior change",
+  "created_utc": "2026-12-02T21:39:07.560Z",
+  "before_source": {
+    "path": "evidence/gn-lpv-raw-before-pathguard.3.350.mjs.snapshot",
+    "bytes": 16801,
+    "sha256": "f92818497b211c7296efdfe5f8a3196e845bfb56438d2827e984e1937cca826e"
+  },
+  "before_report": {
+    "path": "evidence/gn-lpv-raw-before-pathguard.3.350.json",
+    "bytes": 253786,
+    "sha256": "9b1f4ab17935fd0d2617c0d011004f868bfa88f65edba313504a01001256f2ca"
+  },
+  "after_source": {
+    "path": "src/analysis/run_gn_lpv_raw_3_350.mjs",
+    "bytes": 16897,
+    "sha256": "726c489cb7d87462b3d8477e387bd88641983048215e2bb713db947aef4df277"
+  },
+  "after_report": {
+    "path": "evidence/gn-lpv-raw-final.3.350.json",
+    "bytes": 253772,
+    "sha256": "0a6956ec0f3ff56c0a9b9e14d6804355ba1291949274713abc70a4237e4f2ce7"
+  },
+  "path_corrected_after_source_snapshot": {
+    "path": "build/gn-lpv-raw-3.350/attempt-b/run_gn_lpv_raw_3_350.mjs.snapshot",
+    "bytes": 16895,
+    "sha256": "0ac9a40e608dcdeac68cb673e20fe58241be95518bcd17d81a9b2ff6c3756c02"
+  },
+  "path_corrected_after_report": {
+    "path": "build/gn-lpv-raw-3.350/attempt-b/report.json",
+    "bytes": 253786,
+    "sha256": "aa41870f983666f8491442b3ae92991e68f76845d149cffe33258ce058dc6008"
+  },
+  "fresh_negative_positive_check": {
+    "path": "private/work/lpv-fresh-tree-3.350/fresh-run-check.json",
+    "bytes": 1550,
+    "sha256": "6101b270b824d5bde1453ef2e3cfbe17bf0b9c8fd422af2e41fe9560431aafd6"
+  },
+  "fresh_report": {
+    "path": "private/work/lpv-fresh-tree-3.350/project/build/gn-lpv-raw-3.350/fresh-a/report.json",
+    "bytes": 253778,
+    "sha256": "aaf0a3f95e77a2cd7eabda0fd5f054cf402138114a4fae6f5e8e181c7218231a"
+  },
+  "cause": "The first new runner required an existing parent strictly below ROOT. A fresh project with no build folder has ROOT itself as the existing creation ancestor and was incorrectly rejected before any compiler/modelcall.",
+  "change": "Allow physicalParent==physicalRoot, while retaining lexical build-subtree and physical outside-root rejection, new-output and no-overwrite checks.",
+  "wording_clarification": "The final header/report explicitly writes modulo2^32 for TST. This clarifies32-bit wording only; no C operations or output semantics changed.",
+  "before_after_C_source_identical": true,
+  "production_ELFs": [
+    {
+      "path": "build/gn-lpv-raw-3.350/attempt-a/lpv-production.elf",
+      "bytes": 66724,
+      "sha256": "27af95dff06a4868a192aab7f96f1b1f696c975bfd341c79dcf09e908d794d5c"
+    },
+    {
+      "path": "build/gn-lpv-raw-3.350/attempt-b/lpv-production.elf",
+      "bytes": 66724,
+      "sha256": "27af95dff06a4868a192aab7f96f1b1f696c975bfd341c79dcf09e908d794d5c"
+    },
+    {
+      "path": "private/work/lpv-fresh-tree-3.350/project/build/gn-lpv-raw-3.350/fresh-a/lpv-production.elf",
+      "bytes": 66724,
+      "sha256": "27af95dff06a4868a192aab7f96f1b1f696c975bfd341c79dcf09e908d794d5c"
+    },
+    {
+      "path": "build/gn-lpv-raw-3.350/final/lpv-production.elf",
+      "bytes": 66724,
+      "sha256": "27af95dff06a4868a192aab7f96f1b1f696c975bfd341c79dcf09e908d794d5c"
+    },
+    {
+      "path": "artifacts/offline/gn-lpv-raw-production-3.350.elf",
+      "bytes": 66724,
+      "sha256": "27af95dff06a4868a192aab7f96f1b1f696c975bfd341c79dcf09e908d794d5c"
+    }
+  ],
+  "production_byte_identical": true,
+  "final_C_checks_each": 69,
+  "final_cases": 24,
+  "final_observer_assertions": 250,
+  "final_model_steps": 2568,
+  "negative_CLI_checks": [
+    {
+      "output": "build/gn-lpv-raw-3.350/final",
+      "status": 1,
+      "error": "Neuer Unterordner in build/gn-lpv-raw-3.350 erforderlich",
+      "compiler_or_test_executed": false
+    },
+    {
+      "output": "private/work/lpv-output-outside-build",
+      "status": 1,
+      "error": "Neuer Unterordner in build/gn-lpv-raw-3.350 erforderlich",
+      "compiler_or_test_executed": false
+    }
+  ],
+  "decoder_or_original_error_claimed": false,
+  "old_source_changes": false,
+  "hardware": false,
+  "network": false
+}

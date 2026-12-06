@@ -1,0 +1,49 @@
+{
+  "schema": "notfunk.tlb-writer-contract.3.360",
+  "kind": "bounded static audit of one original IOS TLB writer; no execution",
+  "original": {
+    "bytes": 44866296,
+    "sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+    "function_file_begin": "005404cc",
+    "function_file_end_exclusive": "0054066c",
+    "function_bytes": 416,
+    "function_sha256": "3b3feb5b0fa65492313bbf9d31b5cf8b19ef66a0677a83a1a6cfe33010fb1e2d"
+  },
+  "static_findings": {
+    "instruction_anchors": 104,
+    "symbolic_output_bits_compared": 256,
+    "relative_and_absolute_branch_scans_corrected": true,
+    "direct_branch_refs_in_scanned_aligned_itext": 0,
+    "aligned_pointer_literals": 0,
+    "lis_addi_ori_pairs_within_64_bytes": 0,
+    "bound_caller_found": false,
+    "mas0_through_mas3_written": true,
+    "mas4_through_mas7_accessed": false,
+    "mas7_high_physical_page_bits_written_or_restored": false,
+    "selectors_2_and_3_write_tlb": false,
+    "selector0_mas1": "0x00000000",
+    "selector1_mas1": "0xc0000000 | ((F & 0x00f00000) >>> 12)",
+    "selector0_mas2": "E & 0xfffff000",
+    "selector0_mas3": "P & 0xfffff000",
+    "selector1_mas2": "(E & 0xfffff000) | ((F & 0x00080000) >>> 10) | ((F & 0x0007c000) >>> 14)",
+    "selector1_mas3": "(P & 0xfffff000) | ((F & 0x00003f00) >>> 8)",
+    "null_path_is_safe_local_rejection": false,
+    "live_mapping_or_dma_proof": false
+  },
+  "corrective_history": {
+    "v1_report_sha256": "622f0ba004cc311465a48774c06cf1b8f161a70a66d28e8a2e6360fa94df0ad7",
+    "v1_preserved_byte_identical": true,
+    "v2_report_sha256": "31c01387ac9e4344a1958878f3fdb1e0864f90fa8166532985610009a8fd5fdb",
+    "erratum_sha256": "185a2b775d747ccaa4f4b6f130ad1ca3504bde974737549caa1c359d1dfdf7c1",
+    "corrections": [
+      "B/BC AA=0 targets compared in FILE units; AA=1 targets compared in VA units",
+      "STWU backchain store at newSP+0 added to the stack-write inventory"
+    ]
+  },
+  "scope_limits": [
+    "No direct reference was found in the stated bounded aligned scans; noncanonical address construction, relocations, copied/generated code, external modules and live indirect calls are not ruled out.",
+    "Operand formulas are static; no present TLB mapping, register effect, physical RAM decode, cache state, DMA behavior, buffer ownership or radio function was measured.",
+    "The null descriptor path calls diagnostic routines and re-enters descriptor handling; it is not a locally established safe null rejection.",
+    "No hardware, CPU execution, build, network access, COM15, private access helpers, raw console logs or configuration were used."
+  ]
+}

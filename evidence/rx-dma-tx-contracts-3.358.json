@@ -1,0 +1,140 @@
+{
+  "created_utc": "2026-12-04T13:54:22.987Z",
+  "milestone": "3.358",
+  "kind": "Eigene kuratierte Ergebnisse enger Originalanalysen; keine Original-Instruktionsbytes oder Firmware enthalten",
+  "hardware_access": false,
+  "CPU_execution": false,
+  "IOmem_or_token_read": false,
+  "old_broad_suites_repeated": false,
+  "tail": {
+    "author_static_checks": 85,
+    "independent_static_checks": 141,
+    "default_pool_callback": "16-Bit-Referenzinkrement, keine Payloadinitialisierung",
+    "refill": "Verwaltungsfelder und Pufferpublikation; keine lokale Header-/Body-/Tailfüllung nachgewiesen",
+    "extra_8_bytes_can_remain_in_scatter_copy_request": true,
+    "capacity_or_fallback_universally_removes_extra_bytes": false,
+    "filled_end_at_least_logical_end_plus_8_proven": false,
+    "remaining": [
+      "Geräteproduzierter exklusiver gefüllter Endpunkt",
+      "Completion und Paketformat/FCS",
+      "Live-Pufferbesitz, Cache/DMA und Lebensdauer"
+    ]
+  },
+  "IOMEM_mapping": {
+    "author_initial_static_checks": 74,
+    "author_focused_erratum_checks": 11,
+    "independent_static_checks": 97,
+    "conditional_startup_TLB": {
+      "array": 1,
+      "index": 15,
+      "MAS0": "100F0000",
+      "MAS1": "C0000900",
+      "MAS2": "10000000",
+      "MAS3": "1000000F",
+      "begin": "10000000",
+      "end_inclusive": "1FFFFFFF",
+      "bytes": 268435456,
+      "WIMGE_bits": 0,
+      "live_IOS_entry_observed": false,
+      "MAS7_high_RPN_set_by_this_sequence": false
+    },
+    "region_partition": {
+      "begin": "18000000",
+      "bytes": 134217728
+    },
+    "corrected_metadata_copy": {
+      "source": "0475A904",
+      "destination": "0475A8C4",
+      "reason": "Signierte ADDI-Unterhälfte; Erstfassung um0x10000 zu hoch"
+    },
+    "live_RAM_or_CPU_to_bus_mapping_proven": false,
+    "current_cache_DMA_coherence_proven": false,
+    "remaining": [
+      "Aktiver IOS-Daten-TLB, DS-Kontext und MAS7",
+      "Spätere überschreibende oder überlappende Einträge",
+      "Physisches RAM und SoC-/Bridge-Routing",
+      "Aktuelle Cache-/DMA- und Besitzverträge"
+    ]
+  },
+  "TX_suppression": {
+    "independent_static_checks": 128,
+    "pending_head_offset_hex": "54",
+    "pending_tail_offset_hex": "58",
+    "occupancy_byte_offset_hex": "83",
+    "occupancy_byte_offset_decimal": 131,
+    "first_occupancy_offset_1083_was_wrong": true,
+    "descriptor_pointer_operand": "8000AD80+4*Index",
+    "notification_operand": "8000AD7C",
+    "valid_nibble_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full_nibble_15_excluded_by_bound_caller": true,
+    "scope": "Pendinglisten-Verbrauch und Deskriptorpublikation; keine behauptete Richtung oder Registerfunktion aus dem Operandnamen",
+    "global_TX_off_proven": false,
+    "RX_preservation_and_auto_ACK_CTS_gate_proven": false,
+    "remaining": [
+      "Sämtliche Host-/Management-/Beacon-/Probe-/Retryproducer bis MAC-Arbitration",
+      "RX-erhaltendes Auto-ACK-/BlockACK-/CTS-Gate",
+      "Physische Register-/Live-/Writerreihenfolge"
+    ]
+  },
+  "provenance": {
+    "tail_author": {
+      "sha256": "ca045598f8c2ffafbc15ce43f6f0c39b726912b0c0383221a05f7c015dcdc499",
+      "bytes": 17264,
+      "scope": "Statische Originalbindung und eigener Review, keine Hardwareausführung"
+    },
+    "tail_peer": {
+      "sha256": "806b0caecfb118fd64feeddc0ee97e47e0482d303ce300801aaea5e7a785821d",
+      "bytes": 3595,
+      "scope": "Statische Originalbindung und eigener Review, keine Hardwareausführung"
+    },
+    "mapping_author_v2": {
+      "sha256": "b77c4c40e06f131ff623c1a453b4a01cccd21f1e60d3cf6399259ed6ff456463",
+      "bytes": 15751,
+      "scope": "Statische Originalbindung und eigener Review, keine Hardwareausführung"
+    },
+    "mapping_peer": {
+      "sha256": "af7ba978d536bf73388df4bb837a4bffbd7d9dbffafdc3272f73641ad3f6ec65",
+      "bytes": 4254,
+      "scope": "Statische Originalbindung und eigener Review, keine Hardwareausführung"
+    },
+    "mapping_erratum": {
+      "sha256": "93e7ad83b69dbc18ea27d3ca9ea824571c76628e1561460287e6299e33a3cf2f",
+      "bytes": 1550,
+      "scope": "Statische Originalbindung und eigener Review, keine Hardwareausführung"
+    },
+    "TX_author_v2": {
+      "sha256": "73925bbeba1db7166e586e4c3eb6da8e13a8c52d505c1d5d7896b8b314bbc4e7",
+      "bytes": 13870,
+      "scope": "Statische Originalbindung und eigener Review, keine Hardwareausführung"
+    },
+    "TX_peer": {
+      "sha256": "64c6f44a3f65d24fb81027a8ec6b898b32609a1c49f55f15c8d5c32722995a4b",
+      "bytes": 3364,
+      "scope": "Statische Originalbindung und eigener Review, keine Hardwareausführung"
+    },
+    "TX_erratum": {
+      "sha256": "976c88994af14e41483b830f6109db660003d434f0bf1de87f35b386bbb0489f",
+      "bytes": 3658,
+      "scope": "Statische Originalbindung und eigener Review, keine Hardwareausführung"
+    }
+  },
+  "primary_definition": {
+    "title": "NXP E500CORERM Rev1, MAS0/MAS1/MAS2/MAS3/MAS7",
+    "url": "https://www.nxp.com/docs/en/reference-manual/E500CORERM.pdf",
+    "scope": "Bitdefinitionen für statischen Startupwert; keine Live-Messung"
+  },
+  "preservation": {
+    "incorrect_first_TX_and_mapping_reports_and_original_curators_preserved": true,
+    "errata_are_additional": true,
+    "original_FW_checkpoints_and_public_frozen_predecessors_unchanged": true
+  },
+  "actual_ITS_G5_packets": 0,
+  "actual_OpenTraffic_delivery": false,
+  "experimental_RF_write_eligible": false,
+  "project_complete": false
+}

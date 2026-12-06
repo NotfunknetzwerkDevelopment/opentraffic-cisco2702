@@ -1,0 +1,250 @@
+{
+  "ok": true,
+  "work_milestone": "3.351",
+  "created_utc": "2026-12-03T05:21:02.921Z",
+  "user_selected_organization": "https://github.com/opentraffic",
+  "method": "17 oeffentliche Primaerdateien lesend gegen Git-Blobs geprueft; Feldvertrag aus gepinntem Code, kein Java-/Reporter-/Backendausfuehrungsnachweis",
+  "review_source_sha256": "0bcc664998f32aec6e2694412482ddb392364134003d1217346939b50a2f6a06",
+  "default_branch_pins": [
+    {
+      "key": "app",
+      "url": "https://api.github.com/repos/opentraffic/traffic-engine-app/branches/master",
+      "branch": "master",
+      "commit": "f3290efabce13f0f6868b44b96546f4e8bc60f47",
+      "commit_date": "2017-07-23T21:03:38Z",
+      "tree": "566f1647f4a6f200566d4318a4e81311fd3bfbbc"
+    },
+    {
+      "key": "proto",
+      "url": "https://api.github.com/repos/opentraffic/traffic-data-exchange-format/branches/master",
+      "branch": "master",
+      "commit": "74fedd5a7dcb3aa29a3fe0befb3989e5d2c60268",
+      "commit_date": "2016-09-29T15:09:51Z",
+      "tree": "f5a3ab0256b0e4b066db3e1c2ef81c5505ce0972"
+    },
+    {
+      "key": "reporter",
+      "url": "https://api.github.com/repos/opentraffic/reporter/branches/dev",
+      "branch": "dev",
+      "commit": "dabab9f9798d1f8a614e2853f87c3b7a0b79207a",
+      "commit_date": "2018-03-23T12:31:05Z",
+      "tree": "28b2bdcfb03e9994aa6ebe23280d0ffe4ac162fc"
+    },
+    {
+      "key": "api",
+      "url": "https://api.github.com/repos/opentraffic/api/branches/dev",
+      "branch": "dev",
+      "commit": "3a65f00f9f17a7f6d1de64e96b90984991173dd0",
+      "commit_date": "2017-10-25T19:12:24Z",
+      "tree": "e5c2c0ceb903cdc21c2c49eb380a2717be9bc55b"
+    },
+    {
+      "key": "platform",
+      "url": "https://api.github.com/repos/opentraffic/otv2-platform/branches/master",
+      "branch": "master",
+      "commit": "3c2782a9bdc376ce0dac930c421a004d11f14ff3",
+      "commit_date": "2017-10-25T19:05:35Z",
+      "tree": "92dac980073feeeb24a0c655f26daf02ec3fd08d"
+    },
+    {
+      "key": "engineHead",
+      "url": "https://api.github.com/repos/opentraffic/traffic-engine/branches/master",
+      "branch": "master",
+      "commit": "1c0f8ec182c6c2e78df8ac157defa4988f0d3df3",
+      "commit_date": "2016-09-29T15:23:09Z",
+      "tree": "548a728fd8a0427b819188be889e3a7653d21666"
+    },
+    {
+      "key": "csvHead",
+      "url": "https://api.github.com/repos/opentraffic/csv-loader/branches/master",
+      "branch": "master",
+      "commit": "a03e5c836055f7c8a69cbc972d68af7723b70df6",
+      "commit_date": "2016-09-29T15:24:15Z",
+      "tree": "baff547e6c2d859af30282fa2da7e49fa6b863e2"
+    },
+    {
+      "key": "datastoreHead",
+      "url": "https://api.github.com/repos/opentraffic/datastore/branches/master",
+      "branch": "master",
+      "commit": "4d1c9c3f062248f21dd208ddec338ce2c8f4a4de",
+      "commit_date": "2018-03-16T10:03:02Z",
+      "tree": "7ba8660790685e815e7e48f54f1eb195aa72451c"
+    }
+  ],
+  "primary_files": [
+    {
+      "key": "proto",
+      "url": "https://github.com/opentraffic/traffic-data-exchange-format/blob/74fedd5a7dcb3aa29a3fe0befb3989e5d2c60268/exchange_format.proto",
+      "bytes": 3981,
+      "git_blob_sha1": "8d9f80f591def836da794b1c85e40467769589df",
+      "sha256": "51d6fcaecb8cb79f3ffc9757e6233f1a916d689149c105863f6abe4d775f6532"
+    },
+    {
+      "key": "app",
+      "url": "https://github.com/opentraffic/traffic-engine-app/blob/f3290efabce13f0f6868b44b96546f4e8bc60f47/src/main/java/io/opentraffic/engine/app/TrafficEngineApp.java",
+      "bytes": 57425,
+      "git_blob_sha1": "475b39cb58f09db2476350f782c9cd8d94ec07b5",
+      "sha256": "0c9df70a89d6f5c50b03313b90c07b532498c093bb459b4cef955f365b7080e7"
+    },
+    {
+      "key": "reporterService",
+      "url": "https://github.com/opentraffic/reporter/blob/dabab9f9798d1f8a614e2853f87c3b7a0b79207a/py/reporter_service.py",
+      "bytes": 10884,
+      "git_blob_sha1": "2911cb31ff022dba303ef546d02cc216efa87ede",
+      "sha256": "cf6a47ca7f47b4ccdac2f6622ee074a623e94ae3c055bc7750c942793361b1f8"
+    },
+    {
+      "key": "reporterPoint",
+      "url": "https://github.com/opentraffic/reporter/blob/dabab9f9798d1f8a614e2853f87c3b7a0b79207a/src/main/java/io/opentraffic/reporter/Point.java",
+      "bytes": 3200,
+      "git_blob_sha1": "85887f6ddb1ee0db3cc8823aa7dafe293c9f3c3b",
+      "sha256": "f5eaa9bc2c0bba259d1487d8d28551d8178c2b50d7d3559f37110c1cf8a41946"
+    },
+    {
+      "key": "reporterFormatter",
+      "url": "https://github.com/opentraffic/reporter/blob/dabab9f9798d1f8a614e2853f87c3b7a0b79207a/src/main/java/io/opentraffic/reporter/Formatter.java",
+      "bytes": 5169,
+      "git_blob_sha1": "6428dc585f8ae124f483263dc37dc63ca66a6084",
+      "sha256": "aa740db9a1c1482dbbbe3086e941b6d0791fbc0f423ef8ee3c49155dc5111e97"
+    },
+    {
+      "key": "reporterTest",
+      "url": "https://github.com/opentraffic/reporter/blob/dabab9f9798d1f8a614e2853f87c3b7a0b79207a/src/test/java/reporter/FormatterTest.java",
+      "bytes": 1510,
+      "git_blob_sha1": "2628649f3427ef169884dadf96ab83bfbbf4aa84",
+      "sha256": "7ea56e7da19c61f688341d9b716c515f91054230eae1fe21a9502bcb4775f86b"
+    },
+    {
+      "key": "apiReadme",
+      "url": "https://github.com/opentraffic/api/blob/3a65f00f9f17a7f6d1de64e96b90984991173dd0/README.md",
+      "bytes": 590,
+      "git_blob_sha1": "ab4d204ccc8eeb89cd1cb48cb7940b16d858693c",
+      "sha256": "a961524e2538438937d451e6bc8818c14795081f1deedd713de396128e1c8d6f"
+    },
+    {
+      "key": "platformReadme",
+      "url": "https://github.com/opentraffic/otv2-platform/blob/3c2782a9bdc376ce0dac930c421a004d11f14ff3/README.md",
+      "bytes": 11352,
+      "git_blob_sha1": "35e0dac5e6e9d95a65d8b45311b576e49c20bdb2",
+      "sha256": "ecfed0ddf5b7f834c958d350f25568caff62d6359868231ce48b15eb96780bbc"
+    },
+    {
+      "key": "reporterReadme",
+      "url": "https://github.com/opentraffic/reporter/blob/dabab9f9798d1f8a614e2853f87c3b7a0b79207a/README.md",
+      "bytes": 32863,
+      "git_blob_sha1": "a68d45131d12153d22a2487254e3ceeaab5bb88f",
+      "sha256": "7e899e4edb410c7ce4d1a37f40a1096d8c5b58ead879aa6c9ce450e72218e3ad"
+    },
+    {
+      "key": "reporterMain",
+      "url": "https://github.com/opentraffic/reporter/blob/dabab9f9798d1f8a614e2853f87c3b7a0b79207a/src/main/java/io/opentraffic/reporter/Reporter.java",
+      "bytes": 10775,
+      "git_blob_sha1": "3e256d0a26325b370cb8a760d2d076cf5a73f31c",
+      "sha256": "1da7eefef878ff5f8baab95d55f841f29cd17f7c8be866426e2f506686df55f8"
+    },
+    {
+      "key": "reporterBatch",
+      "url": "https://github.com/opentraffic/reporter/blob/dabab9f9798d1f8a614e2853f87c3b7a0b79207a/src/main/java/io/opentraffic/reporter/Batch.java",
+      "bytes": 5405,
+      "git_blob_sha1": "33fefe35906162bb401d67a80deb559e1350b8a1",
+      "sha256": "630c5f3631845cc110d93a2abf79f9fde9084acb65c85052551cc933b195756b"
+    },
+    {
+      "key": "reporterHTTP",
+      "url": "https://github.com/opentraffic/reporter/blob/dabab9f9798d1f8a614e2853f87c3b7a0b79207a/src/main/java/io/opentraffic/reporter/HttpClient.java",
+      "bytes": 4534,
+      "git_blob_sha1": "37afe0511b64cccb8441b4284369425f70ea2fab",
+      "sha256": "6b3e2f5d9a46e51ea781d8967fa9419e56138392af52b94b5b41d56b1386d612"
+    },
+    {
+      "key": "reporterCircle",
+      "url": "https://github.com/opentraffic/reporter/blob/dabab9f9798d1f8a614e2853f87c3b7a0b79207a/tests/circle.sh",
+      "bytes": 3029,
+      "git_blob_sha1": "a1b82f7d39e212b078550e6c66c9a0eb5438aeeb",
+      "sha256": "7b9cd0992547d8acd90e1bc6bf4439669a37c79bce5a3be3021927d377849bed"
+    },
+    {
+      "key": "gpspoint",
+      "url": "https://github.com/opentraffic/traffic-engine/blob/1c0f8ec182c6c2e78df8ac157defa4988f0d3df3/src/main/java/io/opentraffic/engine/geom/GPSPoint.java",
+      "bytes": 1400,
+      "git_blob_sha1": "cb44baf6bd884b6331d77b6147857c741cc96a0b",
+      "sha256": "a07604df80f248accfca3dd375d66a29dde634e8244c42713b4decd3d120a93b"
+    },
+    {
+      "key": "csvloader",
+      "url": "https://github.com/opentraffic/csv-loader/blob/a03e5c836055f7c8a69cbc972d68af7723b70df6/src/main/java/com/conveyal/traffic/loader/CsvLoader.java",
+      "bytes": 9777,
+      "git_blob_sha1": "8a51356770cce2eceb7448fdf3bbfd85fda0c1b6",
+      "sha256": "8a2c9232c1fcb715e0680eafb12df75109237a4f5f60845216b7af18a2339b7e"
+    },
+    {
+      "key": "batching",
+      "url": "https://github.com/opentraffic/reporter/blob/dabab9f9798d1f8a614e2853f87c3b7a0b79207a/src/main/java/io/opentraffic/reporter/BatchingProcessor.java",
+      "bytes": 6002,
+      "git_blob_sha1": "4248726293692881dd16ef7b9f7fd275075ed069",
+      "sha256": "e666734412748a825ef0770c905ef1f5d6d2fd8d9f778c08d3526c8791deadba"
+    },
+    {
+      "key": "datastoreReadmePinned",
+      "url": "https://github.com/opentraffic/datastore/blob/4d1c9c3f062248f21dd208ddec338ce2c8f4a4de/README.md",
+      "bytes": 1620,
+      "git_blob_sha1": "0dc6ffc774e50ea1d553f0a0dc9079ab7baa8ccf",
+      "sha256": "02a730d89b9dc22657132348b47e8cf276b76120659835f7e7ec3945e71fc185"
+    }
+  ],
+  "selected_input": {
+    "repository": "opentraffic/reporter",
+    "commit": "dabab9f9798d1f8a614e2853f87c3b7a0b79207a",
+    "component": "RawFormatter JSON source message",
+    "formatter_configuration": "@json@uuid@lat@lon@time@accuracy",
+    "fields": {
+      "uuid": "Expliziter vom Aufrufer zugeordneter Quell-/Trajektorienschluessel; keine Empfaenger-AP-ID oder unbelegte Fahreridentitaet",
+      "lat": "Geografische Breite; Formatter uebernimmt Javafloat32",
+      "lon": "Geografische Laenge; Formatter uebernimmt Javafloat32",
+      "time": "Explizite Epochsekunden; ohne Dateformat kein Millisekundenwert",
+      "accuracy": "Explizite Genauigkeit in Metern; RawFormatter rundet auf eine ganze Zahl auf"
+    },
+    "interpretation_limit": "Feld-/Formatkompatibilitaet ist kein Beweis fuer Positions-, Quellen-, Zeit-, Genauigkeits- oder Identitaetsrichtigkeit."
+  },
+  "distinct_interfaces": [
+    {
+      "name": "OTv2 /report",
+      "scope": "Interner Trajektorienbatch mit uuid,match_options undtrace; Handler braucht mindestenszweiPunkte. Ein RawFormatter-Punkt ist kein /report-Batch."
+    },
+    {
+      "name": "OTv1 /locationUpdate",
+      "scope": "Legacy-Protobuf-Fahrzeug-/Positionsnachrichten; kein untersuchter Roh-MPDU-/GN-/CAM-Eingang."
+    },
+    {
+      "name": "opentraffic/api",
+      "scope": "Laut eigenem README veraltete QueryAPI; ersetzt durch Datastore-Batchdateien, kein ausgewaehlter Punkteingang."
+    },
+    {
+      "name": "OTv2 Datastore",
+      "scope": "Aggregierte Reporterstatistiken/Histogrammdateien, keine hier verifizierte Rohfunk-UploadAPI."
+    }
+  ],
+  "adapter_contract": {
+    "raw_LPV_component": "src/its/notfunk_gn_lpv_raw.c",
+    "JSON_component": "src/its/notfunk_otv2_location_json.c",
+    "requires_explicit": [
+      "Position availability",
+      "Per-source UUID mapping",
+      "Unix seconds",
+      "Accuracy in metres"
+    ],
+    "forbidden_implicit_mappings": [
+      "GN TAI32 counter to absolute UTC without a justified era/time policy",
+      "PAI bit to numerical metres",
+      "GN address or PDU station ID to proved vehicle UUID",
+      "Zero coordinate as always valid or always unavailable"
+    ],
+    "success_means": "Ein serialisiertes eigenes Punktobjekt unter dem deklarierten Aufrufervertrag; keine tatsaechliche Reporterannahme oder Funkbeobachtung."
+  },
+  "live_backend_URL_observed": false,
+  "Java_or_upstream_tests_executed": false,
+  "external_payloads_sent": false,
+  "broker_connections": false,
+  "hardware_access": false,
+  "vendor_code_or_capture_bytes_exported": false
+}

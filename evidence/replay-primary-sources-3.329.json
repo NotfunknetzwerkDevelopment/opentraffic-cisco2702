@@ -1,0 +1,25 @@
+{
+  "work_milestone": "3.329",
+  "retrieved_utc": "2026-11-26T17:52:42.724Z",
+  "node_test_version": "v26.13.1",
+  "sources": [
+    {
+      "url": "https://nodejs.org/api/buffer.html#static-method-bufferfromobject-offsetorencoding-length",
+      "title": "Node.js Buffer.from(object)",
+      "claim": "valueOf returns another object: recursive Buffer.from conversion; own runtime counterexample confirmed."
+    },
+    {
+      "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-%typedarray%.prototype.set",
+      "title": "ECMAScript TypedArray.prototype.set",
+      "section": "23.2.3.26",
+      "claim": "Native typed array source selects SetTypedArrayFromTypedArray internal-slot path."
+    },
+    {
+      "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-settypedarrayfromtypedarray",
+      "title": "SetTypedArrayFromTypedArray",
+      "section": "23.2.3.26.2",
+      "claim": "Copy uses actual typed array bounds and viewed buffers; no source own iterator/valueOf conversion."
+    }
+  ],
+  "hardware_access": false
+}

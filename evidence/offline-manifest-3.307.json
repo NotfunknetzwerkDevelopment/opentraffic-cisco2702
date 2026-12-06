@@ -1,0 +1,76 @@
+{
+  "work_milestone": "3.307",
+  "created_utc": "2026-11-25T19:45:15.691Z",
+  "new_full_checkpoint": false,
+  "hardware_access": false,
+  "previous_manifest": "evidence/offline-manifest-3.306.json",
+  "previous_manifest_sha256": "cc220ed681b452bce55e7e3bbba9423f12e287e99283558d1afbab1029390591",
+  "scope": "Eigene neue Offline-Quellen, unmittelbar importierte unveränderte ARM-Module, aktuelle Dokumentation und kuratierte Belege. Kein Originalimage; Manifest enthält sich nicht selbst.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 18293,
+      "sha256": "a76f7992b82e1b331e4a2be67eec0d28720bb3bf692736fc501a7d3475622f94"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7328,
+      "sha256": "15da869235fc066758426f7d7cd15f6088988621e9fa4976a1c960428ccab2c9"
+    },
+    {
+      "path": "docs/ARM-STATUS-ORIGIN.md",
+      "bytes": 6327,
+      "sha256": "32b502c49a3e40dfa09044c02e313808962cc8c36d0dbfddfcd4312f61a935f1"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 18022,
+      "sha256": "94a53a79deb72923af2bb4b2ce5b738d14ddbe61b69c74f564c1f57b35c30cc5"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 16486,
+      "sha256": "9bfc1eda75db47e0394c927dcd5dae1eca5cfbb5bb0206363c4bec75436d5e49"
+    },
+    {
+      "path": "evidence/ARM-queue4-origin-3.307.json",
+      "bytes": 43475,
+      "sha256": "58b781fad89294aad1dc4afcc82f2fd05ae83b18265f0ab986a6ba1f26f914c7"
+    },
+    {
+      "path": "evidence/independent-review-3.307.json",
+      "bytes": 4318,
+      "sha256": "f7e8be777e90b83bc8a5f8c1d8487b5567befd97a0916e6df7f5d63530e211f0"
+    },
+    {
+      "path": "evidence/preservation-3.307.json",
+      "bytes": 10859,
+      "sha256": "fc848390344fefeed9da6f0e36216884884d6050a178e570d50d7a21d34849dc"
+    },
+    {
+      "path": "evidence/status-3.307.json",
+      "bytes": 2749,
+      "sha256": "3096ada0f24ae3ba04eab67ebf5998dbcf18753e684ceccc823a3eea84129c8b"
+    },
+    {
+      "path": "src/analysis/a32_subset_3_304.mjs",
+      "bytes": 6662,
+      "sha256": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc"
+    },
+    {
+      "path": "src/analysis/arm_records_3_304.mjs",
+      "bytes": 2372,
+      "sha256": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd"
+    },
+    {
+      "path": "src/analysis/check_arm_queue4_origin_3_307.mjs",
+      "bytes": 11582,
+      "sha256": "2148cd5e39c5aa5c33578a925671569c6ed4cdd78ccd3ab06384c8775d782002"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_307.mjs",
+      "bytes": 1865,
+      "sha256": "73017cd957f352b714ab21edae1cfd2a96f5d19a925f29972547b25c96857b92"
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T19:55:20.488Z",
+  "milestone": "3.273-Arbeitsbefund",
+  "evidence_kind": "Statische Anker und begrenzte originale PPC-Bloecke im eigenen sequenziellen Ganzzahlmodell",
+  "original_host_sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db",
+  "original_bytes_exported": false,
+  "anchors": [
+    {
+      "FILE": "0x924a78",
+      "word": "807e1058"
+    },
+    {
+      "FILE": "0x924a7c",
+      "word": "4bcf9595"
+    },
+    {
+      "FILE": "0x61e054",
+      "word": "83dd016c"
+    },
+    {
+      "FILE": "0x61d140",
+      "word": "839f00b0"
+    },
+    {
+      "FILE": "0x61d3c0",
+      "word": "a93f001c"
+    },
+    {
+      "FILE": "0x61d3c4",
+      "word": "2f890001"
+    },
+    {
+      "FILE": "0x61d51c",
+      "word": "a81f001c"
+    },
+    {
+      "FILE": "0x61d528",
+      "word": "7fe3fb78"
+    },
+    {
+      "FILE": "0x61d52c",
+      "word": "4bfffbe9"
+    },
+    {
+      "FILE": "0x61d254",
+      "word": "801c0140"
+    },
+    {
+      "FILE": "0x61d258",
+      "word": "813c0138"
+    },
+    {
+      "FILE": "0x61d260",
+      "word": "409c0088"
+    },
+    {
+      "FILE": "0x61d264",
+      "word": "a13f001c"
+    },
+    {
+      "FILE": "0x61d294",
+      "word": "b13f001c"
+    },
+    {
+      "FILE": "0x61d298",
+      "word": "813c0140"
+    },
+    {
+      "FILE": "0x61d29c",
+      "word": "817c0134"
+    },
+    {
+      "FILE": "0x61d2a8",
+      "word": "7fe9592e"
+    },
+    {
+      "FILE": "0x61d2ac",
+      "word": "901c0140"
+    },
+    {
+      "FILE": "0x61d2ec",
+      "word": "839c0014"
+    },
+    {
+      "FILE": "0x61d2f8",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x61e164",
+      "word": "396bffff"
+    },
+    {
+      "FILE": "0x61e168",
+      "word": "917e0140"
+    },
+    {
+      "FILE": "0x61e170",
+      "word": "815e0134"
+    },
+    {
+      "FILE": "0x61e178",
+      "word": "801e0018"
+    },
+    {
+      "FILE": "0x61e184",
+      "word": "7feb502e"
+    },
+    {
+      "FILE": "0x61e18c",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x61e0a4",
+      "word": "816a0020"
+    },
+    {
+      "FILE": "0x61e0b4",
+      "word": "900a0024"
+    },
+    {
+      "FILE": "0x61e100",
+      "word": "800a0020"
+    },
+    {
+      "FILE": "0x61e108",
+      "word": "900a0024"
+    },
+    {
+      "FILE": "0x9249cc",
+      "word": "a349fd50"
+    },
+    {
+      "FILE": "0x924a08",
+      "word": "813f0020"
+    },
+    {
+      "FILE": "0x924a0c",
+      "word": "801e4be0"
+    },
+    {
+      "FILE": "0x924a18",
+      "word": "39290064"
+    },
+    {
+      "FILE": "0x924a1c",
+      "word": "913f0024"
+    },
+    {
+      "FILE": "0x924a20",
+      "word": "913d0008"
+    },
+    {
+      "FILE": "0x8ee038",
+      "word": "7f03c378"
+    },
+    {
+      "FILE": "0x8ee044",
+      "word": "4e800421"
+    },
+    {
+      "FILE": "0x8ee048",
+      "word": "7f03c378"
+    },
+    {
+      "FILE": "0x8ee04c",
+      "word": "4bd2f331"
+    },
+    {
+      "FILE": "0x302d80",
+      "word": "a13b001c"
+    },
+    {
+      "FILE": "0x302d90",
+      "word": "b13b001c"
+    }
+  ],
+  "blocks": {
+    "cache_capacity_guard": {
+      "FILE_begin": "0x61d254",
+      "FILE_end_exclusive": "0x61d264",
+      "sha256": "7a3f291348c1b706928a3a6a4b86f852ea6ef42375e70848d0ff0fe0a8852f63"
+    },
+    "cache_push": {
+      "FILE_begin": "0x61d264",
+      "FILE_end_exclusive": "0x61d2b0",
+      "sha256": "5c784495292f02edb010fc138afedd33e4dbdf0eea0a600adf558a1edb787beb"
+    },
+    "cache_pop_before_callback": {
+      "FILE_begin": "0x61e160",
+      "FILE_end_exclusive": "0x61e18c",
+      "sha256": "c8ba9d481debd7346f275c2f26c9728a744f031778e0e9a49e725c6ff7eaf8bf"
+    },
+    "refcount_equals_one_guard": {
+      "FILE_begin": "0x61d3c0",
+      "FILE_end_exclusive": "0x61d3cc",
+      "sha256": "3e98925871b6c0ca3f608d0d2fd2ef1dde28fd849b616584a8e850fc10176903"
+    },
+    "RX_data_address": {
+      "FILE_begin": "0x924a08",
+      "FILE_end_exclusive": "0x924a24",
+      "sha256": "36ef765699c8a72bf297d7938ffa3a1ea9b5ee98a385fe1b70df8473aa91ba84"
+    }
+  },
+  "checks": 69,
+  "instruction_steps": 235,
+  "roundtrips": [
+    {
+      "initial_cache_count": 0,
+      "final_cache_count": 0,
+      "reference_before_push": 1,
+      "reference_before_callback": 0,
+      "push_steps": 19,
+      "pop_steps": 11,
+      "callback_executed": false,
+      "stale_array_entry_retained": true
+    },
+    {
+      "initial_cache_count": 1,
+      "final_cache_count": 1,
+      "reference_before_push": 1,
+      "reference_before_callback": 0,
+      "push_steps": 19,
+      "pop_steps": 11,
+      "callback_executed": false,
+      "stale_array_entry_retained": true
+    },
+    {
+      "initial_cache_count": 127,
+      "final_cache_count": 127,
+      "reference_before_push": 1,
+      "reference_before_callback": 0,
+      "push_steps": 19,
+      "pop_steps": 11,
+      "callback_executed": false,
+      "stale_array_entry_retained": true
+    },
+    {
+      "initial_cache_count": 255,
+      "final_cache_count": 255,
+      "reference_before_push": 1,
+      "reference_before_callback": 0,
+      "push_steps": 19,
+      "pop_steps": 11,
+      "callback_executed": false,
+      "stale_array_entry_retained": true
+    }
+  ],
+  "capacity_guards": [
+    {
+      "count": 0,
+      "capacity": 256,
+      "cache_path": true
+    },
+    {
+      "count": 255,
+      "capacity": 256,
+      "cache_path": true
+    },
+    {
+      "count": 256,
+      "capacity": 256,
+      "cache_path": false
+    },
+    {
+      "count": 257,
+      "capacity": 256,
+      "cache_path": false
+    }
+  ],
+  "reference_guards": [
+    {
+      "reference_bits": 0,
+      "equals_one_path": false
+    },
+    {
+      "reference_bits": 1,
+      "equals_one_path": true
+    },
+    {
+      "reference_bits": 2,
+      "equals_one_path": false
+    },
+    {
+      "reference_bits": 32767,
+      "equals_one_path": false
+    },
+    {
+      "reference_bits": 32768,
+      "equals_one_path": false
+    },
+    {
+      "reference_bits": 65535,
+      "equals_one_path": false
+    }
+  ],
+  "two_packet_LIFO_passed": true,
+  "RX_address_cases": [
+    {
+      "synthetic_packet_base": 1392513024,
+      "synthetic_headroom": 0,
+      "synthetic_H_4be0": 0,
+      "computed_D_modulo_2_32": 1392513124,
+      "instruction_steps": 7,
+      "numeric_D_dereferenced": false
+    },
+    {
+      "synthetic_packet_base": 1392513024,
+      "synthetic_headroom": 32,
+      "synthetic_H_4be0": 64,
+      "computed_D_modulo_2_32": 1392513220,
+      "instruction_steps": 7,
+      "numeric_D_dereferenced": false
+    },
+    {
+      "synthetic_packet_base": 4294901760,
+      "synthetic_headroom": 65535,
+      "synthetic_H_4be0": 512,
+      "computed_D_modulo_2_32": 611,
+      "instruction_steps": 7,
+      "numeric_D_dereferenced": false
+    }
+  ],
+  "model_source_sha256": "394a0d6ecc36718b0674a5a0198daf579a6614e0646fc091a627a6618a319ec9",
+  "integer_engine_sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+  "cache_pool_for_allocation": "[[H+0x1058]+0x16c]",
+  "cache_pool_for_release": "[P+0xb0]",
+  "allocation_release_pool_identity_proven": false,
+  "RX_data_expression": "D=([P+0x20]+u16[VA0404fd50]+[H+0x4be0]+0x64) modulo 2^32",
+  "allocation_callback": "[Pool+0x18], r3=P; Lauf endet unmittelbar vor BCTRL bei FILE61e18c",
+  "release_fallback_callback": "[Pool+0x14], r3=Pool,r4=P; nur statisch belegt",
+  "callback_target_or_side_effects_bound": false,
+  "hardware_access": false,
+  "new_AP_execution": false,
+  "DMA_or_RF_configuration": false,
+  "independent_review_completed": false,
+  "safe_live_capture_proven": false,
+  "limits": [
+    "Synthetische RAM-Zustaende, keine unabhaengige CPU-Emulation und keine IRQ-/Cache-/DMA-Semantik.",
+    "Push beginnt nach Kapazitaets-/Flags-/Hookpruefungen und setzt Referenz1 voraus; keine vollstaendige Freigabefunktion.",
+    "Pop beginnt nach Pool-/Flags-/Countpruefungen und setzt Count>0 voraus; Ende vor dem indirekten Callback.",
+    "Die direkte Gleichheit des Allokations- und Freigabepools ist noch nicht bewiesen.",
+    "Die Nullreferenz vor dem Callback erlaubt keine Aussage ueber den Zustand nach dessen Ausfuehrung.",
+    "D wird im RX-Publishpfad neu aus P+20 und zwei Offsets gebildet; numerische Rechnung ist keine gueltige Speicherfreigabe.",
+    "Der Wrapfall zeigt nur 32Bit-Arithmetik; keine Erlaubnis, die resultierende Adresse auf Hardware zu lesen.",
+    "Der separate indirekte Verarbeitungsaufruf FILE8ee044 vor61d37c ist kein nachgewiesener sicherer Kopierhook."
+  ]
+}

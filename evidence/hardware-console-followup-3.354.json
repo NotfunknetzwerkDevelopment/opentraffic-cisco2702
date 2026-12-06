@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "work_milestone": "3.354",
+  "created_utc": "2026-12-03T12:51:11.234Z",
+  "kind": "Kuratierte tatsächliche Windows-/Konsolenbeobachtung; keine Erfolgsbehauptung für Firmware oder Funk",
+  "ok_is_evidence_validation_not_hardware_success": true,
+  "hardware_test_passed": false,
+  "hardware_authorization": {
+    "COM15": true,
+    "firmware_transfer": true,
+    "AP_restart": true,
+    "all_AP_hardware_changes": true
+  },
+  "device_inventory": {
+    "dotnet_COM15_present": true,
+    "live_serial_map_COM15_present": true,
+    "unique_known_ATEN_COM15_registry_instance": true,
+    "listed_terminal_programs_running": 0,
+    "serial_opened": false,
+    "private_metadata_binding": {
+      "bytes": 742,
+      "sha256": "02a2e958fce1176556e7fa20383283763b224cb3bc51bb4bf5d7b24125662b80"
+    }
+  },
+  "sessions": [
+    {
+      "kind": "passive_receive",
+      "duration_limit_seconds": 20,
+      "serial_bytes_sent": 0,
+      "raw_received_bytes": 14,
+      "private_raw_sha256": "1bfdd0cd721dbe1f709c0f531f9479662560c7c088a2354adcea555dbb4d6815",
+      "observation": "Isoliertes IPv4-Klammerfragment, kein vollständiger Prompt und kein Geräteidentitätsbeweis",
+      "port_closed": true,
+      "private_metadata_binding": {
+        "bytes": 978,
+        "sha256": "5a4484ae247b275f3b3a3ee2707693c0f2b346002fa3d28bed0601d70d88b1c9"
+      }
+    },
+    {
+      "kind": "one_shot_XON_abort_redraw_then_bounded_receive",
+      "initial_serial_control_bytes": [
+        17,
+        3,
+        18
+      ],
+      "Return_sent": false,
+      "IOS_queries_completed": 0,
+      "full_EXEC_prompt_reached": false,
+      "Cisco_CAPWAP_message_observed": true,
+      "observation": "Frische Cisco-Meldung zur CAPWAP-/DHCP-Suche, keine vollständige Befehlsantwort; physischer Tastaturempfang bleibt unbewiesen",
+      "cleanup_fallback_input_sent": false,
+      "port_closed": true,
+      "private_log_file_binding": {
+        "bytes": 170,
+        "sha256": "67b45c7ed20d4dfd4a6fa678b9936f80b32625ef13f9d1625a836b8b72fe3706"
+      },
+      "private_metadata_binding": {
+        "bytes": 717,
+        "sha256": "40b8817b4db2eb29904a8fa69da92b33fb0124c896b09b7cbe8b4fe2634bc39a"
+      }
+    }
+  ],
+  "new_serial_sessions": 2,
+  "total_new_IOS_queries_completed": 0,
+  "all_serial_ports_closed": true,
+  "current_original_configuration_freshly_verified": false,
+  "backup_freshly_confirmed": false,
+  "firmware_transfer": false,
+  "AP_restart": false,
+  "configuration_change": false,
+  "experimental_RF_change": false,
+  "new_native_DIAG_execution": false,
+  "actual_Cisco_ITS_G5_packets_proven": 0,
+  "physical_5900MHz_10MHz_proven": false,
+  "complete_receive_preserving_TX_suppression_proven": false,
+  "OpenTraffic_delivery_proven": false,
+  "personal_console_observation_requested": true,
+  "raw_console_addresses_credentials_or_access_scripts_exported": false,
+  "project_completed": false
+}

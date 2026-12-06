@@ -1,0 +1,158 @@
+{
+  "schema": "notfunk.offline-manifest.3.359",
+  "created_utc": "2026-12-06T12:36:29.575Z",
+  "milestone": "3.359",
+  "kind": "Gepruefte eigene synthetische CAM/OfflinePHY/CS8-Komposition und lokaler OpenTraffic-Punkt; kein Funkempfaenger",
+  "previous_manifest": {
+    "path": "evidence/offline-manifest-3.358.json",
+    "sha256": "8d4b9c7714d3a476fa6766bcfdb30a470608d7dc26631f916f99af001f676bf2",
+    "historical_commit": "8759ca33468faa3dae77ea14c446a564fb25d3d6"
+  },
+  "historical_document_paths": [
+    "AGENTS.md",
+    "README.md",
+    "docs/STATUS.md",
+    "docs/PROGRESS.md",
+    "docs/PUBLICATION.md"
+  ],
+  "member_count": 26,
+  "total_member_bytes": 478119,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 68426,
+      "sha256": "753caaf569d456855ca6c817fedb79765830c1b0686abf67a7a7e7fa72f7a9fb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 26535,
+      "sha256": "ad27b658621317c1b1eea53b6f3a4566f1a63ec59078134717a4a1b89e340148"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/artifact-index.json",
+      "bytes": 3734,
+      "sha256": "caa4afd2ae1ed2fe11ce066c4d9a72cbc9fae7d0172d42395d493d7a6e977f42"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/cam.uper",
+      "bytes": 26,
+      "sha256": "4988e72002102430ad870dcd6f592e7d461ec1ec4d59802565a9056293472759"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/own-rsu-cam.mpdu.bin",
+      "bytes": 108,
+      "sha256": "f74b6bbd688ea91132862ef2d46055de7f5e89e0052ebb391d4107ab3de34bba"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/reconstructed.cf32le",
+      "bytes": 35688,
+      "sha256": "b2a009fd0ee0d6ef5cc584e168df19f7f16b94ea4f9544d0a3f193bf114dc3af"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/software-waveform.json",
+      "bytes": 2167,
+      "sha256": "15345c93192bf3ff1ed311e9afb39c864b2791dc497ebfa2af12bec98124bb4c"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/sources/build_packet.mjs",
+      "bytes": 10770,
+      "sha256": "a00cdb9dd48b271c1a2802e4a460375b5b43e467c6345cac05fe7df41f59dbf3"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/sources/decode_mcs0.mjs",
+      "bytes": 16276,
+      "sha256": "0d4a66914f577b2621b41dacd157d64e5d8434fe3d1cd50fbb3597ba2d1d38e8"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/sources/graph_check_v1.py",
+      "bytes": 3427,
+      "sha256": "ec2bb5509e9a267ed80ccdb2320bf164eb8663d2c8a15e26cc7187c9d44c5dc0"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/sources/offline_iq_template_v6.py",
+      "bytes": 13813,
+      "sha256": "2be20e4abb65e02b039408526a0a21674268744b44dd076acb1e8d07e1ef154b"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/sources/quantize_cf32_cs8_v2.mjs",
+      "bytes": 18773,
+      "sha256": "1b9b202c04fb3234bb30e14a8617cdd95d0cc1ef18801117fb3b53fee2579fbc"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/sources/run_finite_iq_and_rx_v5.py",
+      "bytes": 9869,
+      "sha256": "1db46716a7ffb8181fe52c3f69acd2ef25a278a0589fcd88c240521592dafdb3"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/sources/runtime_paths_v4.py",
+      "bytes": 2877,
+      "sha256": "04982cab91763b23d59d637c15e0355622ff98da8b76062ed0fa43fcee14d9d5"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/synthetic.cf32le",
+      "bytes": 35688,
+      "sha256": "d87cc43dfbdaa3a09f63135c404382c72c7744b44087b51e2c2821054fd4148e"
+    },
+    {
+      "path": "artifacts/offline/phy-3.359/synthetic.cs8",
+      "bytes": 8922,
+      "sha256": "376c94fdc157e533387e4eabdb3ee4382e5052dadb01377ac1bb0520c20cb27f"
+    },
+    {
+      "path": "docs/OFFLINE-CAM-PHY-3.359.md",
+      "bytes": 6844,
+      "sha256": "2e8e635a3c1dc49d0b915d97f6ca3ccff49be2c0c171a0ea729c0295f1d79090"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 76697,
+      "sha256": "ad7da934f1918190b192e0b9446337ac3a03356254f93388a34efae0cad72f1c"
+    },
+    {
+      "path": "docs/PUBLICATION.md",
+      "bytes": 7333,
+      "sha256": "6bb148a9148a280f36665f9a650102c5d9fce68ef7bd21ffc36f03533b216e94"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "bytes": 81939,
+      "sha256": "8689c671405176cc5ce08f28c3b0d3e26ccefe4350f7219021e993e75f1f2eb0"
+    },
+    {
+      "path": "evidence/independent-review-3.359.json",
+      "bytes": 8752,
+      "sha256": "6e4d253cc4b7a89219a62dd7ebf9ef6cb4a7b1bcfbad08ac5cfb942d06fd1259"
+    },
+    {
+      "path": "evidence/offline-cam-phy-3.359.json",
+      "bytes": 23499,
+      "sha256": "fa578e0c4c8e3ed8447504a3c07129d3c6fadbd0f5c4e5492d74bc0c68f95458"
+    },
+    {
+      "path": "evidence/preservation-3.359.json",
+      "bytes": 3145,
+      "sha256": "eb2b777efde1e7e0f9937433a74be58448b5b2625c62d7235b2fc4939536318d"
+    },
+    {
+      "path": "evidence/status-3.359.json",
+      "bytes": 1989,
+      "sha256": "8f7e961887034d426a439d8ccb9abf581528e3780a5ffbfcf3cdf273906e1b44"
+    },
+    {
+      "path": "src/analysis/check_offline_cam_phy_3_359.mjs",
+      "bytes": 6776,
+      "sha256": "d89e253c6f622cf96972727c74959872811f0d64075c23c9920af98e83463408"
+    },
+    {
+      "path": "src/analysis/verify_preservation_3_359.mjs",
+      "bytes": 4046,
+      "sha256": "a5b2b8eed87e742d77f94b8e1f99096eada671c28227f23b62a6c940d2c9e35d"
+    }
+  ],
+  "preserved_full_checkpoints": 60,
+  "preserved_export_snapshots": 256,
+  "new_full_checkpoint": false,
+  "hardware_access": false,
+  "RF_transmitted": false,
+  "new_GitHub_upload": false
+}

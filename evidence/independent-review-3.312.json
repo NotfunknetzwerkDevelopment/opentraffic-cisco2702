@@ -1,0 +1,120 @@
+{
+  "work_milestone": "3.312",
+  "created_utc": "2026-11-26T07:05:30.098Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Neue verbundene Original-PPC-Cacheanalyse, signierte Guardkontrollen, explizite Count-ReRead-Injektionen, Erhaltung und finale Dokumente. Keine historische Gesamtfirmwareprüfung.",
+  "hardware_access": false,
+  "network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_ppc_cache_return_3_312.mjs": "4aa8cda808eab20ad3ccb232ea658fed369a71721f8b8934c09ff03f6dfae1a1",
+    "src/analysis/verify_preservation_3_312.mjs": "68310c5981456b8556728e675cee5c4293cffc17ad013c20341627464b14a88d",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/ppc32_isel_3_275.mjs": "1d039cb2ea0b0093ee2126ea1a88bba3f4f7f58b326231e981a746c584fd3b54",
+    "src/analysis/ppc32_scalar_msr_3_303.mjs": "f50e3019140f644fc843c66ae440c5cbac33183a9691dbcfed60fe03b45af660",
+    "AGENTS.md": "f0a9035df32c8edb257cb93f62ea03931c94bc040675ec046084907e393909be",
+    "README.md": "db773acb8e7ee2164ccb003be6d515fbd52c95a2730cdf54a3a411b11dc2395e",
+    "docs/STATUS.md": "04aa4cd5051aca4ef163d6bdb7729c2ccb124bdfb456416235e04f5c2d020715",
+    "docs/PROGRESS.md": "df53045793b06aad352010dabc9fc624e61df56fc3fffb4b6a58be0fa2166c90",
+    "docs/RX-CACHE-RETURN.md": "f42d427fd8cde5e3987bf9fc93fe33f10de24c5f03fcee62ddfa5a247976e0d0"
+  },
+  "reports": {
+    "evidence/PPC-cache-return-model-3.312.json": "50182f3e8a64ad721131a7857aa99cbaba3e38f9530eeef1aa5e04f7790b2912",
+    "evidence/preservation-3.312.json": "d302eee3f465a76c2ec5bcf65b8e274a7772c770766d10401a6d588a8da84f61",
+    "evidence/preservation-final-3.312.json": "0dcf7a2a0be2a129193844637be9d80289f8e283dcc0b6d48ea6e515735f2018",
+    "evidence/status-3.312.json": "35b8631d907205720379c1c09769f65bdb9f82e62415e526e2f74eef97120d29",
+    "evidence/model-corrections-3.312.json": "7ea8e6b68814817a96d30e4cd7f9af8e09e24bedccfd9dd524c70b8e510f923c",
+    "evidence/ppc-cache-return-initial-3.312.mjs.snapshot": "b7b47aad700b47d450031f997dfa74f4629319a1ce93f5cc74e368d0ccc7d676",
+    "evidence/model-failure-initial-3.312.json": "9aac3c2254f48e7dd120c9435647c2fe20fbd4f147a33bdf5e2f848a2ee5ea93"
+  },
+  "independent_read_only_repeat": {
+    "cache_returns": 112,
+    "other_boundaries": 40,
+    "signed_guards": 28,
+    "count_reload_controls": 3,
+    "assertions": 2503,
+    "original_model_steps": 19046,
+    "misaligned_model_accesses": 0
+  },
+  "independent_store_review": {
+    "pre_reload_report_c_nonstack_stores_checked": 2064,
+    "byte_stores": 56,
+    "halfword_stores": 336,
+    "word_stores": 1672,
+    "width_mismatches": 0,
+    "reference_array_count_stores": 336,
+    "all_three_store_sites_scalar_masked": true,
+    "scope": "Separater Audit der c-Vorfassung; finaler Runner bindet Breiten und Reihenfolge zusätzlich explizit. Keine zusätzlichen Hauptfälle."
+  },
+  "count_reload_review": {
+    "cases": 3,
+    "steps_each": 108,
+    "prospective_addresses": [
+      1628438532,
+      1628438536,
+      1628438528
+    ],
+    "outside_array_case": 1,
+    "all_stop_before_FILE": "61d2a8",
+    "array_or_count_publish_executed": false,
+    "phase_steps_counted_once": true,
+    "explicit_host_RAM_injection": true,
+    "concurrent_CPU_or_DMA_emulated": false
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "read_only_final_repeat": true,
+      "additional_final_checks": 254,
+      "scope": "Originalanker, echte Rücksprünge, Storefolge/Breiten, MSR/ABI und drei ReRead-Kontrollen."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "read_only_final_repeat": true,
+      "scope": "Exakte Arrays, vollständige Bytevergleiche, Fallbackargumente, synthetische FILE-Ziele und unveränderte Grenzen der Backing-/Cachelebensdauer."
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "scope": "API bleibt unverändert; Callback/äußeres Aufruferfragment präzise getrennt. Keine Livekopierfreigabe. Finale sprachliche Korrektur bestätigt."
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "read_only_model_repeat": false,
+      "scope": "Finale Source-/Berichts-/Dokumentprüfung: Software-Paketcache ohne CPU-Cache-/DMA-/RF-Ableitung, keine als3.312 ausgegebene neue ARM-Analyse."
+    }
+  ],
+  "independent_preservation": {
+    "base_3_300": 256,
+    "work_3_311_current_immutable": 12,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "preservation_timing": {
+    "initial_record": "evidence/PPC-cache-return-model-3.312.json",
+    "initial_export": "evidence/preservation-3.312.json",
+    "final_after_wording_only": "evidence/preservation-final-3.312.json",
+    "model_sources_and_results_unchanged": true,
+    "changed_current_document_hashes_only": true
+  },
+  "correction_evidence": "evidence/model-corrections-3.312.json",
+  "resolved_findings": [
+    "Falschen eigenen BLR-Anker61D548 durch61D444 ersetzen; Initialquelle/Fehler erhalten.",
+    "Für synthetische Callbackziele stop_FILE=null ausgeben, keine erfundenen Originaloffets.",
+    "Fallbackargumente, Storebreiten/Reihenfolge und feste Prüfzahlen explizit binden.",
+    "Äußeres Aufruferfragment von vollständiger RX-Funktion unterscheiden; LHZ/Dekrement/STH ohne allgemeine Atomizitätsbehauptung beschreiben."
+  ],
+  "open_concrete_findings": [],
+  "limits": [
+    "Originalinstruktionen laufen ausschließlich im eigenen sequenziellen RAM-Modell; keine neuen C-/nativen AP-Tests.",
+    "Einstieg8EE048 nimmt die Rückkehr des unbetretenen8EE044 an;8EE050 ist nur die BL-Folgeinstruktion.",
+    "Erfolgsvertrag setzt passende Count-/Capacity-/Array- und unveränderte Cachebedingungen voraus. Höchste Guardbits und Count-Injektionen sind keine gültigen Livezustände.",
+    "P+20/P+24 sind ungemappte Zahlen. Cacheablage begründet kein Haltefenster oder Backing-, CPU-Cache-/DMA-/RF-Beweis.",
+    "MSR ist skalar, Barrieren sequenzielle Beobachtungen; keine gegenseitige Ausschließung oder physische Interrupt-/Atomizitätsgarantie.",
+    "Vollständige RAM-Bytevergleiche und Nichtstack-Storewhitelist gelten für112 Rückläufe und40 Grenzfälle; drei Injektionen haben getrennte gezielte Ref-/Count-/Arrayprüfungen."
+  ]
+}

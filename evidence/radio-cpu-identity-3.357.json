@@ -1,0 +1,137 @@
+{
+  "schema": "notfunk.radio-cpu-identity.3.357",
+  "language": "de",
+  "kind": "Korrektur der CPU-Zuordnung aus bereits vorhandener kuratierter eigener nativer Evidenz; keine neue physische Messung",
+  "summary": "Der im nativen Kontextlauf3.171 gemeldete MIDR413FC090 identifiziert ARM Cortex-A9r3p0. Cortex-A5 war ein späteres Offline-Buildtarget, nicht die beobachtete Radio-CPU.",
+  "native_evidence": {
+    "path": "evidence/native-context-3.171.json",
+    "bytes": 10862,
+    "sha256": "edf3397e731053ee989f16b67030f7a7e58f43d4f4f443a77e60571435a79edc",
+    "capture_created_utc": "2026-11-23T14:59:34.514547+00:00",
+    "capture_reports_native_execution": true,
+    "measurement_not_independently_reobserved_by_this_review": true,
+    "MIDR_decimal": 1094697104,
+    "MIDR_hex": "413FC090",
+    "native_stage_index": 0,
+    "native_signature_hex": "4E465900",
+    "matching_row0_value": true,
+    "own_ARM_bytes": 1252,
+    "own_ARM_sha256": "aa10f62f151bfd503f1fcaf7334633daeb6ff21ace6994e5ac62360ec9821ed7",
+    "own_image": {
+      "path": "firmware/notfunk-radio-context-host-3.165.mzip",
+      "bytes": 8064,
+      "sha256": "aa4a8e92f2f770f53964fd0a409420f5227432ea5a15ec6f22c924d1c1df38da"
+    }
+  },
+  "read_provenance": {
+    "source": {
+      "path": "src/arm/notfunk_radio_context.S",
+      "bytes": 5598,
+      "sha256": "28423a886d96b7e5e4149a50c50e912ea8197ee1417e2bdee0d300a126d0f5c2"
+    },
+    "source_lines": [
+      24,
+      25,
+      26,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "instruction": "MRC p15,0,r1,c0,c0,0",
+    "stage": "Der erste veröffentlichte Wert stammt bei Stage0 aus dem MIDR-Read vor Publish. Der separate spätere Vergleich gegen413FC090 ist ein Guard und ersetzt den ersten Read nicht.",
+    "build": {
+      "path": "evidence/context-ARM-build-3.164.json",
+      "bytes": 11318,
+      "sha256": "ee500197b7e24b445a0378836f2eb0b9e096bc9b3bc26afbf6421399c7c1e995"
+    },
+    "build_stage0": "MIDR",
+    "source_pin_matches_build": true,
+    "ARM_pin_matches_native_evidence": true
+  },
+  "MIDR_decode": {
+    "implementer_hex": "41",
+    "implementer": "ARM",
+    "variant": 3,
+    "architecture_hex": "F",
+    "architecture_description": "CPUID-Schema; kein vollständiger Featuresatz allein aus diesem Nibble",
+    "primary_part_number_hex": "C09",
+    "core": "Cortex-A9",
+    "revision": 0,
+    "core_revision": "r3p0",
+    "limits": "MIDR benennt den CPU-Kern und dessen Revision, nicht allein die gesamte Marvell-/Cisco-Die-, Board- oder RF-Revision."
+  },
+  "primary_sources": [
+    {
+      "url": "https://documentation-service.arm.com/static/5f0370fccafe527e86f5bfb2#page=67",
+      "document": "ARM DDI0388G, Cortex-A9r3p0 TRM",
+      "location": "§4.3.1, Figure4-1/Table4-28; gedruckt4-18, PDF67",
+      "supports": "Implementer41=ARM; PartC09=Cortex-A9; Variant/Revision bilden r3p0. Zugriff über p15,c0,c0,0."
+    },
+    {
+      "url": "https://www.nxp.com/docs/en/fact-sheet/88W8864-FACT-SHEET.pdf",
+      "document": "285842FS REV0, ©2019",
+      "location": "Seite2, Key Features",
+      "supports": "Das Factsheet nennt integrierten Cortex-A9. Dies ist mit dem vorhandenen nativen MIDR konsistent; keine Generationsabweichung muss daraus postuliert werden.",
+      "RF_limits": "Genannt sind802.11ac und Rückwärtskompatibilität a/b/g/n sowie Kanalbreite bis80MHz. Kein expliziter10MHz-/802.11p-/5900MHz-Vertrag."
+    }
+  ],
+  "historical_profile_boundaries": {
+    "pins": [
+      {
+        "path": "docs/ARM-RX-STATUS-A32-3.342.md",
+        "bytes": 5540,
+        "sha256": "5eef0c68b6f10d23e94aaf2f4071d7bf4c43424d62526017d4ebbab119f58eb9"
+      },
+      {
+        "path": "docs/ARM-RX-STATUS-3.343.md",
+        "bytes": 8524,
+        "sha256": "16343256b48df47c96513c4b4fca090aea83e13ada794913437dd1c2308ac81f"
+      },
+      {
+        "path": "evidence/arm-rx-status-a32-final.3.342.json",
+        "bytes": 27134,
+        "sha256": "f2b1dee0d4db4e52028b32ce74fd9bb0ce3b14badcd642a970f5eeca69f78665"
+      },
+      {
+        "path": "evidence/arm-rx-status-unicorn-final.3.343.json",
+        "bytes": 176087,
+        "sha256": "36750fbd3dd3f7f13b920351662c787df7e8aa6ceb27337ab84ba423a126595c"
+      }
+    ],
+    "build_342": "Die damaligen Cortex-A5-Angaben in docs/ARM-RX-STATUS-A32-3.342.md:3,29,31 bezeichnen Compilerziel und ELF-Attribute des eigenen Offline-C-Builds. Sie identifizieren kein AP-Silizium.",
+    "emulation_343": "docs/ARM-RX-STATUS-3.343.md:18 benennt ausdrücklich Cortex-A7 als ausgewähltes Unicorn2.1.4-Softwaremodell. Weder A5 noch A9 wurden dadurch physisch oder mikroarchitektonisch validiert.",
+    "unchanged_history": "Gefrorene Quellen/Reports/Dokumente werden nicht rückwirkend geändert. Historische Build-/Emulationsaussagen behalten diesen zeitgebundenen Softwareumfang.",
+    "bootrom_mode": "Der numerische Uploadmodus0xA5 ist eine getrennte Firmware-/Protokollkennung und keine Cortex-A5-CPUbezeichnung."
+  },
+  "PCI_and_chip_revision": {
+    "bound_own_host_guard": {
+      "path": "src/host/notfunk_radio_context_host.c",
+      "lines": [
+        25,
+        33,
+        112
+      ],
+      "endpoint_vendor_hex": "11AB",
+      "endpoint_device_hex": "B150",
+      "kind": "Eigener historischer Hostpfad prüft diese Endpointkennung; keine neue PCI-Hardwareabfrage in diesem Review."
+    },
+    "not_inferred": "PartC09/Revisionr3p0 des CPU-Kerns wird nicht als Marvell-Die- oder Radio-Firmware-Revisionskennung verwendet. Die W8864-/Cisco-Zuordnung und deren PCI-/Boardrevisionskette bleiben gesonderte Belege."
+  },
+  "consequences": {
+    "use_for_core_specific_CP15_docs": "Für neue CPU-spezifische Register-/Cache-/MMU-/IRQ-Folgerungen Cortex-A9r3p0 und ARMv7-A-Architekturdefinitionen heranziehen, nicht allein den früheren A5-Buildtarget oder A5-TRM.",
+    "MMU_scope": "Die neue Original-MMU-Untersuchung ist weiterhin statisch/bedingt; die CPU-ID beweist weder den Livezustand des Original-IOS noch aktuelle Übersetzungs-/TLB-/Bus-/Cachesemantik. Cortex-A9TRM§6.1/6.2 bestätigt Unterstützung16MB-Supersections, ohne einen konkreten Live-Tablewalk zu beweisen.",
+    "automatic_execution_permission": false
+  },
+  "scope": {
+    "new_hardware": false,
+    "new_CPU_execution": false,
+    "new_MMIO": false,
+    "private_rawlogs_or_access_helpers_read": false,
+    "original_vendor_bytes_exported": false,
+    "old_files_modified": false,
+    "MMU_IRQ_cache_execution_authorized": false,
+    "RF_or_TXsafe_or_5900_10MHz_proven": false
+  }
+}

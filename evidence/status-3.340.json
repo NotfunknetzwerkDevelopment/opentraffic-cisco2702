@@ -1,0 +1,32 @@
+{
+  "work_milestone": "3.340",
+  "created_utc": "2026-12-02T16:21:55.776Z",
+  "project_completed": false,
+  "working_installable_receiver": false,
+  "actual_Cisco_RF_packets": 0,
+  "native_AP_execution": false,
+  "physical_AP_access": false,
+  "host_relay_synthetic_loopback": {
+    "PCAPNG_input_bytes": 18102060,
+    "frames": 133665,
+    "assertions": 135461,
+    "cases": 28
+  },
+  "passive_TX_suppression_proven": false,
+  "frequency_5900_MHz_proven": false,
+  "bandwidth_10_MHz_proven": false,
+  "live_RX_copy_lease_proven": false,
+  "native_Ethernet_initialization_proven": false,
+  "actual_OpenTraffic_delivery_proven": false,
+  "checkpoints": 60,
+  "export_snapshots": 256,
+  "current_report_source_bindings_checked": 48,
+  "GitHub_push": false,
+  "public_broker_contact": false,
+  "next_work": [
+    "External public CAM sample interoperability with strict profile boundaries",
+    "Original A300 writer ordering and known hardware-contract gap",
+    "Concrete native hardware requirements; no unapproved device access"
+  ],
+  "work_files_root": "project directory"
+}

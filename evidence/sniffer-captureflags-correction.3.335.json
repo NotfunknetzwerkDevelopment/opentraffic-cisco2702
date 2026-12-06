@@ -1,0 +1,6 @@
+{
+  "work_milestone": "3.335",
+  "initial_error": "Die eigene Statusoracle behandelte DecryptError und ShortPreamble zunaechst faelschlich als exklusiv.",
+  "correction": "Der Originalzweig9E9368 kehrt nach9E92A0 zurueck. Meta8==1 setzt08h; danach kann Meta0C Bit4 zusaetzlich40h setzen. Beide Bits sind kombinierbar.",
+  "hardware_access": false
+}

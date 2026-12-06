@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T15:53:50.286892+00:00",
+  "hardware_access": false,
+  "review_kind": "Eigene Quellen-/Artefaktprüfung;kein abgeschlossener unabhängiger Agentenreview für diesen neuen Stand",
+  "independent_review_completed": false,
+  "checked_sha256": {
+    "audit_rx_arm_completion_3_266.py": "05335cdb4246b38859978fe528cf287b511ced2a93a9d05f23c93fd80e40d9b0",
+    "firmware-draft-3.266/ARM-RX-publication-working-3.266.json": "37992da60e040792bdbcc73c1a5999b567d2b70604d4efb32d78d1ae44a9267b",
+    "audit_rx_wire_binding_3_268.py": "01bebb90db48a88326c8bdbb663f1f24a232b8d9a2764c900ff5c22f40efda16",
+    "firmware-draft-3.268/rx-wire-binding-audit-3.268.json": "096085b7bfb2e6d3b4ed1367d513840eeeb8106c0215fa26bb8173b96f69b041",
+    "firmware-draft-3.268/check_rx_parameter_binding_3_268.mjs": "7a06afe1497aabf9bef56bb847f82b9e43488f85ba81c7158b1b7d41ce534644",
+    "firmware-draft-3.268/rx-wire-binding-model-3.268.json": "5628c13a20934b9d20ffb6c293ed808a4673a27adc03d127899e68f4730b0e04",
+    "firmware-draft-3.269/native_layout_entry.c": "54dcd4ad0a4c2c6405bed6975d929ce25100a7432455f801e7026ff963e09d82",
+    "firmware-draft-3.269/notfunk_rx_layout.c": "23fd0bdbbeb0964f19fb50d328b1e90ad4c12668b95be4b6e51d6c087240d0e5",
+    "firmware-draft-3.269/test_rx_layout.c": "857bcf406cae9289d030177eb32a4ea9d650a70023e6b0b0308eec4ab556eddb",
+    "firmware-draft-3.269/notfunk_rx_layout.h": "b1185e2c1cfdf845311abf9362f98af64468e9adad5a07a7a8b971c77478af08",
+    "firmware-draft-3.247/notfunk_rx_snapshot.c": "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+    "firmware-draft-3.247/notfunk_rx_snapshot.h": "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03",
+    "build_rx_layout_3_270.py": "b6265614a39eaff2a83fb63a86b534a1be0424c71f7b52b058a2e4d5c9193f53",
+    "firmware-draft-3.270/rx-layout-build-3.270.json": "f472d7c9aef22b4dc750535199ef03c155236d22b2af5dd30d94f694a4ca7115",
+    "firmware-draft-3.270/check_rx_layout_3_270.mjs": "b7812f4123ba69280706c4b1a33e05a43bde9814e41e93be94e4ebf6ffc2d58d",
+    "firmware-draft-3.270/rx-layout-PPC-model-3.270.json": "05b9aa9d213ebeef05f4fe665c46e0971a2d3cfeb90323fadef69e907727b90f"
+  },
+  "confirmed": [
+    "Ausgaben erst nach vollständigen Header-/Profil-/Zähler-/Adress-/Geometrieprüfungen gesetzt;keine numerischen Adressdereferenzen.",
+    "Inputbytes explizit byteweise gelesen;Ausgabealiase abgewiesen;inklusive/exklusive Enden ohne32Bit-Überlauf umgerechnet.",
+    "Windows-C-Tests und PPC-Modell liefern dieselben2085CHECKs;kein neuesAP-Image und keine nativeAP-Ausführung.",
+    "Der Original-Storeblock belegt drei numerische Datenflussfälle;keine physische Speicherabbildung oder erfolgreiche Initialisierung gemessen."
+  ],
+  "native_PE_inspection": [
+    {
+      "file_name": "layout-test.exe",
+      "sha256": "0dd7cd9833d9b643755d9e4465d44c3e0ecf9c491f86a0b52ed62f631bb0a677",
+      "DLL_import_directory": [
+        0,
+        0
+      ]
+    },
+    {
+      "file_name": "layout-count.exe",
+      "sha256": "6ffdf7f6af762db468f1f8f52f0ad10d981376203ba4c34bada110ca5248cc19",
+      "DLL_import_directory": [
+        0,
+        0
+      ]
+    }
+  ],
+  "new_own_hardware_execution": false,
+  "new_DMA_or_RF_configuration": false,
+  "decoder_ignores_TX_fields": true,
+  "decoded_status_is_not_execution_proof": true,
+  "limitations": [
+    "Originalcommand3 ist nicht als sichere Empfangsinitialisierung freigegeben;der neue Code sendet ihn nicht.",
+    "Kein Live-Pufferbesitz,keine Cache-/DMA-Kohärenzgarantie und keine echten RF-Daten aus dem neuen Decoder.",
+    "Der gespeicherte unabhängige Review3.261 betrifft den vorherigen Stand3.265 und wird nicht als neuer Review ausgegeben."
+  ]
+}

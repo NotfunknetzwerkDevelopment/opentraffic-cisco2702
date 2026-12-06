@@ -1,0 +1,45 @@
+{
+  "work_milestone": "3.325",
+  "created_utc": "2026-11-26T16:19:05.468Z",
+  "original_ARM_sha256": "961bf05fc0e599bcd61022fd598ed7121b40b7c3fa363fa094b720346e759a89",
+  "static_range_hash_assertions": 4,
+  "ranges": [
+    {
+      "name": "dwell_LBE_label",
+      "start": 3506603528,
+      "end_exclusive": 3506603582,
+      "sha256": "4fdd42140186fadca408358b10f988b0a7890d416a7f789a67ddfd40ff295e66",
+      "contains_kHz_text": true
+    },
+    {
+      "name": "dwell_RBE_label",
+      "start": 3506603584,
+      "end_exclusive": 3506603638,
+      "sha256": "903476bbbdeae94bf0e4da4d3b3abab3aa84c8cc37e87929fb26c422cf054bb2",
+      "contains_kHz_text": true
+    },
+    {
+      "name": "dwell_LBE_code",
+      "start": 3540269272,
+      "end_exclusive": 3540269372,
+      "sha256": "af4d44a1306031162b8a57b36fabfee3e78d873b38c07fb6bcd5f56c5dd3806a"
+    },
+    {
+      "name": "dwell_RBE_code",
+      "start": 3540269396,
+      "end_exclusive": 3540269496,
+      "sha256": "ab700ce8ff2112d5aa58a3ce0fcb1180e53b7a74c7a717e2c9ff8781c5297eb9"
+    }
+  ],
+  "hardware_access": false,
+  "source_text_not_execution": true,
+  "original_callees_executed": false,
+  "reported_by": "/root/marvell_rf",
+  "range_hashes_rechecked_by": "/root",
+  "observations_de": "Originale Dwell-Ausgaben enthalten kHz-Bezeichnungen. Der statisch untersuchte Demandpfad und das Radio-Tune-Objekt sind bislang nicht als dasselbe Datenobjekt belegt. Unbekannte Callees bleiben Grenzen.",
+  "limits_de": [
+    "Keine Uebertragung der kHz-Bezeichnung auf TuneLBE/TuneRBE/TuneStep oder den Rohwert5900000.",
+    "Kein Nachweis einer physisch eingestellten Frequenz, RF-Wirkung,10MHz oder Sampletakt.",
+    "Online-Primärsuche ergab keinen passenden belegbaren Einheitenanschluss; das ist kein globaler Abwesenheitsbeweis."
+  ]
+}

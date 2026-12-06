@@ -1,0 +1,91 @@
+{
+  "schema": "notfunk.status.3.358",
+  "language": "de",
+  "created_utc": "2026-12-04T14:00:56.361Z",
+  "project_complete": false,
+  "installable_passive_ITS_G5_firmware": false,
+  "native_CPU_diagnostic": {
+    "image": "firmware/notfunk-bootrom-core-diag-3.358.mzip",
+    "bytes": 9344,
+    "sha256": "486d801afce41f68495b1f019ba108344c0e2e119cb5cdf89c295557e2fe5eae",
+    "actual_AP_execution": true,
+    "actual_synthetic_C_checks": 230,
+    "real_default_adapter_return": -1810,
+    "actual_frame_bytes": 51,
+    "actual_bootmonitor_return": true,
+    "first_native_automation_phase_still_failed": true,
+    "separate_original_recovery": true,
+    "exact_post_config_bytes": 22165,
+    "post_distinct_snapshot_bytes_read": 448,
+    "post_whole_file_MD5_proof": true,
+    "post_configuration_content_equal_except_header_and_five_equivalent_credential_encodings": true,
+    "original_debug_flags_equal_across_reset": true,
+    "all_six_BOOT_original": true,
+    "original_MX_XX_and_own_image_MD5": true,
+    "both_original_radio_interfaces_up_up": true,
+    "CLI_gate_off": true,
+    "terminal24_80": true,
+    "user_EXEC": true,
+    "COM15_closed": true,
+    "evidence": "evidence/native-bootrom-diag-3.358.json"
+  },
+  "software_validation": {
+    "whole_boot_model_C_checks_once": 230,
+    "whole_boot_model_cases": 9,
+    "whole_boot_model_assertions": 81,
+    "whole_boot_model_steps": 10250396,
+    "whole_boot_unaligned_model_accesses": 0,
+    "independent_compile_only_ELF_payload_MZIP_byte_equal": true,
+    "independent_mini_calls": 3,
+    "independent_mini_steps": 1027,
+    "independent_mini_selftest_entries": 0,
+    "old_241_suite_repeated": false,
+    "evidence": "evidence/bootrom-diag-tests-3.358.json"
+  },
+  "RX_metadata_before_native_reset": {
+    "first_bounded_stop_phase_failed": true,
+    "first_read_calls": 18,
+    "first_source_bytes": 72,
+    "separate_metadata_phase_pass": true,
+    "separate_phase_queries": 49,
+    "separate_read_calls": 27,
+    "separate_source_bytes": 108,
+    "done_ring_cells": 256,
+    "observed_cursor_index": 108,
+    "packet_progress_proven": false,
+    "IOmem_or_ring_cell_token_packet_read": false,
+    "post_reset_pointers_need_fresh_binding": true,
+    "evidence": "evidence/ios-rx-done-metadata-3.358.json"
+  },
+  "radio_and_pipeline_goals": {
+    "full_88W8864_control": false,
+    "active_IOS_TLB_MAS7_RAM_bus_mapping_bound": false,
+    "filled_MPDU_span_and_P48_plus8_bound": false,
+    "cache_DMA_buffer_lifetime_bound": false,
+    "full_RX_preserving_TX_suppression": false,
+    "suitable_HF_test_setup_confirmed": false,
+    "actual_5900_MHz_10_MHz_RX": false,
+    "real_ITS_G5_packets": 0,
+    "actual_AP_to_OpenTraffic_delivery": false
+  },
+  "next_work": [
+    "Aktiven IOS-TLB-/Cachekontext über belegte reine Originalanzeige binden, falls vorhanden.",
+    "Kein IOMEM-/Tokenzugriff aus Startupwerten oder Regionsnamen ableiten.",
+    "Geräteproduzierte gefüllte MPDU-Spannen, Completion und RX-Besitz-/DMAvertrag schließen.",
+    "Vollständige RX-erhaltende Sendeunterdrückung und geeignete HF-Bedingungen vor experimentellen Funkparametern nachweisen."
+  ],
+  "authorization": {
+    "AP_console_restart_transfer_approved": true,
+    "reviewed_existing_private_draft_PR_upload_approved": true,
+    "no_merge_force_or_visibility_change": true
+  },
+  "preservation": {
+    "previous_manifest_sha256": "7c57204f6a11d86d8d7b870ae11df234de8049b519c5fde51ff609f1450a8c2a",
+    "current_immutable_previous_files": 21,
+    "historical_document_versions": 4,
+    "checkpoints": 60,
+    "exports": 256,
+    "policy_files_unchanged": true
+  },
+  "further_RF_work_released": false
+}

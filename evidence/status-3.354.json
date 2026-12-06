@@ -1,0 +1,52 @@
+{
+  "work_milestone": "3.354",
+  "created_utc": "2026-12-03T13:04:55.833Z",
+  "project_completed": false,
+  "working_receiver": false,
+  "firmware_image_current": "3.353 unchanged",
+  "new_host_only_components": [
+    "ConsoleState354",
+    "Diag353Stream",
+    "evaluateDiag353"
+  ],
+  "public_test_commands": [
+    "node src/analysis/test_console_state_3_354.mjs",
+    "node src/analysis/test_diag_frame_3_354.mjs"
+  ],
+  "author_assertions": {
+    "console": 846,
+    "frame": 922
+  },
+  "independent_assertions": {
+    "console": 25182,
+    "frame": 2598
+  },
+  "new_hardware_sessions": 2,
+  "new_IOS_queries_completed": 0,
+  "all_serial_ports_closed": true,
+  "serial_control_bytes_without_CR": [
+    17,
+    3,
+    18
+  ],
+  "current_backup_or_original_state_freshly_verified": false,
+  "firmware_transfer": false,
+  "AP_restart": false,
+  "new_native_DIAG_execution": false,
+  "full_receive_preserving_TX_suppression_proven": false,
+  "physical_5900MHz_10MHz_proven": false,
+  "actual_Cisco_ITS_G5_packets_proven": 0,
+  "actual_OpenTraffic_delivery_proven": false,
+  "manual_console_observation_requested": true,
+  "all_AP_hardware_changes_authorized": true,
+  "reviewed_private_GitHub_upload_authorized": true,
+  "preserved_checkpoints": 60,
+  "preserved_exports": 256,
+  "remaining": [
+    "Manual usable-console observation and closed terminal",
+    "Fresh device/original backup/BOOT/image identity and bounded nativeDIAG/recovery procedure",
+    "Actual complete MPDU provider with stable ownership and cache/DMA",
+    "Receive-preserving full TXsuppression and suitable HF setup before5900MHz10MHz tuning",
+    "Real ITS-G5 reception and actual delivery to verified running OpenTraffic instance"
+  ]
+}

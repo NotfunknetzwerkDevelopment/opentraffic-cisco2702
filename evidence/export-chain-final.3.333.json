@@ -1,0 +1,1046 @@
+{
+  "ok": true,
+  "work_milestone": "3.333",
+  "component": "Actual C OTSH-to-Snapshot-to-PCAPNG composition",
+  "created_utc": "2026-12-02T04:45:19.886Z",
+  "source_sha256": {
+    "src/analysis/check_export_chain_3_333.mjs": "040f5ef9629c5a5307ad2324268656f6eab5ea4ea42fe338ed2cb7d4df837c4f",
+    "src/analysis/snapshot_record_3_311.mjs": "e603e18d4e9dd607f6a83ccd5f5ecf9e91a59a69bce5f6b53eea9cdb110dede1",
+    "src/analysis/offline_ppc_calls_3_308.mjs": "c68737d07ff20aba29095ecd924b31c8a63e9fc5950e1ce9eb74071e90d728a4",
+    "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/export/notfunk_otsh_export.c": "f1a30f6e88b4b8970447370f6127189a365957cf7a4e459774e2f91bed03c313",
+    "src/export/notfunk_otsh_export.h": "212b760dd3c30e0a15428b45c8f85fb5b5d41a2bd82ecf5fbf5b05a2140b794c",
+    "src/export/notfunk_pcapng.c": "28b9fda4616ee5ab8da5d5420bb1ba32e9e2598ac601b1d3fd65e614821c18f6",
+    "src/export/notfunk_pcapng.h": "792b695a75c0b2755e9478b8bc8321bc56c5427a6b527effe0a875371ae2235e",
+    "src/rx/notfunk_rx_snapshot.c": "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+    "src/rx/notfunk_rx_snapshot.h": "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03"
+  },
+  "binding_sha256": {
+    "evidence/otsh-export-final.3.333.json": "b8e08a28bc56b9992f74113f94f84f502f62f4f5ab0679c2ce5c68811efaa470",
+    "evidence/pcapng-build.3.333.json": "99d43b0e8c5733d0adbbe825fae67118fb7f00ae304c32b30208de5a0a44b4f5",
+    "evidence/offline-tests-3.302.json": "d93b49c98a0cb10f71cf0f14ddc024f4192cde2d07e67f3528f304e01f15a960"
+  },
+  "ELFs": [
+    {
+      "name": "OTSH",
+      "bytes": 78656,
+      "sha256": "afc68ed91da1b627bf73f44796fdc7ac0f2a0f4b5f60e915921c9e023feaa377"
+    },
+    {
+      "name": "snapshot",
+      "bytes": 73804,
+      "sha256": "a2299a567e153d41b9cf6cdbe9020585639810a157351fb0cd41b31c950d0649"
+    },
+    {
+      "name": "PCAPNG",
+      "bytes": 74512,
+      "sha256": "163343e293098776221e1c0ffb63bc579044c986d78111320d77a4ab0a959933"
+    }
+  ],
+  "positives": [
+    {
+      "name": "secured-GN-without-FCS",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": false,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 2,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 92,
+      "fixture_MPDU_sha256": "9b58ba969c66696dc81f9da6bfed91ded7d2f1498d060fdaf899483e91338093",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 906
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": 0,
+          "steps": 847
+        },
+        {
+          "symbol": "nf_pcapng_begin",
+          "result": 0,
+          "steps": 167
+        },
+        {
+          "symbol": "nf_pcapng_packet",
+          "result": 0,
+          "steps": 451
+        }
+      ],
+      "complete_copy": true,
+      "pcapng_packet_called": true,
+      "actual_OTSH_sha256": "0019e95c34df085da2fa271ec1ac6659f1415ae4a2d20a242599beb28acbc6ec",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 2,
+        "PCAPNG": 1
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": 0,
+      "copied": 92,
+      "copy_capacity": 101,
+      "actual_copied_sha256": "9b58ba969c66696dc81f9da6bfed91ded7d2f1498d060fdaf899483e91338093",
+      "pcapng_status": 0,
+      "actual_PCAPNG_bytes": 168,
+      "actual_PCAPNG_sha256": "c680c31a13628049d2e64d94a9b000afa31d320d5c18bf9eef58cdb7bf03c7c6",
+      "PCAPNG_payload_sha256": "9b58ba969c66696dc81f9da6bfed91ded7d2f1498d060fdaf899483e91338093",
+      "GN_or_FCS_decoder_called": false,
+      "artifact": "evidence/export-chain-final-secured-GN-without-FCS.3.333.pcapng",
+      "stop": "exported",
+      "reason": "actual_full_MAC_bytes_exported_without_GN_filter"
+    },
+    {
+      "name": "secured-GN-with-FCS",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 918
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": 0,
+          "steps": 875
+        },
+        {
+          "symbol": "nf_pcapng_begin",
+          "result": 0,
+          "steps": 167
+        },
+        {
+          "symbol": "nf_pcapng_packet",
+          "result": 0,
+          "steps": 463
+        }
+      ],
+      "complete_copy": true,
+      "pcapng_packet_called": true,
+      "actual_OTSH_sha256": "49657862a4d242ed819d74edbe14a8fc8e68d97a821ec7cb720eceeeec321435",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": 0,
+      "copied": 96,
+      "copy_capacity": 105,
+      "actual_copied_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "pcapng_status": 0,
+      "actual_PCAPNG_bytes": 172,
+      "actual_PCAPNG_sha256": "2a31e4c66a45ab0f4075904b4dd271548a07e0f2537b00113352d21761198cc4",
+      "PCAPNG_payload_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "GN_or_FCS_decoder_called": false,
+      "artifact": "evidence/export-chain-final-secured-GN-with-FCS.3.333.pcapng",
+      "stop": "exported",
+      "reason": "actual_full_MAC_bytes_exported_without_GN_filter"
+    },
+    {
+      "name": "management-without-FCS",
+      "fixture_kind": "management",
+      "fixture_with_FCS": false,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 2,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 45,
+      "fixture_MPDU_sha256": "d798391c74b18c3a6341809b14fce05fe30f64416bd4b423183885540c9b5806",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 765
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": 0,
+          "steps": 518
+        },
+        {
+          "symbol": "nf_pcapng_begin",
+          "result": 0,
+          "steps": 167
+        },
+        {
+          "symbol": "nf_pcapng_packet",
+          "result": 0,
+          "steps": 321
+        }
+      ],
+      "complete_copy": true,
+      "pcapng_packet_called": true,
+      "actual_OTSH_sha256": "0d2a17cef80226efd67f9ff3b0a43534833ae34ab5919fceecc54d8e640d541f",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 2,
+        "PCAPNG": 1
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": 0,
+      "copied": 45,
+      "copy_capacity": 54,
+      "actual_copied_sha256": "d798391c74b18c3a6341809b14fce05fe30f64416bd4b423183885540c9b5806",
+      "pcapng_status": 0,
+      "actual_PCAPNG_bytes": 124,
+      "actual_PCAPNG_sha256": "3ddfb7618d00130ca05e95f3e11c7b99fd96f35d0912cabdcaa33b6b3dff6155",
+      "PCAPNG_payload_sha256": "d798391c74b18c3a6341809b14fce05fe30f64416bd4b423183885540c9b5806",
+      "GN_or_FCS_decoder_called": false,
+      "artifact": "evidence/export-chain-final-management-without-FCS.3.333.pcapng",
+      "stop": "exported",
+      "reason": "actual_full_MAC_bytes_exported_without_GN_filter"
+    },
+    {
+      "name": "management-with-FCS",
+      "fixture_kind": "management",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 49,
+      "fixture_MPDU_sha256": "bf38f5f7c19dc1c318ae3d8eca122c7676e5a964dd6b5ffbb68eb10431da0ecc",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 777
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": 0,
+          "steps": 546
+        },
+        {
+          "symbol": "nf_pcapng_begin",
+          "result": 0,
+          "steps": 167
+        },
+        {
+          "symbol": "nf_pcapng_packet",
+          "result": 0,
+          "steps": 333
+        }
+      ],
+      "complete_copy": true,
+      "pcapng_packet_called": true,
+      "actual_OTSH_sha256": "6524f73c09bb9a2dcfc9e92c2cd7c96ed0697f356d7d2623bb1a669b508abcc4",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": 0,
+      "copied": 49,
+      "copy_capacity": 58,
+      "actual_copied_sha256": "bf38f5f7c19dc1c318ae3d8eca122c7676e5a964dd6b5ffbb68eb10431da0ecc",
+      "pcapng_status": 0,
+      "actual_PCAPNG_bytes": 128,
+      "actual_PCAPNG_sha256": "ecf261182210766245e939d2046ee439bc727f31e6dff51c6439b1b3837c0a62",
+      "PCAPNG_payload_sha256": "bf38f5f7c19dc1c318ae3d8eca122c7676e5a964dd6b5ffbb68eb10431da0ecc",
+      "GN_or_FCS_decoder_called": false,
+      "artifact": "evidence/export-chain-final-management-with-FCS.3.333.pcapng",
+      "stop": "exported",
+      "reason": "actual_full_MAC_bytes_exported_without_GN_filter"
+    },
+    {
+      "name": "opaque-MAC-without-FCS",
+      "fixture_kind": "opaque-MAC",
+      "fixture_with_FCS": false,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 2,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 37,
+      "fixture_MPDU_sha256": "fd4596486a1bce0c74de54e76bdb725fa903b42c6a53c4b2c37a7d90595b2de4",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 741
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": 0,
+          "steps": 462
+        },
+        {
+          "symbol": "nf_pcapng_begin",
+          "result": 0,
+          "steps": 167
+        },
+        {
+          "symbol": "nf_pcapng_packet",
+          "result": 0,
+          "steps": 297
+        }
+      ],
+      "complete_copy": true,
+      "pcapng_packet_called": true,
+      "actual_OTSH_sha256": "28baadc35da607d3cffbab7a29b5b66fe5a84d910213019e49ab3415b5aa3d0b",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 2,
+        "PCAPNG": 1
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": 0,
+      "copied": 37,
+      "copy_capacity": 46,
+      "actual_copied_sha256": "fd4596486a1bce0c74de54e76bdb725fa903b42c6a53c4b2c37a7d90595b2de4",
+      "pcapng_status": 0,
+      "actual_PCAPNG_bytes": 116,
+      "actual_PCAPNG_sha256": "c6900e6dbf96fa084a78ff7b8ed1f2d39dac6de8d587743034763e85f6f08ea7",
+      "PCAPNG_payload_sha256": "fd4596486a1bce0c74de54e76bdb725fa903b42c6a53c4b2c37a7d90595b2de4",
+      "GN_or_FCS_decoder_called": false,
+      "artifact": "evidence/export-chain-final-opaque-MAC-without-FCS.3.333.pcapng",
+      "stop": "exported",
+      "reason": "actual_full_MAC_bytes_exported_without_GN_filter"
+    },
+    {
+      "name": "opaque-MAC-with-FCS",
+      "fixture_kind": "opaque-MAC",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 41,
+      "fixture_MPDU_sha256": "73622672fc9ce22fdfe4f635de13aa8ac419c4d384f2b5aafa12254c8fe0bd6e",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 753
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": 0,
+          "steps": 490
+        },
+        {
+          "symbol": "nf_pcapng_begin",
+          "result": 0,
+          "steps": 167
+        },
+        {
+          "symbol": "nf_pcapng_packet",
+          "result": 0,
+          "steps": 309
+        }
+      ],
+      "complete_copy": true,
+      "pcapng_packet_called": true,
+      "actual_OTSH_sha256": "56d7993d605848721fc533579d16aa671630ec708121ad0fed3ce2736802cb54",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": 0,
+      "copied": 41,
+      "copy_capacity": 50,
+      "actual_copied_sha256": "73622672fc9ce22fdfe4f635de13aa8ac419c4d384f2b5aafa12254c8fe0bd6e",
+      "pcapng_status": 0,
+      "actual_PCAPNG_bytes": 120,
+      "actual_PCAPNG_sha256": "063333240ad6ca2df38b49e9984fe74d24b0437ef9017b344f44a193e85fcb61",
+      "PCAPNG_payload_sha256": "73622672fc9ce22fdfe4f635de13aa8ac419c4d384f2b5aafa12254c8fe0bd6e",
+      "GN_or_FCS_decoder_called": false,
+      "artifact": "evidence/export-chain-final-opaque-MAC-with-FCS.3.333.pcapng",
+      "stop": "exported",
+      "reason": "actual_full_MAC_bytes_exported_without_GN_filter"
+    },
+    {
+      "name": "opaque-corrupt-FCS-preserved",
+      "fixture_kind": "opaque-MAC",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": true,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 41,
+      "fixture_MPDU_sha256": "8fe0b92480b5b0059daaf6d55bd3b549a75896b0a63b68e42b618431e7b245dd",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 753
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": 0,
+          "steps": 490
+        },
+        {
+          "symbol": "nf_pcapng_begin",
+          "result": 0,
+          "steps": 167
+        },
+        {
+          "symbol": "nf_pcapng_packet",
+          "result": 0,
+          "steps": 309
+        }
+      ],
+      "complete_copy": true,
+      "pcapng_packet_called": true,
+      "actual_OTSH_sha256": "7f9b1b4d4df7812fedbce239a559821c1e8e841e28e1d6fd6c60575aca95a276",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": 0,
+      "copied": 41,
+      "copy_capacity": 50,
+      "actual_copied_sha256": "8fe0b92480b5b0059daaf6d55bd3b549a75896b0a63b68e42b618431e7b245dd",
+      "pcapng_status": 0,
+      "actual_PCAPNG_bytes": 120,
+      "actual_PCAPNG_sha256": "8e5c3397360e29f220887da25e4d6dff3abbd793bce908bf884396827b4a71cd",
+      "PCAPNG_payload_sha256": "8fe0b92480b5b0059daaf6d55bd3b549a75896b0a63b68e42b618431e7b245dd",
+      "GN_or_FCS_decoder_called": false,
+      "artifact": "evidence/export-chain-final-opaque-corrupt-FCS-preserved.3.333.pcapng",
+      "stop": "exported",
+      "reason": "actual_full_MAC_bytes_exported_without_GN_filter"
+    }
+  ],
+  "negatives": [
+    {
+      "name": "encoder-short-capacity",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": -506,
+          "steps": 137
+        }
+      ],
+      "complete_copy": false,
+      "pcapng_packet_called": false,
+      "encoder_status": -506,
+      "stop": "OTSH-encode",
+      "reason": "C_encoder_rejected"
+    },
+    {
+      "name": "missing-MPDU-declaration",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 0,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": -502,
+          "steps": 78
+        }
+      ],
+      "complete_copy": false,
+      "pcapng_packet_called": false,
+      "encoder_status": -502,
+      "stop": "OTSH-encode",
+      "reason": "C_encoder_rejected"
+    },
+    {
+      "name": "unsupported-payload-declaration",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 2,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": -502,
+          "steps": 78
+        }
+      ],
+      "complete_copy": false,
+      "pcapng_packet_called": false,
+      "encoder_status": -502,
+      "stop": "OTSH-encode",
+      "reason": "C_encoder_rejected"
+    },
+    {
+      "name": "missing-FCS-declaration",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 0,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": -503,
+          "steps": 83
+        }
+      ],
+      "complete_copy": false,
+      "pcapng_packet_called": false,
+      "encoder_status": -503,
+      "stop": "OTSH-encode",
+      "reason": "C_encoder_rejected"
+    },
+    {
+      "name": "unsupported-FCS-declaration",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 3,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": -503,
+          "steps": 83
+        }
+      ],
+      "complete_copy": false,
+      "pcapng_packet_called": false,
+      "encoder_status": -503,
+      "stop": "OTSH-encode",
+      "reason": "C_encoder_rejected"
+    },
+    {
+      "name": "unstable-slot",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 918
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": -3,
+          "steps": 69
+        }
+      ],
+      "complete_copy": false,
+      "pcapng_packet_called": false,
+      "actual_OTSH_sha256": "2f069449969b0f3c7cafb62c20362670a118bc1057f21c5e34d9fa1062748337",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": -3,
+      "stop": "snapshot-parse",
+      "reason": "C_parse_not_OK"
+    },
+    {
+      "name": "empty-slot",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 918
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 1,
+          "steps": 72
+        }
+      ],
+      "complete_copy": false,
+      "pcapng_packet_called": false,
+      "actual_OTSH_sha256": "61dcdc3606359560d915242e4b1d2ca1796d64333be8a02dc73b93deb18d464d",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": 1,
+      "stop": "snapshot-parse",
+      "reason": "C_parse_not_OK"
+    },
+    {
+      "name": "special-marker",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 918
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": -7,
+          "steps": 120
+        }
+      ],
+      "complete_copy": false,
+      "pcapng_packet_called": false,
+      "actual_OTSH_sha256": "937cf394dddd7074655a8a1d4a45eea5864e068258fa70806ef0c854bf7e2c39",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": -7,
+      "stop": "snapshot-parse",
+      "reason": "C_parse_not_OK"
+    },
+    {
+      "name": "truncated-snapshot",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 894
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": -5,
+          "steps": 129
+        }
+      ],
+      "complete_copy": false,
+      "pcapng_packet_called": false,
+      "actual_OTSH_sha256": "2d51ed911d320e8add1bdaa2e5dffbec523ec06519bb336d1a7cb34ad46e35d9",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": -5,
+      "stop": "snapshot-parse",
+      "reason": "C_parse_not_OK"
+    },
+    {
+      "name": "copy-zero-capacity",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 918
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": 0,
+          "steps": 141
+        }
+      ],
+      "complete_copy": false,
+      "pcapng_packet_called": false,
+      "actual_OTSH_sha256": "49657862a4d242ed819d74edbe14a8fc8e68d97a821ec7cb720eceeeec321435",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": 0,
+      "copied": 0,
+      "copy_capacity": 0,
+      "stop": "full-copy",
+      "reason": "successful_prefix_is_incomplete"
+    },
+    {
+      "name": "copy-successful-prefix",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 918
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": 0,
+          "steps": 868
+        }
+      ],
+      "complete_copy": false,
+      "pcapng_packet_called": false,
+      "actual_OTSH_sha256": "49657862a4d242ed819d74edbe14a8fc8e68d97a821ec7cb720eceeeec321435",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": 0,
+      "copied": 95,
+      "copy_capacity": 95,
+      "stop": "full-copy",
+      "reason": "successful_prefix_is_incomplete"
+    },
+    {
+      "name": "copy-alias-old-full-count",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 918
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": -8,
+          "steps": 152
+        }
+      ],
+      "complete_copy": false,
+      "pcapng_packet_called": false,
+      "actual_OTSH_sha256": "49657862a4d242ed819d74edbe14a8fc8e68d97a821ec7cb720eceeeec321435",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": -8,
+      "copied": 96,
+      "copy_capacity": 105,
+      "stop": "snapshot-copy",
+      "reason": "C_copy_not_OK"
+    },
+    {
+      "name": "PCAPNG-short-capacity",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 918
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": 0,
+          "steps": 875
+        },
+        {
+          "symbol": "nf_pcapng_begin",
+          "result": 0,
+          "steps": 167
+        },
+        {
+          "symbol": "nf_pcapng_packet",
+          "result": -604,
+          "steps": 143
+        }
+      ],
+      "complete_copy": true,
+      "pcapng_packet_called": true,
+      "actual_OTSH_sha256": "49657862a4d242ed819d74edbe14a8fc8e68d97a821ec7cb720eceeeec321435",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": 0,
+      "copied": 96,
+      "copy_capacity": 105,
+      "actual_copied_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "pcapng_status": -604,
+      "stop": "PCAPNG-packet",
+      "reason": "C_serializer_rejected"
+    },
+    {
+      "name": "PCAPNG-tail-alias",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 918
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": 0,
+          "steps": 875
+        },
+        {
+          "symbol": "nf_pcapng_begin",
+          "result": 0,
+          "steps": 167
+        },
+        {
+          "symbol": "nf_pcapng_packet",
+          "result": -603,
+          "steps": 100
+        }
+      ],
+      "complete_copy": true,
+      "pcapng_packet_called": true,
+      "actual_OTSH_sha256": "49657862a4d242ed819d74edbe14a8fc8e68d97a821ec7cb720eceeeec321435",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": 0,
+      "copied": 96,
+      "copy_capacity": 105,
+      "actual_copied_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "pcapng_status": -603,
+      "stop": "PCAPNG-packet",
+      "reason": "C_serializer_rejected"
+    },
+    {
+      "name": "PCAPNG-snaplen-too-small",
+      "fixture_kind": "secured-GN",
+      "fixture_with_FCS": true,
+      "fixture_corrupt_FCS": false,
+      "declared_OTSH_format": 1,
+      "payload_kind": 1,
+      "source_kind": "unverified",
+      "source_kind_verified": false,
+      "fixture_MPDU_bytes": 96,
+      "fixture_MPDU_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "calls": [
+        {
+          "symbol": "nf_otsh_export_encode",
+          "result": 0,
+          "steps": 918
+        },
+        {
+          "symbol": "nf_rx_snapshot_parse",
+          "result": 0,
+          "steps": 197
+        },
+        {
+          "symbol": "nf_rx_snapshot_copy_prefix",
+          "result": 0,
+          "steps": 875
+        },
+        {
+          "symbol": "nf_pcapng_begin",
+          "result": 0,
+          "steps": 167
+        },
+        {
+          "symbol": "nf_pcapng_packet",
+          "result": -605,
+          "steps": 135
+        }
+      ],
+      "complete_copy": true,
+      "pcapng_packet_called": true,
+      "actual_OTSH_sha256": "49657862a4d242ed819d74edbe14a8fc8e68d97a821ec7cb720eceeeec321435",
+      "reader": "unchanged parseRecord",
+      "explicit_FCS_translation": {
+        "OTSH": 1,
+        "PCAPNG": 2
+      },
+      "snapshot_parse_status": 0,
+      "copy_status": 0,
+      "copied": 96,
+      "copy_capacity": 105,
+      "actual_copied_sha256": "4cbe64342dec20a889b8354422f3ff110b3a7f5dc245e30069eb5fde41e31dd5",
+      "pcapng_status": -605,
+      "stop": "PCAPNG-packet",
+      "reason": "C_serializer_rejected"
+    }
+  ],
+  "assertions": 264,
+  "C_model_calls": 72,
+  "PPC_instruction_steps": 30724,
+  "explicit_FCS_translation": {
+    "OTSH_1_present_to_PCAPNG": 2,
+    "OTSH_2_absent_to_PCAPNG": 1
+  },
+  "old_C_or_ELF_modified": false,
+  "old_C_selftests_reexecuted": false,
+  "actual_C_destination_bytes_consumed": true,
+  "GN_success_required": false,
+  "FCS_validity_required": false,
+  "timestamps_invented": false,
+  "source_kind_verified": false,
+  "hardware_access": false,
+  "network_access": false,
+  "broker_connection": false,
+  "new_AP_image": false,
+  "Cisco_payload_identity_proven": false,
+  "live_ownership_proven": false,
+  "RF_reception_proven": false,
+  "limits": [
+    "Explizite synthetische MPDU/FCS-Deklarationen; Transportlayout allein beweist keine Cisco-MPDU-Identitaet.",
+    "Getrennte ELF-Modellraeume mit expliziten unveraenderlichen Bytekopien dazwischen; kein IOS-/DMA-Transport.",
+    "Kein GN/CAM/Sicherheits/FCS-Validierungsfilter; PCAPNG exportiert die vollstaendig kopierten MAC-Bytes inklusive deklarierter FCS.",
+    "Parserfolg und passende Tokens belegen keine echte Live-Lease oder RF-/Zeitherkunft."
+  ]
+}

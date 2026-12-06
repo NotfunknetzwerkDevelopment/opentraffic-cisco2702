@@ -1,0 +1,86 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-24T15:48:36.934Z",
+  "hardware_access": false,
+  "PPC_model_runs": 1,
+  "C_checks": 2085,
+  "native_Windows_C_checks": 2085,
+  "native_and_model_check_counts_equal": true,
+  "result": 0,
+  "instruction_steps": 120098,
+  "own_stack_bytes": 256,
+  "misaligned_accesses": 0,
+  "opcode_counts": {
+    "10": 8117,
+    "11": 273,
+    "14": 11168,
+    "15": 26,
+    "16": 23345,
+    "18": 3351,
+    "20": 570,
+    "21": 282,
+    "24": 2310,
+    "28": 1553,
+    "32": 4699,
+    "34": 3734,
+    "35": 12832,
+    "36": 3949,
+    "37": 277,
+    "38": 837,
+    "19:16": 5656,
+    "31:23": 3,
+    "31:32": 5178,
+    "31:40": 2078,
+    "31:235": 12832,
+    "31:266": 768,
+    "31:316": 12832,
+    "31:339": 1,
+    "31:444": 3158,
+    "31:467": 269
+  },
+  "source_sha256": {
+    "firmware-draft-3.269/native_layout_entry.c": "54dcd4ad0a4c2c6405bed6975d929ce25100a7432455f801e7026ff963e09d82",
+    "firmware-draft-3.269/notfunk_rx_layout.c": "23fd0bdbbeb0964f19fb50d328b1e90ad4c12668b95be4b6e51d6c087240d0e5",
+    "firmware-draft-3.269/test_rx_layout.c": "857bcf406cae9289d030177eb32a4ea9d650a70023e6b0b0308eec4ab556eddb",
+    "firmware-draft-3.269/notfunk_rx_layout.h": "b1185e2c1cfdf845311abf9362f98af64468e9adad5a07a7a8b971c77478af08",
+    "firmware-draft-3.247/notfunk_rx_snapshot.c": "0d15b28012eef6fa0d6868049a42d0125fde629812cb172dacee8c22b35ec9f4",
+    "firmware-draft-3.247/notfunk_rx_snapshot.h": "eef4f7cef0bdd9e07c8ee49de3ddce47fbf425f9ba3b2b900bea498ac1b5ca03"
+  },
+  "ELF_sha256": "827892b3305d4058521525e819db48ef6840283f61ff7d83700aa4803a357c17",
+  "build_sha256": "f472d7c9aef22b4dc750535199ef03c155236d22b2af5dd30d94f694a4ca7115",
+  "model_sha256": "b7812f4123ba69280706c4b1a33e05a43bde9814e41e93be94e4ebf6ffc2d58d",
+  "integer_engine_sha256": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+  "mapped_regions": [
+    {
+      "name": ".text",
+      "base": 1073741824,
+      "bytes": 3344,
+      "permissions": "rx"
+    },
+    {
+      "name": ".rodata",
+      "base": 1073745920,
+      "bytes": 12,
+      "permissions": "r"
+    },
+    {
+      "name": "own-result",
+      "base": 1124073472,
+      "bytes": 64,
+      "permissions": "rw"
+    },
+    {
+      "name": "own-call-stack",
+      "base": 1140850688,
+      "bytes": 65536,
+      "permissions": "rw"
+    }
+  ],
+  "new_AP_image_or_execution": false,
+  "RF_or_DMA_configuration": false,
+  "limits": [
+    "Ein kompilierter C-Selbsttestlauf mit2085Assertions,nicht2085unabhaengigeCPU-/RF-Szenarien.",
+    "Nur eigene Testbereiche sind modelliert;keine Live-Ringe,MMIO,PCI,DMA oder Funkhardware.",
+    "Das alte eigene Ringcursor-Hilfsobjekt bleibt bytegenau erhalten;der neue Decoder liefert nur numerische Beschreibungen."
+  ]
+}

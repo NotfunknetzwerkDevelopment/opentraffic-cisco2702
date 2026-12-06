@@ -1,0 +1,244 @@
+{
+  "ok": true,
+  "work_milestone": "3.347",
+  "component": "independent native C GN-RX/PDU composition and privacy review",
+  "created_utc": "2026-12-02T20:00:21.741Z",
+  "reviewer": "/root/model_test_review",
+  "bindings": [
+    {
+      "path": "src/its/notfunk_gn_rx_pdu.c",
+      "bytes": 2542,
+      "sha256": "2f20e3e216e4eab9c7e746958656ed108c8852655b2034fb898219682194a352"
+    },
+    {
+      "path": "src/its/notfunk_gn_rx_pdu.h",
+      "bytes": 2269,
+      "sha256": "deb31a048c6077ba7a0b240e805126a0e2874d3dc317c972305e3c4aa3b0f324"
+    },
+    {
+      "path": "src/analysis/run_gn_rx_pdu_3_347.mjs",
+      "bytes": 18339,
+      "sha256": "ec503ac645af434c7e3bc96267e00330426d077bdbcaffd21eac09bdb8727c9f"
+    },
+    {
+      "path": "evidence/gn-rx-pdu-final.3.347.json",
+      "bytes": 128156,
+      "sha256": "a5f7144a2238843050af0a3f46a9fd316d044d29b2b894a408819c5267ef8dc5"
+    },
+    {
+      "path": "build/gn-rx-pdu-3.347/attempt-a/gn-rx-pdu-production.elf",
+      "bytes": 67700,
+      "sha256": "fdd3b0d22580f58b98befbfe9e78b8b830fa5227f72831a8d96c88676589b6a0"
+    },
+    {
+      "path": "build/gn-rx-pdu-3.347/attempt-a/unit-0.o",
+      "bytes": 1492,
+      "sha256": "0449572729d4d9f4f3804b1524a1ba8ef0f2cfa6944391bdeb6c7034e0e0c6e0"
+    },
+    {
+      "path": "build/gn-rx-pdu-3.347/attempt-a/unit-1.o",
+      "bytes": 1516,
+      "sha256": "f98d1ed4bda93b89e0b09c8cd40dd93b0a50bc8f9a81d6960f5a24f94797e61a"
+    },
+    {
+      "path": "build/gn-rx-pdu-3.347/attempt-a/unit-2.o",
+      "bytes": 1008,
+      "sha256": "aeac45af4a6e2222126565ae2a530117f416a1a88e437773adcb7c9267404848"
+    },
+    {
+      "path": "src/analysis/check_gn_rx_pdu_public_3_347.mjs",
+      "bytes": 8376,
+      "sha256": "e1450269d26e58d6f3fb00b320e704d56cb5ccae680d42230b767c52e78a0bf5"
+    },
+    {
+      "path": "evidence/gn-rx-pdu-public-final.3.347.json",
+      "bytes": 30363,
+      "sha256": "29f5735ec401c52065c5773852435336fc406f9078730a5f11026432bf435923"
+    },
+    {
+      "path": "evidence/gn-rx-pdu-public-independent.3.347.json",
+      "bytes": 30363,
+      "sha256": "affac391a3b002bdcfd9196f48c83dd4e545dfb6b4a9d5cddf55d4bfe2be0226"
+    },
+    {
+      "path": "private/work/gn-rx-pdu-qa-3.347/independent_composition_calls.mjs",
+      "bytes": 8763,
+      "sha256": "329c8eb6c9b9591caf8a1cd414f3363be7c2d3cd18a3b8e33d79782f4d014cf1"
+    },
+    {
+      "path": "private/work/gn-rx-pdu-qa-3.347/composition-calls-final.json",
+      "bytes": 112668,
+      "sha256": "e67e800d2b71377791a6c2b93f0886c0a708985545446b8b9c1b8ffa8708ab96"
+    },
+    {
+      "path": "private/work/gn-rx-pdu-qa-3.347/before-nullish-syntax.mjs.snapshot",
+      "bytes": 8773,
+      "sha256": "33a4d40017b0334a2a6612015d007d5dae3847f57b7a9c27c7d1d6853ee6d409"
+    },
+    {
+      "path": "private/work/gn-rx-pdu-qa-3.347/first-syntax-failure.json",
+      "bytes": 292,
+      "sha256": "d64566035d7b0f561e491e3ddcd6d241ad90552b6c8feff3edc3429a612d3990"
+    },
+    {
+      "path": "private/work/gn-rx-pdu-qa-3.347/before-return-alignment.mjs.snapshot",
+      "bytes": 8763,
+      "sha256": "aa511715925ddb294c7cedcd93c3c80295c0d680afc8bde3b0b4d85d9d3f9fc8"
+    },
+    {
+      "path": "private/work/gn-rx-pdu-qa-3.347/return-alignment-failure.json",
+      "bytes": 260,
+      "sha256": "083de4cb4a5a72e95e20a94479adcc5dd29a31177db066337850a473e015e45b"
+    }
+  ],
+  "binding_assertions": 54,
+  "independent_production_oracles": {
+    "cases": 8,
+    "assertions": 145,
+    "PPC_model_steps": 1520,
+    "actual_same_context_GN_entries": 5,
+    "actual_same_context_PDU_entries": 4,
+    "actual_internal_returns": 9,
+    "case_results": [
+      {
+        "id": "Q347-01",
+        "name": "BasicANY-nondefault-hops-raw-unknown-PDU-fields",
+        "status": 0,
+        "steps": 347,
+        "GN_entries": 1,
+        "PDU_entries": 1,
+        "caller_output_stores": 23
+      },
+      {
+        "id": "Q347-02",
+        "name": "BTP-A-six-byte-header-empty-body",
+        "status": 0,
+        "steps": 348,
+        "GN_entries": 1,
+        "PDU_entries": 1,
+        "caller_output_stores": 23
+      },
+      {
+        "id": "Q347-03",
+        "name": "five-app-bytes-GN-success-PDU-truncated-no-commit",
+        "status": -502,
+        "steps": 279,
+        "GN_entries": 1,
+        "PDU_entries": 1,
+        "caller_output_stores": 0
+      },
+      {
+        "id": "Q347-04",
+        "name": "zero-app-bytes-GN-success-PDU-truncated-no-commit",
+        "status": -502,
+        "steps": 259,
+        "GN_entries": 1,
+        "PDU_entries": 1,
+        "caller_output_stores": 0
+      },
+      {
+        "id": "Q347-05",
+        "name": "GN-version-before-security-no-PDU",
+        "status": -302,
+        "steps": 123,
+        "GN_entries": 1,
+        "PDU_entries": 0,
+        "caller_output_stores": 0
+      },
+      {
+        "id": "Q347-06",
+        "name": "profile-before-GN-version-and-all-input-reads",
+        "status": -501,
+        "steps": 59,
+        "GN_entries": 0,
+        "PDU_entries": 0,
+        "caller_output_stores": 0
+      },
+      {
+        "id": "Q347-07",
+        "name": "capacity-before-profile",
+        "status": -1302,
+        "steps": 56,
+        "GN_entries": 0,
+        "PDU_entries": 0,
+        "caller_output_stores": 0
+      },
+      {
+        "id": "Q347-08",
+        "name": "whole-output-tail-alias-before-profile",
+        "status": -308,
+        "steps": 49,
+        "GN_entries": 0,
+        "PDU_entries": 0,
+        "caller_output_stores": 0
+      }
+    ],
+    "verified": [
+      "Zwei Erfolgsfaelle pruefen alle23BE-Worte und genau23eindeutige4B-Stores sowie ganze Outputkapazitaet/Tail/Randguards.",
+      "Alle Source-/Code-/anderenRegionbytes bleiben ausserhalb der freigegebenen Ergebnisse und Stackstores exakt erhalten; ganzerInput inklTail unveraendert.",
+      "GNundPDU werden im selben unveraenderten PPC32-Kontext mitServices.size0 ausgefuehrt; echte Entryargumente, LR-Ruecklaeufe und Statuswerte beobachtet.",
+      "Tatsaechliche lokale GN-Ausgabe offset44/length bestimmt den echten PDUcall. Externe Ergebnisstores beginnen erst nach beiden tatsaechlichen0-Rueckgaben.",
+      "App0 undApp5 gebenGN0/PDU-502 zurueck und lassen callerOut ganz unveraendert; GN-Versionfehler erreichtPDU nicht.",
+      "Profil0 wird vor erstemGN-Eintritt/Inputread abgewehrt; eigene Capacity-/Ganzcapacitytailalias-Pruefung geht der Profilpruefung voraus.",
+      "GN- und PDU-Felder bleiben roh; unbekannte eigenePDUversion/ID akzeptiert, leerePDUbody zulaessig; GN-Offsets relativGN und body_offset6 relativApp.",
+      "Genaue Byte-Readsets, keineLPV12..35/Bodyab50-Lesezugriffe; ABI r2/r13..31/SP/CR2..4 und Ausrichtung erhalten."
+    ],
+    "only_own_synthetic_inputs": true,
+    "host_mutation_after_CPU_start": false,
+    "return_presets": false,
+    "ISA_changes": false
+  },
+  "defensive_APP_SPAN": {
+    "dynamically_exercised": false,
+    "reason": "Bei unveraendertem ehrlichem GNsuccess gilt offset44 und length=bytes-44, damit ist APP_SPAN algebraisch nicht erreichbar. Keine Stubreturns oder Localviewmutation fuer Coverage."
+  },
+  "public_corpus_reproduction": {
+    "assertions": 336,
+    "actual_native_composition_calls": 47,
+    "actual_internal_GN_calls": 47,
+    "actual_internal_PDU_calls": 10,
+    "successful_same_context_calls": 10,
+    "version_rejections": 37,
+    "PPC_model_steps": 8061,
+    "whole_report_exact": true,
+    "excluded_fields": [
+      "created_utc"
+    ],
+    "different_output_filename_not_embedded": true,
+    "normalized_report_sha256": "685f3d7b21c48ae42284834cd3e08ec8abfa083448fcf39d0bf3177a44a933c6",
+    "private_input_bindings": [
+      {
+        "path": "private/reference/its-corpus-3.339/attempt-a/etsi-its-cam-unsecured.pcapng",
+        "bytes": 1712,
+        "sha256": "c57b36aac903af20642ba78bb26f3753b553d793f3e67baf777405176efac6c6"
+      },
+      {
+        "path": "private/reference/its-corpus-3.339/attempt-a/etsi-its-cam-secured.pcapng",
+        "bytes": 13368,
+        "sha256": "42a1401f6f90ce7eff7ba11c62cc2aa444f914f91e8c9d2d01c53e416dc4d116"
+      }
+    ]
+  },
+  "source_and_privacy_review": [
+    "Source/H,Buildreport und ELF/Objectpins konsistent; Produktion linkt nur die drei produktiven C-Units, keine Testfixture/Mock/Services/RW-Zustaende oder unresolvedSymbols.",
+    "Alte GN-/PDU-/Engine-/Hostpipelinequellen gegen eingefrorene346/341-Hashbelege bestaetigt; keine alten Tests wiederholt.",
+    "Jeder private oeffentliche GNspan geht unveraendert in einen C-Kompositionsaufruf; kein synthetischerMAC/FCSheader, keine Headernormalisierung oder JS-Zwischenkomposition.",
+    "Host liest OUT+80(StationID) nicht und serialisiert keine Positionen/StationIDs/Capturebytes. Nur Headerzahlen/Status/Spannen/Hashes/Schrittzahlen gelangen in den oeffentlichen Beleg.",
+    "PDUprofil wird explizit durchAufrufer deklariert; Schemaherkunft, CAM/DENMBody, Authentizitaet/Frische bleiben ungeprueft."
+  ],
+  "own_harness_corrections": [
+    "Eigener ersterScriptlauf wurde vor Ausfuehrung durch fehlendeParenthese umNullishdefault abgewiesen; Vorquelle/Fehler separat bewahrt.",
+    "Eigener zweiterLauf hatte unalignedReturnsentinel0A004347. EngineBLR maskierte korrekt auf0A004344; Vorquelle/Fehler erhalten, Sentinel4-aligned korrigiert. Keine Produktions-/Engineaenderung."
+  ],
+  "open_findings": [],
+  "limitations": [
+    "Software-CPU-Ausfuehrung eigener kompilierter C-Funktionen, keine nativeCisco-/Hardware-/RF-Ausfuehrung.",
+    "Keine Livequelle, Pufferlease, DMA-/Cache-Sichtbarkeit, vollstaendigeGNReceiverkonformitaet oder installierbareEmpfaengerfirmware.",
+    "KeinBackend-/OpenTraffic-Zustellungsbeweis."
+  ],
+  "hardware_access": false,
+  "network_access": false,
+  "old_source_changes": false,
+  "raw_capture_bytes_published": false,
+  "station_ID_or_position_values_published": false
+}

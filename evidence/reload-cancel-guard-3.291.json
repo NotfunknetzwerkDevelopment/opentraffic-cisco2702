@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "created_utc": "2026-11-25T04:57:06.529927+00:00",
+  "cases": 1817,
+  "assertions": 12506,
+  "hardware_access": false,
+  "serial_module_imported": false,
+  "native_cancel_test_completed": false,
+  "full_IOS_emulation": false,
+  "new_image_AP_execution": false,
+  "save_and_confirm_questions_handled_separately": true,
+  "confirmation_cancel_has_no_CR": true,
+  "timeout_sends_nothing": true,
+  "old_030d_sequence_removed": true,
+  "sources": [
+    {
+      "file": "reload_cancel_guard_3_290.py",
+      "sha256": "62763e19b40a197a5f6cfd718856b446059a4cd89b0dc0a0035fd3ab65186a1d"
+    },
+    {
+      "file": "check_reload_cancel_guard_3_291.py",
+      "sha256": "9d4810da177dbe95f6ad00b53a10799f250ae96c46a41ff2749bda3a5a06d1a2"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.cisco.com/c/en/us/td/docs/ios/fundamentals/command/reference/cf_book/cf_r1.html",
+      "scope": "reload command example ends with n at Proceed with reload confirmation; not a native AP validation"
+    },
+    {
+      "url": "https://www.cisco.com/E-Learning/bulk/public/tac/cim/cib/using_cisco_ios_software/lab6/lab_steps.htm",
+      "scope": "save and reload confirmation are distinct questions"
+    }
+  ],
+  "limitations": [
+    "Requires a fresh command-correlated response stream and separately measured quiet time.",
+    "No private installer has been changed or reactivated.",
+    "Does not prove target IOS cancellation behavior or preserve unknown pre-reload runtime changes."
+  ]
+}

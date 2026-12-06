@@ -1,0 +1,239 @@
+{
+  "ok": true,
+  "work_milestone": "3.356",
+  "created_utc": "2026-12-03T18:59:36.363Z",
+  "kind": "Eigene native CPU-Cache-Statusprobe und getrennte Original-Recovery; kuratierte Numerik ohne private Rohdaten",
+  "hardware_execution": {
+    "actual_AP_execution_root_observed": true,
+    "transfer_mode": "CRC16-XMODEM",
+    "acknowledged_128_byte_blocks_root_observed": 7,
+    "complete_own_frame_root_observed": true,
+    "monitor_return_root_observed": true,
+    "physical_execution_independently_observed_by_curator": false
+  },
+  "image": {
+    "path": "firmware/notfunk-cache-status-3.356.mzip",
+    "bytes": 896,
+    "sha256": "cb120be5ed3ea2078a59aa98c259e019323a190068699d8247fd50502b544f01",
+    "MD5": "305fe84b18357fbab4deca2616f0a6af",
+    "own_code_only": true,
+    "not_complete_receiver_firmware": true
+  },
+  "frame": {
+    "path": "evidence/cache-status-frame-3.356.bin",
+    "bytes": 43,
+    "sha256": "91f3cc5bc7d5b240f7f45af78e1e68185a6a6836cd0d04516f22df476d88402d",
+    "prefix": "NFCSR356:",
+    "encoding": "four raw uint32 words as8 uppercase ASCIIhex each, thenCRLF",
+    "values_hex": {
+      "PVR": "80212151",
+      "MSR": "02001200",
+      "L1CSR0": "00010000",
+      "L1CSR1": "00010001"
+    },
+    "stored_frame_independently_parsed_and_hash_checked": true,
+    "atomic_snapshot": false,
+    "context": "Sequenzielle Probe im vom Bootmonitor uebernommenen Standalonekontext nach eigenem Startup; kein laufender IOS-Kontext"
+  },
+  "interpretation": {
+    "enable_mask": 1,
+    "L1CSR0_enable_bit": 0,
+    "L1CSR1_enable_bit": 1,
+    "scope": "Primaergebundener Framepeerreview; keine Ableitung aus Nichtnull-Gesamtwert oder generischen HID0-Bits",
+    "live_IOS_cache_state_proven": false,
+    "TLB_WIMG_or_DMA_coherence_proven": false
+  },
+  "first_automatic_receipt": {
+    "native_frame_passed_root_reported": true,
+    "phase_ok": false,
+    "reason": "Nachgelagerte automatische IOS-Prompterkennung lief in einen Timeout; kein unbekannter Eingabefallback.",
+    "status_not_retroactively_changed": true,
+    "later_recovery_is_separate": true
+  },
+  "original_recovery": {
+    "scope": "Ausschliesslich Rootattestation aus getrennten spaeteren Pruefungen; hier keine eigene physische Beobachtung oder Lektuere privater Config-/Rohprotokollinhalte.",
+    "complete_root_attested": true,
+    "model_and_IOS_expected": true,
+    "all_six_BOOT_settings": true,
+    "old_and_new_diagnostic_MD5s": true,
+    "config_txt_zero_and_startup_absent": true,
+    "both_original_radios_up": true,
+    "original_debug_flags": true,
+    "terminal24_80": true,
+    "restricted_console_cli_restored": true,
+    "user_EXEC": true,
+    "port_closed": true,
+    "configuration_semantically_preserved": true,
+    "noncredential_bytes_preserved_root_attested": true,
+    "equivalent_credential_encodings_root_attested": 5,
+    "config_values_or_config_hashes_published": false
+  },
+  "own_source_sha256": {
+    "src/host/notfunk_boot_cache_probe.S": "c0b7d44183bd7ba3092590ca48037f38cc60a7f3d9c2ecaf982bd66f0eadae72",
+    "src/host/notfunk_boot_cache_probe.h": "77a42f583dae64692408f2d4dbee3374778d666c7949a73444c29c97059898bd",
+    "src/host/notfunk_boot_cache_main.c": "2971f6ab736329ee4acb3267acd2d50e678a9765abc1b2ddb29cc8e5917a4288"
+  },
+  "unchanged_startup_sha256": {
+    "src/host/notfunk_rx_combined.S": "88441af6d7db8ce41c069dd489b4a95edf5e3b55a6328e013775a2be2519036d",
+    "src/host/notfunk_rx_combined.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea"
+  },
+  "software_validation": {
+    "author_builds": 2,
+    "author_assertions_per_build": 121,
+    "author_boot_model_cases_per_build": 12,
+    "author_leaf_model_cases_per_build": 13,
+    "author_opcode_form_controls_per_build": 5,
+    "same_author_image_and_ELF_byteidentical": true,
+    "independent_binary_assertions": 2363,
+    "independent_synthetic_executions": 2,
+    "stored_frame_peer_checks": 24,
+    "native_full_nonvolatile_ABI_measured": false,
+    "UART_last_byte_drain_timing_measured": false,
+    "no_rebuild_or_model_replay_by_curator": true,
+    "scopes_not_summed": true
+  },
+  "local_metadata_bindings": {
+    "final_recovery": {
+      "path": "private/work/cache-native-3.356/final-hardware-recovery.json",
+      "bytes": 2926,
+      "sha256": "5efaa1ccb47cd79aaef35140b117943aed4d8783e2ed0c3273fc68fa26465a30",
+      "availability": "local_only_own_curated_numeric_metadata"
+    },
+    "first_root_attestation": {
+      "path": "private/work/cache-native-3.356/root-attestation.json",
+      "bytes": 843,
+      "sha256": "f22e2a8bf9081064115fb77c2e81debd3b7a90b065ea00cc0c44d1b491c1cc09",
+      "availability": "local_only_own_curated_numeric_metadata"
+    },
+    "frame_review": {
+      "path": "private/work/cache-native-3.356/independent-frame-review.json",
+      "bytes": 4864,
+      "sha256": "73839d227f05286c596cb044bd864fc5d9638a2806157afd47d59166c7d08534",
+      "availability": "local_only_own_curated_numeric_metadata"
+    },
+    "author_build": {
+      "path": "private/work/platform-next-3.356/build-final.json",
+      "bytes": 3060,
+      "sha256": "1f919c4cfee96e5c944d901d47752b8f2ae7c524fec959d0b96baf094c421eb1",
+      "availability": "local_only_own_curated_numeric_metadata"
+    },
+    "source_review": {
+      "path": "private/work/cache-probe-review-3.356/source-review.json",
+      "bytes": 8545,
+      "sha256": "311f7780f3d1da6f0b1009d439484e2c2519b5de0e2eafc3fe646dbcfd8f08f0",
+      "availability": "local_only_own_curated_numeric_metadata"
+    },
+    "binary_review": {
+      "path": "private/work/cache-probe-review-3.356/binary-review.json",
+      "bytes": 4561,
+      "sha256": "f714edeef0904fce50c5ab578425d6bb26635afaaf41cc714f91029c6470303b",
+      "availability": "local_only_own_curated_numeric_metadata"
+    }
+  },
+  "source_review_corrections": {
+    "preserved": true,
+    "summary": "Neue Kommentarinterpretation korrigiert: e500-MSR-Bit1h reserved, IS/DS keine MMUoff-Aussage; Header fordert Supervisorcaller vor privilegiertem MFMSR und schliesst Trapcatching aus. Alter Startup unveraendert. Binärreview korrigierte nur eigenes Oracle fuer leere NOBITS-BSS."
+  },
+  "limits": [
+    "Keine privaten Konsolenrohlogs, Zugriffsskripte, Konfigurationsinhalte, MAC/IP/SSID/Countrywerte oder Vendorfirmwarebytes in dieser Kuration.",
+    "Ein gespeicherter Frame oder Hash beweist alleine keine AP-Ausfuehrung; physische Herkunft, Transfer und Monitorreturn sind Beobachtungen des Hauptagenten.",
+    "Vier sequenzielle Rohregisterwerte messen keine vollstaendige native ABI-Erhaltung, Exceptionsicherheit, Cachehistorie, physische Abbildung oder atomare Momentaufnahme.",
+    "Keine laufende native Empfaengerfirmware oder sichere IOS-Hookinstallation; kein vollstaendiger MPDU-Provider, Backinglease, Cache-/DMA-/RX-Vertrag.",
+    "Keine vollstaendige RX-erhaltende Sendeunterdrueckung, keine RF-Kommandos als Teil dieser Probe, kein physischer5900MHz-/10MHz-Empfang und keine OpenTraffic-Zustellung.",
+    "Die spaetere vollstaendige Root-Recovery ersetzt nicht den erhaltenen Fehlstatus des ersten Automatikbelegs."
+  ],
+  "actual_ITS_G5_packets": 0,
+  "RF_reception_proven": false,
+  "complete_TX_suppression_proven": false,
+  "upstream_delivery_proven": false,
+  "private_rawlogs_or_configs_read_by_curator": false,
+  "old_or_frozen_files_changed": false,
+  "own_source_promotion": [
+    {
+      "public_source": {
+        "path": "src/host/notfunk_boot_cache_probe.S",
+        "bytes": 1141,
+        "sha256": "c0b7d44183bd7ba3092590ca48037f38cc60a7f3d9c2ecaf982bd66f0eadae72"
+      },
+      "reviewed_preboot_source": {
+        "path": "private/work/platform-next-3.356/owncacheprobe/notfunk_boot_cache_probe.S",
+        "bytes": 1072,
+        "sha256": "94fdf57bda7de96222217ae1e22994b87777be622b212758dbb51d96d0a47c05",
+        "availability": "local_only_own_source"
+      },
+      "source_bytes_identical": false,
+      "noncomment_code_identical": true,
+      "difference_scope": "Leading publication/status comments only; not a source-byte-identity claim."
+    },
+    {
+      "public_source": {
+        "path": "src/host/notfunk_boot_cache_probe.h",
+        "bytes": 1252,
+        "sha256": "77a42f583dae64692408f2d4dbee3374778d666c7949a73444c29c97059898bd"
+      },
+      "reviewed_preboot_source": {
+        "path": "private/work/platform-next-3.356/owncacheprobe/notfunk_boot_cache_probe.h",
+        "bytes": 1252,
+        "sha256": "77a42f583dae64692408f2d4dbee3374778d666c7949a73444c29c97059898bd",
+        "availability": "local_only_own_source"
+      },
+      "source_bytes_identical": true,
+      "noncomment_code_identical": true,
+      "difference_scope": "none"
+    },
+    {
+      "public_source": {
+        "path": "src/host/notfunk_boot_cache_main.c",
+        "bytes": 1116,
+        "sha256": "2971f6ab736329ee4acb3267acd2d50e678a9765abc1b2ddb29cc8e5917a4288"
+      },
+      "reviewed_preboot_source": {
+        "path": "private/work/platform-next-3.356/owncacheprobe/notfunk_boot_cache_main.c",
+        "bytes": 1129,
+        "sha256": "157908121cf6032f270142b5b7c330139359c2d455214af9f34927faf079bc7f",
+        "availability": "local_only_own_source"
+      },
+      "source_bytes_identical": false,
+      "noncomment_code_identical": true,
+      "difference_scope": "Leading publication/status comments only; not a source-byte-identity claim."
+    }
+  ],
+  "public_reproduction": {
+    "report": {
+      "path": "evidence/cache-status-build-3.356.json",
+      "bytes": 6625,
+      "sha256": "25d0d2ace00a8eb1988c2b5f2d93750f0ecebf2ad5cd003dafbf79a046f7d962"
+    },
+    "full_local_report": {
+      "path": "build/cache-status3.356/public-rebuild/report.json",
+      "bytes": 47800,
+      "sha256": "a85062d4a5138d77d75a20340a20164c56f5077bbe1676de8c963107ba908a94",
+      "availability": "local_only_own_numeric_build_report"
+    },
+    "source_sha256": {
+      "src/analysis/ppc_boot_cache_model_3_356.mjs": "8815cae011cac1be82674a697d5211fc97e89f830ba0e4df34694b79953a2186",
+      "src/host/notfunk_rx_combined.S": "88441af6d7db8ce41c069dd489b4a95edf5e3b55a6328e013775a2be2519036d",
+      "src/host/notfunk_rx_combined.ld": "55e8fea4db99016acaa926a7f8a4c0028787001504744275407c55af3b4c1fea",
+      "src/host/notfunk_boot_cache_probe.S": "c0b7d44183bd7ba3092590ca48037f38cc60a7f3d9c2ecaf982bd66f0eadae72",
+      "src/host/notfunk_boot_cache_probe.h": "77a42f583dae64692408f2d4dbee3374778d666c7949a73444c29c97059898bd",
+      "src/host/notfunk_boot_cache_main.c": "2971f6ab736329ee4acb3267acd2d50e678a9765abc1b2ddb29cc8e5917a4288",
+      "src/analysis/ppc_boot_diag_model_3_349.mjs": "2397e8b9d1dcf0b0cc4e60784ede2b51d69aa4de7d6768c8f374d2eea55b95da",
+      "src/analysis/build_cache_status_3_356.mjs": "4b2fecade165205577156aaa5652bb208a7c8eb2f38509984d32486ecd720da4",
+      "src/analysis/read_ppc_build_3_310.mjs": "0d0bd02e90dcaf2220e5432e33c0bf1b72c09a93a380a6c88be804920cdd6c8e",
+      "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+      "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+    },
+    "assertions": 120,
+    "boot_model_cases": 12,
+    "leaf_model_cases": 13,
+    "opcode_controls": 5,
+    "own_public_ELF": {
+      "bytes": 17188,
+      "sha256": "1200068f20af1f0e3f2cdcdc0e8cf839eab47540f53555c26531b898c88455b4"
+    },
+    "public_rebuild_image_byteequal_to_preboot_image_independently_checked": true,
+    "public_rebuild_ELF_byteequal_to_preboot_ELF_independently_checked": true,
+    "no_rebuild_by_curator": true,
+    "no_hardware_during_public_rebuild": true
+  }
+}

@@ -1,0 +1,1024 @@
+{
+  "ok": true,
+  "work_milestone": "3.340",
+  "component": "bounded original A300 writer/guard numerics, no bit29 hardware semantics",
+  "created_utc": "2026-12-02T16:02:48.899Z",
+  "original_ARM_SHA256": "961bf05fc0e599bcd61022fd598ed7121b40b7c3fa363fa094b720346e759a89",
+  "ranges": {
+    "guard_field_source": [
+      3506455016,
+      3506455028,
+      "8e9c2fbeb852a788fec47cf0dea7476a3bf1050dd39f93b251906a8ecd50235f"
+    ],
+    "fixed_default": [
+      109672,
+      109696,
+      "e0447ef92d90a0cc41932cdc4cc09adb9a396447285ff39c22ee1aac5953989b"
+    ],
+    "bit3_gate": [
+      3506472676,
+      3506472708,
+      "a5c1b82cdc16fddc0bb9544befd44e0ab0e544ab166f008b8c4dbe685a69fb3c"
+    ],
+    "conditional_default": [
+      3506455588,
+      3506455632,
+      "4e9b748c0e92a8ccfc5e267fc5470f4bdb843dfde6d7da0eb3dde735316189a7"
+    ],
+    "init_OR": [
+      3506473304,
+      3506473316,
+      "1d5c60adf7e173fae5be093208b3219da69d0567d17ca8f6d2e8e47b10d343e0"
+    ],
+    "init_clear": [
+      3506473320,
+      3506473328,
+      "3ab737c135cf59c8f89999ee1b01d87ab5f4e53bf5e65e2686fa87a6a07965de"
+    ],
+    "mode_OR": [
+      109804,
+      109812,
+      "abc49eb7a7c126d01711f0e2c1729da7c248462195f8c4c1297bed653917a7d8"
+    ],
+    "mode_clear": [
+      109908,
+      109916,
+      "8a52c9bed6d71caf6c0743b12b3ee07049eace70fac015a4f52ff406cf66e59b"
+    ],
+    "tables": [
+      182292,
+      182412,
+      "10f0784d8585265cdfc81fadcc0a2d42e178b2d1af6a1247a4c423a7e5be47f8"
+    ]
+  },
+  "anchors": [
+    [
+      3506455016,
+      3808507384
+    ],
+    [
+      3506455020,
+      3813486851
+    ],
+    [
+      3506455024,
+      3851641444
+    ],
+    [
+      3506455588,
+      3809869828
+    ],
+    [
+      3506455604,
+      3851629312
+    ],
+    [
+      3506455608,
+      3809673224
+    ],
+    [
+      3506455620,
+      318843758
+    ],
+    [
+      3506455624,
+      323756066
+    ],
+    [
+      3506455628,
+      360915712
+    ],
+    [
+      3506472688,
+      3851625216
+    ],
+    [
+      3506472692,
+      327294984
+    ],
+    [
+      3506472696,
+      63053832
+    ],
+    [
+      3506472700,
+      3850576640
+    ],
+    [
+      3506473304,
+      3817029017
+    ],
+    [
+      3506473308,
+      3817025802
+    ],
+    [
+      3506473320,
+      3821221122
+    ]
+  ],
+  "source_sha256": {
+    "src/analysis/check_mac_a300_writers_3_340.mjs": "3d1deea7df07f7ea97b66e46cd4c2dd76729624e35bb83c11cb6e4a77c6c7fc7",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/ppc32_integer_model.mjs": "71af950df715d13c6d4ce74cd7da61c967e5aa9e9bb69d1cb1af8b2041013a1d",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf",
+    "evidence/mac-a300-writers-initial-source.3.340.txt": "d5512f9b025c80765b0664478acda9ee1dcb92504fde361a9680e85849ae6ce5",
+    "evidence/mac-a300-writers-correction.3.340.json": "cc911b3c1025ea1f93a63f97ff90833d49c8100f060bd4583200eb7347bfada5"
+  },
+  "counts": {
+    "cases": 81,
+    "assertions": 412,
+    "original_steps": 177
+  },
+  "cases": [
+    {
+      "kind": "fixed-default-prefix",
+      "entry": 109672,
+      "stop_PC": 109688,
+      "address": 2147525376,
+      "operand": 3223460710,
+      "bit29": false,
+      "steps": 4
+    },
+    {
+      "kind": "bit3-gate-read-prefix",
+      "synthetic_enable": 0,
+      "entry": 3506472676,
+      "stop_PC": 3506472688,
+      "address": 2147525376,
+      "steps": 3
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 0,
+      "synthetic_read_word": 0,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 0,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 0,
+      "synthetic_read_word": 8,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 0,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 0,
+      "synthetic_read_word": 536870912,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 536870912,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 0,
+      "synthetic_read_word": 536870920,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 536870912,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 0,
+      "synthetic_read_word": 1073741824,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 1073741824,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 0,
+      "synthetic_read_word": 2147483648,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 2147483648,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 0,
+      "synthetic_read_word": 3760339967,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 3760339959,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 0,
+      "synthetic_read_word": 3223469055,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 3223469047,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 0,
+      "synthetic_read_word": 4294967295,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 4294967287,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "bit3-gate-read-prefix",
+      "synthetic_enable": 1,
+      "entry": 3506472676,
+      "stop_PC": 3506472688,
+      "address": 2147525376,
+      "steps": 3
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 1,
+      "synthetic_read_word": 0,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 8,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 1,
+      "synthetic_read_word": 8,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 8,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 1,
+      "synthetic_read_word": 536870912,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 536870920,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 1,
+      "synthetic_read_word": 536870920,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 536870920,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 1,
+      "synthetic_read_word": 1073741824,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 1073741832,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 1,
+      "synthetic_read_word": 2147483648,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 2147483656,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 1,
+      "synthetic_read_word": 3760339967,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 3760339967,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 1,
+      "synthetic_read_word": 3223469055,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 3223469055,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 1,
+      "synthetic_read_word": 4294967295,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 4294967295,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "bit3-gate-read-prefix",
+      "synthetic_enable": 2147483648,
+      "entry": 3506472676,
+      "stop_PC": 3506472688,
+      "address": 2147525376,
+      "steps": 3
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 2147483648,
+      "synthetic_read_word": 0,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 8,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 2147483648,
+      "synthetic_read_word": 8,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 8,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 2147483648,
+      "synthetic_read_word": 536870912,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 536870920,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 2147483648,
+      "synthetic_read_word": 536870920,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 536870920,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 2147483648,
+      "synthetic_read_word": 1073741824,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 1073741832,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 2147483648,
+      "synthetic_read_word": 2147483648,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 2147483656,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 2147483648,
+      "synthetic_read_word": 3760339967,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 3760339967,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 2147483648,
+      "synthetic_read_word": 3223469055,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 3223469055,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-bit3-gate-postread",
+      "synthetic_enable": 2147483648,
+      "synthetic_read_word": 4294967295,
+      "entry": 3506472692,
+      "stop_PC": 3506472700,
+      "address": 2147525376,
+      "operand": 4294967295,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "conditional-default-read-prefix",
+      "synthetic_r6": 0,
+      "guard4": false,
+      "entry": 3506455588,
+      "stop_PC": 3506455892,
+      "address": null,
+      "steps": 2
+    },
+    {
+      "kind": "conditional-default-read-prefix",
+      "synthetic_r6": 2,
+      "guard4": false,
+      "entry": 3506455588,
+      "stop_PC": 3506455892,
+      "address": null,
+      "steps": 2
+    },
+    {
+      "kind": "conditional-default-read-prefix",
+      "synthetic_r6": 4,
+      "guard4": true,
+      "entry": 3506455588,
+      "stop_PC": 3506455604,
+      "address": 2147525376,
+      "steps": 4
+    },
+    {
+      "kind": "conditional-default-read-prefix",
+      "synthetic_r6": 6,
+      "guard4": true,
+      "entry": 3506455588,
+      "stop_PC": 3506455604,
+      "address": 2147525376,
+      "steps": 4
+    },
+    {
+      "kind": "conditional-default-read-prefix",
+      "synthetic_r6": 4294967295,
+      "guard4": true,
+      "entry": 3506455588,
+      "stop_PC": 3506455604,
+      "address": 2147525376,
+      "steps": 4
+    },
+    {
+      "kind": "separate-conditional-default-postread",
+      "synthetic_read_word": 0,
+      "entry": 3506455608,
+      "stop_PC": 3506455632,
+      "address": null,
+      "operand": null,
+      "bit29_in_input": false,
+      "bit29_after_operand": null,
+      "steps": 6
+    },
+    {
+      "kind": "separate-conditional-default-postread",
+      "synthetic_read_word": 8,
+      "entry": 3506455608,
+      "stop_PC": 3506455628,
+      "address": 2147525376,
+      "operand": 3223460718,
+      "bit29_in_input": false,
+      "bit29_after_operand": false,
+      "steps": 5
+    },
+    {
+      "kind": "separate-conditional-default-postread",
+      "synthetic_read_word": 536870912,
+      "entry": 3506455608,
+      "stop_PC": 3506455632,
+      "address": null,
+      "operand": null,
+      "bit29_in_input": true,
+      "bit29_after_operand": null,
+      "steps": 6
+    },
+    {
+      "kind": "separate-conditional-default-postread",
+      "synthetic_read_word": 536870920,
+      "entry": 3506455608,
+      "stop_PC": 3506455628,
+      "address": 2147525376,
+      "operand": 3223460718,
+      "bit29_in_input": true,
+      "bit29_after_operand": false,
+      "steps": 5
+    },
+    {
+      "kind": "separate-conditional-default-postread",
+      "synthetic_read_word": 1073741824,
+      "entry": 3506455608,
+      "stop_PC": 3506455632,
+      "address": null,
+      "operand": null,
+      "bit29_in_input": false,
+      "bit29_after_operand": null,
+      "steps": 6
+    },
+    {
+      "kind": "separate-conditional-default-postread",
+      "synthetic_read_word": 2147483648,
+      "entry": 3506455608,
+      "stop_PC": 3506455632,
+      "address": null,
+      "operand": null,
+      "bit29_in_input": false,
+      "bit29_after_operand": null,
+      "steps": 6
+    },
+    {
+      "kind": "separate-conditional-default-postread",
+      "synthetic_read_word": 3760339967,
+      "entry": 3506455608,
+      "stop_PC": 3506455628,
+      "address": 2147525376,
+      "operand": 3223460718,
+      "bit29_in_input": true,
+      "bit29_after_operand": false,
+      "steps": 5
+    },
+    {
+      "kind": "separate-conditional-default-postread",
+      "synthetic_read_word": 3223469055,
+      "entry": 3506455608,
+      "stop_PC": 3506455628,
+      "address": 2147525376,
+      "operand": 3223460718,
+      "bit29_in_input": false,
+      "bit29_after_operand": false,
+      "steps": 5
+    },
+    {
+      "kind": "separate-conditional-default-postread",
+      "synthetic_read_word": 4294967295,
+      "entry": 3506455608,
+      "stop_PC": 3506455628,
+      "address": 2147525376,
+      "operand": 3223460718,
+      "bit29_in_input": true,
+      "bit29_after_operand": false,
+      "steps": 5
+    },
+    {
+      "kind": "separate-init-OR-postread",
+      "synthetic_read_word": 0,
+      "entry": 3506473304,
+      "stop_PC": 3506473312,
+      "address": 2147525376,
+      "operand": 2147493442,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-init-OR-postread",
+      "synthetic_read_word": 8,
+      "entry": 3506473304,
+      "stop_PC": 3506473312,
+      "address": 2147525376,
+      "operand": 2147493450,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-init-OR-postread",
+      "synthetic_read_word": 536870912,
+      "entry": 3506473304,
+      "stop_PC": 3506473312,
+      "address": 2147525376,
+      "operand": 2684364354,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-init-OR-postread",
+      "synthetic_read_word": 536870920,
+      "entry": 3506473304,
+      "stop_PC": 3506473312,
+      "address": 2147525376,
+      "operand": 2684364362,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-init-OR-postread",
+      "synthetic_read_word": 1073741824,
+      "entry": 3506473304,
+      "stop_PC": 3506473312,
+      "address": 2147525376,
+      "operand": 3221235266,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-init-OR-postread",
+      "synthetic_read_word": 2147483648,
+      "entry": 3506473304,
+      "stop_PC": 3506473312,
+      "address": 2147525376,
+      "operand": 2147493442,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-init-OR-postread",
+      "synthetic_read_word": 3760339967,
+      "entry": 3506473304,
+      "stop_PC": 3506473312,
+      "address": 2147525376,
+      "operand": 3760340991,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-init-OR-postread",
+      "synthetic_read_word": 3223469055,
+      "entry": 3506473304,
+      "stop_PC": 3506473312,
+      "address": 2147525376,
+      "operand": 3223470079,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-init-OR-postread",
+      "synthetic_read_word": 4294967295,
+      "entry": 3506473304,
+      "stop_PC": 3506473312,
+      "address": 2147525376,
+      "operand": 4294967295,
+      "bit29_preserved": true,
+      "steps": 2
+    },
+    {
+      "kind": "separate-init-clear23-postread",
+      "synthetic_read_word": 0,
+      "entry": 3506473320,
+      "stop_PC": 3506473324,
+      "address": 2147525376,
+      "operand": 0,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-init-clear23-postread",
+      "synthetic_read_word": 8,
+      "entry": 3506473320,
+      "stop_PC": 3506473324,
+      "address": 2147525376,
+      "operand": 8,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-init-clear23-postread",
+      "synthetic_read_word": 536870912,
+      "entry": 3506473320,
+      "stop_PC": 3506473324,
+      "address": 2147525376,
+      "operand": 536870912,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-init-clear23-postread",
+      "synthetic_read_word": 536870920,
+      "entry": 3506473320,
+      "stop_PC": 3506473324,
+      "address": 2147525376,
+      "operand": 536870920,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-init-clear23-postread",
+      "synthetic_read_word": 1073741824,
+      "entry": 3506473320,
+      "stop_PC": 3506473324,
+      "address": 2147525376,
+      "operand": 1073741824,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-init-clear23-postread",
+      "synthetic_read_word": 2147483648,
+      "entry": 3506473320,
+      "stop_PC": 3506473324,
+      "address": 2147525376,
+      "operand": 2147483648,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-init-clear23-postread",
+      "synthetic_read_word": 3760339967,
+      "entry": 3506473320,
+      "stop_PC": 3506473324,
+      "address": 2147525376,
+      "operand": 3760339967,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-init-clear23-postread",
+      "synthetic_read_word": 3223469055,
+      "entry": 3506473320,
+      "stop_PC": 3506473324,
+      "address": 2147525376,
+      "operand": 3223469055,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-init-clear23-postread",
+      "synthetic_read_word": 4294967295,
+      "entry": 3506473320,
+      "stop_PC": 3506473324,
+      "address": 2147525376,
+      "operand": 4286578687,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-OR20-22-postread",
+      "synthetic_read_word": 0,
+      "entry": 109804,
+      "stop_PC": 109808,
+      "address": 2147525376,
+      "operand": 5242880,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-OR20-22-postread",
+      "synthetic_read_word": 8,
+      "entry": 109804,
+      "stop_PC": 109808,
+      "address": 2147525376,
+      "operand": 5242888,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-OR20-22-postread",
+      "synthetic_read_word": 536870912,
+      "entry": 109804,
+      "stop_PC": 109808,
+      "address": 2147525376,
+      "operand": 542113792,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-OR20-22-postread",
+      "synthetic_read_word": 536870920,
+      "entry": 109804,
+      "stop_PC": 109808,
+      "address": 2147525376,
+      "operand": 542113800,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-OR20-22-postread",
+      "synthetic_read_word": 1073741824,
+      "entry": 109804,
+      "stop_PC": 109808,
+      "address": 2147525376,
+      "operand": 1078984704,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-OR20-22-postread",
+      "synthetic_read_word": 2147483648,
+      "entry": 109804,
+      "stop_PC": 109808,
+      "address": 2147525376,
+      "operand": 2152726528,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-OR20-22-postread",
+      "synthetic_read_word": 3760339967,
+      "entry": 109804,
+      "stop_PC": 109808,
+      "address": 2147525376,
+      "operand": 3765582847,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-OR20-22-postread",
+      "synthetic_read_word": 3223469055,
+      "entry": 109804,
+      "stop_PC": 109808,
+      "address": 2147525376,
+      "operand": 3228711935,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-OR20-22-postread",
+      "synthetic_read_word": 4294967295,
+      "entry": 109804,
+      "stop_PC": 109808,
+      "address": 2147525376,
+      "operand": 4294967295,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-clear20-22-postread",
+      "synthetic_read_word": 0,
+      "entry": 109908,
+      "stop_PC": 109912,
+      "address": 2147525376,
+      "operand": 0,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-clear20-22-postread",
+      "synthetic_read_word": 8,
+      "entry": 109908,
+      "stop_PC": 109912,
+      "address": 2147525376,
+      "operand": 8,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-clear20-22-postread",
+      "synthetic_read_word": 536870912,
+      "entry": 109908,
+      "stop_PC": 109912,
+      "address": 2147525376,
+      "operand": 536870912,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-clear20-22-postread",
+      "synthetic_read_word": 536870920,
+      "entry": 109908,
+      "stop_PC": 109912,
+      "address": 2147525376,
+      "operand": 536870920,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-clear20-22-postread",
+      "synthetic_read_word": 1073741824,
+      "entry": 109908,
+      "stop_PC": 109912,
+      "address": 2147525376,
+      "operand": 1073741824,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-clear20-22-postread",
+      "synthetic_read_word": 2147483648,
+      "entry": 109908,
+      "stop_PC": 109912,
+      "address": 2147525376,
+      "operand": 2147483648,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-clear20-22-postread",
+      "synthetic_read_word": 3760339967,
+      "entry": 109908,
+      "stop_PC": 109912,
+      "address": 2147525376,
+      "operand": 3760339967,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-clear20-22-postread",
+      "synthetic_read_word": 3223469055,
+      "entry": 109908,
+      "stop_PC": 109912,
+      "address": 2147525376,
+      "operand": 3223469055,
+      "bit29_preserved": true,
+      "steps": 1
+    },
+    {
+      "kind": "separate-mode-clear20-22-postread",
+      "synthetic_read_word": 4294967295,
+      "entry": 109908,
+      "stop_PC": 109912,
+      "address": 2147525376,
+      "operand": 4289724415,
+      "bit29_preserved": true,
+      "steps": 1
+    }
+  ],
+  "static_table_operands": [
+    {
+      "table": 182292,
+      "address": 2147525376,
+      "value": 3223460718,
+      "bit29": false,
+      "executed": false
+    },
+    {
+      "table": 182316,
+      "address": 2147525376,
+      "value": 3223460718,
+      "bit29": false,
+      "executed": false
+    },
+    {
+      "table": 182340,
+      "address": 2147525376,
+      "value": 3228703598,
+      "bit29": false,
+      "executed": false
+    },
+    {
+      "table": 182364,
+      "address": 2147525376,
+      "value": 3760339967,
+      "bit29": true,
+      "executed": false
+    },
+    {
+      "table": 182388,
+      "address": 2147525376,
+      "value": 3223469055,
+      "bit29": false,
+      "executed": false
+    }
+  ],
+  "static_guard_origin": {
+    "entry": 3506455004,
+    "field": 3506640988,
+    "base": 3506640376,
+    "offset": 612,
+    "register": 6,
+    "source_executed": false,
+    "earlier_timer_and_helper_paths_not_executed": true
+  },
+  "limits": [
+    "Every prefix and postread suffix is a distinct CPU entry. Synthetic read words are input registers after an IO instruction that is not executed; no MMIO response or callee return is supplied.",
+    "Postread conditional flags for the Bit3 gate come from its actual CMP-only prefix. This does not execute the intervening MMIOread or join the two into a continuous run.",
+    "Every IO target remains unmapped. Explicit attempts fail before any read/write completes. Larger caller initialization, CPSR/IRQ, live state and ordering are not modeled.",
+    "This is a named finite writer inventory, not a whole-firmware alias or reachability proof. An original constant writer can numerically clear Bit29; its live scheduling remains open.",
+    "Bit3,20,22,23,29 numeric transformations do not establish register semantics or RX-on/TX-off. No ACK/CTS/Beacon/Probe/host-TX/5900MHz/10MHz/physical clock claim.",
+    "No hardware, COM15, private access, firmware, restart, RF, network, push, or edits to frozen338/339 files."
+  ]
+}

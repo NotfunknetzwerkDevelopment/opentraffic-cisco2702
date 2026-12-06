@@ -1,0 +1,40 @@
+{
+  "kind": "C function-type compatibility fix in new353Main only",
+  "work_milestone": "3.353",
+  "created_utc": "2026-12-03T05:52:56.544Z",
+  "finding": "350/351 selftest definitions return int; first353Main incorrectly declared uint32_t. Model/bitABI equality did not establish C type compatibility.",
+  "fix": "extern int and int locals for350/351 results, explicit uint32_t casts only for hexadecimal frame fields",
+  "preserved_main": {
+    "path": "evidence/pipeline-diag-main-before-abi-correction.3.353.c.snapshot",
+    "sha256": "5c1d86269afa616fa02ab6a81cf7c90607443d31c36e2ff89bc5121af85be8d1"
+  },
+  "preserved_report": {
+    "path": "evidence/pipeline-diag-before-abi-correction.3.353.json.snapshot",
+    "sha256": "8e4f411faf23b8bbe666d2b73150064bdde2a4b1c48a09ccc3f7fe8a148a4821"
+  },
+  "historical_first_report": {
+    "path": "evidence/pipeline-diag-final.3.353.json",
+    "sha256": "8e4f411faf23b8bbe666d2b73150064bdde2a4b1c48a09ccc3f7fe8a148a4821",
+    "current_source_binding": false
+  },
+  "corrected_main": {
+    "path": "src/host/notfunk_pipeline_diag_3_353.c",
+    "sha256": "d2d47e0979d69b62a444004e5c1eb66172cfc78933ab5bfd8f0a3f8272a83198"
+  },
+  "current_final": {
+    "path": "evidence/pipeline-diag-abi-final.3.353.json",
+    "sha256": "a2265d99ba1bc5abdeb6fa77ac05492e722710ce0ad11a037581a00e010a0df8"
+  },
+  "current_repro": {
+    "path": "evidence/pipeline-diag-abi-repro.3.353.json",
+    "sha256": "f505c45f7ddc1736e9e4f5f30b31d30b447755b855a6e23536d169c7941bf575"
+  },
+  "artifact_byte_equality_proven": {
+    "image": true,
+    "ELF": true,
+    "payload": true
+  },
+  "whole_image_models_equal_before_after": true,
+  "old349_or348_to352_source_changes": false,
+  "hardware_access": false
+}

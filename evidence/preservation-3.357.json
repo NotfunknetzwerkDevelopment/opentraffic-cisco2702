@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "created_utc": "2026-12-03T22:46:15.104Z",
+  "milestone": "3.357",
+  "verifier": {
+    "path": "src/analysis/verify_preservation_3_357.mjs",
+    "sha256": "42ce6d85c1460e10ce82ed3a6527966880e46795ce0496d834376e545ff6d70d"
+  },
+  "previous_manifest": {
+    "path": "evidence/offline-manifest-3.356.json",
+    "sha256": "d8d2c2c460f97e87f8fa88d16191ea85f05983835542ac24df532f2f94e1ebf5",
+    "historical_commit": "cbe63b5ca44c5a24c55ae3bdcfe65d825e24cda1",
+    "git_object_rehashed": true
+  },
+  "latest_immutable_files": 25,
+  "historical_document_versions": [
+    {
+      "path": "AGENTS.md",
+      "git_commit": "cbe63b5ca44c5a24c55ae3bdcfe65d825e24cda1",
+      "historical_sha256": "9eed6a96d03642f9dfd87a074eced12c9a887f800a71b55e8c6eaa79ef644874",
+      "current_sha256": "4b18321676627c88c23e7c875b5f14a3f6ff7d875dbe78eccbcd93af204dfb61",
+      "current_matches_historical": false
+    },
+    {
+      "path": "README.md",
+      "git_commit": "cbe63b5ca44c5a24c55ae3bdcfe65d825e24cda1",
+      "historical_sha256": "6a97a0901f1cdff2818690fe549f0a446b98534a22b49192813cd96d50c9e7b5",
+      "current_sha256": "1464c9206bdff97bb52d782880da0cffbfe7f5a93619ed4bdf2677a26a200ef8",
+      "current_matches_historical": false
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "git_commit": "cbe63b5ca44c5a24c55ae3bdcfe65d825e24cda1",
+      "historical_sha256": "97b08ba546260a4ba36bd257b8bdd99d3c07c57d88dfdb301e5361eb373f7556",
+      "current_sha256": "449eb9483fefd87b5c984ff5ae467fd54ae82cd05f6d6dcc847d41f7b10ac033",
+      "current_matches_historical": false
+    },
+    {
+      "path": "docs/STATUS.md",
+      "git_commit": "cbe63b5ca44c5a24c55ae3bdcfe65d825e24cda1",
+      "historical_sha256": "d6cd761c6e532075f44e01a17da5efafc30dcb37120860f0990e712de01117ad",
+      "current_sha256": "b11b56d21ee8d23c321614e2863e9f28ac3d19dd1fea9fcb9b6b35583890bb18",
+      "current_matches_historical": false
+    }
+  ],
+  "all_prior_checks_recurred_without_mismatch": true,
+  "checkpoints": 60,
+  "exports": 256,
+  "full_result_sha256": "7c4b4eba37a9549bc18067e8a8298d70f30fb61de7f30440d2733ca0830d8aee",
+  "mismatches": 0,
+  "gitignore_and_gitattributes_changed": false,
+  "originals_or_old_artifacts_rewritten": false,
+  "mutable_current_document_hash_refresh": {
+    "path": "docs/PROGRESS.md",
+    "before_sha256": "c8e2f9b64516f17d28a17777dc13a02c96f6d0ab8433103f18c2fd8be1650598",
+    "after_sha256": "449eb9483fefd87b5c984ff5ae467fd54ae82cd05f6d6dcc847d41f7b10ac033",
+    "reason": "Only the new blank EOF line was removed after whitespace review. Historical Git document and all immutable/export/archive bytes unchanged.",
+    "archive_or_test_replay": false
+  }
+}

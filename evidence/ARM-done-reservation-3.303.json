@@ -1,0 +1,459 @@
+{
+  "ok": true,
+  "work_milestone": "3.303",
+  "created_utc": "2026-11-25T16:24:31.868Z",
+  "hardware_access": false,
+  "mode": "hash_bound_static_ARM_record_audit",
+  "inner_record_sha256": "961bf05fc0e599bcd61022fd598ed7121b40b7c3fa363fa094b720346e759a89",
+  "inner_record_bytes": 1176356,
+  "outer_original_reference_sha256": "e5a60e16caa4e28bf08425d515f07cef8083b9d71e0b5239e53ecfbce2d5acdd",
+  "outer_image_reparsed_in_this_run": false,
+  "record_format": {
+    "begin": 256,
+    "header_bytes": 16,
+    "header_numeric_fields": "LE32",
+    "CRC_fields": "BE32",
+    "CRC_polynomial": "04c11db7",
+    "CRC_initial": 0,
+    "CRC_final_XOR": 0,
+    "positive_length_includes_CRC_bytes": 4
+  },
+  "parser_controls": {
+    "cases": 22,
+    "assertions": 22,
+    "original_bytes_used": false
+  },
+  "record_summary": {
+    "records": 4327,
+    "payload_records": 4326,
+    "payload_bytes": 1089564,
+    "unique_mapped_bytes": 1089356,
+    "identical_overlap_bytes": 208,
+    "header_CRC_checks": 4327,
+    "payload_CRC_checks": 4326,
+    "exact_end": true
+  },
+  "total_CRC_comparisons": 8653,
+  "anchors": [
+    {
+      "ARM": 103076,
+      "word": "e92d4010"
+    },
+    {
+      "ARM": 103080,
+      "word": "e1a04000"
+    },
+    {
+      "ARM": 103084,
+      "word": "e5901030"
+    },
+    {
+      "ARM": 103152,
+      "word": "0a00000c"
+    },
+    {
+      "ARM": 103208,
+      "word": "e5900004"
+    },
+    {
+      "ARM": 103212,
+      "word": "e594202c"
+    },
+    {
+      "ARM": 103216,
+      "word": "e5802008"
+    },
+    {
+      "ARM": 103220,
+      "word": "e5942030"
+    },
+    {
+      "ARM": 103224,
+      "word": "e5802004"
+    },
+    {
+      "ARM": 103228,
+      "word": "e1c030b0"
+    },
+    {
+      "ARM": 103236,
+      "word": "e580300c"
+    },
+    {
+      "ARM": 103240,
+      "word": "e5803010"
+    },
+    {
+      "ARM": 103244,
+      "word": "ebfffe19"
+    },
+    {
+      "ARM": 103248,
+      "word": "e309321c"
+    },
+    {
+      "ARM": 103252,
+      "word": "e3403001"
+    },
+    {
+      "ARM": 103256,
+      "word": "e5843024"
+    },
+    {
+      "ARM": 103260,
+      "word": "e284000c"
+    },
+    {
+      "ARM": 103264,
+      "word": "e30c3284"
+    },
+    {
+      "ARM": 103268,
+      "word": "e3403000"
+    },
+    {
+      "ARM": 103272,
+      "word": "e12fff33"
+    },
+    {
+      "ARM": 103276,
+      "word": "e8bd8010"
+    },
+    {
+      "ARM": 102940,
+      "word": "e92d4010"
+    },
+    {
+      "ARM": 102944,
+      "word": "e5904008"
+    },
+    {
+      "ARM": 102948,
+      "word": "ebffffbd"
+    },
+    {
+      "ARM": 102952,
+      "word": "e5840008"
+    },
+    {
+      "ARM": 102956,
+      "word": "e3a03000"
+    },
+    {
+      "ARM": 102960,
+      "word": "e584300c"
+    },
+    {
+      "ARM": 102964,
+      "word": "e1a00004"
+    },
+    {
+      "ARM": 102968,
+      "word": "ebfffe5e"
+    },
+    {
+      "ARM": 102972,
+      "word": "e8bd8010"
+    },
+    {
+      "ARM": 102688,
+      "word": "e30e39cc"
+    },
+    {
+      "ARM": 102692,
+      "word": "e3403002"
+    },
+    {
+      "ARM": 102696,
+      "word": "e593006c"
+    },
+    {
+      "ARM": 102700,
+      "word": "e2802004"
+    },
+    {
+      "ARM": 102704,
+      "word": "e583206c"
+    },
+    {
+      "ARM": 102708,
+      "word": "e5933068"
+    },
+    {
+      "ARM": 102712,
+      "word": "e1520003"
+    },
+    {
+      "ARM": 102716,
+      "word": "830e39cc"
+    },
+    {
+      "ARM": 102720,
+      "word": "83403002"
+    },
+    {
+      "ARM": 102724,
+      "word": "85932064"
+    },
+    {
+      "ARM": 102728,
+      "word": "8583206c"
+    },
+    {
+      "ARM": 102732,
+      "word": "e12fff1e"
+    },
+    {
+      "ARM": 101304,
+      "word": "f57ff04f"
+    },
+    {
+      "ARM": 101308,
+      "word": "e5903004"
+    },
+    {
+      "ARM": 101320,
+      "word": "e5902008"
+    },
+    {
+      "ARM": 101336,
+      "word": "e1c030b2"
+    },
+    {
+      "ARM": 101348,
+      "word": "e5933008"
+    },
+    {
+      "ARM": 101356,
+      "word": "1a00000d"
+    },
+    {
+      "ARM": 101360,
+      "word": "e3a03a0e"
+    },
+    {
+      "ARM": 101364,
+      "word": "e3483000"
+    },
+    {
+      "ARM": 101368,
+      "word": "e5830834"
+    },
+    {
+      "ARM": 101372,
+      "word": "e3a02c1d"
+    },
+    {
+      "ARM": 101376,
+      "word": "e3402080"
+    },
+    {
+      "ARM": 101380,
+      "word": "e5832844"
+    },
+    {
+      "ARM": 101392,
+      "word": "e5830008"
+    },
+    {
+      "ARM": 101408,
+      "word": "e5803018"
+    },
+    {
+      "ARM": 101412,
+      "word": "e12fff1e"
+    },
+    {
+      "ARM": 101424,
+      "word": "e593300c"
+    },
+    {
+      "ARM": 101440,
+      "word": "15933010"
+    },
+    {
+      "ARM": 101444,
+      "word": "e583000c"
+    },
+    {
+      "ARM": 101456,
+      "word": "e590300c"
+    },
+    {
+      "ARM": 101460,
+      "word": "e3530000"
+    },
+    {
+      "ARM": 101464,
+      "word": "1afffffb"
+    },
+    {
+      "ARM": 101476,
+      "word": "e5830010"
+    },
+    {
+      "ARM": 101480,
+      "word": "e12fff1e"
+    }
+  ],
+  "ranges": {
+    "cursor": {
+      "ARM_begin": 102688,
+      "ARM_end_exclusive": 102736,
+      "sha256": "6d08f07c8f0d885ec04b989f229354f5a041209003f743a10479d48ad3be6bbc"
+    },
+    "callback": {
+      "ARM_begin": 102940,
+      "ARM_end_exclusive": 102976,
+      "sha256": "08f01affa1bf0d23192b9c0a606efd3f16c61b5c59a3511e2955afdf71904557"
+    },
+    "descriptor_A": {
+      "ARM_begin": 103076,
+      "ARM_end_exclusive": 103280,
+      "sha256": "cffb088e3df71ae7e8025145d79d12579d9a9ac7aa0020d0de2106c3ba6948fd"
+    },
+    "submit": {
+      "ARM_begin": 101304,
+      "ARM_end_exclusive": 101484,
+      "sha256": "96390330fb5f209861f238e223b392b0ee238f2622b88c02e8ca0520bfd769f4"
+    }
+  },
+  "direct_calls": [
+    {
+      "ARM": 102948,
+      "target": 102688,
+      "kind": "A32-BL"
+    },
+    {
+      "ARM": 102968,
+      "target": 101304,
+      "kind": "A32-BL"
+    },
+    {
+      "ARM": 103244,
+      "target": 101304,
+      "kind": "A32-BL"
+    }
+  ],
+  "assertions": 97,
+  "static_dataflow": {
+    "descriptor_A": "[Obj+4]:+8=[Obj+2c],+4=[Obj+30];danach Submit18bb8",
+    "callback_registration": "[Obj+24]=1921c;Obj+c an c284;Scheduler/Wiederaufruf nicht ausgefuehrt",
+    "descriptor_B": "[Obj+8]:+8=alter Done-Slot aus19120,+c=0;danach Submit18bb8",
+    "cursor_state": "Basis2e9cc:+64=Beginn,+68=inklusivesEnde,+6c=Cursor;Erhoehung vor Deskriptor-B-Store19228",
+    "second_descriptor_source_and_length_bound": false,
+    "CPU_done_slot_value_store_bound": false,
+    "cursor_advance_is_not_completion": true,
+    "DSB_location": "18bb8 vor Kontrollstore18bd8 und spaeteren MMIO-Stores",
+    "MMIO_addresses_seen": [
+      "8000e834",
+      "8000e844"
+    ],
+    "MMIO_store_value_seen": "00801d00",
+    "MMIO_semantics_proven": false
+  },
+  "ARM_code_executed": false,
+  "DMA_or_RF_executed": false,
+  "complete_original_bytes_exported": false,
+  "preservation": {
+    "ok": true,
+    "inventory_path": "evidence/export-inventory-3.300.json",
+    "inventory_sha256": "9327b60f99bb77bf96eae83425efae6bca3966a9d26411931dedab4439e544cd",
+    "snapshot_files_rehashed": 256,
+    "mismatches": 0,
+    "last_frozen_checkpoint": "3.300",
+    "frozen_checkpoint_count": 60,
+    "work_milestone": "3.303",
+    "new_full_checkpoint": false,
+    "original_inventory_metadata": {
+      "last_frozen_checkpoint": "3.272",
+      "checkpoint_count": 59,
+      "interpretation": "Veraltete Felder im erhaltenen Original; 59 Vorgaenger plus Manifest3.300 ergeben60."
+    },
+    "scope": "Laenge/SHA256 aller256 Exportdateien einschliesslich Archive; keine erneute Ausfuehrung historischer Tests.",
+    "work_3_301": {
+      "manifest_sha256": "799580bbbc58f8569e0e4a48c0057baf30ce4799494566fab8fdea8c95ef7931",
+      "current_immutable_files_rehashed": 22,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+          "historical_sha256": "125407d62afea5e8987349cba17c2a80dc353576a29dea0815ea626d8f7338cc",
+          "current_sha256": "b7d95ccc271b9178f6b2db81e7bb94dce8d2a2f28c0a7ceba23000cb727aa53a",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+          "historical_sha256": "5336cf111593ade7ff79256b51b1a66295660ec943b165abe823d1b58d29cf88",
+          "current_sha256": "8151d6793502b4698efe950a636b53c30ce0cbf064ebece2ad1fd91d61e7d78a",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+          "historical_sha256": "7a1dfb4adc81ffbae1d31f09f38e40d07c6764230f6f46c1036bd5f0d82b828c",
+          "current_sha256": "2d326ff485befe4a60e2d87755e3e81f9bc9e90b8d6811c4d24faf2b27b6c396",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+          "historical_sha256": "246c845def03494f3dc8e6e5d3e57115c16dd5ef43e034e89dc57a0faa651d42",
+          "current_sha256": "eb7a7f39aaa8dddead08e3710b63fb6b6439d107dec12db65a49dda7e72bba8f",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "8c9e6a48a4bcee65f84b5a577de372b43a2655c8",
+      "mismatches": 0
+    },
+    "work_3_302": {
+      "manifest_sha256": "d0c2ba6204e1dcf7d423dc9572f1c3f0f06402e8dc1e720f134f63af3bdfcf18",
+      "current_immutable_files_rehashed": 27,
+      "prior_document_versions_rehashed": [
+        {
+          "path": "AGENTS.md",
+          "git_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+          "historical_sha256": "fded7dd14628b88ec33e72489e80395c48de23c8074cc64a8e90f1087abcf234",
+          "current_sha256": "b7d95ccc271b9178f6b2db81e7bb94dce8d2a2f28c0a7ceba23000cb727aa53a",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/PROGRESS.md",
+          "git_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+          "historical_sha256": "baae5ff76fa52853f3cee00202e18419cc1432efd6e009de8488cfe9cb1f46e7",
+          "current_sha256": "8151d6793502b4698efe950a636b53c30ce0cbf064ebece2ad1fd91d61e7d78a",
+          "current_matches_historical": false
+        },
+        {
+          "path": "docs/STATUS.md",
+          "git_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+          "historical_sha256": "e75bf05fa1d1f9d68a9c25d7e1d81c60e9c2acf206c74bc74b7f18ade968dcb4",
+          "current_sha256": "2d326ff485befe4a60e2d87755e3e81f9bc9e90b8d6811c4d24faf2b27b6c396",
+          "current_matches_historical": false
+        },
+        {
+          "path": "README.md",
+          "git_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+          "historical_sha256": "cb3fe4e76bb7a8ba389c9412eff89d0ea69d118a8ab059ba88e264e22e739f7e",
+          "current_sha256": "eb7a7f39aaa8dddead08e3710b63fb6b6439d107dec12db65a49dda7e72bba8f",
+          "current_matches_historical": false
+        }
+      ],
+      "historical_commit": "da02d2194d102bbb8af12662c18ec71e340e2d5e",
+      "mismatches": 0
+    }
+  },
+  "source_sha256": {
+    "src/analysis/audit_arm_done_reservation_3_303.mjs": "8fae11b1665f5baf2baccb36cd7d3510331706d99b6ea32bf4aba2e1e2f3a569",
+    "src/analysis/verify_preservation_3_303.mjs": "0017b0b5fc3d0bac8eedd51e93bac670ac97c408a9cf9ea895052279bb557d80",
+    "src/analysis/verify_preservation_3_302.mjs": "a07c26d93e530aec0b54bada73c94efc952b12bb5aeedbc4f06e120794128587",
+    "src/analysis/verify_preservation_3_301.mjs": "2ee9393a21f53f3e45076d927390867c8d643570e61eb355dc2f993987b428cf"
+  },
+  "limits": [
+    "Statische Originaldaten und eigene Recordparser-Kontrollen; keine ARM-/DMA-/RF-Ausfuehrung.",
+    "Cursorreservierung und Deskriptoradresse sind kein Beweis fuer eine abgeschlossene Slotpublikation.",
+    "Quelle und Laenge des zweiten Deskriptors, Scheduler, Registersemantik und PPC-Sichtbarkeit bleiben offen.",
+    "Der DSB vor spaeteren Stores beweist keine vollstaendige Cache-/DMA-Kohaerenz."
+  ]
+}

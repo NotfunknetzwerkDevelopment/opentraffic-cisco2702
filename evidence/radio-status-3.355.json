@@ -1,0 +1,44 @@
+{
+  "work_milestone": "3.355",
+  "created_utc": "2026-12-03T16:35:47.864Z",
+  "scope_de": "Nurlesende Original-IOS-Bestandsaufnahme; Frequenz/Breite sind Softwareanzeigen, keine HF-Messung.",
+  "counter_clear_or_reset_issued": false,
+  "radio_interfaces": [
+    {
+      "index": 0,
+      "IOS_reported_serving_frequency_MHz": 2412,
+      "IOS_reported_channel": 1,
+      "IOS_reported_bandwidth_MHz": 20,
+      "statistics_query_complete_accepted": true,
+      "controller_query_complete_accepted": true,
+      "controller_response_file_SHA256": "786b13b43bf22b75fba037ae627b5ed15314f51bdb22370582e8849f3b8ffae6"
+    },
+    {
+      "index": 1,
+      "IOS_reported_serving_frequency_MHz": 5300,
+      "IOS_reported_channel": 60,
+      "IOS_reported_bandwidth_MHz": 40,
+      "statistics_query_complete_accepted": true,
+      "controller_query_complete_accepted": false,
+      "reported_fields_extracted_from_partial_controller_response": true,
+      "partial_response_whole_capture_SHA256": "8f9d18f595d4fce77b64267fede88cfb3cba4b0a6901d3e7defa68dd51cbda43"
+    }
+  ],
+  "second_statistics_snapshot_reached": false,
+  "full_controller1_query_stopped_at_time_limit": true,
+  "failed_inventory_receipt_preserved_unchanged": true,
+  "final_original_state_checked_separately_after_inventory": true,
+  "final_terminal_length": 24,
+  "final_terminal_width": 80,
+  "final_user_EXEC": true,
+  "final_serial_port_closed": true,
+  "final_original_state_receipt_SHA256": "0abc4a03662deb57caa0579fab53527e7665112ca7dd0ca4db1af2c0e76c2b48",
+  "actual_RF_frequency_or_bandwidth_measured": false,
+  "full_receive_preserving_TX_suppression_proven": false,
+  "physical_5900MHz_10MHz_proven": false,
+  "ITS_G5_packet_reception_proven": false,
+  "private_raw_logs_configurations_identifiers_or_country_uploaded": false,
+  "private_inventory_receipt_SHA256": "47f4a9df3d2d1b861abb9559b40963d1ad716bff888d02ebf9ed6a3a81510a57",
+  "bounded_next_step_de": "Nurlesende Statusfelder begrenzen. Neue Funkparameter erst nach vollständiger RX-erhaltender Sendeunterdrückung und geeigneten nachgewiesenen HF-Testbedingungen.",
+  "RF_parameter_write_commands_issued": false
+}

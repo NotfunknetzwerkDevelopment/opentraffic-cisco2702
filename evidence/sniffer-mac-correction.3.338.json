@@ -1,0 +1,18 @@
+{
+  "work_milestone": "3.338",
+  "kind": "initial own oracle correction; original and CPU unchanged",
+  "initial_source_sha256": "15b6dbc9c9e42d94757d4818e178d5ffb8bb5678c18673fcf2a3d9d5e34bdd70",
+  "initial_failure": "urspruengliche Maskenhelperargumente/erste I/O-Adresse",
+  "PC": 129184,
+  "original_words": {
+    "1F894": 3800040202,
+    "1F898": 3800054273
+  },
+  "wrong_expected_r0": 671092864,
+  "correct_expected_r0": 671088768,
+  "r3": 2684371456,
+  "reason": "1F898 writes r3, not r0. The extra1000 belongs only to r3 before LSL2.",
+  "changed_scope": "comparison only",
+  "original_sources_unchanged": true,
+  "CPU_sources_unchanged": true
+}

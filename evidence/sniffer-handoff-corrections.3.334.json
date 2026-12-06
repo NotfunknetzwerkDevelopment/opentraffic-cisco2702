@@ -1,0 +1,7 @@
+{
+  "work_milestone": "3.334",
+  "initial_error": "Die eigene Oracle erwartete den bedingten FC80-Store am neu erzeugten Paketanfang.",
+  "correction": "8EF1A0/8EF1A8 verwenden tatsaechlich den erhaltenen Caller-r25 (urspruenglicher separater Headerpointer), nicht den Rueckgabepointer des Rekonstruktionshelfers. Die Oracle muss genau diese Adresse beschreiben.",
+  "interpretation": "Bei synthetisch nichtidentischen Headeradressen kann der Store andere Bytes der erzeugten Spanne treffen. Keine Gueltigkeit dieser noch ungebundenen Eingangszustaende oder Original-Livefehler behaupten.",
+  "hardware_access": false
+}

@@ -1,0 +1,125 @@
+{
+  "work_milestone": "3.318",
+  "created_utc": "2026-11-26T10:52:16.409Z",
+  "independent_review_completed": true,
+  "reviewer": "/root/independent_qa",
+  "scope": "Gebundene bedingte Callbackkante, getrennte Installations-/Dispatch-/Consumerfragmente, synthetische Bankdaten und Helferarithmetik vor MMIO-Store. Keine RF-Funktionspruefung.",
+  "hardware_access": false,
+  "network_access": false,
+  "reviewer_file_writes": false,
+  "reviewed_files_sha256": {
+    "src/analysis/check_cisco_parameter_path_3_318.mjs": "b14c6477a458e9d41ff9d7b8fa171709afe5e60af3b2472ee90229fa4d424dc1",
+    "src/analysis/verify_preservation_3_318.mjs": "f7fea493ffee6ebc24f959c47c29ee6ed969930d7b7d64bec5e5155b42baab70",
+    "src/analysis/a32_subset_3_304.mjs": "f9e1bc8c2a4294b63eb8a77942e040b1e881bba12b1053f488c411fc846db1fc",
+    "src/analysis/arm_records_3_304.mjs": "b42a33144b80083abe18bf33e23652ef14a007e650f4f0f37499c063061572bd",
+    "AGENTS.md": "fa1ca16470687fb211fd0976525287d7f3c2272c15b18d893477cf7e96f95129",
+    "README.md": "bbec4f9a405c9743a5c1b23e69a59e4d62dcb50968745759d2c152e3d5594e75",
+    "docs/STATUS.md": "aa9e6fea4d92fc1680227f3a5c48d83608c12c9be7ac3167ec29975891bd026a",
+    "docs/PROGRESS.md": "3ffe0ffe9b26c9c97774b8156ba7fe73910c28927191a860b5468850ec85e46c",
+    "docs/RF-PARAMETER-CALLBACK.md": "7b1840aa34875633455c26b0ab18e756cbb6707744f19c42b05d28aec2b75311"
+  },
+  "reports": {
+    "evidence/cisco-parameter-path-3.318.json": "396cec8e453ef444363b7e85ab589bfae7061c6d295e44a487dad3e68434c4ef",
+    "evidence/preservation-3.318.json": "c8ec1a11c2161491b99051a460be67a4aee0c6ebd84ec338b22c0bd7ddbc530a",
+    "evidence/status-3.318.json": "76aa29fd2320ab5ce9441b393dda38bfa1fba1817d10b3fe5469c5dda54a3dd1"
+  },
+  "independent_read_only_repeat": {
+    "final_source_executed": true,
+    "installation_and_dispatch_scenarios": 1,
+    "leaf_cases": 54,
+    "consumer_cases": 72,
+    "assertions": 553,
+    "ARM_steps": 5963,
+    "kind_counts": {
+      "match": 48,
+      "sentinel_low": 6,
+      "sentinel_high": 6,
+      "exhausted": 6,
+      "low": 3,
+      "class_other": 3
+    },
+    "stop_counts": {
+      "1F8B8": 57,
+      "5BA4": 6,
+      "43B4": 6,
+      "D1001DD0": 3
+    },
+    "source_and_report_equal": true,
+    "report_preservation_equals_standalone_and_fresh": true
+  },
+  "additional_QA_only_controls": {
+    "selector_cases": 96,
+    "selector_assertions": 288,
+    "selector_ARM_steps": 1332,
+    "table_cases": 14,
+    "table_assertions": 30,
+    "table_ARM_steps": 893,
+    "replay_scripts_archived": false,
+    "files_written": false,
+    "included_in_main_counts": false
+  },
+  "specialized_reviews": [
+    {
+      "agent": "/root/ppc_ios",
+      "passed": true,
+      "read_only_model_repeat": true,
+      "additional_scalar_report_checks": 188,
+      "scope": "Callback-/Calleranker, getrennte Mirror-/Apply-Herkunft, Logstring und numerische Grenzen; alle vier Sourcehashes."
+    },
+    {
+      "agent": "/root/marvell_rf",
+      "passed": true,
+      "read_only_model_repeat": true,
+      "scope": "Keine MHz-/RF-/Livebank-Semantik; Callbackvorlaeufer unbetreten, numerisches Wortlabel, statischer Mirror-Nullflagpfad."
+    },
+    {
+      "agent": "/root/rx_lifetime",
+      "passed": true,
+      "read_only_model_repeat": true,
+      "scope": "Installationsreset, gleiche RAM-Instanz fuer Dispatch, separater Consumerstart, RO-Tabellen, Sentinel und bewusst gemappte Folgebytes."
+    },
+    {
+      "agent": "/root/its_opentraffic",
+      "passed": true,
+      "read_only_model_repeat": false,
+      "scope": "Testkomposition und Dokumentgrenzen; hohe Mirror-/Apply-Aussagen nur statischer Kontext ausserhalb der553 Assertions."
+    }
+  ],
+  "additional_static_original_reads": {
+    "mirror_store": "D302D9AC: D3555A10+4C478=D35A1E88",
+    "mirror_following_stores": [
+      "D302D9B8",
+      "D302D9C4",
+      "D302D9D0"
+    ],
+    "zero_flag_branch": "D302D774 -> D302DAEC/DAF0",
+    "separate_apply_caller": "D302A38C..D302A3A4 -> D1004D0C",
+    "RF_call": "D1004E30/34/38 -> 1FF58",
+    "format_string": "D1026B48",
+    "included_in_main_model_counts": false
+  },
+  "exploratory_corrections": [
+    {
+      "previous_hypothesis": "D1026B48 sei ein Callback.",
+      "corrected_finding": "NUL-terminierter Chan/BW-Formatstring, keine RF-Zustellung.",
+      "resolved": true
+    },
+    {
+      "previous_manual_arithmetic": "A0001000+4*Index",
+      "corrected_finding": "A0004000+4*Index; drei Originalinstruktionen bei1F8AC ergebenA0004EF8 fuer3BE.",
+      "resolved": true
+    }
+  ],
+  "independent_preservation": {
+    "base_exports_3_300": 256,
+    "full_checkpoints_preserved": 60,
+    "work_3_317_current_immutable": 15,
+    "historical_document_versions_per_work": 4,
+    "mismatches": 0
+  },
+  "limits": [
+    "Nur benannter Offlineumfang; keine gesamte historische Firmwarepruefung.",
+    "Urspruengliche Callbackregistrierung beweist keine spaetere Livebelegung oder dauerhaften Requestzustand.",
+    "Keine native Ausfuehrung, MMIO-Store, RF-/5900-/10MHz-/Passiv-/DMA-/Taktfreigabe."
+  ]
+}

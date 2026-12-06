@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "created_utc": "2026-12-02T20:14:30.316Z",
+  "repository": "NotfunknetzwerkDevelopment/opentraffic-cisco2702",
+  "visibility": "private",
+  "pr_url": "https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702/pull/1",
+  "draft": true,
+  "base_commit": "4e31909375869525167d677968b3bd90668ca6d7",
+  "local_commit": "3cab2b7d7d5d3ef3af26c6e17947390d07ea1e74",
+  "publication_commit": "08f9822af239ec1935d7d72933e874f39fe92cef",
+  "tree": "54d70fbe75a5b3d69c87d806184795e67051a4a3",
+  "parents": [
+    "1a1290c982f6c016147f8ec11735aba90e47a938",
+    "3cab2b7d7d5d3ef3af26c6e17947390d07ea1e74"
+  ],
+  "server_tree_truncated": false,
+  "all_file_blob_count": 1045,
+  "all_file_blob_bytes": 152203775,
+  "all_blob_paths_sha1_sizes_modes_match": true,
+  "main_unchanged": true,
+  "local_working_tree_clean": true,
+  "force_push": false,
+  "manifest_sha256": "14175c49f3a8918190f945cf5afd2370f4dfc4ad307faf678e3b58bc9c5354a4",
+  "actual_Cisco_RF_success": false
+}

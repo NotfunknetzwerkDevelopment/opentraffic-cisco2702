@@ -1,0 +1,64 @@
+{
+  "schema": "notfunk.rx-copy-tail-contract.3.361",
+  "kind": "static RX copy/source interval contract; no live provider proof",
+  "original": {
+    "bytes": 44866296,
+    "sha256": "ad0dd44049b14603bf87b75c1f6467214fbcd064dceb14c94fa4fc2e22fed6db"
+  },
+  "private_report": {
+    "path": "private/work/rx-copy-tail-3.361/rx-copy-tail-contract.3.361.json",
+    "bytes": 21194,
+    "sha256": "6b2cd6c139eae064f0b6a6ef4680d0c6cd47c939a8c15a503d6d639e6db35124"
+  },
+  "peer_review": {
+    "result": "PASS",
+    "instruction_anchors": 105,
+    "source_windows": 9,
+    "targeted_checks": 25,
+    "coverage": "Header clamp versus subsequent count/advance; exact original pins and prior geometry contract. No CPU execution."
+  },
+  "static_findings": {
+    "copy_function_file_range": ["01df7d90", "01df7eb8"],
+    "copy_function_bytes": 296,
+    "copy_function_stores_come_from_source_loads": true,
+    "tail_fill_or_fcs_generation_in_copy_function": false,
+    "normal_body_request": "P48+8 is requested; this does not prove the source interval [E,E+8) is initialized or valid.",
+    "two_byte_prefetch_before_fallback": "Reads two bytes from Desc+0x24, or Desc+0x28 when the first pointer is null; both require a readable filled prefix.",
+    "fallback_changes_contiguous_source_geometry": true,
+    "normal_and_fallback_source_ranges_identical": false,
+    "required_header_bound": "Hdesc <= C; the helper clamps the copied count to C, but the caller then advances by the original Hdesc and computes u16(C-Hdesc). The local path does not universally establish Hdesc<=C.",
+    "cap_underflow_scalar_example": {
+      "S": 300,
+      "Hdesc": 300,
+      "destination_capacity_C": 256,
+      "copied_header_bytes": 256,
+      "remaining_u16": 65492,
+      "is_live_input_observed": false
+    }
+  },
+  "inherited_reports": {
+    "geometry_3_356_sha256": "50c8bf08746bbc5c550b94898cfe0f16b35470c131153d876f1962a6f490fef5",
+    "ARM_guarded_length_writer_3_357_sha256": "50792a383f7f005bf71f7acff00cfadcdc42651dcb65a15dd025dbce4bc212f1",
+    "normal_rx_tail_origin_3_358_sha256": "ca045598f8c2ffafbc15ce43f6f0c39b726912b0c0383221a05f7c015dcdc499",
+    "normal_done_reader_3_358_sha256": "6301d023c505b97a53b5322060664156b6b409e822c08c58ebb7d03a59a3fc0a"
+  },
+  "open_contracts": [
+    "The actual device/descriptor producer has not been bound to an initialized-byte interval that includes requested [E,E+8).",
+    "Filled and stable header, body, QoS and fallback source spans and their ownership/lifetime are unknown.",
+    "The producer/caller relation establishing Hdesc<=C and required no-wrap conditions is not bound to live inputs.",
+    "Active IOS mapping, physical CPU/bus translation, cache/DMA coherence, FCS and RX-preserving TX suppression remain separate and unproved."
+  ],
+  "claims": {
+    "live_device_failure_observed": false,
+    "tail8_filled": false,
+    "complete_mpdu_or_fcs_proven": false,
+    "hardware_or_rf_success": false
+  },
+  "execution": {
+    "CPU_or_hardware": false,
+    "COM15": false,
+    "builds_or_old_suites": false,
+    "network": false,
+    "private_console_material_read": false
+  }
+}

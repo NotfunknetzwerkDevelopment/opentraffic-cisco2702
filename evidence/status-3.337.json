@@ -1,0 +1,34 @@
+{
+  "work_milestone": "3.337",
+  "created_utc": "2026-12-02T14:29:15.168Z",
+  "project_completed": false,
+  "working_installable_receiver": false,
+  "actual_RF_packets": 0,
+  "native_AP_execution": false,
+  "incremental_host_parser_working_on_synthetic_data": true,
+  "continuous_MQTT_composition_in_development": "3.338",
+  "passive_TX_suppression_proven": false,
+  "frequency_5900_MHz_proven": false,
+  "bandwidth_10_MHz_proven": false,
+  "live_RX_copy_lease_proven": false,
+  "native_FMan_initialization_proven": false,
+  "actual_OpenTraffic_delivery_proven": false,
+  "address_correction": {
+    "PC": "1B118",
+    "correct_MMIO_address": "8000A3F0",
+    "old_incorrect_transcription": "A00003F0",
+    "historical_files_preserved": true,
+    "physical_IO": false
+  },
+  "checkpoints": 60,
+  "export_snapshots": 256,
+  "current_report_source_bindings_checked": 23,
+  "next_work": [
+    "Bounded incremental PCAPNG to MQTT relay",
+    "Original RX status-slot UBFX and frame-pointer path",
+    "Original MDIO wrappers and PHY-address source",
+    "Original TX and automatic-response suppression gates"
+  ],
+  "GitHub_push": false,
+  "public_broker_contact": false
+}
