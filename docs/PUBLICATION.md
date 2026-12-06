@@ -8,6 +8,8 @@ Der statische TLB-Schreiberbefund 3.360 wurde anschließend im selben PR veröff
 
 Der RX-Kopierpfad-/Tail-Befund 3.361 wurde als nächster Fast-Forward übertragen. GitHub bestätigt Head `e1032a0aa4ae99473fc77b351691be33f2b2b404`; PR #1 ist weiterhin offen/draft und ungemergt, Repository öffentlich, Standardbranch `main`. [Uploadbeleg 3.361](../evidence/github-publication-3.361.json).
 
+Die ergänzende Producer-/Requestgrenze 3.362 ist ebenfalls im bestehenden PR #1. Bestätigter Head `b1021e4a88e83f221d4be59aeb3904ab5717b3d0`; PR offen/draft, ungemergt, Repository öffentlich, Standardbranch `main`. [Uploadbeleg 3.362](../evidence/github-publication-3.362.json).
+
 ## Historischer Veröffentlichungsstand bis 4. Dezember 2026
 
 Das Repository [NotfunknetzwerkDevelopment/opentraffic-cisco2702](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702) ist privat. Die GitHub-Integration hat Sichtbarkeit, Schreibrecht und Standardbranch `main` am 25. November 2026 erneut bestätigt. Die Entwicklung liegt im offenen [Entwurfs-PR #1](https://github.com/NotfunknetzwerkDevelopment/opentraffic-cisco2702/pull/1), Branch `codex/rx-pufferbesitz-3.265`.

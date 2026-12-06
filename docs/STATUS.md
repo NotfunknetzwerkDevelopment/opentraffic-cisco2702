@@ -4,6 +4,8 @@ Ein zusätzlicher ARM-Callerpfad bindet ein numerisches Zielwort an die Bildung 
 
 Keine Hardware/CPU-Ausführung, COM15 oder alten Suiten. Kein gefüllter MPDU/FCS-, aktiver Mapping-, DMA-/Cache-, Besitz-, TX-Sperr- oder RF-Nachweis.
 
+Stand3.362 wurde nach ausdrücklicher Freigabe als Fast-Forward in PR #1 übertragen; bestätigter Head `b1021e4a88e83f221d4be59aeb3904ab5717b3d0`, offen/draft/unmerged. [Uploadbeleg](../evidence/github-publication-3.362.json).
+
 ## Vorheriger Stand: 3.361
 
 Der Originalpfad fordert `P48+8` an; tatsächliches Füllen der acht Bytes am Ende bleibt unbewiesen. Ein Zwei-Byte-Prefix wird vor der Scatterentscheidung aus `Desc+0x24` oder ersatzweise `Desc+0x28` angefordert. Die 296-Byte-Copyroutine kopiert exakt angeforderte Quellbytes und füllt keinen Tail. Scatter-Fallback ändert die Quellgeometrie. Der Headerclamp auf `C` wird von Zielvorlauf und `u16(C-Hdesc)` mit ungekürztem `Hdesc` gefolgt; `Hdesc≤C` bleibt Voraussetzung. Das Unterlaufbeispiel ist kein Liveinput und kein Gerätefehler. [Befund](RX-COPY-TAIL-3.361.md), [kuratierter Beleg](../evidence/rx-copy-tail-contract-3.361.json).

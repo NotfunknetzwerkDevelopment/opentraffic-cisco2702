@@ -17,7 +17,8 @@
   },
   "new_own_evidence": [
     "docs/RX-PRODUCER-BOUNDARY-3.362.md",
-    "evidence/rx-producer-boundary-3.362.json"
+    "evidence/rx-producer-boundary-3.362.json",
+    "evidence/github-publication-3.362.json"
   ],
   "private_static_review": {
     "path": "private/work/rx-producer-boundary-3.362/rx-producer-boundary.3.362.json",

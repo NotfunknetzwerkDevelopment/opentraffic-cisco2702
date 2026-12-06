@@ -7,6 +7,8 @@ Experimentelles Projekt zur Untersuchung, ob sich der Cisco AIR-CAP2702I-E-K9 al
 
 Ein zusätzlicher statischer Callerpfad bindet ein numerisches Zielwort an den Mode-0-Request. Die berechnete `N`-Länge ist eine Transferanforderung, kein tatsächlich bestätigter Write-Extent. Die vier Byte Rundung und der bedingte Ersatzwert 500 belegen kein Füllen von `[E,E+8)`. ARM-Statusslot, HostDone-Token und geschützter `W+8`-Längenpfad bleiben getrennte Domänen. [Producergrenze und Beleg](docs/RX-PRODUCER-BOUNDARY-3.362.md).
 
+Der kuratierte 3.362-Stand wurde in den bestehenden offenen Draft-PR #1 übertragen; bestätigter Head `b1021e4a88e83f221d4be59aeb3904ab5717b3d0`. [Uploadbeleg](evidence/github-publication-3.362.json).
+
 ## Vorheriger Stand: 3.361
 
 Die statische Nachverfolgung des originalen RX-Kopierpfads bindet die Anfrage `P48+8`, ein separates Zwei-Byte-Vorlesen und die echte Byte-/Halfword-/Word-Copyroutine. Der Copyhelper schreibt nur gelesene Quellbytes; eine Füllung von `[E,E+8)` ist nicht nachgewiesen. Scatter-Fallback ändert die Quellgeometrie. Die bestehende Bedingung `Hdesc≤C` wird vom lokalen Clamp nicht allgemein garantiert; ein Unterlaufbeispiel ist rein rechnerisch, kein Livefehler. [Befund und Grenzen](docs/RX-COPY-TAIL-3.361.md).
